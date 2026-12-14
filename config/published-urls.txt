@@ -464,6 +464,7 @@
 /chapter-gk-polity-preamble-and-parts-of-the-constitution
 /chapter-gk-polity-system-of-government-in-india
 /chapter-gk-polity-union-and-its-territory
+/chapter-gk-polity-union-executive
 /cluster-ancient-history
 /cluster-awards
 /cluster-biology
@@ -1302,6 +1303,7 @@
 /material-union-and-its-territory-notes-english
 /material-union-and-its-territory-notes-punjabi
 /material-union-executive-notes-english
+/material-union-executive-notes-punjabi
 /material-vak-bodh
 /material-vchn
 /material-visheshn
@@ -1423,6 +1425,7 @@
 /pa/chapter-gk-polity-preamble-and-parts-of-the-constitution
 /pa/chapter-gk-polity-system-of-government-in-india
 /pa/chapter-gk-polity-union-and-its-territory
+/pa/chapter-gk-polity-union-executive
 /pa/chapter-quant-01-number-system
 /pa/exams/chandigarh-police-constable
 /pa/exams/chandigarh-police-constable/eligibility
@@ -1902,6 +1905,10 @@
 /pa/quiz-gk-05-dpsp-and-fundamental-duties-part3
 /pa/quiz-gk-06-system-of-government-in-india-part1
 /pa/quiz-gk-06-system-of-government-in-india-part2
+/pa/quiz-gk-07-union-executive-part1
+/pa/quiz-gk-07-union-executive-part2
+/pa/quiz-gk-07-union-executive-part3
+/pa/quiz-gk-07-union-executive-part4
 /pa/quiz-gk-1857-revolt-part-1
 /pa/quiz-gk-1857-revolt-part-2
 /pa/quiz-gk-arrival-of-european-in-india-part-1
@@ -2335,6 +2342,10 @@
 /pa/topic-gk-05-dpsp-and-fundamental-duties-part3
 /pa/topic-gk-06-system-of-government-in-india-part1
 /pa/topic-gk-06-system-of-government-in-india-part2
+/pa/topic-gk-07-union-executive-part1
+/pa/topic-gk-07-union-executive-part2
+/pa/topic-gk-07-union-executive-part3
+/pa/topic-gk-07-union-executive-part4
 /pa/topic-gk-1857-revolt-part-1
 /pa/topic-gk-1857-revolt-part-2
 /pa/topic-gk-arrival-of-european-in-india-part-1
@@ -2943,6 +2954,10 @@
 /quiz-gk-05-dpsp-and-fundamental-duties-part3
 /quiz-gk-06-system-of-government-in-india-part1
 /quiz-gk-06-system-of-government-in-india-part2
+/quiz-gk-07-union-executive-part1
+/quiz-gk-07-union-executive-part2
+/quiz-gk-07-union-executive-part3
+/quiz-gk-07-union-executive-part4
 /quiz-gk-1857-revolt-part-1
 /quiz-gk-1857-revolt-part-2
 /quiz-gk-arrival-of-european-in-india-part-1
@@ -3425,6 +3440,10 @@
 /topic-gk-05-dpsp-and-fundamental-duties-part3
 /topic-gk-06-system-of-government-in-india-part1
 /topic-gk-06-system-of-government-in-india-part2
+/topic-gk-07-union-executive-part1
+/topic-gk-07-union-executive-part2
+/topic-gk-07-union-executive-part3
+/topic-gk-07-union-executive-part4
 /topic-gk-1857-revolt-part-1
 /topic-gk-1857-revolt-part-2
 /topic-gk-arrival-of-european-in-india-part-1
