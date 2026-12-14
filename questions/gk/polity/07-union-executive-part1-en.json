@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Easy",
+    "question": "The Union Executive is dealt with in which Part and Articles of the Constitution?",
+    "options": [
+      "Part V, Articles 52–78",
+      "Part VI, Articles 152–237",
+      "Part V, Articles 79–122",
+      "Part IV, Articles 36–51"
+    ],
+    "answer": 0,
+    "explanation": "Part V (Articles 52 to 78) deals with the Union Executive.",
+    "tags": [
+      "Union Executive",
+      "Union Executive Overview"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "Which of the following is NOT a part of the Union Executive?",
+    "options": [
+      "Council of Ministers",
+      "Attorney General of India",
+      "President",
+      "Chief Justice of India"
+    ],
+    "answer": 3,
+    "explanation": "The Union Executive consists of the President, Vice-President, PM, Council of Ministers and Attorney General. The CJI belongs to the judiciary.",
+    "tags": [
+      "Union Executive",
+      "Union Executive Overview"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "The advice of the Council of Ministers headed by the Prime Minister to the President is:",
+    "options": [
+      "Binding only in emergencies",
+      "Binding on the President",
+      "Optional for the President",
+      "Subject to approval of the Supreme Court"
+    ],
+    "answer": 1,
+    "explanation": "The President acts on the aid and advice of the Council of Ministers headed by the PM, and this advice is binding.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Easy",
+    "question": "The President of India is elected by:",
+    "options": [
+      "An electoral college",
+      "The people directly",
+      "The Lok Sabha only",
+      "The Rajya Sabha and Lok Sabha including nominated members"
+    ],
+    "answer": 0,
+    "explanation": "The President is elected not directly by the people but by an electoral college.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "Which of the following does NOT participate in the election of the President?",
+    "options": [
+      "Elected members of state Legislative Assemblies",
+      "Elected members of the Lok Sabha",
+      "Nominated members of Parliament",
+      "Elected members of the Delhi Legislative Assembly"
+    ],
+    "answer": 2,
+    "explanation": "Nominated members of Parliament, state assemblies and UT assemblies do not participate in the President's election.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Hard",
+    "question": "Elected members of the Legislative Assemblies of which Union Territories participate in the Presidential election?",
+    "options": [
+      "Delhi and Chandigarh",
+      "Delhi and Puducherry",
+      "Puducherry and Ladakh",
+      "All Union Territories"
+    ],
+    "answer": 1,
+    "explanation": "Elected members of the Legislative Assemblies of the UTs of Delhi and Puducherry are part of the electoral college.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "The election of the President is held by the system of:",
+    "options": [
+      "List system of proportional representation",
+      "First-past-the-post, open ballot",
+      "Proportional representation by single transferable vote, secret ballot",
+      "Simple majority by show of hands"
+    ],
+    "answer": 2,
+    "explanation": "Voting is by secret ballot, through proportional representation by means of the single transferable vote.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "All disputes regarding the election of the President are decided by:",
+    "options": [
+      "The High Court of Delhi",
+      "The Election Commission",
+      "The Parliament",
+      "The Supreme Court only"
+    ],
+    "answer": 3,
+    "explanation": "All disputes and doubts regarding the President's election are decided only by the Supreme Court.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Hard",
+    "question": "If the Supreme Court declares the election of a President void, the acts done by him before that declaration:",
+    "options": [
+      "Become void automatically",
+      "Remain valid and continue in force",
+      "Must be re-approved by Parliament",
+      "Are reviewed by the Vice-President"
+    ],
+    "answer": 1,
+    "explanation": "Acts done by the President before the declaration remain valid and continue in force.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Easy",
+    "question": "What is the minimum age required to be elected President of India?",
+    "options": [
+      "40 years",
+      "30 years",
+      "35 years",
+      "25 years"
+    ],
+    "answer": 2,
+    "explanation": "The President should have completed 35 years of age.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "To be President, a person must be qualified for election as a member of:",
+    "options": [
+      "A state Legislative Council",
+      "Any municipal body",
+      "The Rajya Sabha",
+      "The Lok Sabha"
+    ],
+    "answer": 3,
+    "explanation": "The President should be qualified for election as a member of the Lok Sabha.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Easy",
+    "question": "Who administers the oath of office to the President of India?",
+    "options": [
+      "The Speaker of Lok Sabha",
+      "The Prime Minister",
+      "The Vice-President",
+      "The Chief Justice of India"
+    ],
+    "answer": 3,
+    "explanation": "The oath is administered by the Chief Justice of India, and in his absence, by the senior-most judge of the Supreme Court.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Easy",
+    "question": "To whom does the President address his resignation?",
+    "options": [
+      "The Speaker of Lok Sabha",
+      "The Chief Justice of India",
+      "The Vice-President",
+      "The Prime Minister"
+    ],
+    "answer": 2,
+    "explanation": "The President can resign at any time by writing to the Vice-President.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "How many times can a person be re-elected as President of India?",
+    "options": [
+      "Any number of times",
+      "Only once",
+      "Not at all",
+      "Twice"
+    ],
+    "answer": 0,
+    "explanation": "The President holds office for five years and is eligible for re-election any number of times.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Hard",
+    "question": "Consider the following statements about the President's election:\n1. The value of an MP's vote is more than the value of an MLA's vote.\n2. Nominated members of Parliament vote in the election.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "answer": 0,
+    "explanation": "MP's vote value is higher than an MLA's. Nominated members do not participate in the President's election.",
+    "tags": [
+      "Union Executive",
+      "The President"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Easy",
+    "question": "What is the only ground for impeachment of the President?",
+    "options": [
+      "Proved misbehaviour",
+      "Incapacity",
+      "Violation of the Constitution",
+      "Loss of majority"
+    ],
+    "answer": 2,
+    "explanation": "The only ground for impeachment is 'violation of the Constitution'.",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "Impeachment charges against the President must be signed by what proportion of members of the House initiating them?",
+    "options": [
+      "One-fourth",
+      "One-third",
+      "Two-thirds",
+      "One-half"
+    ],
+    "answer": 0,
+    "explanation": "The charges must be signed by one-fourth of the members of that House.",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "How many days' notice must be given to the President before impeachment proceedings?",
+    "options": [
+      "30 days",
+      "14 days",
+      "7 days",
+      "21 days"
+    ],
+    "answer": 1,
+    "explanation": "14 days' notice must be given to the President.",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "The impeachment resolution against the President must be passed in each House by:",
+    "options": [
+      "Absolute majority only",
+      "Two-thirds of the total membership of the House",
+      "Simple majority of members present and voting",
+      "Three-fourths of members present"
+    ],
+    "answer": 1,
+    "explanation": "The resolution must be passed by two-thirds of the total membership of each House.",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Hard",
+    "question": "Consider the following statements about impeachment of the President:\n1. Nominated members of Parliament can participate in the impeachment.\n2. Elected members of state legislative assemblies participate in the impeachment.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "answer": 0,
+    "explanation": "Nominated MPs participate in impeachment (though not in election). State MLAs do not participate in impeachment.",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Easy",
+    "question": "How many Presidents of India have been impeached so far?",
+    "options": [
+      "Three",
+      "One",
+      "Two",
+      "None"
+    ],
+    "answer": 3,
+    "explanation": "No President has been impeached so far.",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "A 'simple majority' means a majority of:",
+    "options": [
+      "Two-thirds of total membership",
+      "Total membership of the House",
+      "Members present and voting",
+      "Total membership plus two-thirds present"
+    ],
+    "answer": 2,
+    "explanation": "Simple (ordinary) majority = majority of members present and voting.",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Medium",
+    "question": "An 'absolute majority' means a majority of:",
+    "options": [
+      "Members present and voting",
+      "Two-thirds of members present",
+      "Members of the ruling party",
+      "The total membership of the House"
+    ],
+    "answer": 3,
+    "explanation": "Absolute majority = majority of the total membership of the House.",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Hard",
+    "question": "In a Lok Sabha of 543 members, if 324 members are present and voting, the simple majority required is:",
+    "options": [
+      "216",
+      "163",
+      "362",
+      "272"
+    ],
+    "answer": 1,
+    "explanation": "Simple majority = 324/2 + 1 = 163.",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 1",
+    "difficulty": "Hard",
+    "question": "In a Lok Sabha with a total membership of 543, the absolute majority is:",
+    "options": [
+      "272",
+      "163",
+      "267",
+      "362"
+    ],
+    "answer": 0,
+    "explanation": "Absolute majority = 543/2 + 1 = 272 (irrespective of how many are present).",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  }
+]

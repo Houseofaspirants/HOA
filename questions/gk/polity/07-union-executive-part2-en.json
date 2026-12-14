@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Hard",
+    "question": "The special majority required for impeachment of the President in a House of 543 members is:",
+    "options": [
+      "272",
+      "267",
+      "163",
+      "362"
+    ],
+    "answer": 3,
+    "explanation": "Special majority for impeachment = two-thirds of total membership: two-thirds of 543 = 362.",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Hard",
+    "question": "A 'special majority' (under Article 368) requires:",
+    "options": [
+      "Three-fourths of total membership",
+      "Only majority of total membership",
+      "Only two-thirds of members present",
+      "Majority of total membership AND two-thirds of members present and voting"
+    ],
+    "answer": 3,
+    "explanation": "Special majority = majority of total membership AND two-thirds of those present and voting; both conditions must be met.",
+    "tags": [
+      "Union Executive",
+      "Impeachment and Majorities"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Medium",
+    "question": "If the office of President falls vacant due to death or resignation, an election must be held within:",
+    "options": [
+      "Six months",
+      "One year",
+      "One month",
+      "Three months"
+    ],
+    "answer": 0,
+    "explanation": "An election must be held within six months.",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Medium",
+    "question": "If both the offices of President and Vice-President are vacant, who acts as President?",
+    "options": [
+      "The Speaker of Lok Sabha",
+      "The Attorney General",
+      "The Chief Justice of India",
+      "The Prime Minister"
+    ],
+    "answer": 2,
+    "explanation": "The CJI (or, if vacant, the senior-most available SC judge) acts as President.",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Hard",
+    "question": "Who was the first Chief Justice of India to act as President?",
+    "options": [
+      "Justice M. Hidayatullah",
+      "Justice P.N. Bhagwati",
+      "Justice H.J. Kania",
+      "Justice Y.V. Chandrachud"
+    ],
+    "answer": 0,
+    "explanation": "Justice M. Hidayatullah was the first CJI to act as President.",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Medium",
+    "question": "Which two Presidents of India died in office?",
+    "options": [
+      "Dr. Zakir Hussain and Fakhruddin Ali Ahmed",
+      "V.V. Giri and B.D. Jatti",
+      "N. Sanjeeva Reddy and Giani Zail Singh",
+      "Dr. Rajendra Prasad and Zakir Hussain"
+    ],
+    "answer": 0,
+    "explanation": "Dr. Zakir Hussain and Fakhruddin Ali Ahmed died in office.",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Hard",
+    "question": "Which of the following served as Acting President of India?",
+    "options": [
+      "B.D. Jatti",
+      "R. Venkataraman",
+      "K.R. Narayanan",
+      "Giani Zail Singh"
+    ],
+    "answer": 0,
+    "explanation": "Acting Presidents: V.V. Giri, Justice M. Hidayatullah and B.D. Jatti.",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Easy",
+    "question": "Who had the longest term as President of India?",
+    "options": [
+      "Dr. A.P.J. Abdul Kalam",
+      "Dr. S. Radhakrishnan",
+      "Pranab Mukherjee",
+      "Dr. Rajendra Prasad"
+    ],
+    "answer": 3,
+    "explanation": "Dr. Rajendra Prasad (1950–1962) had the longest term as President.",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Easy",
+    "question": "Who was the first Muslim President of India?",
+    "options": [
+      "M. Hidayatullah",
+      "Dr. Zakir Hussain",
+      "Fakhruddin Ali Ahmed",
+      "Dr. A.P.J. Abdul Kalam"
+    ],
+    "answer": 1,
+    "explanation": "Dr. Zakir Hussain was the first Muslim President.",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Medium",
+    "question": "Who was the President of India during the Emergency of 1975?",
+    "options": [
+      "Fakhruddin Ali Ahmed",
+      "V.V. Giri",
+      "Zakir Hussain",
+      "N. Sanjeeva Reddy"
+    ],
+    "answer": 0,
+    "explanation": "Fakhruddin Ali Ahmed was President during the 1975 Emergency.",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Medium",
+    "question": "Who was the 7th President of India?",
+    "options": [
+      "N. Sanjeeva Reddy",
+      "R. Venkataraman",
+      "Giani Zail Singh",
+      "Shankar Dayal Sharma"
+    ],
+    "answer": 2,
+    "explanation": "Giani Zail Singh (25 Jul 1982 – 25 Jul 1987) was the 7th President.",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Medium",
+    "question": "Droupadi Murmu is the ______ President of India.",
+    "options": [
+      "15th",
+      "13th",
+      "14th",
+      "16th"
+    ],
+    "answer": 0,
+    "explanation": "Smt. Droupadi Murmu (from 25 July 2022) is the 15th President.",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Hard",
+    "question": "Who is the oldest person to become President of India, and who is the youngest?",
+    "options": [
+      "Oldest: R. Venkataraman; Youngest: N. Sanjeeva Reddy",
+      "Oldest: Pranab Mukherjee; Youngest: Zakir Hussain",
+      "Oldest: K.R. Narayanan; Youngest: Droupadi Murmu",
+      "Oldest: Rajendra Prasad; Youngest: A.P.J. Abdul Kalam"
+    ],
+    "answer": 2,
+    "explanation": "Droupadi Murmu is the youngest President; K.R. Narayanan was the oldest.",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Hard",
+    "question": "Arrange the following Presidents in chronological order:\n1. V.V. Giri\n2. Zakir Hussain\n3. N. Sanjeeva Reddy\n4. Fakhruddin Ali Ahmed",
+    "options": [
+      "1, 2, 4, 3",
+      "2, 4, 1, 3",
+      "2, 1, 4, 3",
+      "2, 1, 3, 4"
+    ],
+    "answer": 2,
+    "explanation": "Zakir Hussain (1967) → V.V. Giri (1969) → Fakhruddin Ali Ahmed (1974) → N. Sanjeeva Reddy (1977).",
+    "tags": [
+      "Union Executive",
+      "Vacancy and List of Presidents"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Easy",
+    "question": "The Vice-President of India is the ex-officio Chairman of:",
+    "options": [
+      "Lok Sabha",
+      "Rajya Sabha",
+      "Planning Commission",
+      "NITI Aayog"
+    ],
+    "answer": 1,
+    "explanation": "The Vice-President acts as the ex-officio Chairman of the Rajya Sabha.",
+    "tags": [
+      "Union Executive",
+      "Vice-President"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Medium",
+    "question": "The office of the Vice-President of India is modelled on the Constitution of:",
+    "options": [
+      "UK",
+      "Canada",
+      "Ireland",
+      "USA"
+    ],
+    "answer": 3,
+    "explanation": "The office of Vice-President is modelled on the American Constitution.",
+    "tags": [
+      "Union Executive",
+      "Vice-President"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Medium",
+    "question": "Who elects the Vice-President of India?",
+    "options": [
+      "The people directly",
+      "Elected members of Parliament and state assemblies",
+      "Only elected members of the Rajya Sabha",
+      "Elected and nominated members of both Houses of Parliament"
+    ],
+    "answer": 3,
+    "explanation": "Both elected and nominated members of both Houses of Parliament vote; state legislators do not take part.",
+    "tags": [
+      "Union Executive",
+      "Vice-President"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Medium",
+    "question": "Who administers the oath of office to the Vice-President?",
+    "options": [
+      "The Speaker of Lok Sabha",
+      "The President or a person appointed by him",
+      "The Chief Justice of India",
+      "The Prime Minister"
+    ],
+    "answer": 1,
+    "explanation": "The Vice-President's oath is administered by the President or a person appointed by him.",
+    "tags": [
+      "Union Executive",
+      "Vice-President"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Medium",
+    "question": "To be Vice-President, a person must be qualified for election as a member of:",
+    "options": [
+      "The Lok Sabha",
+      "A state Legislative Assembly",
+      "The Rajya Sabha",
+      "A Panchayat"
+    ],
+    "answer": 2,
+    "explanation": "The Vice-President must be qualified for election as a member of the Rajya Sabha.",
+    "tags": [
+      "Union Executive",
+      "Vice-President"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Medium",
+    "question": "To whom does the Vice-President submit his resignation?",
+    "options": [
+      "The Chief Justice",
+      "The President",
+      "The Speaker",
+      "The Prime Minister"
+    ],
+    "answer": 1,
+    "explanation": "The Vice-President can resign at any time by writing to the President.",
+    "tags": [
+      "Union Executive",
+      "Vice-President"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Hard",
+    "question": "The Vice-President can be removed by a resolution of:",
+    "options": [
+      "The Supreme Court on a reference by the President",
+      "The Lok Sabha passed by two-thirds majority",
+      "The Rajya Sabha passed by an absolute majority and agreed to by the Lok Sabha",
+      "Both Houses in a joint sitting"
+    ],
+    "answer": 2,
+    "explanation": "Removal: resolution of the Rajya Sabha by absolute majority, agreed to by the Lok Sabha, after 14 days' notice.",
+    "tags": [
+      "Union Executive",
+      "Vice-President"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Hard",
+    "question": "Consider the following statements:\n1. The Constitution mentions specific grounds for removal of the Vice-President.\n2. A resolution for his removal can be moved only after 14 days' advance notice.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "answer": 1,
+    "explanation": "No ground for removal of the Vice-President is mentioned in the Constitution. 14 days' advance notice is required.",
+    "tags": [
+      "Union Executive",
+      "Vice-President"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Easy",
+    "question": "Who was the first Vice-President of India?",
+    "options": [
+      "Dr. Zakir Hussain",
+      "V.V. Giri",
+      "Dr. Rajendra Prasad",
+      "Dr. S. Radhakrishnan"
+    ],
+    "answer": 3,
+    "explanation": "Dr. S. Radhakrishnan was the first Vice-President of India and also the first VP to act as President.",
+    "tags": [
+      "Union Executive",
+      "Vice-President"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Hard",
+    "question": "How does the election of the Vice-President differ from that of the President?",
+    "options": [
+      "Only state legislators vote",
+      "It is a direct election",
+      "It is held by open ballot",
+      "Nominated MPs also vote and state legislators do not"
+    ],
+    "answer": 3,
+    "explanation": "In the VP election, both elected and nominated MPs vote, and only MPs take part (no state legislators).",
+    "tags": [
+      "Union Executive",
+      "Vice-President"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 2",
+    "difficulty": "Easy",
+    "question": "Under which Article is the Prime Minister appointed by the President?",
+    "options": [
+      "Article 74",
+      "Article 75",
+      "Article 76",
+      "Article 78"
+    ],
+    "answer": 1,
+    "explanation": "Article 75: the leader of the majority party in the Lok Sabha is appointed PM by the President.",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  }
+]

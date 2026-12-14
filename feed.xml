@@ -6,7 +6,15 @@
   <description>Study notes, current affairs, magazine issues, live sessions and recruitment updates for Punjab competitive exams - in Punjabi and English.</description>
   <language>en-in</language>
   <atom:link href="https://houseofaspirants.in/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Chapter 07: Union Executive (English)</title>
+    <link>https://houseofaspirants.in/material-union-executive-notes-english</link>
+    <guid isPermaLink="true">https://houseofaspirants.in/material-union-executive-notes-english</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Union Executive notes: The President, Types of Majorities, Vacancy in the Office of President, Vice-President. Free for Punjab Police and PSSSB, with PDF.</description>
+    <language>en-in</language>
+  </item>
   <item>
     <title>ਅਧਿਆਇ 8: ਸਾਫਟਵੇਅਰ (Software)</title>
     <link>https://houseofaspirants.in/material-computer-software-notes-punjabi</link>
@@ -193,19 +201,6 @@
     <category>psssb</category>
     <category>senior assistant accounts</category>
     <category>junior auditor</category>
-  </item>
-  <item>
-    <title>PSSSB ਲੇਬਰ ਇੰਸਪੈਕਟਰ ਗ੍ਰੇਡ-I ਪ੍ਰੀਖਿਆ 2027: ਸਿਲੇਬਸ ਅਤੇ ਯੋਗਤਾ</title>
-    <link>https://houseofaspirants.in/pa/exams/psssb-labour-inspector</link>
-    <guid isPermaLink="true">https://houseofaspirants.in/pa/exams/psssb-labour-inspector</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    <description>PSSSB ਲੇਬਰ ਇੰਸਪੈਕਟਰ ਗ੍ਰੇਡ-I 2027 ਗਾਈਡ, ਇਸ਼ਤਿਹਾਰ 02/2024 ਦੀ ਪੇਪਰ ਯੋਜਨਾ ਤੋਂ - qualifying ਪੰਜਾਬੀ Part A, 100 ਸਵਾਲਾਂ ਦਾ ਆਮ Part B, ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਅਤੇ ਸਿਲੇਬਸ।</description>
-    <language>pa-in</language>
-    <category>PSSSB Labour Inspector</category>
-    <category>psssb</category>
-    <category>labour inspector</category>
-    <category>labour department</category>
-    <category>syllabus</category>
   </item>
 </channel>
 </rss>

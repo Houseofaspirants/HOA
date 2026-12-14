@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "The Prime Minister can be a member of:",
+    "options": [
+      "Either the Lok Sabha or the Rajya Sabha",
+      "Only the Lok Sabha",
+      "Only the Rajya Sabha",
+      "Neither House"
+    ],
+    "answer": 0,
+    "explanation": "The PM can be a member of either the Lok Sabha or the Rajya Sabha.",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Hard",
+    "question": "If no party has a clear majority, the President may appoint a Prime Minister and ask him to seek a vote of confidence in the Lok Sabha within:",
+    "options": [
+      "A month",
+      "A week",
+      "Six months",
+      "Three months"
+    ],
+    "answer": 0,
+    "explanation": "The President may use personal discretion and ask the PM to seek a vote of confidence within a month.",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "The term of the Prime Minister is:",
+    "options": [
+      "Fixed at six years",
+      "Not fixed; he holds office during the pleasure of the President",
+      "Co-terminus with the President",
+      "Fixed at five years"
+    ],
+    "answer": 1,
+    "explanation": "The PM's term is not fixed; he holds office during the pleasure of the President.",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Hard",
+    "question": "Which of the following Prime Ministers were members of the Rajya Sabha when they became PM?",
+    "options": [
+      "Morarji Desai, Charan Singh, Rajiv Gandhi and Narasimha Rao",
+      "Nehru, Shastri, Indira Gandhi and Rajiv Gandhi",
+      "Indira Gandhi, H.D. Deve Gowda, I.K. Gujral and Manmohan Singh",
+      "V.P. Singh, Chandra Shekhar, Vajpayee and Modi"
+    ],
+    "answer": 2,
+    "explanation": "Indira Gandhi, H.D. Deve Gowda, I.K. Gujral and Manmohan Singh were Rajya Sabha members when they became PM.",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "Who was the first Prime Minister to lose a vote of confidence in the House?",
+    "options": [
+      "V.P. Singh",
+      "Atal Bihari Vajpayee",
+      "H.D. Deve Gowda",
+      "Morarji Desai"
+    ],
+    "answer": 0,
+    "explanation": "V.P. Singh (1990) was the first PM to lose the confidence of the House.",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "Which Prime Minister died in Tashkent in January 1966?",
+    "options": [
+      "Gulzarilal Nanda",
+      "Jawaharlal Nehru",
+      "Lal Bahadur Shastri",
+      "Indira Gandhi"
+    ],
+    "answer": 2,
+    "explanation": "Lal Bahadur Shastri died in office in January 1966 in Tashkent.",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Easy",
+    "question": "Who was the first Deputy Prime Minister of India?",
+    "options": [
+      "Charan Singh",
+      "Morarji Desai",
+      "Jagjivan Ram",
+      "Sardar Vallabhbhai Patel"
+    ],
+    "answer": 3,
+    "explanation": "Sardar Vallabhbhai Patel was the first Deputy Prime Minister.",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "Who was Prime Minister for the shortest period (13 days)?",
+    "options": [
+      "Atal Bihari Vajpayee",
+      "Charan Singh",
+      "H.D. Deve Gowda",
+      "Chandra Shekhar"
+    ],
+    "answer": 0,
+    "explanation": "Atal Bihari Vajpayee was PM for the shortest period — 13 days.",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Easy",
+    "question": "Who was the first non-Congress Prime Minister of India?",
+    "options": [
+      "Charan Singh",
+      "V.P. Singh",
+      "Morarji Desai",
+      "Atal Bihari Vajpayee"
+    ],
+    "answer": 2,
+    "explanation": "Morarji Desai (Janata Party) was the first non-Congress PM.",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "Jawaharlal Nehru's tenure as Prime Minister was the longest. What was its duration?",
+    "options": [
+      "15 years, 11 months",
+      "16 years, 9 months, 12 days",
+      "17 years, 2 months",
+      "14 years, 6 months"
+    ],
+    "answer": 1,
+    "explanation": "Nehru had the longest tenure: 16 years, 9 months, 12 days.",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Hard",
+    "question": "Which Prime Ministers were defeated by a vote of no confidence?",
+    "options": [
+      "Morarji Desai, Charan Singh, Chandra Shekhar",
+      "I.K. Gujral, Manmohan Singh, V.P. Singh",
+      "Indira Gandhi, Rajiv Gandhi, Narasimha Rao",
+      "V.P. Singh (1990), A.B. Vajpayee (1996), H.D. Deve Gowda (1997)"
+    ],
+    "answer": 3,
+    "explanation": "PMs defeated by a no-confidence vote: V.P. Singh (1990), Vajpayee (1996), Deve Gowda (1997).",
+    "tags": [
+      "Union Executive",
+      "Prime Minister"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Easy",
+    "question": "Which Article provides for a Council of Ministers with the Prime Minister at its head to aid and advise the President?",
+    "options": [
+      "Article 75",
+      "Article 76",
+      "Article 77",
+      "Article 74"
+    ],
+    "answer": 3,
+    "explanation": "Article 74: Council of Ministers with the PM at its head to aid and advise the President.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "The President may ask the Council of Ministers to reconsider its advice. After reconsideration, the President:",
+    "options": [
+      "Can refer it to Parliament",
+      "Can reject it again",
+      "Must refer it to the Supreme Court",
+      "Must act on the advice given"
+    ],
+    "answer": 3,
+    "explanation": "The President may ask once for reconsideration but must act on the advice given after reconsideration.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "A non-member of Parliament appointed as a minister must become a member of either House within:",
+    "options": [
+      "Three months",
+      "One month",
+      "Six months",
+      "One year"
+    ],
+    "answer": 2,
+    "explanation": "A non-member must become a member of either House within six months, otherwise he ceases to be a minister.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Hard",
+    "question": "A minister who is a member of the Lok Sabha:",
+    "options": [
+      "Can vote only in a joint sitting",
+      "Cannot speak in the Rajya Sabha",
+      "Can speak in the Rajya Sabha but can vote only in the Lok Sabha",
+      "Can vote in both Houses"
+    ],
+    "answer": 2,
+    "explanation": "A minister can speak and take part in the other House but can vote only in the House of which he is a member.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Easy",
+    "question": "The Council of Ministers is collectively responsible to:",
+    "options": [
+      "The Lok Sabha",
+      "The Supreme Court",
+      "The President",
+      "The Rajya Sabha"
+    ],
+    "answer": 0,
+    "explanation": "The Council of Ministers is collectively responsible to the Lok Sabha.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "The total number of ministers, including the PM, shall not exceed what percentage of the total strength of the Lok Sabha?",
+    "options": [
+      "10%",
+      "15%",
+      "12%",
+      "20%"
+    ],
+    "answer": 1,
+    "explanation": "Ministers including the PM shall not exceed 15% of Lok Sabha strength — 91st Amendment, 2003.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "The 15% cap on the size of the Council of Ministers was introduced by:",
+    "options": [
+      "86th Amendment Act, 2002",
+      "91st Amendment Act, 2003",
+      "42nd Amendment Act, 1976",
+      "52nd Amendment Act, 1985"
+    ],
+    "answer": 1,
+    "explanation": "The 91st Amendment Act, 2003 capped ministers at 15% of Lok Sabha strength.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "Who holds the record of remaining in the Union Cabinet for the longest period (32 years)?",
+    "options": [
+      "Morarji Desai",
+      "Pranab Mukherjee",
+      "Jagjivan Ram",
+      "Y.B. Chavan"
+    ],
+    "answer": 2,
+    "explanation": "Jagjivan Ram holds the record of remaining in the cabinet for 32 years.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "Which category of ministers has no independent charge and assists Cabinet Ministers or Ministers of State?",
+    "options": [
+      "Cabinet Ministers",
+      "Ministers of State",
+      "Parliamentary Secretaries",
+      "Deputy Ministers"
+    ],
+    "answer": 3,
+    "explanation": "Deputy Ministers have no independent charge; they assist Cabinet Ministers or Ministers of State.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "Which is the highest decision-making authority in India's politico-administrative system?",
+    "options": [
+      "The Parliament",
+      "The Council of Ministers",
+      "The NITI Aayog",
+      "The Cabinet"
+    ],
+    "answer": 3,
+    "explanation": "The Cabinet is the highest decision-making authority and the chief policy-formulating body of the Central government.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Medium",
+    "question": "The informal body consisting of the PM and two to four trusted colleagues is called:",
+    "options": [
+      "Super Cabinet",
+      "Kitchen Cabinet (Inner Cabinet)",
+      "Shadow Cabinet",
+      "Union Cabinet"
+    ],
+    "answer": 1,
+    "explanation": "The 'Inner Cabinet' or 'Kitchen Cabinet' — PM and 2–4 trusted colleagues — has become the real centre of power.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Hard",
+    "question": "Which Cabinet Committee is often called the 'Super-Cabinet'?",
+    "options": [
+      "Political Affairs Committee",
+      "Economic Affairs Committee",
+      "Parliamentary Affairs Committee",
+      "Appointments Committee"
+    ],
+    "answer": 0,
+    "explanation": "The Political Affairs Committee is the most powerful and is called the 'Super-Cabinet'.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Hard",
+    "question": "Which Cabinet Committee is chaired by the Home Minister rather than the Prime Minister?",
+    "options": [
+      "Economic Affairs Committee",
+      "Parliamentary Affairs Committee",
+      "Appointments Committee",
+      "Political Affairs Committee"
+    ],
+    "answer": 1,
+    "explanation": "The Parliamentary Affairs Committee is chaired by the Home Minister; the others by the PM.",
+    "tags": [
+      "Union Executive",
+      "Council of Ministers and Cabinet"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Indian Polity",
+    "topic": "Union Executive - Part 3",
+    "difficulty": "Easy",
+    "question": "Which Article provides for the office of the Attorney General of India?",
+    "options": [
+      "Article 74",
+      "Article 165",
+      "Article 76",
+      "Article 148"
+    ],
+    "answer": 2,
+    "explanation": "Article 76 provides for the Attorney General of India.",
+    "tags": [
+      "Union Executive",
+      "Attorney General"
+    ]
+  }
+]

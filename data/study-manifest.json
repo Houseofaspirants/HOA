@@ -862,21 +862,21 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 6,
-      "count": 62,
-      "newest": "2026-12-06",
-      "totalSize": 121681969,
-      "chapters": 57,
+      "count": 63,
+      "newest": "2026-12-14",
+      "totalSize": 123483401,
+      "chapters": 58,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 62,
-          "chapters": 57,
-          "pages": 373,
-          "totalSize": 121681969,
-          "newest": "2026-12-06",
+          "files": 63,
+          "chapters": 58,
+          "pages": 385,
+          "totalSize": 123483401,
+          "newest": "2026-12-14",
           "categories": 10,
           "regions": 2
         },
@@ -886,11 +886,11 @@
             "name": "India GK",
             "description": "The national paper: history, polity, geography, science and the economy of India.",
             "stats": {
-              "files": 34,
-              "chapters": 29,
-              "pages": 241,
-              "totalSize": 72190376,
-              "newest": "2026-11-30",
+              "files": 35,
+              "chapters": 30,
+              "pages": 253,
+              "totalSize": 73991808,
+              "newest": "2026-12-14",
               "categories": 5
             },
             "categories": [
@@ -1267,11 +1267,11 @@
                   "polity"
                 ],
                 "stats": {
-                  "files": 12,
-                  "chapters": 12,
-                  "pages": 95,
-                  "totalSize": 23055723,
-                  "newest": "2026-11-24"
+                  "files": 13,
+                  "chapters": 13,
+                  "pages": 107,
+                  "totalSize": 24857155,
+                  "newest": "2026-12-14"
                 },
                 "languages": [
                   {
@@ -1354,7 +1354,7 @@
                     "name": "English",
                     "native": "English",
                     "flag": "🇬🇧",
-                    "count": 6,
+                    "count": 7,
                     "chapters": [
                       {
                         "id": "Chapter 01 - Making of the Indian Constitution",
@@ -1421,6 +1421,17 @@
                           }
                         ],
                         "pages": 8
+                      },
+                      {
+                        "id": "Chapter 07 - Union Executive",
+                        "name": "Chapter 07: Union Executive",
+                        "parts": [
+                          {
+                            "file": "material-union-executive-notes-english.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 12
                       }
                     ]
                   }
@@ -2178,7 +2189,7 @@
         ]
       },
       "counts": {
-        "en": 31,
+        "en": 32,
         "pa": 31
       },
       "pages": {
@@ -2194,9 +2205,9 @@
       "color": "#6366f1",
       "description": "The Constitution, Parliament, judiciary and panchayati raj.",
       "order": 8,
-      "count": 12,
-      "newest": "2026-11-24",
-      "totalSize": 23055723,
+      "count": 13,
+      "newest": "2026-12-14",
+      "totalSize": 24857155,
       "languages": [
         {
           "id": "pa",
@@ -2278,7 +2289,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 6,
+          "count": 7,
           "chapters": [
             {
               "id": "Chapter 01 - Making of the Indian Constitution",
@@ -2345,14 +2356,25 @@
                 }
               ],
               "pages": 8
+            },
+            {
+              "id": "Chapter 07 - Union Executive",
+              "name": "Chapter 07: Union Executive",
+              "parts": [
+                {
+                  "file": "material-union-executive-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 12
             }
           ]
         }
       ],
-      "chapters": 12,
+      "chapters": 13,
       "hidden": true,
       "counts": {
-        "en": 6,
+        "en": 7,
         "pa": 6
       },
       "pages": {
@@ -3284,6 +3306,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 120,
+  "total": 121,
   "generatedBy": "scripts/study_material.py"
 }
