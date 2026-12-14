@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T06:16:21.883Z",
+  "generatedAt": "2026-12-14T06:18:43.211Z",
   "stats": {
     "subjects": 7,
     "categories": 69,
@@ -62,106 +62,6 @@
       "description": "History, Polity, Geography, Punjab GK, Science and more.",
       "order": 1,
       "topics": [
-        {
-          "id": "07-union-executive-part1",
-          "name": "07 Union Executive Part1",
-          "description": "",
-          "file": "questions/gk/polity/07-union-executive-part1-en.json",
-          "count": 25,
-          "empty": false,
-          "available": true,
-          "timeLimit": 0,
-          "updatedAt": 1797228980012,
-          "category": "polity",
-          "language": "en",
-          "variants": {
-            "en": "questions/gk/polity/07-union-executive-part1-en.json"
-          },
-          "availableLanguages": [
-            "en"
-          ],
-          "titles": {
-            "en": "07 Union Executive Part1"
-          },
-          "counts": {
-            "en": 25
-          }
-        },
-        {
-          "id": "07-union-executive-part2",
-          "name": "07 Union Executive Part2",
-          "description": "",
-          "file": "questions/gk/polity/07-union-executive-part2-en.json",
-          "count": 25,
-          "empty": false,
-          "available": true,
-          "timeLimit": 0,
-          "updatedAt": 1797228980012,
-          "category": "polity",
-          "language": "en",
-          "variants": {
-            "en": "questions/gk/polity/07-union-executive-part2-en.json"
-          },
-          "availableLanguages": [
-            "en"
-          ],
-          "titles": {
-            "en": "07 Union Executive Part2"
-          },
-          "counts": {
-            "en": 25
-          }
-        },
-        {
-          "id": "07-union-executive-part3",
-          "name": "07 Union Executive Part3",
-          "description": "",
-          "file": "questions/gk/polity/07-union-executive-part3-en.json",
-          "count": 25,
-          "empty": false,
-          "available": true,
-          "timeLimit": 0,
-          "updatedAt": 1797228980012,
-          "category": "polity",
-          "language": "en",
-          "variants": {
-            "en": "questions/gk/polity/07-union-executive-part3-en.json"
-          },
-          "availableLanguages": [
-            "en"
-          ],
-          "titles": {
-            "en": "07 Union Executive Part3"
-          },
-          "counts": {
-            "en": 25
-          }
-        },
-        {
-          "id": "07-union-executive-part4",
-          "name": "07 Union Executive Part4",
-          "description": "",
-          "file": "questions/gk/polity/07-union-executive-part4-en.json",
-          "count": 25,
-          "empty": false,
-          "available": true,
-          "timeLimit": 0,
-          "updatedAt": 1797228980012,
-          "category": "polity",
-          "language": "en",
-          "variants": {
-            "en": "questions/gk/polity/07-union-executive-part4-en.json"
-          },
-          "availableLanguages": [
-            "en"
-          ],
-          "titles": {
-            "en": "07 Union Executive Part4"
-          },
-          "counts": {
-            "en": 25
-          }
-        },
         {
           "id": "1857-revolt-part-1",
           "name": "1857 Revolt - Part 1",
@@ -2231,6 +2131,126 @@
             "pa": 25
           },
           "landing": "/quiz-gk-03-union-and-its-territory-part3"
+        },
+        {
+          "id": "07-union-executive-part1",
+          "name": "Union Executive - Part 1",
+          "description": "",
+          "file": "questions/gk/polity/07-union-executive-part1-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797228980012,
+          "category": "polity",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/polity/07-union-executive-part1-en.json",
+            "pa": "questions/gk/polity/07-union-executive-part1-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Union Executive - Part 1",
+            "pa": "Union Executive - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-07-union-executive-part1"
+        },
+        {
+          "id": "07-union-executive-part2",
+          "name": "Union Executive - Part 2",
+          "description": "",
+          "file": "questions/gk/polity/07-union-executive-part2-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797228980012,
+          "category": "polity",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/polity/07-union-executive-part2-en.json",
+            "pa": "questions/gk/polity/07-union-executive-part2-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Union Executive - Part 2",
+            "pa": "Union Executive - Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-07-union-executive-part2"
+        },
+        {
+          "id": "07-union-executive-part3",
+          "name": "Union Executive - Part 3",
+          "description": "",
+          "file": "questions/gk/polity/07-union-executive-part3-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797228980012,
+          "category": "polity",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/polity/07-union-executive-part3-en.json",
+            "pa": "questions/gk/polity/07-union-executive-part3-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Union Executive - Part 3",
+            "pa": "Union Executive - Part 3"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-07-union-executive-part3"
+        },
+        {
+          "id": "07-union-executive-part4",
+          "name": "Union Executive - Part 4",
+          "description": "",
+          "file": "questions/gk/polity/07-union-executive-part4-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797228980012,
+          "category": "polity",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/polity/07-union-executive-part4-en.json",
+            "pa": "questions/gk/polity/07-union-executive-part4-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Union Executive - Part 4",
+            "pa": "Union Executive - Part 4"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-07-union-executive-part4"
         }
       ],
       "categories": [
@@ -2603,106 +2623,6 @@
           "folder": "polity",
           "icon": "📁",
           "topics": [
-            {
-              "id": "07-union-executive-part1",
-              "name": "07 Union Executive Part1",
-              "description": "",
-              "file": "questions/gk/polity/07-union-executive-part1-en.json",
-              "count": 25,
-              "empty": false,
-              "available": true,
-              "timeLimit": 0,
-              "updatedAt": 1797228980012,
-              "category": "polity",
-              "language": "en",
-              "variants": {
-                "en": "questions/gk/polity/07-union-executive-part1-en.json"
-              },
-              "availableLanguages": [
-                "en"
-              ],
-              "titles": {
-                "en": "07 Union Executive Part1"
-              },
-              "counts": {
-                "en": 25
-              }
-            },
-            {
-              "id": "07-union-executive-part2",
-              "name": "07 Union Executive Part2",
-              "description": "",
-              "file": "questions/gk/polity/07-union-executive-part2-en.json",
-              "count": 25,
-              "empty": false,
-              "available": true,
-              "timeLimit": 0,
-              "updatedAt": 1797228980012,
-              "category": "polity",
-              "language": "en",
-              "variants": {
-                "en": "questions/gk/polity/07-union-executive-part2-en.json"
-              },
-              "availableLanguages": [
-                "en"
-              ],
-              "titles": {
-                "en": "07 Union Executive Part2"
-              },
-              "counts": {
-                "en": 25
-              }
-            },
-            {
-              "id": "07-union-executive-part3",
-              "name": "07 Union Executive Part3",
-              "description": "",
-              "file": "questions/gk/polity/07-union-executive-part3-en.json",
-              "count": 25,
-              "empty": false,
-              "available": true,
-              "timeLimit": 0,
-              "updatedAt": 1797228980012,
-              "category": "polity",
-              "language": "en",
-              "variants": {
-                "en": "questions/gk/polity/07-union-executive-part3-en.json"
-              },
-              "availableLanguages": [
-                "en"
-              ],
-              "titles": {
-                "en": "07 Union Executive Part3"
-              },
-              "counts": {
-                "en": 25
-              }
-            },
-            {
-              "id": "07-union-executive-part4",
-              "name": "07 Union Executive Part4",
-              "description": "",
-              "file": "questions/gk/polity/07-union-executive-part4-en.json",
-              "count": 25,
-              "empty": false,
-              "available": true,
-              "timeLimit": 0,
-              "updatedAt": 1797228980012,
-              "category": "polity",
-              "language": "en",
-              "variants": {
-                "en": "questions/gk/polity/07-union-executive-part4-en.json"
-              },
-              "availableLanguages": [
-                "en"
-              ],
-              "titles": {
-                "en": "07 Union Executive Part4"
-              },
-              "counts": {
-                "en": 25
-              }
-            },
             {
               "id": "05-dpsp-and-fundamental-duties-part1",
               "name": "DPSP and Fundamental Duties - Part 1",
@@ -3152,6 +3072,126 @@
                 "pa": 25
               },
               "landing": "/quiz-gk-03-union-and-its-territory-part3"
+            },
+            {
+              "id": "07-union-executive-part1",
+              "name": "Union Executive - Part 1",
+              "description": "",
+              "file": "questions/gk/polity/07-union-executive-part1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797228980012,
+              "category": "polity",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/polity/07-union-executive-part1-en.json",
+                "pa": "questions/gk/polity/07-union-executive-part1-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Union Executive - Part 1",
+                "pa": "Union Executive - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-07-union-executive-part1"
+            },
+            {
+              "id": "07-union-executive-part2",
+              "name": "Union Executive - Part 2",
+              "description": "",
+              "file": "questions/gk/polity/07-union-executive-part2-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797228980012,
+              "category": "polity",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/polity/07-union-executive-part2-en.json",
+                "pa": "questions/gk/polity/07-union-executive-part2-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Union Executive - Part 2",
+                "pa": "Union Executive - Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-07-union-executive-part2"
+            },
+            {
+              "id": "07-union-executive-part3",
+              "name": "Union Executive - Part 3",
+              "description": "",
+              "file": "questions/gk/polity/07-union-executive-part3-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797228980012,
+              "category": "polity",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/polity/07-union-executive-part3-en.json",
+                "pa": "questions/gk/polity/07-union-executive-part3-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Union Executive - Part 3",
+                "pa": "Union Executive - Part 3"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-07-union-executive-part3"
+            },
+            {
+              "id": "07-union-executive-part4",
+              "name": "Union Executive - Part 4",
+              "description": "",
+              "file": "questions/gk/polity/07-union-executive-part4-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797228980012,
+              "category": "polity",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/polity/07-union-executive-part4-en.json",
+                "pa": "questions/gk/polity/07-union-executive-part4-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Union Executive - Part 4",
+                "pa": "Union Executive - Part 4"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-07-union-executive-part4"
             }
           ],
           "landing": "/category-gk-polity"

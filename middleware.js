@@ -164,6 +164,7 @@ const MAP = {
   "subject=polity&language=pa&chapter=ਅਧਿਆਇ 04 - ਮੌਲਿਕ ਅਧਿਕਾਰ ਅਤੇ ਰਿੱਟਾਂ": "/material-fundamental-rights-and-writs-notes-punjabi",
   "subject=polity&language=pa&chapter=ਅਧਿਆਇ 05 - ਰਾਜ ਦੀ ਨੀਤੀ ਦੇ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਕਰਤੱਵ": "/material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv",
   "subject=polity&language=pa&chapter=ਅਧਿਆਇ 06 - ਭਾਰਤ ਵਿੱਚ ਸਰਕਾਰ ਦੀ ਪ੍ਰਣਾਲੀ": "/material-system-of-government-in-india-notes-punjabi",
+  "subject=polity&language=pa&chapter=ਅਧਿਆਇ 07 - ਸੰਘ ਦੀ ਕਾਰਜਪਾਲਿਕਾ": "/material-union-executive-notes-punjabi",
   "subject=punjabi": "/pa/study-punjabi",
   "subject=punjabi&language=en": "/pa/study-punjabi",
   "subject=punjabi&language=pa": "/pa/study-punjabi",

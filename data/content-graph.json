@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1228,
-  "edges": 10830,
+  "nodes": 1229,
+  "edges": 10681,
   "silos": 35,
-  "clusters": 284,
+  "clusters": 288,
   "pillars": 34
  },
  "nodes": [
@@ -10573,6 +10573,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-union-executive-notes-punjabi",
+   "url": "/material-union-executive-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-union-executive-notes-punjabi.html",
+   "url": "/material-union-executive-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 07 ਸੰਘ ਦੀ ਕਾਰਜਪਾਲਿਕਾ",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "mock",
    "url": "/mock",
    "type": "page",
@@ -16409,18 +16433,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-1857-revolt-part-2.html",
-   "url": "/quiz-gk-1857-revolt-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-arrival-of-european-in-india-part-1.html",
    "url": "/quiz-gk-arrival-of-european-in-india-part-1.html",
    "type": "quiz",
@@ -18144,6 +18156,12 @@
   {
    "from": "archive-category-polity.html",
    "to": "material-union-executive-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-polity.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30425,6 +30443,12 @@
   },
   {
    "from": "archives.html",
+   "to": "material-union-executive-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "pa/blog-atomic-habits-10-minute-study-rule.html",
    "rel": "contextual",
    "weight": 1
@@ -38615,19 +38639,7 @@
   },
   {
    "from": "exams/chandigarh-police-constable.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/chandigarh-police-constable.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/chandigarh-police-constable.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -38789,19 +38801,7 @@
   },
   {
    "from": "exams/ppsc-building-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-building-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-building-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -38981,19 +38981,7 @@
   },
   {
    "from": "exams/ppsc-cooperative-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-cooperative-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-cooperative-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -39155,19 +39143,7 @@
   },
   {
    "from": "exams/ppsc-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-draftsman.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -39323,19 +39299,7 @@
   },
   {
    "from": "exams/ppsc-functional-manager.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-functional-manager.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-functional-manager.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -39497,19 +39461,7 @@
   },
   {
    "from": "exams/ppsc-junior-auditor.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-junior-auditor.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-junior-auditor.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -39863,19 +39815,7 @@
   },
   {
    "from": "exams/psssb-bijli-saz-junior-technician.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-bijli-saz-junior-technician.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-bijli-saz-junior-technician.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -40049,19 +39989,7 @@
   },
   {
    "from": "exams/psssb-clerk-accounts.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk-accounts.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk-accounts.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -40229,19 +40157,7 @@
   },
   {
    "from": "exams/psssb-clerk-data-entry-operator.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk-data-entry-operator.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk-data-entry-operator.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -40607,19 +40523,7 @@
   },
   {
    "from": "exams/psssb-clerk-legal.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk-legal.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk-legal.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -40805,19 +40709,7 @@
   },
   {
    "from": "exams/psssb-clerk.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -41351,19 +41243,7 @@
   },
   {
    "from": "exams/psssb-deputy-ranger.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-deputy-ranger.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-deputy-ranger.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -41531,19 +41411,7 @@
   },
   {
    "from": "exams/psssb-district-treasurer.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-district-treasurer.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-district-treasurer.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -41717,19 +41585,7 @@
   },
   {
    "from": "exams/psssb-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-draftsman.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -42101,19 +41957,7 @@
   },
   {
    "from": "exams/psssb-excise-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-excise-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-excise-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -42473,19 +42317,7 @@
   },
   {
    "from": "exams/psssb-forest-guard.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-forest-guard.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-forest-guard.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -43223,19 +43055,7 @@
   },
   {
    "from": "exams/psssb-hostel-superintendent.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-hostel-superintendent.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-hostel-superintendent.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -43415,19 +43235,7 @@
   },
   {
    "from": "exams/psssb-jail-warder.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-jail-warder.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-jail-warder.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -43601,19 +43409,7 @@
   },
   {
    "from": "exams/psssb-junior-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-junior-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-junior-draftsman.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -43979,19 +43775,7 @@
   },
   {
    "from": "exams/psssb-labour-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-labour-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-labour-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -44171,19 +43955,7 @@
   },
   {
    "from": "exams/psssb-librarian.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-librarian.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-librarian.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -44345,19 +44117,7 @@
   },
   {
    "from": "exams/psssb-line-superintendent.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-line-superintendent.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-line-superintendent.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -44531,19 +44291,7 @@
   },
   {
    "from": "exams/psssb-personal-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-personal-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-personal-assistant.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -44717,19 +44465,7 @@
   },
   {
    "from": "exams/psssb-proof-reader-copy-holder.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-proof-reader-copy-holder.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-proof-reader-copy-holder.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -45083,19 +44819,7 @@
   },
   {
    "from": "exams/psssb-senior-assistant-accounts.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-senior-assistant-accounts.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-senior-assistant-accounts.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -45437,19 +45161,7 @@
   },
   {
    "from": "exams/psssb-senior-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-senior-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-senior-assistant.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -46013,19 +45725,7 @@
   },
   {
    "from": "exams/psssb-surveyor.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-surveyor.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-surveyor.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -46199,19 +45899,7 @@
   },
   {
    "from": "exams/psssb-technical-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-technical-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-technical-assistant.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -46385,19 +46073,7 @@
   },
   {
    "from": "exams/psssb-technician-technical-officer.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-technician-technical-officer.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-technician-technical-officer.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -46565,19 +46241,7 @@
   },
   {
    "from": "exams/psssb-vdo.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-vdo.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-vdo.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -46745,19 +46409,7 @@
   },
   {
    "from": "exams/psssb-veterinary-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-veterinary-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-veterinary-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -47657,19 +47309,7 @@
   },
   {
    "from": "exams/punjab-naib-tehsildar.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-naib-tehsildar.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-naib-tehsildar.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -48059,19 +47699,7 @@
   },
   {
    "from": "exams/punjab-patwari.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-patwari.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-patwari.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -48239,19 +47867,7 @@
   },
   {
    "from": "exams/punjab-pcs-judicial.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-pcs-judicial.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-pcs-judicial.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -48431,19 +48047,7 @@
   },
   {
    "from": "exams/punjab-pcs.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-pcs.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-pcs.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -48635,19 +48239,7 @@
   },
   {
    "from": "exams/punjab-police-constable.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-constable.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-constable.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -48827,19 +48419,7 @@
   },
   {
    "from": "exams/punjab-police-head-constable.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-head-constable.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-head-constable.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -49013,19 +48593,7 @@
   },
   {
    "from": "exams/punjab-police-intelligence-constable.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-intelligence-constable.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-intelligence-constable.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -49193,19 +48761,7 @@
   },
   {
    "from": "exams/punjab-police-sub-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-sub-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-sub-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -49385,19 +48941,7 @@
   },
   {
    "from": "exams/upsc-cse.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/upsc-cse.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/upsc-cse.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -49487,24 +49031,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-current-affairs-current-affairs-november-2026-part2-international-economy-banking.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-current-affairs-current-affairs-november-2026-part3-defence-science-environment.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-current-affairs-current-affairs-november-2026-part4-awards-sports-rankings-static-gk.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -49512,12 +49038,6 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-literary-awards-and-gharanas-of-punjab-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49608,6 +49128,12 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-reasoning-07-directions-part-6.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -50615,13 +50141,13 @@
   },
   {
    "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -51617,13 +51143,13 @@
   },
   {
    "from": "material-chapter-05-dpsp-and-fundamental-duties.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-chapter-05-dpsp-and-fundamental-duties.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -54713,13 +54239,13 @@
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-english.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -54827,13 +54353,13 @@
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -56939,13 +56465,13 @@
   },
   {
    "from": "material-making-of-indian-constitution-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-making-of-indian-constitution-notes-english.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57047,13 +56573,13 @@
   },
   {
    "from": "material-making-of-indian-constitution-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-making-of-indian-constitution-notes-punjabi.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58589,13 +58115,13 @@
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-english.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58703,13 +58229,13 @@
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58793,13 +58319,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58883,13 +58409,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62783,12 +62309,6 @@
   },
   {
    "from": "material-system-of-government-in-india-notes-english.html",
-   "to": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-system-of-government-in-india-notes-english.html",
    "to": "material-system-of-government-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
@@ -62796,6 +62316,12 @@
   {
    "from": "material-system-of-government-in-india-notes-english.html",
    "to": "material-union-executive-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62897,12 +62423,6 @@
   },
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
-   "to": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-system-of-government-in-india-notes-punjabi.html",
    "to": "material-system-of-government-in-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -62910,6 +62430,12 @@
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
    "to": "material-union-executive-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -63017,13 +62543,13 @@
   },
   {
    "from": "material-union-and-its-territory-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-union-and-its-territory-notes-english.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -63131,13 +62657,13 @@
   },
   {
    "from": "material-union-and-its-territory-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-union-and-its-territory-notes-punjabi.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -63162,12 +62688,6 @@
   {
    "from": "material-union-executive-notes-english.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-union-executive-notes-english.html",
-   "to": "quiz-gk-03-union-and-its-territory-part1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -63221,12 +62741,6 @@
   },
   {
    "from": "material-union-executive-notes-english.html",
-   "to": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-union-executive-notes-english.html",
    "to": "material-system-of-government-in-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -63234,6 +62748,108 @@
   {
    "from": "material-union-executive-notes-english.html",
    "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "material-union-executive-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "pa/study-polity.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "material-making-of-indian-constitution-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "material-union-and-its-territory-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "material-system-of-government-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68057,19 +67673,7 @@
   },
   {
    "from": "pa/exams/chandigarh-police-constable.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/chandigarh-police-constable.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/chandigarh-police-constable.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -68237,19 +67841,7 @@
   },
   {
    "from": "pa/exams/ppsc-building-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-building-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-building-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -68435,19 +68027,7 @@
   },
   {
    "from": "pa/exams/ppsc-cooperative-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-cooperative-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-cooperative-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -68627,19 +68207,7 @@
   },
   {
    "from": "pa/exams/ppsc-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-draftsman.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -68801,19 +68369,7 @@
   },
   {
    "from": "pa/exams/ppsc-functional-manager.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-functional-manager.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-functional-manager.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -68981,19 +68537,7 @@
   },
   {
    "from": "pa/exams/ppsc-junior-auditor.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-junior-auditor.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-junior-auditor.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -69359,19 +68903,7 @@
   },
   {
    "from": "pa/exams/psssb-bijli-saz-junior-technician.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-bijli-saz-junior-technician.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-bijli-saz-junior-technician.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -69551,19 +69083,7 @@
   },
   {
    "from": "pa/exams/psssb-clerk-accounts.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk-accounts.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk-accounts.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -69737,19 +69257,7 @@
   },
   {
    "from": "pa/exams/psssb-clerk-data-entry-operator.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk-data-entry-operator.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk-data-entry-operator.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -70121,19 +69629,7 @@
   },
   {
    "from": "pa/exams/psssb-clerk-legal.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk-legal.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk-legal.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -70331,19 +69827,7 @@
   },
   {
    "from": "pa/exams/psssb-clerk.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -70883,19 +70367,7 @@
   },
   {
    "from": "pa/exams/psssb-deputy-ranger.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-deputy-ranger.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-deputy-ranger.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -71069,19 +70541,7 @@
   },
   {
    "from": "pa/exams/psssb-district-treasurer.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-district-treasurer.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-district-treasurer.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -71261,19 +70721,7 @@
   },
   {
    "from": "pa/exams/psssb-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-draftsman.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -71645,19 +71093,7 @@
   },
   {
    "from": "pa/exams/psssb-excise-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-excise-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-excise-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -72029,19 +71465,7 @@
   },
   {
    "from": "pa/exams/psssb-forest-guard.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-forest-guard.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-forest-guard.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -72797,19 +72221,7 @@
   },
   {
    "from": "pa/exams/psssb-hostel-superintendent.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-hostel-superintendent.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-hostel-superintendent.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -72989,19 +72401,7 @@
   },
   {
    "from": "pa/exams/psssb-jail-warder.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-jail-warder.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-jail-warder.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -73181,19 +72581,7 @@
   },
   {
    "from": "pa/exams/psssb-junior-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-junior-draftsman.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-junior-draftsman.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -73559,19 +72947,7 @@
   },
   {
    "from": "pa/exams/psssb-labour-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-labour-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-labour-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -73751,19 +73127,7 @@
   },
   {
    "from": "pa/exams/psssb-librarian.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-librarian.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-librarian.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -73925,19 +73289,7 @@
   },
   {
    "from": "pa/exams/psssb-line-superintendent.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-line-superintendent.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-line-superintendent.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -74111,19 +73463,7 @@
   },
   {
    "from": "pa/exams/psssb-personal-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-personal-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-personal-assistant.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -74297,19 +73637,7 @@
   },
   {
    "from": "pa/exams/psssb-proof-reader-copy-holder.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-proof-reader-copy-holder.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-proof-reader-copy-holder.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -74669,19 +73997,7 @@
   },
   {
    "from": "pa/exams/psssb-senior-assistant-accounts.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-senior-assistant-accounts.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-senior-assistant-accounts.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -75035,19 +74351,7 @@
   },
   {
    "from": "pa/exams/psssb-senior-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-senior-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-senior-assistant.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -75611,19 +74915,7 @@
   },
   {
    "from": "pa/exams/psssb-surveyor.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-surveyor.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-surveyor.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -75803,19 +75095,7 @@
   },
   {
    "from": "pa/exams/psssb-technical-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-technical-assistant.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-technical-assistant.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -75995,19 +75275,7 @@
   },
   {
    "from": "pa/exams/psssb-technician-technical-officer.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-technician-technical-officer.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-technician-technical-officer.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -76181,19 +75449,7 @@
   },
   {
    "from": "pa/exams/psssb-vdo.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-vdo.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-vdo.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -76367,19 +75623,7 @@
   },
   {
    "from": "pa/exams/psssb-veterinary-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-veterinary-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-veterinary-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -77321,19 +76565,7 @@
   },
   {
    "from": "pa/exams/punjab-naib-tehsildar.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-naib-tehsildar.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-naib-tehsildar.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -77735,19 +76967,7 @@
   },
   {
    "from": "pa/exams/punjab-patwari.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-patwari.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-patwari.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -77921,19 +77141,7 @@
   },
   {
    "from": "pa/exams/punjab-pcs-judicial.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-pcs-judicial.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-pcs-judicial.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -78119,19 +77327,7 @@
   },
   {
    "from": "pa/exams/punjab-pcs.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-pcs.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-pcs.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -78317,19 +77513,7 @@
   },
   {
    "from": "pa/exams/punjab-police-constable.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-constable.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-constable.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -78527,19 +77711,7 @@
   },
   {
    "from": "pa/exams/punjab-police-head-constable.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-head-constable.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-head-constable.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -78719,19 +77891,7 @@
   },
   {
    "from": "pa/exams/punjab-police-intelligence-constable.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-intelligence-constable.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-intelligence-constable.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -78917,19 +78077,7 @@
   },
   {
    "from": "pa/exams/punjab-police-sub-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-sub-inspector.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-sub-inspector.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -79115,19 +78263,7 @@
   },
   {
    "from": "pa/exams/upsc-cse.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/upsc-cse.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/upsc-cse.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -79247,19 +78383,7 @@
   },
   {
    "from": "pa/session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -81587,19 +80711,7 @@
   },
   {
    "from": "session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "quiz-gk-1857-revolt-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "quiz-gk-1857-revolt-part-2.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -82370,6 +81482,12 @@
    "to": "material-union-executive-notes-english.html",
    "rel": "contextual",
    "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-union-executive-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
   }
  ],
  "silos": [
@@ -82878,6 +81996,10 @@
     "category-gk-others.html",
     "category-gk-polity.html",
     "category-gk-punjab-gk.html",
+    "quiz.html?subject=gk&topic=07-union-executive-part1",
+    "quiz.html?subject=gk&topic=07-union-executive-part2",
+    "quiz.html?subject=gk&topic=07-union-executive-part3",
+    "quiz.html?subject=gk&topic=07-union-executive-part4",
     "topic-gk-01-financial-position-and-agriculture-of-punjab-part-1.html",
     "topic-gk-01-financial-position-and-agriculture-of-punjab-part-2.html",
     "topic-gk-01-making-of-the-indian-constitution-part1.html",

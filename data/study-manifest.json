@@ -862,20 +862,20 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 6,
-      "count": 63,
+      "count": 64,
       "newest": "2026-12-14",
-      "totalSize": 123483401,
-      "chapters": 58,
+      "totalSize": 125380882,
+      "chapters": 59,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 63,
-          "chapters": 58,
-          "pages": 385,
-          "totalSize": 123483401,
+          "files": 64,
+          "chapters": 59,
+          "pages": 398,
+          "totalSize": 125380882,
           "newest": "2026-12-14",
           "categories": 10,
           "regions": 2
@@ -886,10 +886,10 @@
             "name": "India GK",
             "description": "The national paper: history, polity, geography, science and the economy of India.",
             "stats": {
-              "files": 35,
-              "chapters": 30,
-              "pages": 253,
-              "totalSize": 73991808,
+              "files": 36,
+              "chapters": 31,
+              "pages": 266,
+              "totalSize": 75889289,
               "newest": "2026-12-14",
               "categories": 5
             },
@@ -1267,10 +1267,10 @@
                   "polity"
                 ],
                 "stats": {
-                  "files": 13,
-                  "chapters": 13,
-                  "pages": 107,
-                  "totalSize": 24857155,
+                  "files": 14,
+                  "chapters": 14,
+                  "pages": 120,
+                  "totalSize": 26754636,
                   "newest": "2026-12-14"
                 },
                 "languages": [
@@ -1279,7 +1279,7 @@
                     "name": "Punjabi",
                     "native": "ਪੰਜਾਬੀ",
                     "flag": "🇵🇺",
-                    "count": 6,
+                    "count": 7,
                     "chapters": [
                       {
                         "id": "ਅਧਿਆਇ 01 - ਭਾਰਤੀ ਸੰਵਿਧਾਨ ਦਾ ਨਿਰਮਾਣ",
@@ -1346,6 +1346,17 @@
                           }
                         ],
                         "pages": 8
+                      },
+                      {
+                        "id": "ਅਧਿਆਇ 07 - ਸੰਘ ਦੀ ਕਾਰਜਪਾਲਿਕਾ",
+                        "name": "ਅਧਿਆਇ 07 ਸੰਘ ਦੀ ਕਾਰਜਪਾਲਿਕਾ",
+                        "parts": [
+                          {
+                            "file": "material-union-executive-notes-punjabi.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 13
                       }
                     ]
                   },
@@ -2190,7 +2201,7 @@
       },
       "counts": {
         "en": 32,
-        "pa": 31
+        "pa": 32
       },
       "pages": {
         "en": "study-gk.html",
@@ -2205,16 +2216,16 @@
       "color": "#6366f1",
       "description": "The Constitution, Parliament, judiciary and panchayati raj.",
       "order": 8,
-      "count": 13,
+      "count": 14,
       "newest": "2026-12-14",
-      "totalSize": 24857155,
+      "totalSize": 26754636,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 6,
+          "count": 7,
           "chapters": [
             {
               "id": "ਅਧਿਆਇ 01 - ਭਾਰਤੀ ਸੰਵਿਧਾਨ ਦਾ ਨਿਰਮਾਣ",
@@ -2281,6 +2292,17 @@
                 }
               ],
               "pages": 8
+            },
+            {
+              "id": "ਅਧਿਆਇ 07 - ਸੰਘ ਦੀ ਕਾਰਜਪਾਲਿਕਾ",
+              "name": "ਅਧਿਆਇ 07 ਸੰਘ ਦੀ ਕਾਰਜਪਾਲਿਕਾ",
+              "parts": [
+                {
+                  "file": "material-union-executive-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
             }
           ]
         },
@@ -2371,11 +2393,11 @@
           ]
         }
       ],
-      "chapters": 13,
+      "chapters": 14,
       "hidden": true,
       "counts": {
         "en": 7,
-        "pa": 6
+        "pa": 7
       },
       "pages": {
         "en": "study-polity.html",
@@ -3306,6 +3328,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 121,
+  "total": 122,
   "generatedBy": "scripts/study_material.py"
 }
