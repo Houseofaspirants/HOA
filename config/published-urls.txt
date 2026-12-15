@@ -442,6 +442,7 @@
 /chapter-gk-economy-money-money-supply
 /chapter-gk-economy-national-income
 /chapter-gk-economy-reserve-bank-of-india
+/chapter-gk-economy-types-of-banks-in-india
 /chapter-gk-geography-of-punjab-physical-features-and-rivers-of-punjab
 /chapter-gk-geography-of-punjab-regions-administration-and-location-of-punjab
 /chapter-gk-history-of-punjab-baba-banda-singh-bahadur-and-the-dal-khalsa
@@ -1300,6 +1301,7 @@
 /material-system-of-government-in-india-notes-english
 /material-system-of-government-in-india-notes-punjabi
 /material-types-of-banks-in-india-notes-english
+/material-types-of-banks-in-india-notes-punjabi
 /material-types-of-sentences
 /material-union-and-its-territory-notes-english
 /material-union-and-its-territory-notes-punjabi
@@ -1404,6 +1406,7 @@
 /pa/chapter-gk-economy-money-money-supply
 /pa/chapter-gk-economy-national-income
 /pa/chapter-gk-economy-reserve-bank-of-india
+/pa/chapter-gk-economy-types-of-banks-in-india
 /pa/chapter-gk-geography-of-punjab-physical-features-and-rivers-of-punjab
 /pa/chapter-gk-geography-of-punjab-regions-administration-and-location-of-punjab
 /pa/chapter-gk-history-of-punjab-baba-banda-singh-bahadur-and-the-dal-khalsa
@@ -1953,6 +1956,10 @@
 /pa/quiz-gk-reserve-bank-of-india-part-1
 /pa/quiz-gk-reserve-bank-of-india-part-2
 /pa/quiz-gk-reserve-bank-of-india-part-3
+/pa/quiz-gk-types-of-banks-in-india-part-1
+/pa/quiz-gk-types-of-banks-in-india-part-2
+/pa/quiz-gk-types-of-banks-in-india-part-3
+/pa/quiz-gk-types-of-banks-in-india-part-4
 /pa/quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1
 /pa/quiz-punjabi-01-punjabi-bhasha-language-mcq-part-2
 /pa/quiz-punjabi-02-gurmukhi-lipi-bodh-mcq-part-1
@@ -2410,6 +2417,10 @@
 /pa/topic-gk-sikhism-part1-20-mcqs
 /pa/topic-gk-sikhism-part2-20-mcqs
 /pa/topic-gk-sikhism-part3-20-mcqs
+/pa/topic-gk-types-of-banks-in-india-part-1
+/pa/topic-gk-types-of-banks-in-india-part-2
+/pa/topic-gk-types-of-banks-in-india-part-3
+/pa/topic-gk-types-of-banks-in-india-part-4
 /pa/topic-punjabi-01-punjabi-bhasha-language-mcq-part-1
 /pa/topic-punjabi-01-punjabi-bhasha-language-mcq-part-2
 /pa/topic-punjabi-02-gurmukhi-lipi-bodh-mcq-part-1
@@ -3020,6 +3031,10 @@
 /quiz-gk-sikhism-part2-20-mcqs
 /quiz-gk-sikhism-part3-20-mcqs
 /quiz-gk-sikhism-part4-20-mcqs
+/quiz-gk-types-of-banks-in-india-part-1
+/quiz-gk-types-of-banks-in-india-part-2
+/quiz-gk-types-of-banks-in-india-part-3
+/quiz-gk-types-of-banks-in-india-part-4
 /quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1
 /quiz-punjabi-01-punjabi-bhasha-language-mcq-part-2
 /quiz-punjabi-02-gurmukhi-lipi-bodh-mcq-part-1
@@ -3505,6 +3520,10 @@
 /topic-gk-reserve-bank-of-india-part-3
 /topic-gk-sikhism-part1-20-mcqs
 /topic-gk-sikhism-part3-20-mcqs
+/topic-gk-types-of-banks-in-india-part-1
+/topic-gk-types-of-banks-in-india-part-2
+/topic-gk-types-of-banks-in-india-part-3
+/topic-gk-types-of-banks-in-india-part-4
 /topic-guides
 /topic-punjabi-01-punjabi-bhasha-language-mcq-part-1
 /topic-punjabi-01-punjabi-bhasha-language-mcq-part-2

@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1238,
+  "nodes": 1241,
   "edges": 10887,
   "silos": 35,
-  "clusters": 288,
+  "clusters": 292,
   "pillars": 34
  },
  "nodes": [
@@ -16769,6 +16769,54 @@
    "hub": ""
   },
   {
+   "id": "quiz-gk-types-of-banks-in-india-part-1.html",
+   "url": "/quiz-gk-types-of-banks-in-india-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-types-of-banks-in-india-part-2.html",
+   "url": "/quiz-gk-types-of-banks-in-india-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-types-of-banks-in-india-part-3.html",
+   "url": "/quiz-gk-types-of-banks-in-india-part-3.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-types-of-banks-in-india-part-4.html",
+   "url": "/quiz-gk-types-of-banks-in-india-part-4.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
    "url": "/quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
    "type": "quiz",
@@ -16867,18 +16915,6 @@
   {
    "id": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-1.html",
    "url": "/quiz-punjabi-08-parnaanv-pronoun-mcq-part-1.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-2.html",
-   "url": "/quiz-punjabi-08-parnaanv-pronoun-mcq-part-2.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -49637,12 +49673,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-current-affairs-current-affairs-november-2026-part1-punjab-national-states.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-gk-07-union-executive-part1.html",
    "rel": "contextual",
    "weight": 1
@@ -49679,25 +49709,31 @@
   },
   {
    "from": "expected-mcqs.html",
+   "to": "quiz-gk-types-of-banks-in-india-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-gk-types-of-banks-in-india-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-gk-types-of-banks-in-india-part-3.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-gk-types-of-banks-in-india-part-4.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
    "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -63095,7 +63131,7 @@
   },
   {
    "from": "material-types-of-banks-in-india-notes-english.html",
-   "to": "quiz-gk-reserve-bank-of-india-part-1.html",
+   "to": "quiz-gk-types-of-banks-in-india-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -63197,7 +63233,7 @@
   },
   {
    "from": "material-types-of-banks-in-india-notes-punjabi.html",
-   "to": "quiz-gk-reserve-bank-of-india-part-1.html",
+   "to": "quiz-gk-types-of-banks-in-india-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83412,7 +83448,11 @@
     "topic-gk-regions-administration-and-location-of-punjab-part-2.html",
     "topic-gk-reserve-bank-of-india-part-1.html",
     "topic-gk-reserve-bank-of-india-part-2.html",
-    "topic-gk-reserve-bank-of-india-part-3.html"
+    "topic-gk-reserve-bank-of-india-part-3.html",
+    "topic-gk-types-of-banks-in-india-part-1.html",
+    "topic-gk-types-of-banks-in-india-part-2.html",
+    "topic-gk-types-of-banks-in-india-part-3.html",
+    "topic-gk-types-of-banks-in-india-part-4.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",
