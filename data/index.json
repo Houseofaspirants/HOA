@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T06:21:47.361Z",
+  "generatedAt": "2026-12-15T16:18:47.052Z",
   "stats": {
     "subjects": 7,
     "categories": 69,
-    "topics": 208,
-    "quizzes": 208,
-    "questions": 4935,
+    "topics": 212,
+    "quizzes": 212,
+    "questions": 5035,
     "studentsPracticed": 12500
   },
   "site": {
@@ -2043,6 +2043,126 @@
           "landing": "/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2"
         },
         {
+          "id": "types-of-banks-in-india-part-1",
+          "name": "Types of Banks in India - Part 1",
+          "description": "",
+          "file": "questions/gk/economy/types-of-banks-in-india-part-1.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797351517972,
+          "category": "economy",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/economy/types-of-banks-in-india-part-1.en.json",
+            "pa": "questions/gk/economy/types-of-banks-in-india-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Types of Banks in India - Part 1",
+            "pa": "ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-types-of-banks-in-india-part-1"
+        },
+        {
+          "id": "types-of-banks-in-india-part-2",
+          "name": "Types of Banks in India - Part 2",
+          "description": "",
+          "file": "questions/gk/economy/types-of-banks-in-india-part-2.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797351517972,
+          "category": "economy",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/economy/types-of-banks-in-india-part-2.en.json",
+            "pa": "questions/gk/economy/types-of-banks-in-india-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Types of Banks in India - Part 2",
+            "pa": "ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ - Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-types-of-banks-in-india-part-2"
+        },
+        {
+          "id": "types-of-banks-in-india-part-3",
+          "name": "Types of Banks in India - Part 3",
+          "description": "",
+          "file": "questions/gk/economy/types-of-banks-in-india-part-3.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797351517972,
+          "category": "economy",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/economy/types-of-banks-in-india-part-3.en.json",
+            "pa": "questions/gk/economy/types-of-banks-in-india-part-3.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Types of Banks in India - Part 3",
+            "pa": "ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ - Part 3"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-types-of-banks-in-india-part-3"
+        },
+        {
+          "id": "types-of-banks-in-india-part-4",
+          "name": "Types of Banks in India - Part 4",
+          "description": "",
+          "file": "questions/gk/economy/types-of-banks-in-india-part-4.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797351517972,
+          "category": "economy",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/economy/types-of-banks-in-india-part-4.en.json",
+            "pa": "questions/gk/economy/types-of-banks-in-india-part-4.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Types of Banks in India - Part 4",
+            "pa": "ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ - Part 4"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-types-of-banks-in-india-part-4"
+        },
+        {
           "id": "03-union-and-its-territory-part1",
           "name": "Union and its Territory - Part 1",
           "description": "",
@@ -3629,6 +3749,126 @@
                 "pa": 18
               },
               "landing": "/quiz-gk-reserve-bank-of-india-part-3"
+            },
+            {
+              "id": "types-of-banks-in-india-part-1",
+              "name": "Types of Banks in India - Part 1",
+              "description": "",
+              "file": "questions/gk/economy/types-of-banks-in-india-part-1.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797351517972,
+              "category": "economy",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/economy/types-of-banks-in-india-part-1.en.json",
+                "pa": "questions/gk/economy/types-of-banks-in-india-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Types of Banks in India - Part 1",
+                "pa": "ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-types-of-banks-in-india-part-1"
+            },
+            {
+              "id": "types-of-banks-in-india-part-2",
+              "name": "Types of Banks in India - Part 2",
+              "description": "",
+              "file": "questions/gk/economy/types-of-banks-in-india-part-2.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797351517972,
+              "category": "economy",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/economy/types-of-banks-in-india-part-2.en.json",
+                "pa": "questions/gk/economy/types-of-banks-in-india-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Types of Banks in India - Part 2",
+                "pa": "ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ - Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-types-of-banks-in-india-part-2"
+            },
+            {
+              "id": "types-of-banks-in-india-part-3",
+              "name": "Types of Banks in India - Part 3",
+              "description": "",
+              "file": "questions/gk/economy/types-of-banks-in-india-part-3.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797351517972,
+              "category": "economy",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/economy/types-of-banks-in-india-part-3.en.json",
+                "pa": "questions/gk/economy/types-of-banks-in-india-part-3.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Types of Banks in India - Part 3",
+                "pa": "ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ - Part 3"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-types-of-banks-in-india-part-3"
+            },
+            {
+              "id": "types-of-banks-in-india-part-4",
+              "name": "Types of Banks in India - Part 4",
+              "description": "",
+              "file": "questions/gk/economy/types-of-banks-in-india-part-4.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797351517972,
+              "category": "economy",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/economy/types-of-banks-in-india-part-4.en.json",
+                "pa": "questions/gk/economy/types-of-banks-in-india-part-4.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Types of Banks in India - Part 4",
+                "pa": "ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ - Part 4"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-types-of-banks-in-india-part-4"
             }
           ],
           "landing": "/category-gk-economy"
@@ -13288,6 +13528,22 @@
     "questions/gk/economy/reserve-bank-of-india-part-3.en.json": [
       "28bc150cdd480555",
       1796024078271
+    ],
+    "questions/gk/economy/types-of-banks-in-india-part-1.en.json": [
+      "6fc3d1cfdddbde13",
+      1797351517972
+    ],
+    "questions/gk/economy/types-of-banks-in-india-part-2.en.json": [
+      "f90a36aa46d5581c",
+      1797351517972
+    ],
+    "questions/gk/economy/types-of-banks-in-india-part-3.en.json": [
+      "b62256e1c569def7",
+      1797351517972
+    ],
+    "questions/gk/economy/types-of-banks-in-india-part-4.en.json": [
+      "e2215d4faf10016f",
+      1797351517972
     ],
     "questions/gk/geography-of-punjab/physical-features-and-rivers-of-punjab-part-1.en.json": [
       "7ab56f89f609eeb6",
