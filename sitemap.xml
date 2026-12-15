@@ -17,6 +17,7 @@
   <url><loc>https://houseofaspirants.in/books</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/pyq</loc><priority>0.9</priority></url>
   <url><loc>https://houseofaspirants.in/revision</loc><priority>0.7</priority></url>
+  <url><loc>https://houseofaspirants.in/disclaimer</loc><priority>0.4</priority></url>
   <url><loc>https://houseofaspirants.in/book-spectrum-modern-india</loc><priority>0.7</priority></url>
   <url><loc>https://houseofaspirants.in/book-arihant-new-approach-reasoning</loc><priority>0.7</priority></url>
   <url><loc>https://houseofaspirants.in/book-arihant-computer-awareness</loc><priority>0.7</priority></url>
@@ -251,6 +252,7 @@
   <url><loc>https://houseofaspirants.in/material-reserve-bank-of-india-notes-punjabi</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/material-system-of-government-in-india-notes-english</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/material-system-of-government-in-india-notes-punjabi</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/material-types-of-banks-in-india-notes-english</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/material-union-and-its-territory-notes-english</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/material-union-and-its-territory-notes-punjabi</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/material-union-executive-notes-english</loc><priority>0.6</priority></url>

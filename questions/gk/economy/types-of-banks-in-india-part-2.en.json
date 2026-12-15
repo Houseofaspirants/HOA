@@ -1,0 +1,527 @@
+[
+  {
+    "id": 26,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Development banks are also called what?",
+    "options": [
+      "Demand Finance Institutions",
+      "Development Finance Institutions",
+      "Deposit Finance Institutions",
+      "District Finance Institutions"
+    ],
+    "answer": 1,
+    "explanation": "Development banks are also called Development Finance Institutions (DFIs). The other expansions are made-up terms.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 27,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "concept",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Unlike commercial banks, development banks do not ordinarily do what?",
+    "options": [
+      "Accepting only NRI deposits",
+      "Issuing only credit cards",
+      "Accept deposits from the public",
+      "Giving only foreign-exchange advice"
+    ],
+    "answer": 2,
+    "explanation": "Unlike commercial banks, development banks generally do not accept deposits from the public; they raise funds from the government, bonds and multilateral sources. The other options are not relevant banking functions here.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 28,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Development banks generally lend at what kind of interest rates?",
+    "options": [
+      "Only floating deposit rates",
+      "Only penalty rates",
+      "Only zero rates",
+      "Low and stable rates"
+    ],
+    "answer": 3,
+    "explanation": "Development banks lend at low and stable interest rates so that long-gestation projects remain viable. Penalty, zero or purely floating deposit rates do not describe them.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 29,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which institution is the agricultural development bank?",
+    "options": [
+      "NABARD",
+      "IFCI",
+      "IDBI",
+      "IIFCL"
+    ],
+    "answer": 0,
+    "explanation": "NABARD is the apex development bank for agriculture and rural development. IFCI and IDBI finance industry, and IIFCL finances infrastructure.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 30,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which institution is the export-import development bank?",
+    "options": [
+      "SIDBI",
+      "EXIM Bank",
+      "NHB",
+      "REC"
+    ],
+    "answer": 1,
+    "explanation": "EXIM Bank is the development bank for financing and promoting India's foreign trade. SIDBI serves MSMEs, NHB housing and REC the power sector.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 31,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "match",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which pair consists of infrastructure development banks?",
+    "options": [
+      "IFCI and SIDBI",
+      "NABARD and EXIM Bank",
+      "NHB and IIFCL",
+      "SIDBI and EXIM Bank"
+    ],
+    "answer": 2,
+    "explanation": "NHB (housing) and IIFCL (infrastructure) are grouped as infrastructure-related development banks. IFCI and SIDBI lend to industry and MSMEs, NABARD serves agriculture and EXIM Bank foreign trade.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 32,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which institution is a sector-specific financier for the power sector?",
+    "options": [
+      "SIDBI",
+      "NABARD",
+      "NHB",
+      "PFC"
+    ],
+    "answer": 3,
+    "explanation": "Power Finance Corporation (PFC) is a sector-specific financier for the power sector. SIDBI serves MSMEs, NABARD serves agriculture and rural development, and NHB serves housing finance.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 33,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "IFCI was established in which year?",
+    "options": [
+      "1948",
+      "1964",
+      "1969",
+      "1975"
+    ],
+    "answer": 0,
+    "explanation": "IFCI, India's first development finance institution, was established in 1948. IDBI came in 1964, while 1969 and 1975 are the years of bank nationalisation and RRBs.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 34,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What is the legal status of IFCI?",
+    "options": [
+      "Public sector bank",
+      "Statutory corporation",
+      "Foreign bank",
+      "Cooperative society"
+    ],
+    "answer": 1,
+    "explanation": "IFCI was set up as a statutory corporation under the Industrial Finance Corporation Act, 1948 (it was converted into a public company in 1993). It was never a cooperative society or a foreign bank.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 35,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "IFCI provides medium- and long-term finance to which area?",
+    "options": [
+      "Agriculture, fisheries and dairy",
+      "Only housing finance",
+      "Manufacturing, services and infrastructure",
+      "Only foreign trade"
+    ],
+    "answer": 2,
+    "explanation": "IFCI gives medium- and long-term finance to manufacturing, services and infrastructure projects. Agriculture is NABARD's area, housing NHB's and foreign trade EXIM Bank's.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 36,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "IDBI was set up in which year?",
+    "options": [
+      "1948",
+      "1969",
+      "1975",
+      "1964"
+    ],
+    "answer": 3,
+    "explanation": "IDBI was set up in 1964 to finance industrial development. IFCI dates to 1948, while 1969 and 1975 relate to bank nationalisation and RRBs.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 37,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "IDBI was originally set up as a subsidiary of which institution?",
+    "options": [
+      "RBI",
+      "NABARD",
+      "IDBI",
+      "SIDBI"
+    ],
+    "answer": 0,
+    "explanation": "IDBI began in 1964 as a wholly owned subsidiary of RBI; its ownership was transferred to the Government of India in 1976. NABARD and SIDBI came later (SIDBI itself started as an IDBI subsidiary).",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 38,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "SIDBI was established in which year?",
+    "options": [
+      "1948",
+      "1990",
+      "1964",
+      "1969"
+    ],
+    "answer": 1,
+    "explanation": "SIDBI was established in April 1990 under an Act of Parliament. 1948 and 1964 are the years of IFCI and IDBI.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 39,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "SIDBI is the principal institution for which segment?",
+    "options": [
+      "Low-income households",
+      "Large corporate houses",
+      "MSMEs",
+      "Small and marginal farmers"
+    ],
+    "answer": 2,
+    "explanation": "SIDBI is the principal financial institution for the promotion, financing and development of MSMEs. Low-income households are served by payments banks, large corporates by commercial banks, and farmers by NABARD and RRBs.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 40,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Where is the headquarters of SIDBI?",
+    "options": [
+      "Mumbai",
+      "New Delhi",
+      "Chandigarh",
+      "Lucknow"
+    ],
+    "answer": 3,
+    "explanation": "SIDBI is headquartered in Lucknow. NABARD and EXIM Bank are in Mumbai, and NHB and IIFCL are in New Delhi.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 41,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "NABARD was established in which year?",
+    "options": [
+      "1982",
+      "1948",
+      "1964",
+      "1969"
+    ],
+    "answer": 0,
+    "explanation": "NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee (CRAFICARD). 1948, 1964 and 1969 belong to IFCI, IDBI and bank nationalisation.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 42,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "NABARD handles policy, planning and operations for which credit?",
+    "options": [
+      "Regulation of insurance companies",
+      "Agricultural and rural credit",
+      "Housing finance support",
+      "Exporters’ financial assistance"
+    ],
+    "answer": 1,
+    "explanation": "NABARD is the apex body for policy, planning and operations relating to agricultural and rural credit. Insurance regulation is IRDAI's job, housing finance NHB's and export finance EXIM Bank's.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 43,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which fund has NABARD as its main agency?",
+    "options": [
+      "ANBC",
+      "PSL Certificate",
+      "RIDF",
+      "MCLR"
+    ],
+    "answer": 2,
+    "explanation": "NABARD manages the Rural Infrastructure Development Fund (RIDF), created in 1995–96 to finance rural infrastructure. ANBC and MCLR are banking terms, and PSLCs are tradable certificates, not funds.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 44,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which institution is refinanced by NABARD for rural-sector lending?",
+    "options": [
+      "Only foreign banks",
+      "Only payments banks",
+      "Only insurance companies",
+      "State Cooperative Banks"
+    ],
+    "answer": 3,
+    "explanation": "NABARD provides refinance to State Cooperative Banks, RRBs and commercial banks for rural lending. Foreign banks, payments banks and insurers are not its refinance channels.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 45,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Where is the headquarters of NABARD?",
+    "options": [
+      "Mumbai",
+      "New Delhi",
+      "Lucknow",
+      "Chandigarh"
+    ],
+    "answer": 0,
+    "explanation": "NABARD is headquartered in Mumbai. SIDBI is in Lucknow and NHB in New Delhi.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 46,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "EXIM Bank was set up in which year?",
+    "options": [
+      "1948",
+      "1982",
+      "1964",
+      "1969"
+    ],
+    "answer": 1,
+    "explanation": "EXIM Bank was set up in 1982 (it began operations on 1 January 1982), the same year as NABARD. 1948, 1964 and 1969 belong to IFCI, IDBI and bank nationalisation.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 47,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which service is provided by EXIM Bank?",
+    "options": [
+      "Crop insurance",
+      "Only retail deposits",
+      "Overseas investment credit",
+      "ATM leasing"
+    ],
+    "answer": 2,
+    "explanation": "EXIM Bank provides export credit, lines of credit and overseas investment credit to Indian companies. Crop insurance, retail deposits and ATM leasing are not its functions.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 48,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Where is the headquarters of EXIM Bank?",
+    "options": [
+      "New Delhi",
+      "Lucknow",
+      "Chandigarh",
+      "Mumbai"
+    ],
+    "answer": 3,
+    "explanation": "EXIM Bank is headquartered in Mumbai. New Delhi hosts NHB and IIFCL, and Lucknow hosts SIDBI.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 49,
+    "part": 2,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "NHB was set up in which year?",
+    "options": [
+      "1988",
+      "1948",
+      "1964",
+      "1969"
+    ],
+    "answer": 0,
+    "explanation": "The National Housing Bank was set up in 1988 under the NHB Act, 1987. 1948, 1964 and 1969 relate to IFCI, IDBI and bank nationalisation.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 50,
+    "part": 2,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which institution regulates NHB?",
+    "options": [
+      "NABARD",
+      "RBI",
+      "IDBI",
+      "SIDBI"
+    ],
+    "answer": 1,
+    "explanation": "NHB is regulated by RBI as an All-India Financial Institution; since 2019 it has been wholly owned by the Government of India. NABARD, IDBI and SIDBI do not regulate it.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  }
+]

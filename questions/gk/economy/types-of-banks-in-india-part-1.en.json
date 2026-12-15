@@ -1,0 +1,527 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which bank is included in the Second Schedule of the RBI Act, 1934?",
+    "options": [
+      "Scheduled bank",
+      "Non-scheduled bank",
+      "Commercial bank",
+      "Cooperative bank"
+    ],
+    "answer": 0,
+    "explanation": "Banks listed in the Second Schedule of the RBI Act, 1934 are called scheduled banks. Non-scheduled banks are not in this schedule, while commercial and cooperative banks are types of banks that may be either scheduled or non-scheduled.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Automatic membership of a clearing house is associated with which bank?",
+    "options": [
+      "Non-scheduled bank",
+      "Scheduled bank",
+      "Commercial bank",
+      "Cooperative bank"
+    ],
+    "answer": 1,
+    "explanation": "A scheduled bank automatically becomes a member of the clearing house and can borrow from RBI. Non-scheduled banks do not get these privileges as a matter of right.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Scheduled banks are further divided into which two broad groups?",
+    "options": [
+      "Public and private banks",
+      "Rural and urban banks",
+      "Commercial and cooperative banks",
+      "Short-term and long-term banks"
+    ],
+    "answer": 2,
+    "explanation": "Scheduled banks are broadly divided into scheduled commercial banks and scheduled cooperative banks. The public/private split is a further sub-division of commercial banks.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "difficulty": "moderate",
+    "type": "concept",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "For normal purposes, which bank is not eligible for RBI loans except in emergencies?",
+    "options": [
+      "Scheduled bank",
+      "Commercial bank",
+      "Cooperative bank",
+      "Non-scheduled bank"
+    ],
+    "answer": 3,
+    "explanation": "Non-scheduled banks are not in the Second Schedule, so they are normally not eligible for RBI loans and may get help only in emergencies. Scheduled banks can borrow from RBI in the normal course.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What is the principal profit-oriented activity of a commercial bank?",
+    "options": [
+      "Accepting public deposits and giving loans",
+      "Accepting only NRI deposits",
+      "Issuing only credit cards",
+      "Giving only foreign-exchange advice"
+    ],
+    "answer": 0,
+    "explanation": "A commercial bank earns profit mainly by accepting deposits from the public and lending them out at a higher rate. The other options describe only narrow side activities.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "How many public sector banks are there in India?",
+    "options": [
+      "11",
+      "12",
+      "21",
+      "44"
+    ],
+    "answer": 1,
+    "explanation": "After the 2019–20 mergers, India has 12 public sector banks. 21 is the number of private sector banks and about 44 the number of foreign banks.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 7,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which is identified as the largest public sector bank?",
+    "options": [
+      "HDFC Bank",
+      "Standard Chartered",
+      "SBI",
+      "Airtel Payments Bank"
+    ],
+    "answer": 2,
+    "explanation": "State Bank of India is the largest public sector bank. HDFC Bank is the largest private bank, Standard Chartered the largest foreign bank, and Airtel Payments Bank is a payments bank.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 8,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "How many private sector banks are there in India?",
+    "options": [
+      "11",
+      "12",
+      "44",
+      "21"
+    ],
+    "answer": 3,
+    "explanation": "India has 21 private sector banks. 12 is the count of public sector banks and about 44 of foreign banks.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 9,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which is identified as the largest private bank?",
+    "options": [
+      "HDFC Bank",
+      "SBI",
+      "Standard Chartered",
+      "Airtel Payments Bank"
+    ],
+    "answer": 0,
+    "explanation": "HDFC Bank is India's largest private sector bank. SBI is a public sector bank, Standard Chartered is a foreign bank and Airtel Payments Bank is a payments bank.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 10,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "A foreign bank operating in India has its headquarters where?",
+    "options": [
+      "Inside India",
+      "Outside India",
+      "Only in rural India",
+      "Only in metropolitan India"
+    ],
+    "answer": 1,
+    "explanation": "A foreign bank operates branches in India but is incorporated and headquartered outside India. Whether it works in rural or metropolitan areas has nothing to do with the definition.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 11,
+    "part": 1,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "About how many foreign banks are stated to operate in India?",
+    "options": [
+      "11",
+      "12",
+      "44",
+      "21"
+    ],
+    "answer": 2,
+    "explanation": "About 44 foreign banks operate in India. 12 and 21 are the counts of public and private sector banks.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 12,
+    "part": 1,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which bank is identified as the largest foreign bank in India?",
+    "options": [
+      "SBI",
+      "HDFC Bank",
+      "Airtel Payments Bank",
+      "Standard Chartered"
+    ],
+    "answer": 3,
+    "explanation": "Standard Chartered is the largest foreign bank in India. SBI and HDFC Bank are Indian banks, and Airtel Payments Bank is a payments bank.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 13,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "RRBs were set up under an Ordinance in which year?",
+    "options": [
+      "1975",
+      "1948",
+      "1964",
+      "1969"
+    ],
+    "answer": 0,
+    "explanation": "RRBs were first set up on 2 October 1975 under the RRB Ordinance, 1975, later replaced by the Regional Rural Banks Act, 1976. 1969 is the year of the first bank nationalisation.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 14,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What was the core purpose for setting up RRBs?",
+    "options": [
+      "Regulating the stock market",
+      "Credit to agriculture and rural sectors",
+      "Housing finance support",
+      "Exporters’ financial assistance"
+    ],
+    "answer": 1,
+    "explanation": "RRBs were created to provide credit to agriculture and the rural sector, especially small and marginal farmers, labourers and artisans. Stock-market regulation, housing finance and export finance belong to SEBI, NHB and EXIM Bank respectively.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 15,
+    "part": 1,
+    "difficulty": "moderate",
+    "type": "statement",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which combination jointly owns an RRB?",
+    "options": [
+      "RBI, State Government and NABARD",
+      "Centre, RBI and commercial banks",
+      "Centre, State Government and Sponsor Bank",
+      "State Government, PACS and UCBs"
+    ],
+    "answer": 2,
+    "explanation": "An RRB is jointly owned by the Central Government, the State Government and a Sponsor Bank, in the ratio 50:15:35. RBI and NABARD regulate and supervise RRBs but do not own them.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 16,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which institution supervises RRBs?",
+    "options": [
+      "RBI",
+      "IDBI",
+      "SIDBI",
+      "NABARD"
+    ],
+    "answer": 3,
+    "explanation": "NABARD supervises RRBs (and rural cooperative banks), while RBI remains their regulator. IDBI and SIDBI are development banks for industry and MSMEs.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 17,
+    "part": 1,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "In an RRB, the shareholding of the Central Government, the State Government and the Sponsor Bank is in the ratio:",
+    "options": [
+      "50 : 15 : 35",
+      "35 : 15 : 50",
+      "50 : 35 : 15",
+      "40 : 20 : 40"
+    ],
+    "answer": 0,
+    "explanation": "The share capital of an RRB is held by the Central Government (50%), the State Government (15%) and the Sponsor Bank (35%). The other ratios do not match this ownership pattern.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 18,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Punjab Gramin Bank is an example of which category?",
+    "options": [
+      "Urban Cooperative Bank",
+      "Regional Rural Bank",
+      "Full-service commercial bank",
+      "Payments Bank"
+    ],
+    "answer": 1,
+    "explanation": "Punjab Gramin Bank is a Regional Rural Bank serving rural Punjab, sponsored by Punjab National Bank. It is not a cooperative, payments or full-service commercial bank.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 19,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Who are both owners and customers of a cooperative bank?",
+    "options": [
+      "Government",
+      "Private shareholders or business houses",
+      "Its members",
+      "Centre, State Government and Sponsor Bank"
+    ],
+    "answer": 2,
+    "explanation": "A cooperative bank is owned by its members, who are also its customers, and works on the principle of 'one member, one vote'. Government or private shareholders do not own it in this way.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 20,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which group is specifically supported by cooperative banks?",
+    "options": [
+      "Foreign exporters",
+      "Multinational banks",
+      "Large corporate houses",
+      "Small-scale industries"
+    ],
+    "answer": 3,
+    "explanation": "Cooperative banks mainly support agriculture, small-scale industries and self-employed people. Foreign exporters, multinational banks and large corporate houses are not their target group.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 21,
+    "part": 1,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which institution belongs to the short-term rural cooperative credit structure?",
+    "options": [
+      "PACS",
+      "SCARDB",
+      "PCARDB",
+      "Urban Cooperative Bank"
+    ],
+    "answer": 0,
+    "explanation": "The short-term rural cooperative structure has three tiers: State Cooperative Bank, District Central Cooperative Bank and PACS at the village level. SCARDB and PCARDB belong to the long-term structure, and UCBs are urban.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 22,
+    "part": 1,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which institution belongs to the long-term rural cooperative credit structure?",
+    "options": [
+      "State Cooperative Bank (StCB)",
+      "PCARDB",
+      "PACS",
+      "District Central Co-operative Bank"
+    ],
+    "answer": 1,
+    "explanation": "The long-term rural cooperative structure consists of SCARDBs at the state level and PCARDBs at the primary level. The State Cooperative Bank, PACS and District Central Cooperative Bank belong to the short-term structure.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 23,
+    "part": 1,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Urban Cooperative Banks primarily operate in which areas?",
+    "options": [
+      "Only metropolitan areas",
+      "Only tribal areas",
+      "Urban and semi-urban areas",
+      "Only coastal areas"
+    ],
+    "answer": 2,
+    "explanation": "Urban Cooperative Banks operate in urban and semi-urban areas, lending mainly to small borrowers and businesses. Rural credit is handled by PACS and other rural cooperatives.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 24,
+    "part": 1,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "SCARDB stands for which institution?",
+    "options": [
+      "Primary Cooperative Agriculture and Rural Development Bank",
+      "Adjusted Net Bank Credit",
+      "Automated Teller Machine",
+      "State Cooperative Agriculture and Rural Development Bank"
+    ],
+    "answer": 3,
+    "explanation": "SCARDB stands for State Cooperative Agriculture and Rural Development Bank, the state-level tier of long-term rural cooperative credit. PCARDB is its primary-level counterpart; ANBC and ATM are unrelated terms.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 25,
+    "part": 1,
+    "difficulty": "moderate",
+    "type": "concept",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which description best fits a development bank?",
+    "options": [
+      "Provider of long-term funds for capital-intensive projects",
+      "Bank accepting deposits from the public",
+      "Institution issuing only credit cards",
+      "Bank restricted to short-term consumption loans"
+    ],
+    "answer": 0,
+    "explanation": "A development bank provides long-term funds for capital-intensive projects such as industry and infrastructure. Accepting public deposits and short-term consumer lending are features of commercial banks.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  }
+]

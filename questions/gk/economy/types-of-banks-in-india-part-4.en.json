@@ -1,0 +1,527 @@
+[
+  {
+    "id": 76,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What is the PSL target for scheduled commercial banks?",
+    "options": [
+      "60%",
+      "75%",
+      "100%",
+      "40%"
+    ],
+    "answer": 3,
+    "explanation": "Scheduled commercial banks (and foreign banks with 20 or more branches) must lend 40% of ANBC to priority sectors. 75% is for RRBs, and 60% for SFBs and UCBs.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What is the PSL target for RRBs?",
+    "options": [
+      "75%",
+      "40%",
+      "60%",
+      "100%"
+    ],
+    "answer": 0,
+    "explanation": "RRBs have the highest PSL target, 75% of ANBC, because they were created for rural credit. 40% applies to SCBs, and 60% to SFBs and UCBs.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "From 2025-26, what is the PSL target for Primary (Urban) Cooperative Banks?",
+    "options": [
+      "40%",
+      "60%",
+      "75%",
+      "100%"
+    ],
+    "answer": 1,
+    "explanation": "From 2025-26, the PSL target for Primary (Urban) Cooperative Banks is 60% of ANBC, reduced from 75%. 40% is for SCBs and 75% for RRBs.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "difficulty": "moderate",
+    "type": "concept",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What may a bank that exceeds its PSL target sell?",
+    "options": [
+      "RIDF Certificates",
+      "MCLR Certificates",
+      "PSL Certificates",
+      "NPA Certificates"
+    ],
+    "answer": 2,
+    "explanation": "A bank that over-achieves its PSL target can sell Priority Sector Lending Certificates (PSLCs) to banks that fall short. RIDF is a fund, MCLR a lending rate and NPA a bad loan.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "The Lead Bank Scheme began in which year?",
+    "options": [
+      "1948",
+      "1964",
+      "1975",
+      "1969"
+    ],
+    "answer": 3,
+    "explanation": "The Lead Bank Scheme was introduced by RBI in 1969, the year of the first bank nationalisation. 1948, 1964 and 1975 relate to IFCI, IDBI and RRBs.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which group recommended the Lead Bank Scheme?",
+    "options": [
+      "Gadgil Study Group",
+      "B. Sivaraman Committee",
+      "Dr. Nachiket Mor Committee",
+      "Rangarajan Committee"
+    ],
+    "answer": 0,
+    "explanation": "The Lead Bank Scheme grew out of the Gadgil Study Group (1969), followed by the Nariman Committee. The Sivaraman Committee led to NABARD and the Nachiket Mor Committee to payments banks.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Under the Lead Bank Scheme, what is assigned in each district?",
+    "options": [
+      "One bank to close all branches",
+      "One lead bank to guide other banks",
+      "One bank to issue currency",
+      "One bank to regulate RBI"
+    ],
+    "answer": 1,
+    "explanation": "Under the Lead Bank Scheme, one bank is made the lead bank in each district to coordinate all banks' efforts for area development. It does not close branches, issue currency or regulate RBI.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What does banking spread mean?",
+    "options": [
+      "A valuable asset against which a loan is given",
+      "Minimum interest rate a bank can charge on loans",
+      "Difference between lending and deposit rates",
+      "A loan unpaid for 90 days"
+    ],
+    "answer": 2,
+    "explanation": "Banking spread is the difference between the interest rate a bank charges on loans and the rate it pays on deposits; it is the bank's main source of income. The other options define collateral, MCLR and NPA.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What is collateral?",
+    "options": [
+      "Difference between lending and deposit rates",
+      "Minimum interest rate a bank can charge on loans",
+      "A loan unpaid for 90 days",
+      "A valuable asset against which a loan is given"
+    ],
+    "answer": 3,
+    "explanation": "Collateral is a valuable asset pledged by a borrower as security for a loan; the bank can seize it if the loan is not repaid. The other options describe spread, MCLR and NPA.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "MCLR is best described as what?",
+    "options": [
+      "Minimum interest rate a bank can charge on loans",
+      "Difference between lending and deposit rates",
+      "A valuable asset against which a loan is given",
+      "A loan unpaid for 90 days"
+    ],
+    "answer": 0,
+    "explanation": "MCLR (Marginal Cost of Funds based Lending Rate), introduced by RBI in April 2016, is the minimum interest rate below which a bank generally cannot lend. Since October 2019, most new floating-rate retail loans are linked to external benchmarks such as the repo rate.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "When does a loan become an NPA?",
+    "options": [
+      "The borrower opens a savings account",
+      "Interest or principal is unpaid for 90 days",
+      "The loan is repaid in advance",
+      "The bank raises deposits"
+    ],
+    "answer": 1,
+    "explanation": "A loan becomes a Non-Performing Asset (NPA) when interest or principal remains overdue for more than 90 days. Opening accounts, prepayment or raising deposits have nothing to do with NPA status.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "difficulty": "difficult",
+    "type": "concept",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What is the Twin Balance Sheet Problem?",
+    "options": [
+      "A valuable asset against which a loan is given",
+      "Minimum interest rate a bank can charge on loans",
+      "Over-borrowed companies cannot repay, burdening banks with bad loans",
+      "A loan unpaid for 90 days"
+    ],
+    "answer": 2,
+    "explanation": "The Twin Balance Sheet problem (highlighted in the Economic Survey 2016-17) arises when over-leveraged companies cannot repay and banks' balance sheets get burdened with bad loans. The other options define collateral, MCLR and NPA.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "A Nostro account is held by an Indian bank where?",
+    "options": [
+      "In an Indian bank",
+      "In the RBI only",
+      "In a cooperative society only",
+      "In a bank abroad"
+    ],
+    "answer": 3,
+    "explanation": "A Nostro ('our') account is an Indian bank's account, in foreign currency, held with a bank abroad. Its mirror image is the Vostro account.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "A Vostro account is held by a foreign bank where?",
+    "options": [
+      "In an Indian bank",
+      "In a bank abroad",
+      "In the RBI only",
+      "In a cooperative society only"
+    ],
+    "answer": 0,
+    "explanation": "A Vostro ('your') account is a foreign bank's account held with an Indian bank, usually in rupees. It is the reverse of a Nostro account.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What does an ATM permit immediately within limits set by the bank?",
+    "options": [
+      "Issue of loans",
+      "Cash withdrawal",
+      "Issue of insurance policies",
+      "Acceptance of fixed deposits"
+    ],
+    "answer": 1,
+    "explanation": "An ATM (Automated Teller Machine) allows immediate cash withdrawal within limits set by the bank. Loans, insurance policies and fixed deposits are not issued instantly through an ATM.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Who runs White Label ATMs?",
+    "options": [
+      "RBI only",
+      "State governments only",
+      "Non-bank entities",
+      "Foreign embassies"
+    ],
+    "answer": 2,
+    "explanation": "White Label ATMs are set up, owned and operated by non-bank entities authorised by RBI under the Payment and Settlement Systems Act, 2007. RBI and state governments do not run them.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which company first started White Label ATMs through Indicash?",
+    "options": [
+      "SBI",
+      "NABARD",
+      "IDBI",
+      "Tata"
+    ],
+    "answer": 3,
+    "explanation": "Tata Communications Payment Solutions launched India's first White Label ATM under the brand 'Indicash' in 2013. SBI, NABARD and IDBI are not WLA operators.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Green Label ATMs are for which transactions?",
+    "options": [
+      "Agricultural transactions",
+      "E-commerce transactions",
+      "Share transactions",
+      "Housing-finance transactions"
+    ],
+    "answer": 0,
+    "explanation": "Green Label ATMs are meant for agricultural transactions. Yellow is for e-commerce, Orange for share transactions and Pink for women.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Yellow Label ATMs are for which transactions?",
+    "options": [
+      "Agricultural transactions",
+      "E-commerce transactions",
+      "Share transactions",
+      "Housing-finance transactions"
+    ],
+    "answer": 1,
+    "explanation": "Yellow Label ATMs are for e-commerce transactions. Green is for agriculture and Orange for share transactions.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Pink Label ATMs are intended only for whom?",
+    "options": [
+      "Senior citizens",
+      "Farmers only",
+      "Women",
+      "Children only"
+    ],
+    "answer": 2,
+    "explanation": "Pink Label ATMs are meant only for women. Senior citizens, farmers and children do not have a separate label colour.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Orange Label ATMs are for which transactions?",
+    "options": [
+      "Agricultural transactions",
+      "E-commerce transactions",
+      "Housing-finance transactions",
+      "Share transactions"
+    ],
+    "answer": 3,
+    "explanation": "Orange Label ATMs are for share transactions. Green is for agriculture and Yellow for e-commerce.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Brown Label ATMs are taken on lease by whom to provide banking services?",
+    "options": [
+      "Third parties",
+      "RBI only",
+      "State governments only",
+      "Foreign embassies"
+    ],
+    "answer": 0,
+    "explanation": "Brown Label ATMs are owned or leased by third-party service providers, while the sponsor bank provides cash management and network connectivity and its brand appears on the machine. RBI and governments do not lease them.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "An Onsite ATM is located where?",
+    "options": [
+      "Outside bank premises",
+      "Inside bank premises",
+      "Only inside RBI premises",
+      "Only abroad"
+    ],
+    "answer": 1,
+    "explanation": "An Onsite ATM is installed inside or at the bank branch premises. An ATM away from a branch, such as at a market or station, is an Offsite ATM.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "An Offsite ATM is located where?",
+    "options": [
+      "Inside bank premises",
+      "Only inside RBI premises",
+      "Outside bank premises",
+      "Only abroad"
+    ],
+    "answer": 2,
+    "explanation": "An Offsite ATM is located outside bank premises, such as at malls, stations or markets. An ATM inside the branch is an Onsite ATM.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which ATM uses a fingerprint or iris scan for security?",
+    "options": [
+      "White Label ATM",
+      "Brown Label ATM",
+      "Orange Label ATM",
+      "Biometric ATM"
+    ],
+    "answer": 3,
+    "explanation": "A Biometric ATM verifies the user through a fingerprint or iris scan instead of, or along with, a PIN. White, Brown and Orange labels refer to ownership or purpose, not the security method.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  }
+]

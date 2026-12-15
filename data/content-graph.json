@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1234,
-  "edges": 10849,
+  "nodes": 1238,
+  "edges": 10887,
   "silos": 35,
   "clusters": 288,
   "pillars": 34
@@ -10501,6 +10501,54 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-types-of-banks-in-india-notes-english",
+   "url": "/material-types-of-banks-in-india-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-types-of-banks-in-india-notes-english.html",
+   "url": "/material-types-of-banks-in-india-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 07: Types of Banks in India (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
+   "id": "material-types-of-banks-in-india-notes-punjabi",
+   "url": "/material-types-of-banks-in-india-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-types-of-banks-in-india-notes-punjabi.html",
+   "url": "/material-types-of-banks-in-india-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 07 ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ Types",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-union-and-its-territory-notes-english",
    "url": "/material-union-and-its-territory-notes-english",
    "type": "document",
@@ -17778,6 +17826,18 @@
   {
    "from": "archive-category-economy.html",
    "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-economy.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-economy.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30480,6 +30540,18 @@
   {
    "from": "archives.html",
    "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -51245,19 +51317,19 @@
   },
   {
    "from": "material-banking-system-in-india-notes-english.html",
-   "to": "material-banking-system-in-india-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-banking-system-in-india-notes-english.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-banking-system-in-india-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-banking-system-in-india-notes-english.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -51359,19 +51431,19 @@
   },
   {
    "from": "material-banking-system-in-india-notes-punjabi.html",
-   "to": "material-banking-system-in-india-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-banking-system-in-india-notes-punjabi.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-banking-system-in-india-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-banking-system-in-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53531,19 +53603,19 @@
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-english.html",
-   "to": "material-banking-system-in-india-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-economic-planning-and-five-year-plans-notes-english.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-economic-planning-and-five-year-plans-notes-english.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53645,19 +53717,19 @@
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
-   "to": "material-banking-system-in-india-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -56585,19 +56657,19 @@
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-english.html",
-   "to": "material-banking-system-in-india-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-indian-economy-basic-concepts-notes-english.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-economy-basic-concepts-notes-english.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -56693,19 +56765,19 @@
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
-   "to": "material-banking-system-in-india-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58031,19 +58103,19 @@
   },
   {
    "from": "material-money-and-money-supply-notes-english.html",
-   "to": "material-banking-system-in-india-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-money-and-money-supply-notes-english.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-money-and-money-supply-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-money-and-money-supply-notes-english.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58145,19 +58217,19 @@
   },
   {
    "from": "material-money-and-money-supply-notes-punjabi.html",
-   "to": "material-banking-system-in-india-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-money-and-money-supply-notes-punjabi.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-money-and-money-supply-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-money-and-money-supply-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58259,19 +58331,19 @@
   },
   {
    "from": "material-national-income-notes-english.html",
-   "to": "material-banking-system-in-india-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-national-income-notes-english.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-national-income-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-national-income-notes-english.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58373,19 +58445,19 @@
   },
   {
    "from": "material-national-income-notes-punjabi.html",
-   "to": "material-banking-system-in-india-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-national-income-notes-punjabi.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-national-income-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-national-income-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58877,13 +58949,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-union-executive-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58967,13 +59039,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-union-executive-notes-english.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-union-executive-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62639,19 +62711,19 @@
   },
   {
    "from": "material-reserve-bank-of-india-notes-english.html",
-   "to": "material-banking-system-in-india-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-reserve-bank-of-india-notes-english.html",
-   "to": "material-banking-system-in-india-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-reserve-bank-of-india-notes-english.html",
    "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62753,19 +62825,19 @@
   },
   {
    "from": "material-reserve-bank-of-india-notes-punjabi.html",
-   "to": "material-banking-system-in-india-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-reserve-bank-of-india-notes-punjabi.html",
-   "to": "material-banking-system-in-india-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-reserve-bank-of-india-notes-punjabi.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62994,6 +63066,198 @@
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
    "to": "material-union-executive-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-types-of-banks-in-india-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "quiz-gk-reserve-bank-of-india-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "study-economy.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-economic-planning-and-five-year-plans-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-indian-economy-basic-concepts-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-national-income-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "pa/study-economy.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "quiz-gk-reserve-bank-of-india-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "material-indian-economy-basic-concepts-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "material-national-income-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -82530,6 +82794,18 @@
   {
    "from": "study-material.html",
    "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-types-of-banks-in-india-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },

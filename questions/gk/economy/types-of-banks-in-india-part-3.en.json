@@ -1,0 +1,527 @@
+[
+  {
+    "id": 51,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "NHB supports which institutions?",
+    "options": [
+      "Small-scale industries",
+      "MSMEs",
+      "Housing finance institutions",
+      "Small and marginal farmers"
+    ],
+    "answer": 2,
+    "explanation": "NHB promotes and refinances housing finance institutions. MSMEs and small industries are served by SIDBI, and farmers by NABARD.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 52,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Where is the headquarters of NHB?",
+    "options": [
+      "Mumbai",
+      "Lucknow",
+      "Chandigarh",
+      "New Delhi"
+    ],
+    "answer": 3,
+    "explanation": "NHB is headquartered in New Delhi. Mumbai hosts NABARD and EXIM Bank, and Lucknow hosts SIDBI.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 53,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "IIFCL provides long-term finance for which broad area?",
+    "options": [
+      "Infrastructure",
+      "Agriculture",
+      "Consumer durables",
+      "Personal savings"
+    ],
+    "answer": 0,
+    "explanation": "India Infrastructure Finance Company Ltd (IIFCL), set up in 2006, provides long-term finance to infrastructure projects. Agriculture, consumer durables and personal savings are outside its mandate.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 54,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Where is the headquarters of IIFCL?",
+    "options": [
+      "Mumbai",
+      "New Delhi",
+      "Lucknow",
+      "Chandigarh"
+    ],
+    "answer": 1,
+    "explanation": "IIFCL is headquartered in New Delhi. Mumbai, Lucknow and Chandigarh are not its headquarters.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 55,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which committee recommended payments banks?",
+    "options": [
+      "B. Sivaraman Committee",
+      "Gadgil Study Group",
+      "Dr. Nachiket Mor Committee",
+      "Rangarajan Committee"
+    ],
+    "answer": 2,
+    "explanation": "Payments banks were recommended by the RBI committee on financial inclusion headed by Dr. Nachiket Mor (2013–14). The Sivaraman Committee led to NABARD and the Gadgil Study Group to the Lead Bank Scheme.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 56,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Payments banks particularly target which group?",
+    "options": [
+      "Small-scale industries",
+      "MSMEs",
+      "Small and marginal farmers",
+      "Low-income households"
+    ],
+    "answer": 3,
+    "explanation": "Payments banks target low-income households, small businesses and migrant workers to spread financial inclusion. MSMEs and farmers are served by SIDBI, NABARD and SFBs.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 57,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What is the maximum demand deposit that a payments bank can accept?",
+    "options": [
+      "₹2 lakh",
+      "₹100 crore",
+      "₹200 crore",
+      "₹75 crore"
+    ],
+    "answer": 0,
+    "explanation": "A payments bank can accept demand deposits of up to ₹2 lakh per customer. ₹100 crore is its minimum capital, and ₹200 crore is the minimum capital of an SFB.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 58,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which facility may a payments bank provide?",
+    "options": [
+      "Giving loans",
+      "Mobile banking",
+      "Issuing credit cards",
+      "Accepting NRI deposits"
+    ],
+    "answer": 1,
+    "explanation": "Payments banks may offer mobile banking, debit/ATM cards and remittances. They cannot give loans, issue credit cards or accept NRI deposits.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 59,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "not-correct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which activity is not permitted for a payments bank?",
+    "options": [
+      "Issuing debit cards",
+      "Mobile banking",
+      "Giving loans",
+      "Money transfers"
+    ],
+    "answer": 2,
+    "explanation": "A payments bank is not allowed to give loans. Debit cards, mobile banking and money transfers are permitted services.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 60,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Payments banks may sell which product?",
+    "options": [
+      "Giving loans",
+      "Issuing credit cards",
+      "Accepting NRI deposits",
+      "Mutual funds"
+    ],
+    "answer": 3,
+    "explanation": "Payments banks may distribute third-party products such as mutual funds and insurance. Lending, credit cards and NRI deposits are not permitted.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 61,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Customer deposits of payments banks can be invested only in what?",
+    "options": [
+      "Government securities",
+      "Only gold jewellery",
+      "Only corporate shares",
+      "Only real estate"
+    ],
+    "answer": 0,
+    "explanation": "Since payments banks cannot lend, they must park customer deposits (beyond CRR) mainly in government securities and treasury bills. Shares, gold and real estate are not allowed.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 62,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "In which month and year did the first payments bank start?",
+    "options": [
+      "January 2014",
+      "January 2017",
+      "January 1990",
+      "January 1982"
+    ],
+    "answer": 1,
+    "explanation": "India's first payments bank, Airtel Payments Bank, started full operations in January 2017. RBI had granted in-principle licences in 2015.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 63,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "How many payments-bank licences were granted?",
+    "options": [
+      "12",
+      "21",
+      "11",
+      "44"
+    ],
+    "answer": 2,
+    "explanation": "In August 2015, RBI granted in-principle approval to 11 applicants for payments banks, though several later withdrew. 12 and 21 are the counts of public and private sector banks.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 64,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What is the minimum capital of a payments bank?",
+    "options": [
+      "₹200 crore",
+      "₹2 lakh",
+      "₹75 crore",
+      "₹100 crore"
+    ],
+    "answer": 3,
+    "explanation": "A payments bank needs a minimum paid-up capital of ₹100 crore. ₹200 crore applies to SFBs, and ₹2 lakh is the deposit limit of a payments bank.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 65,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Small Finance Banks were set up to increase what?",
+    "options": [
+      "Financial inclusion",
+      "Only short-term profit",
+      "Only foreign-exchange trading",
+      "Only deposit mobilisation"
+    ],
+    "answer": 0,
+    "explanation": "Small Finance Banks were created to further financial inclusion by serving under-served sections such as small farmers, micro industries and the unorganised sector. Profit, forex trading or deposit-raising alone are not their purpose.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 66,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "SFBs are set up as what in the private sector?",
+    "options": [
+      "Statutory corporations",
+      "Public limited companies",
+      "Cooperative societies",
+      "Foreign branches"
+    ],
+    "answer": 1,
+    "explanation": "SFBs are set up as public limited companies in the private sector. They are not statutory corporations, cooperative societies or foreign branches.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 67,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which Act governs incorporation of SFBs as companies?",
+    "options": [
+      "FEMA",
+      "RBI Act, 1934",
+      "Companies Act, 2013",
+      "Banking Regulation Act, 1949"
+    ],
+    "answer": 2,
+    "explanation": "As companies, SFBs are incorporated under the Companies Act, 2013; their banking licence comes separately under the Banking Regulation Act, 1949. FEMA and the RBI Act do not govern incorporation.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 68,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which group is a key lending target of SFBs?",
+    "options": [
+      "Stock brokers",
+      "Large corporate houses",
+      "Foreign institutional investors",
+      "Small and marginal farmers"
+    ],
+    "answer": 3,
+    "explanation": "SFBs lend mainly to small and marginal farmers, micro and small industries and unorganised-sector entities. Large corporates, foreign investors and stock brokers are not their target group.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 69,
+    "part": 3,
+    "difficulty": "difficult",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Under which section are SFBs licensed?",
+    "options": [
+      "Section 22 of the Banking Regulation Act, 1949",
+      "Section 45 of the RBI Act, 1934",
+      "Section 10 of FEMA",
+      "Section 80C of the Income Tax Act"
+    ],
+    "answer": 0,
+    "explanation": "SFBs receive their banking licence under Section 22 of the Banking Regulation Act, 1949. Section 45 of the RBI Act deals with other matters, and the FEMA and Income Tax sections are unrelated.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 70,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "SFBs are governed by the RBI Act, 1934 and which other law?",
+    "options": [
+      "Companies Act, 2013",
+      "FEMA",
+      "Insurance Act, 1938",
+      "Banking Regulation Act, 1949"
+    ],
+    "answer": 3,
+    "explanation": "Banking Regulation Act, 1949 is correct: Small Finance Banks are licensed under Section 22 of the Banking Regulation Act, 1949 and are governed by the RBI Act, 1934 and the Banking Regulation Act. FEMA deals with foreign exchange, the Insurance Act with insurers, and the Companies Act only with their incorporation as companies.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 71,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What is the minimum paid-up equity capital of an SFB?",
+    "options": [
+      "₹100 crore",
+      "₹2 lakh",
+      "₹200 crore",
+      "₹75 crore"
+    ],
+    "answer": 2,
+    "explanation": "The minimum paid-up equity capital for an SFB is ₹200 crore under the 2019 on-tap licensing guidelines. ₹100 crore is the payments bank requirement.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 72,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "From 2025-26, what share of ANBC must an SFB lend to priority sectors?",
+    "options": [
+      "40%",
+      "75%",
+      "100%",
+      "60%"
+    ],
+    "answer": 3,
+    "explanation": "From 2025-26, RBI reduced the priority-sector target for SFBs from 75% to 60% of ANBC. 40% applies to scheduled commercial banks and 75% to RRBs.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 73,
+    "part": 3,
+    "difficulty": "moderate",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "What does ANBC stand for?",
+    "options": [
+      "Adjusted Net Bank Credit",
+      "State Cooperative Agriculture and Rural Development Bank",
+      "Primary Cooperative Agriculture and Rural Development Bank",
+      "Automated Teller Machine"
+    ],
+    "answer": 0,
+    "explanation": "ANBC stands for Adjusted Net Bank Credit, the base on which priority-sector lending targets are calculated. The other options are expansions of unrelated abbreviations.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 74,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Priority Sector Lending is directed by which institution?",
+    "options": [
+      "NABARD",
+      "RBI",
+      "IDBI",
+      "SIDBI"
+    ],
+    "answer": 1,
+    "explanation": "RBI issues the Priority Sector Lending directions and sets the targets for banks. NABARD, IDBI and SIDBI do not direct PSL.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  },
+  {
+    "id": 75,
+    "part": 3,
+    "difficulty": "easy",
+    "type": "direct",
+    "subject": "Indian Economy",
+    "topic": "Types of Banks in India",
+    "question": "Which sector is included in Priority Sector Lending?",
+    "options": [
+      "Only luxury housing",
+      "Only foreign trade",
+      "Agriculture",
+      "Only share trading"
+    ],
+    "answer": 2,
+    "explanation": "Agriculture is a key priority sector, along with MSMEs, export credit, education, housing, social infrastructure and renewable energy. Luxury housing and share trading are not priority sectors.",
+    "tags": [
+      "Indian Economy",
+      "Types of Banks in India"
+    ]
+  }
+]
