@@ -184,7 +184,10 @@ Optional, collection-specific fields (see `REQUIRED_FIELDS` /
   `summary`
 * **recruitment** — `exam` (links the matching `exam-*.html` guide),
   `official_source`, `eligibility`, `syllabus`, `selection`, `dates`,
-  `expected_questions`, `previous_papers`
+  `expected_questions`, `previous_papers`, plus the notification facts
+  (`organisation`, `level`, `sector`, `vacancies`, `posts`, `fees`, `age_*`,
+  `qual_level`, `apply_url`, ...) read by `scripts/recruitment_engine.py`.
+  The full template and rules are in `content/recruitment/README.md`.
 * **news** — `official_url` (same official-source rule as recruitment)
 * **announcements** — `join` (Telegram/live link, https only)
 * **pdfs** — `subject`, `exams`, `tags`, `note`
