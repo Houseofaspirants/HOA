@@ -259,6 +259,9 @@ KNOWN_TYPES = {
     # Books system: scripts/books_engine.py publishes a Book node beside the
     # page's WebPage, so the shelf reads as a book, not as an article.
     "Book",
+    # Recruitment pages (scripts/recruitment_engine.py): the notification as
+    # a JobPosting, its location and its advertisement number.
+    "JobPosting", "Place", "PostalAddress", "PropertyValue",
 }
 WEBPAGE_FAMILY = {"WebPage", "AboutPage", "ContactPage", "CollectionPage",
                   "ProfilePage"}
@@ -1227,6 +1230,13 @@ if CONTENT_MANIFEST.exists():
             # grouping is its filter, so it ships no chip bar.
             if str(h.get("collection")) == "current-affairs":
                 continue
+            # recruitment.html filters by status, level, department and
+            # qualification (assets/js/recruitment.js), not by the generic chips.
+            if str(h.get("collection")) == "recruitment":
+                src_r = ROOT / h.get("file", "")
+                if src_r.exists() and "data-rec-filters" in read_audit_source(src_r, encoding="utf-8"):
+                    n_filtered += 1
+                    continue
             vals = {}
             for p in rows:
                 for facet, got in (("exam", p.get("exams")),
