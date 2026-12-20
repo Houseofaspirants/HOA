@@ -862,9 +862,9 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 6,
-      "count": 67,
+      "count": 68,
       "newest": "2026-12-20",
-      "totalSize": 131482619,
+      "totalSize": 133834689,
       "chapters": 62,
       "languages": [],
       "hierarchy": {
@@ -872,10 +872,10 @@
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 67,
+          "files": 68,
           "chapters": 62,
-          "pages": 418,
-          "totalSize": 131482619,
+          "pages": 423,
+          "totalSize": 133834689,
           "newest": "2026-12-20",
           "categories": 10,
           "regions": 2
@@ -886,10 +886,10 @@
             "name": "India GK",
             "description": "The national paper: history, polity, geography, science and the economy of India.",
             "stats": {
-              "files": 39,
+              "files": 40,
               "chapters": 34,
-              "pages": 286,
-              "totalSize": 81991026,
+              "pages": 291,
+              "totalSize": 84343096,
               "newest": "2026-12-20",
               "categories": 5
             },
@@ -902,10 +902,10 @@
                   "history"
                 ],
                 "stats": {
-                  "files": 11,
+                  "files": 12,
                   "chapters": 6,
-                  "pages": 78,
-                  "totalSize": 29372565,
+                  "pages": 83,
+                  "totalSize": 31724635,
                   "newest": "2026-12-20"
                 },
                 "languages": [
@@ -914,7 +914,7 @@
                     "name": "Punjabi",
                     "native": "ਪੰਜਾਬੀ",
                     "flag": "🇵🇺",
-                    "count": 5,
+                    "count": 6,
                     "chapters": [
                       {
                         "id": "modern-history/Chapter 01 - Arrival of European in India",
@@ -966,6 +966,17 @@
                         "parts": [
                           {
                             "file": "material-government-administration-after-1857-notes-punjabi.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 5
+                      },
+                      {
+                        "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
+                        "name": "ਅਧਿਆਇ 06: ਕਾਂਗਰਸ ਤੋਂ ਪਹਿਲਾਂ ਦੀਆਂ ਰਾਜਨੀਤਿਕ ਸੰਸਥਾਵਾਂ",
+                        "parts": [
+                          {
+                            "file": "material-political-associations-before-indian-national-congress-notes-pun.html",
                             "n": 1
                           }
                         ],
@@ -1125,10 +1136,10 @@
                       "modern-history/Chapter 06 - Political Association Before Indian National Congress"
                     ],
                     "stats": {
-                      "files": 11,
+                      "files": 12,
                       "chapters": 6,
-                      "pages": 78,
-                      "totalSize": 29372565,
+                      "pages": 83,
+                      "totalSize": 31724635,
                       "newest": "2026-12-20"
                     },
                     "languages": [
@@ -1137,7 +1148,7 @@
                         "name": "Punjabi",
                         "native": "ਪੰਜਾਬੀ",
                         "flag": "🇵🇺",
-                        "count": 5,
+                        "count": 6,
                         "chapters": [
                           {
                             "id": "modern-history/Chapter 01 - Arrival of European in India",
@@ -1189,6 +1200,17 @@
                             "parts": [
                               {
                                 "file": "material-government-administration-after-1857-notes-punjabi.html",
+                                "n": 1
+                              }
+                            ],
+                            "pages": 5
+                          },
+                          {
+                            "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
+                            "name": "ਅਧਿਆਇ 06: ਕਾਂਗਰਸ ਤੋਂ ਪਹਿਲਾਂ ਦੀਆਂ ਰਾਜਨੀਤਿਕ ਸੰਸਥਾਵਾਂ",
+                            "parts": [
+                              {
+                                "file": "material-political-associations-before-indian-national-congress-notes-pun.html",
                                 "n": 1
                               }
                             ],
@@ -2247,7 +2269,7 @@
       },
       "counts": {
         "en": 34,
-        "pa": 33
+        "pa": 34
       },
       "pages": {
         "en": "study-gk.html",
@@ -2458,16 +2480,16 @@
       "color": "#f59e0b",
       "description": "Ancient, medieval and modern India with the freedom movement.",
       "order": 9,
-      "count": 11,
+      "count": 12,
       "newest": "2026-12-20",
-      "totalSize": 29372565,
+      "totalSize": 31724635,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 5,
+          "count": 6,
           "chapters": [
             {
               "id": "modern-history/Chapter 01 - Arrival of European in India",
@@ -2519,6 +2541,17 @@
               "parts": [
                 {
                   "file": "material-government-administration-after-1857-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 5
+            },
+            {
+              "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
+              "name": "ਅਧਿਆਇ 06: ਕਾਂਗਰਸ ਤੋਂ ਪਹਿਲਾਂ ਦੀਆਂ ਰਾਜਨੀਤਿਕ ਸੰਸਥਾਵਾਂ",
+              "parts": [
+                {
+                  "file": "material-political-associations-before-indian-national-congress-notes-pun.html",
                   "n": 1
                 }
               ],
@@ -2602,11 +2635,11 @@
           ]
         }
       ],
-      "chapters": 11,
+      "chapters": 12,
       "hidden": true,
       "counts": {
         "en": 6,
-        "pa": 5
+        "pa": 6
       },
       "pages": {
         "en": "study-history.html",
@@ -3407,6 +3440,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 125,
+  "total": 126,
   "generatedBy": "scripts/study_material.py"
 }

@@ -4,9 +4,9 @@
   "stats": {
     "subjects": 7,
     "categories": 69,
-    "topics": 212,
-    "quizzes": 212,
-    "questions": 5035,
+    "topics": 213,
+    "quizzes": 213,
+    "questions": 5060,
     "studentsPracticed": 12500
   },
   "site": {
@@ -1683,6 +1683,36 @@
           "landing": "/quiz-gk-physical-features-and-rivers-of-punjab-part-2"
         },
         {
+          "id": "political-association-before-indian-national-congress-part-1",
+          "name": "Political Associations Before Indian National Congress - Part 1",
+          "description": "",
+          "file": "questions/gk/modern-history/political-association-before-indian-national-congress-part-1.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797785546764,
+          "category": "modern-history",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/modern-history/political-association-before-indian-national-congress-part-1.en.json",
+            "pa": "questions/gk/modern-history/political-association-before-indian-national-congress-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Political Associations Before Indian National Congress - Part 1",
+            "pa": "ਭਾਰਤੀ ਰਾਸ਼ਟਰੀ ਕਾਂਗਰਸ ਤੋਂ ਪਹਿਲਾਂ ਦੀਆਂ ਰਾਜਨੀਤਿਕ ਸੰਸਥਾਵਾਂ - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-political-association-before-indian-national-congress-part-1"
+        },
+        {
           "id": "02-preamble-and-parts-of-the-constitution-part1",
           "name": "Preamble and Parts of the Constitution - Part 1",
           "description": "",
@@ -2733,6 +2763,36 @@
                 "pa": 25
               },
               "landing": "/quiz-gk-government-administration-after-1857-part-1"
+            },
+            {
+              "id": "political-association-before-indian-national-congress-part-1",
+              "name": "Political Associations Before Indian National Congress - Part 1",
+              "description": "",
+              "file": "questions/gk/modern-history/political-association-before-indian-national-congress-part-1.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797785546764,
+              "category": "modern-history",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/modern-history/political-association-before-indian-national-congress-part-1.en.json",
+                "pa": "questions/gk/modern-history/political-association-before-indian-national-congress-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Political Associations Before Indian National Congress - Part 1",
+                "pa": "ਭਾਰਤੀ ਰਾਸ਼ਟਰੀ ਕਾਂਗਰਸ ਤੋਂ ਪਹਿਲਾਂ ਦੀਆਂ ਰਾਜਨੀਤਿਕ ਸੰਸਥਾਵਾਂ - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-political-association-before-indian-national-congress-part-1"
             }
           ],
           "landing": "/category-gk-modern-history"
@@ -13672,6 +13732,10 @@
     "questions/gk/modern-history/government-administration-after-1857-part-1.en.json": [
       "a7944bef90d293c6",
       1795407099859
+    ],
+    "questions/gk/modern-history/political-association-before-indian-national-congress-part-1.en.json": [
+      "72ef408660180602",
+      1797785546764
     ],
     "questions/gk/polity/01-making-of-the-indian-constitution-part1-en.json": [
       "77bb59bd797fbe17",

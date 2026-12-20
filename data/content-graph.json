@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1243,
-  "edges": 10909,
+  "nodes": 1246,
+  "edges": 10928,
   "silos": 35,
-  "clusters": 292,
+  "clusters": 293,
   "pillars": 34
  },
  "nodes": [
@@ -9613,6 +9613,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-political-associations-before-indian-national-congress-notes-pun",
+   "url": "/material-political-associations-before-indian-national-congress-notes-pun",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "url": "/material-political-associations-before-indian-national-congress-notes-pun.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 6: ਕਾਂਗਰਸ ਤੋਂ ਪਹਿਲਾਂ ਦੀਆਂ ਰਾਜਨੀਤਿਕ ਸੰਸਥਾਵਾਂ",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-preamble-and-parts-of-the-constitution-notes-english",
    "url": "/material-preamble-and-parts-of-the-constitution-notes-english",
    "type": "document",
@@ -16769,6 +16793,18 @@
    "hub": ""
   },
   {
+   "id": "quiz-gk-political-association-before-indian-national-congress-part-1.html",
+   "url": "/quiz-gk-political-association-before-indian-national-congress-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-gk-regions-administration-and-location-of-punjab-part-1.html",
    "url": "/quiz-gk-regions-administration-and-location-of-punjab-part-1.html",
    "type": "quiz",
@@ -18174,6 +18210,12 @@
   {
    "from": "archive-category-history.html",
    "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-history.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30384,6 +30426,12 @@
   {
    "from": "archives.html",
    "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49745,6 +49793,12 @@
   },
   {
    "from": "expected-mcqs.html",
+   "to": "quiz-gk-political-association-before-indian-national-congress-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
    "to": "quiz-gk-types-of-banks-in-india-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -49764,12 +49818,6 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-gk-types-of-banks-in-india-part-4.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -50615,13 +50663,13 @@
   },
   {
    "from": "material-1857-revolt-notes-english.html",
-   "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-1857-revolt-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -50729,13 +50777,13 @@
   },
   {
    "from": "material-1857-revolt-notes-punjabi.html",
-   "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-1857-revolt-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -50951,13 +50999,13 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-english.html",
-   "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -51059,13 +51107,13 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
-   "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -51629,13 +51677,13 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-english.html",
-   "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -51743,13 +51791,13 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53471,13 +53519,13 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-english.html",
-   "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-east-india-company-expansion-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53585,13 +53633,13 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-punjabi.html",
-   "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-east-india-company-expansion-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -55397,12 +55445,6 @@
   },
   {
    "from": "material-government-administration-after-1857-notes-english.html",
-   "to": "material-1857-revolt-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-government-administration-after-1857-notes-english.html",
    "to": "material-government-administration-after-1857-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
@@ -55410,6 +55452,12 @@
   {
    "from": "material-government-administration-after-1857-notes-english.html",
    "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-government-administration-after-1857-notes-english.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -55511,12 +55559,6 @@
   },
   {
    "from": "material-government-administration-after-1857-notes-punjabi.html",
-   "to": "material-1857-revolt-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-government-administration-after-1857-notes-punjabi.html",
    "to": "material-government-administration-after-1857-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -55524,6 +55566,12 @@
   {
    "from": "material-government-administration-after-1857-notes-punjabi.html",
    "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58757,7 +58805,7 @@
   },
   {
    "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
-   "to": "quiz-gk-01-making-of-the-indian-constitution-part1.html",
+   "to": "quiz-gk-political-association-before-indian-national-congress-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -58811,12 +58859,6 @@
   },
   {
    "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
-   "to": "material-1857-revolt-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "to": "material-government-administration-after-1857-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -58824,6 +58866,108 @@
   {
    "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "pa/study-history.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-arrival-of-europeans-in-india-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-east-india-company-expansion-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-government-administration-after-1857-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -59141,7 +59285,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -59231,7 +59375,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -82763,6 +82907,12 @@
   },
   {
    "from": "study-material.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
    "to": "material-preamble-and-parts-of-the-constitution-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -83600,6 +83750,7 @@
     "topic-gk-national-income-part-2.html",
     "topic-gk-physical-features-and-rivers-of-punjab-part-1.html",
     "topic-gk-physical-features-and-rivers-of-punjab-part-2.html",
+    "topic-gk-political-association-before-indian-national-congress-part-1.html",
     "topic-gk-regions-administration-and-location-of-punjab-part-1.html",
     "topic-gk-regions-administration-and-location-of-punjab-part-2.html",
     "topic-gk-reserve-bank-of-india-part-1.html",

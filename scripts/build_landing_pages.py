@@ -2133,6 +2133,13 @@ def build_quiz(s, c, t):
     title = fit_title(f"{name} MCQs with Answers - Online Test",
                       first_fit(f"{name} MCQs with Answers", f"{name} MCQs"),
                       trim_suffix=" MCQs")
+    # A long chapter name trimmed to 60 chars loses its " - Part N" and then
+    # collides with the chapter page's own title. Keep the part number.
+    _pm = re.search(r" - (Part \d+)$", " ".join(str(name).split()))
+    if _pm and len(f"{name} MCQs") > 60:
+        _tail = f" - {_pm.group(1)} MCQs"
+        _base = " ".join(str(name).split())[:_pm.start()]
+        title = _base[:60 - len(_tail)].rsplit(" ", 1)[0] + _tail
     description = fit_desc(
         f"Practise {name} online: {count} MCQs in about {est}, instant scoring, question "
         f"palette and a full answer review. Topic test for Punjab exam preparation.")

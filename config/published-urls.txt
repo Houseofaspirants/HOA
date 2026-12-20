@@ -459,6 +459,7 @@
 /chapter-gk-modern-history-expansion-of-english-east-india-company
 /chapter-gk-modern-history-extension-of-british-paramountcy
 /chapter-gk-modern-history-government-administration-after-1857
+/chapter-gk-modern-history-political-associations-before-indian-national-congress
 /chapter-gk-polity-dpsp-and-fundamental-duties
 /chapter-gk-polity-fundamental-rights-and-writs
 /chapter-gk-polity-making-of-the-indian-constitution
@@ -1230,6 +1231,7 @@
 /material-physical-features-and-rivers-of-punjab-notes-english
 /material-physical-features-and-rivers-of-punjab-notes-punjabi
 /material-political-associations-before-indian-national-congress-notes-eng
+/material-political-associations-before-indian-national-congress-notes-pun
 /material-preamble-and-parts-of-the-constitution-notes-english
 /material-preamble-and-parts-of-the-constitution-notes-punjabi
 /material-prnanv
@@ -1424,6 +1426,7 @@
 /pa/chapter-gk-modern-history-expansion-of-english-east-india-company
 /pa/chapter-gk-modern-history-extension-of-british-paramountcy
 /pa/chapter-gk-modern-history-government-administration-after-1857
+/pa/chapter-gk-modern-history-political-associations-before-indian-national-congress
 /pa/chapter-gk-polity-dpsp-and-fundamental-duties
 /pa/chapter-gk-polity-fundamental-rights-and-writs
 /pa/chapter-gk-polity-making-of-the-indian-constitution
@@ -1952,6 +1955,7 @@
 /pa/quiz-gk-national-income-part-2
 /pa/quiz-gk-physical-features-and-rivers-of-punjab-part-1
 /pa/quiz-gk-physical-features-and-rivers-of-punjab-part-2
+/pa/quiz-gk-political-association-before-indian-national-congress-part-1
 /pa/quiz-gk-regions-administration-and-location-of-punjab-part-1
 /pa/quiz-gk-regions-administration-and-location-of-punjab-part-2
 /pa/quiz-gk-reserve-bank-of-india-part-1
@@ -2410,6 +2414,7 @@
 /pa/topic-gk-national-income-part-2
 /pa/topic-gk-physical-features-and-rivers-of-punjab-part-1
 /pa/topic-gk-physical-features-and-rivers-of-punjab-part-2
+/pa/topic-gk-political-association-before-indian-national-congress-part-1
 /pa/topic-gk-regions-administration-and-location-of-punjab-part-1
 /pa/topic-gk-regions-administration-and-location-of-punjab-part-2
 /pa/topic-gk-reserve-bank-of-india-part-1
@@ -3023,6 +3028,7 @@
 /quiz-gk-national-income-part-2
 /quiz-gk-physical-features-and-rivers-of-punjab-part-1
 /quiz-gk-physical-features-and-rivers-of-punjab-part-2
+/quiz-gk-political-association-before-indian-national-congress-part-1
 /quiz-gk-regions-administration-and-location-of-punjab-part-1
 /quiz-gk-regions-administration-and-location-of-punjab-part-2
 /quiz-gk-reserve-bank-of-india-part-1
@@ -3514,6 +3520,7 @@
 /topic-gk-national-income-part-2
 /topic-gk-physical-features-and-rivers-of-punjab-part-1
 /topic-gk-physical-features-and-rivers-of-punjab-part-2
+/topic-gk-political-association-before-indian-national-congress-part-1
 /topic-gk-regions-administration-and-location-of-punjab-part-1
 /topic-gk-regions-administration-and-location-of-punjab-part-2
 /topic-gk-reserve-bank-of-india-part-1
