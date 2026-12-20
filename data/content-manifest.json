@@ -8,7 +8,7 @@
       "url": "https://houseofaspirants.in/study-material",
       "title": "Study Material for Punjab Competitive Exams",
       "description": "Study material for Punjab Police, PSSSB and PPSC exams - PDFs, notes and downloads for every subject, discovered from the files themselves with no sign-up.",
-      "count": 124
+      "count": 125
     },
     {
       "collection": "current-affairs",
@@ -8743,6 +8743,41 @@
         "en": "https://houseofaspirants.in/material-physical-features-and-rivers-of-punjab-notes-english",
         "pa": "https://houseofaspirants.in/material-physical-features-and-rivers-of-punjab-notes-punjabi"
       }
+    },
+    {
+      "collection": "study-material",
+      "file": "material-political-associations-before-indian-national-congress-notes-eng.html",
+      "url": "https://houseofaspirants.in/material-political-associations-before-indian-national-congress-notes-eng",
+      "title": "Political Association Before Indian National (English)",
+      "description": "Political Association Before Indian National notes: Political Associations in Bengal, Political Associations in Bombay. For Punjab Police and PSSSB, with PDF.",
+      "published": "2026-12-20",
+      "updated": "2026-12-20",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 3,
+      "lang": "en",
+      "featured": false,
+      "path": "content/study-material/history/modern-history/english/Chapter 06 - Political Association Before Indian National Congress/political-associations-before-indian-national-congress-notes-english.pdf",
+      "category": "History",
+      "language": "en",
+      "subjectName": "History",
+      "studySubject": "history",
+      "studySubcategory": "modern-history",
+      "studyLanguage": "en",
+      "studyLanguageName": "English",
+      "studyChapter": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
+      "studyChapterName": "Chapter 06: Political Association Before Indian National",
+      "studyPart": 1,
+      "studyParts": 1,
+      "size": 2361947,
+      "sizeLabel": "2.3 MB",
+      "type": "pdf",
+      "source": "https://houseofaspirants.in/content/study-material/history/modern-history/english/Chapter%2006%20-%20Political%20Association%20Before%20Indian%20National%20Congress/political-associations-before-indian-national-congress-notes-english.pdf",
+      "badges": [],
+      "search": "political association before indian national (english) political association before indian national (english) - study material from house of aspirants. read it online or keep it for offline revision. political-associations-before-indian-national-congress-notes-english.pdf history history english chapter 06: political association before indian national part 1 political association before indian national history study material political-associations-before-indian-national-co ਅਧਿਆਇ 21: ਸ਼ਬਦ ਬਦਲ (one word substitution) ਅਧਿਆਇ 21: ਸ਼ਬਦ ਬਦਲ (one word substitution) - house of aspirants ਵੱਲੋਂ ਪੜ੍ਹਾਈ ਸਮੱਗਰੀ। ਵਿਸ਼ਾ: ਪੰਜਾਬੀ, ਭਾਸ਼ਾ ਅਤੇ ਅਧਿਆਇ ਅਨੁਸਾਰ ਤਰਤੀਬਵਾਰ। ਹਰ ਉਮੀਦਵਾਰ ਲਈ।",
+      "pdf": "content/study-material/history/modern-history/english/Chapter 06 - Political Association Before Indian National Congress/political-associations-before-indian-national-congress-notes-english.pdf",
+      "pageLang": "en"
     },
     {
       "collection": "study-material",
@@ -18947,6 +18982,25 @@
       "thumbH": 600
     },
     {
+      "path": "content/study-material/history/modern-history/english/Chapter 06 - Political Association Before Indian National Congress/political-associations-before-indian-national-congress-notes-english.pdf",
+      "filename": "political-associations-before-indian-national-congress-notes-english.pdf",
+      "folder": "study-material",
+      "category": "Chapter 06 - Political Association Before Indian National Congress",
+      "title": "Political Associations Before Indian National Congress",
+      "slug": "political-associations-before-indian-national-congress-notes-eng",
+      "language": "en",
+      "scripts": "latin",
+      "size": 2361947,
+      "sizeLabel": "2.3 MB",
+      "published": "2026-12-20",
+      "modified": "2026-12-20",
+      "pages": 0,
+      "summary": "",
+      "thumbnail": "assets/img/pdf/579986f37084.webp",
+      "thumbW": 450,
+      "thumbH": 600
+    },
+    {
       "path": "content/study-material/history/modern-history/punjabi/Chapter 01 - Arrival of European in India/arrival-of-europeans-in-india-notes-punjabi.pdf",
       "filename": "arrival-of-europeans-in-india-notes-punjabi.pdf",
       "folder": "study-material",
@@ -20278,7 +20332,7 @@
     }
   ],
   "counts": {
-    "study-material": 124,
+    "study-material": 125,
     "notes": 0,
     "current-affairs": 10,
     "magazine": 0,

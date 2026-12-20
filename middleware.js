@@ -122,6 +122,7 @@ const MAP = {
   "subject=history&language=en&chapter=modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy": "/material-british-paramountcy-administrative-policy-notes-english",
   "subject=history&language=en&chapter=modern-history/Chapter 04 - 1857 Revolt": "/material-1857-revolt-notes-english",
   "subject=history&language=en&chapter=modern-history/Chapter 05 - Government Administration After 1857": "/material-government-administration-after-1857-notes-english",
+  "subject=history&language=en&chapter=modern-history/Chapter 06 - Political Association Before Indian National Congress": "/material-political-associations-before-indian-national-congress-notes-eng",
   "subject=history&language=pa": "/pa/study-history",
   "subject=history&language=pa&chapter=modern-history/Chapter 01 - Arrival of European in India": "/material-arrival-of-europeans-in-india-notes-punjabi",
   "subject=history&language=pa&chapter=modern-history/Chapter 02 - Expansion of English East India Company in India": "/material-east-india-company-expansion-notes-punjabi",

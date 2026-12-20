@@ -862,21 +862,21 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 6,
-      "count": 66,
-      "newest": "2026-12-15",
-      "totalSize": 129120672,
-      "chapters": 61,
+      "count": 67,
+      "newest": "2026-12-20",
+      "totalSize": 131482619,
+      "chapters": 62,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 66,
-          "chapters": 61,
-          "pages": 415,
-          "totalSize": 129120672,
-          "newest": "2026-12-15",
+          "files": 67,
+          "chapters": 62,
+          "pages": 418,
+          "totalSize": 131482619,
+          "newest": "2026-12-20",
           "categories": 10,
           "regions": 2
         },
@@ -886,11 +886,11 @@
             "name": "India GK",
             "description": "The national paper: history, polity, geography, science and the economy of India.",
             "stats": {
-              "files": 38,
-              "chapters": 33,
-              "pages": 283,
-              "totalSize": 79629079,
-              "newest": "2026-12-15",
+              "files": 39,
+              "chapters": 34,
+              "pages": 286,
+              "totalSize": 81991026,
+              "newest": "2026-12-20",
               "categories": 5
             },
             "categories": [
@@ -902,11 +902,11 @@
                   "history"
                 ],
                 "stats": {
-                  "files": 10,
-                  "chapters": 5,
-                  "pages": 75,
-                  "totalSize": 27010618,
-                  "newest": "2026-11-23"
+                  "files": 11,
+                  "chapters": 6,
+                  "pages": 78,
+                  "totalSize": 29372565,
+                  "newest": "2026-12-20"
                 },
                 "languages": [
                   {
@@ -978,7 +978,7 @@
                     "name": "English",
                     "native": "English",
                     "flag": "🇬🇧",
-                    "count": 5,
+                    "count": 6,
                     "chapters": [
                       {
                         "id": "modern-history/Chapter 01 - Arrival of European in India",
@@ -1034,6 +1034,17 @@
                           }
                         ],
                         "pages": 5
+                      },
+                      {
+                        "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
+                        "name": "Chapter 06: Political Association Before Indian National",
+                        "parts": [
+                          {
+                            "file": "material-political-associations-before-indian-national-congress-notes-eng.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 3
                       }
                     ]
                   }
@@ -1110,14 +1121,15 @@
                       "modern-history/Chapter 02 - Expansion of English East India Company in India",
                       "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
                       "modern-history/Chapter 04 - 1857 Revolt",
-                      "modern-history/Chapter 05 - Government Administration After 1857"
+                      "modern-history/Chapter 05 - Government Administration After 1857",
+                      "modern-history/Chapter 06 - Political Association Before Indian National Congress"
                     ],
                     "stats": {
-                      "files": 10,
-                      "chapters": 5,
-                      "pages": 75,
-                      "totalSize": 27010618,
-                      "newest": "2026-11-23"
+                      "files": 11,
+                      "chapters": 6,
+                      "pages": 78,
+                      "totalSize": 29372565,
+                      "newest": "2026-12-20"
                     },
                     "languages": [
                       {
@@ -1189,7 +1201,7 @@
                         "name": "English",
                         "native": "English",
                         "flag": "🇬🇧",
-                        "count": 5,
+                        "count": 6,
                         "chapters": [
                           {
                             "id": "modern-history/Chapter 01 - Arrival of European in India",
@@ -1245,6 +1257,17 @@
                               }
                             ],
                             "pages": 5
+                          },
+                          {
+                            "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
+                            "name": "Chapter 06: Political Association Before Indian National",
+                            "parts": [
+                              {
+                                "file": "material-political-associations-before-indian-national-congress-notes-eng.html",
+                                "n": 1
+                              }
+                            ],
+                            "pages": 3
                           }
                         ]
                       }
@@ -1256,7 +1279,8 @@
                   "modern-history/Chapter 02 - Expansion of English East India Company in India",
                   "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
                   "modern-history/Chapter 04 - 1857 Revolt",
-                  "modern-history/Chapter 05 - Government Administration After 1857"
+                  "modern-history/Chapter 05 - Government Administration After 1857",
+                  "modern-history/Chapter 06 - Political Association Before Indian National Congress"
                 ]
               },
               {
@@ -2222,7 +2246,7 @@
         ]
       },
       "counts": {
-        "en": 33,
+        "en": 34,
         "pa": 33
       },
       "pages": {
@@ -2434,9 +2458,9 @@
       "color": "#f59e0b",
       "description": "Ancient, medieval and modern India with the freedom movement.",
       "order": 9,
-      "count": 10,
-      "newest": "2026-11-23",
-      "totalSize": 27010618,
+      "count": 11,
+      "newest": "2026-12-20",
+      "totalSize": 29372565,
       "languages": [
         {
           "id": "pa",
@@ -2507,7 +2531,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 5,
+          "count": 6,
           "chapters": [
             {
               "id": "modern-history/Chapter 01 - Arrival of European in India",
@@ -2563,14 +2587,25 @@
                 }
               ],
               "pages": 5
+            },
+            {
+              "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
+              "name": "Chapter 06: Political Association Before Indian National",
+              "parts": [
+                {
+                  "file": "material-political-associations-before-indian-national-congress-notes-eng.html",
+                  "n": 1
+                }
+              ],
+              "pages": 3
             }
           ]
         }
       ],
-      "chapters": 10,
+      "chapters": 11,
       "hidden": true,
       "counts": {
-        "en": 5,
+        "en": 6,
         "pa": 5
       },
       "pages": {
@@ -3372,6 +3407,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 124,
+  "total": 125,
   "generatedBy": "scripts/study_material.py"
 }

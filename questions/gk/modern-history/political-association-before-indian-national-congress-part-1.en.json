@@ -1,0 +1,527 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which social group dominated most political associations in the first half of the nineteenth century?",
+    "options": [
+      "Wealthy and aristocratic people",
+      "Educated middle-class professionals",
+      "Industrial workers",
+      "Agricultural labourers"
+    ],
+    "answer": 0,
+    "explanation": "Standard accounts identify wealthy and aristocratic people as the dominant group in most early associations. Educated middle-class professionals became increasingly prominent in the second half of the century. Industrial workers and agricultural labourers are not identified as the dominant groups in this early phase. The distinction concerns the social leadership of political associations.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements about political associations in the second half of the nineteenth century:\n1. The educated middle class became increasingly influential in them.\n2. Lawyers, journalists, doctors and teachers were among the groups identified with this change.\nWhich of the above is/are correct?",
+    "options": [
+      "1 only",
+      "Both 1 and 2",
+      "2 only",
+      "Neither 1 nor 2"
+    ],
+    "answer": 1,
+    "explanation": "Statement 1 is correct because standard accounts describe increasing educated middle-class dominance in the later half of the century. Statement 2 is correct because all four professions are expressly listed. The single-statement options each omit a supported statement, while the fourth rejects both supported statements. This development describes a change in the social composition of political leadership.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "assertion-reason",
+    "question": "Assertion (A): The Indian National Congress was the first political organisation in India.\nReason (R): Political associations existed in India before the Indian National Congress.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 3,
+    "explanation": "Assertion A is false: standard accounts expressly deny that Congress was the first political organisation in India. Reason R is true because this topic documents earlier associations. The first two options incorrectly treat A as true, and the third incorrectly rejects R. The standard account therefore places Congress within an existing tradition of political organisation.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "difficult",
+    "type": "chronology",
+    "question": "Arrange these associations by their year of formation, from earliest to latest:\n1. British Indian Association\n2. Bangabhasha Prakasika Sabha\n3. Bengal British India Society\n4. Zamindari Association",
+    "options": [
+      "2-3-4-1",
+      "4-2-1-3",
+      "2-4-3-1",
+      "3-4-2-1"
+    ],
+    "answer": 2,
+    "explanation": "Bangabhasha Prakasika Sabha was formed in 1836, followed by the Zamindari Association in 1837. Bengal British India Society dates to 1843 and the British Indian Association to 1851. Thus the sequence is 2-4-3-1; the other codes each reverse at least one of these dated relationships. These four entries belong to the Bengal section of standard accounts.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Bangabhasha Prakasika Sabha was formed by the associates of which person?",
+    "options": [
+      "Raja Rammohan Roy",
+      "Dadabhai Naoroji",
+      "Mahadeo Govind Ranade",
+      "Sisir Kumar Ghosh"
+    ],
+    "answer": 0,
+    "explanation": "Standard accounts attribute the formation of Bangabhasha Prakasika Sabha to associates of Raja Rammohan Roy. Dadabhai Naoroji is associated with the East India Association, while Ranade is associated with Poona Sarvajanik Sabha. Sisir Kumar Ghosh started the Indian League. The wording identifies Roy’s associates rather than claiming that Roy personally founded the Sabha.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which association was better known as the Landholders’ Society?",
+    "options": [
+      "Indian Society",
+      "Zamindari Association",
+      "Indian League",
+      "Madras Mahajan Sabha"
+    ],
+    "answer": 1,
+    "explanation": "The Zamindari Association was better known as the Landholders’ Society. Indian Society was a London organisation, while the Indian League was a separate body. Madras Mahajan Sabha belonged to the Madras grouping. Recognising the alternative name prevents treating the Zamindari Association and Landholders’ Society as two separate organisations.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 7,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Who founded the Zamindari Association?",
+    "options": [
+      "William Adam",
+      "Devendranath Tagore",
+      "Anand Mohan Bose",
+      "Dwarkanath Tagore"
+    ],
+    "answer": 3,
+    "explanation": "The summary list lists Dwarkanath Tagore as the founder of the Zamindari Association. William Adam is listed for Bengal British India Society, and Devendranath Tagore for the British Indian Association. Anand Mohan Bose is listed for Indian Society and as a co-founder of other bodies. Dwarkanath and Devendranath must therefore be distinguished carefully in founder questions.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 8,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "assertion-reason",
+    "question": "Assertion (A): The Zamindari Association was founded to protect landlords’ interests.\nReason (R): The Zamindari Association was founded to protect agricultural labourers’ interests.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 2,
+    "explanation": "Assertion A states the purpose and is true. Reason R substitutes agricultural labourers for landlords and is false. Both options accepting R and the option rejecting A are therefore incorrect. The organisation’s alternative name, Landholders’ Society, is consistent with the constituency named in A.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 9,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "match",
+    "question": "Match each association with its founder:\nA. Bengal British India Society\nB. British Indian Association\n1. Devendranath Tagore\n2. William Adam\n3. M. G. Ranade\n4. Sisir Kumar Ghosh",
+    "options": [
+      "A-1, B-2",
+      "A-2, B-1",
+      "A-3, B-4",
+      "A-4, B-3"
+    ],
+    "answer": 1,
+    "explanation": "Bengal British India Society is paired with William Adam, so A matches 2. British Indian Association is paired with Devendranath Tagore, so B matches 1. Ranade belongs with Poona Sarvajanik Sabha and Sisir Kumar Ghosh with the Indian League, excluding the remaining combinations. The similar association names make the distinction between William Adam and Devendranath Tagore especially useful.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 10,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "difficult",
+    "type": "chronology",
+    "question": "Arrange these organisations from earliest to latest formation:\n1. Indian League\n2. Indian Society\n3. East India Association\n4. Poona Sarvajanik Sabha",
+    "options": [
+      "3-4-2-1",
+      "4-3-1-2",
+      "3-2-4-1",
+      "2-4-3-1"
+    ],
+    "answer": 0,
+    "explanation": "East India Association was formed in 1866 and Poona Sarvajanik Sabha in 1870. Indian Society followed in 1872 and the Indian League in 1875. The correct code is therefore 3-4-2-1; each alternative misplaces at least one organisation. Standard accounts separately mention a forerunner of Poona Sarvajanik Sabha, so its own formation date must be used here.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 11,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements about the objective of Bengal British India Society:\n1. It sought to collect information on the actual condition of the people of British India.\n2. Its stated objective excluded dissemination of that information.\nWhich of the above is/are correct?",
+    "options": [
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2",
+      "1 only"
+    ],
+    "answer": 3,
+    "explanation": "Statement 1 is correct because collecting information on people’s actual condition formed part of the stated objective. Statement 2 is false because dissemination was expressly included alongside collection. The other three options either accept the false exclusion or reject the supported collection objective. The examination distinction is between gathering information alone and both gathering and spreading it.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 12,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which two bodies merged to form the British Indian Association?",
+    "options": [
+      "Indian League and Indian Society",
+      "Poona Sarvajanik Sabha and Madras Mahajan Sabha",
+      "Landholders’ Society and Bengal British India Society",
+      "East India Association and Bombay Presidency Association"
+    ],
+    "answer": 2,
+    "explanation": "The British Indian Association arose from the merger of Landholders’ Society and Bengal British India Society. None of the other three pairs is identified as its source. Landholders’ Society was another name for the Zamindari Association. This is a merger relationship, which should be distinguished from one association replacing another.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 13,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "match",
+    "question": "Match the organisations with their founders:\nA. East India Association\nB. Indian League\n1. Sisir Kumar Ghosh\n2. Dadabhai Naoroji\n3. William Adam\n4. Dwarkanath Tagore",
+    "options": [
+      "A-2, B-1",
+      "A-1, B-2",
+      "A-3, B-4",
+      "A-4, B-3"
+    ],
+    "answer": 0,
+    "explanation": "East India Association was organised by Dadabhai Naoroji, giving A-2. Indian League was started by Sisir Kumar Ghosh, giving B-1. William Adam is paired with Bengal British India Society and Dwarkanath Tagore with the Zamindari Association, so the other codes fail. Standard accounts describe the two correct founders as organising and starting their respective bodies.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 14,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "difficult",
+    "type": "chronology",
+    "question": "Arrange these bodies by their formation years, from earliest to latest:\n1. Bombay Presidency Association\n2. Indian Association of Calcutta\n3. Madras Mahajan Sabha\n4. Indian National Conference",
+    "options": [
+      "2-3-4-1",
+      "2-4-3-1",
+      "4-2-1-3",
+      "3-4-2-1"
+    ],
+    "answer": 1,
+    "explanation": "Indian Association of Calcutta dates to 1876 and Indian National Conference to 1883. Madras Mahajan Sabha followed in 1884 and Bombay Presidency Association in 1885. Hence 2-4-3-1 is correct, while the other codes disturb this year-by-year order. The last three bodies in this sequence were formed in three successive years.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 15,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements about the East India Association’s stated purpose:\n1. It sought discussion of the Indian question.\n2. It sought to influence public figures in England to promote Indian welfare.\nWhich of the above is/are correct?",
+    "options": [
+      "1 only",
+      "2 only",
+      "Neither 1 nor 2",
+      "Both 1 and 2"
+    ],
+    "answer": 3,
+    "explanation": "Statement 1 is supported by the express aim of discussing the Indian question. Statement 2 is also supported: influence on public figures in England was directed towards Indian welfare. The single-statement options omit one component and the third option rejects both components. The objective therefore linked discussion of India with efforts to influence opinion in England.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 16,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "difficult",
+    "type": "match",
+    "question": "Match the bodies with the cities where they were founded:\nA. East India Association\nB. Indian Society\nC. Indian National Conference\n1. Calcutta\n2. London\n3. Bombay",
+    "options": [
+      "A-2, B-1, C-2",
+      "A-3, B-2, C-1",
+      "A-2, B-2, C-1",
+      "A-1, B-3, C-2"
+    ],
+    "answer": 2,
+    "explanation": "East India Association is explicitly located in London, giving A-2. Indian Society is also located in London, giving B-2. Indian National Conference is listed with Calcutta, giving C-1; the other codes misassign one or more cities. The exam tip specifically highlights that two of the listed associations were formed in London.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 17,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "not-correct",
+    "question": "Which statement does NOT correctly describe the stated purpose of Poona Sarvajanik Sabha?",
+    "options": [
+      "It sought to prevent contact between the government and the people.",
+      "It sought to act as a bridge between the government and the people.",
+      "It envisaged a connecting role between the government and the people.",
+      "It aimed to link the government and the people."
+    ],
+    "answer": 0,
+    "explanation": "Poona Sarvajanik Sabha was intended to act as a bridge between the government and the people. Preventing contact directly contradicts that purpose, making the first option the required incorrect statement. The other three options all express the connecting role. The association is discussed under political associations in Bombay.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 18,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Who founded Indian Society?",
+    "options": [
+      "Sisir Kumar Ghosh",
+      "William Adam",
+      "Anand Mohan Bose",
+      "Devendranath Tagore"
+    ],
+    "answer": 2,
+    "explanation": "Indian Society is attributed to Anand Mohan Bose in the summary list. Sisir Kumar Ghosh is associated with the Indian League and William Adam with Bengal British India Society. Devendranath Tagore is associated with the British Indian Association. Indian Society should be distinguished from the similarly named Indian Association.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 19,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "In which year was the forerunner of Poona Sarvajanik Sabha set up?",
+    "options": [
+      "1866",
+      "1867",
+      "1870",
+      "1872"
+    ],
+    "answer": 1,
+    "explanation": "Standard accounts specifically date the forerunner of Poona Sarvajanik Sabha to 1867. The year 1866 belongs to East India Association, while 1872 belongs to Indian Society. The Sabha itself is dated 1870, which is why that option is a plausible but incorrect answer here. The precursor’s date and the Sabha’s own date are separate facts.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 20,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider these proposed alternative names of the Indian Association of Calcutta:\n1. Indian National Association\n2. Indian National Conference\nWhich of the above is/are correct?",
+    "options": [
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2",
+      "1 only"
+    ],
+    "answer": 3,
+    "explanation": "Indian National Association is the alternative name expressly given for the Indian Association of Calcutta, so statement 1 is correct. Indian National Conference is a separately listed body, so statement 2 is incorrect. The remaining options either reject the documented alternative name or merge two separate entries. Similar names should not be treated as interchangeable without support.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 21,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which body did the Indian Association of Calcutta replace?",
+    "options": [
+      "Indian League",
+      "Indian Society",
+      "British Indian Association",
+      "Bengal British India Society"
+    ],
+    "answer": 0,
+    "explanation": "The Indian Association of Calcutta replaced the Indian League. Indian Society is a separate organisation and is not identified as the replaced body. British Indian Association and Bengal British India Society belong to the earlier Bengal entries, but neither is named in this replacement relationship. Replacement of the League should not be confused with the merger that created the British Indian Association.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 22,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which body is regarded as the most important political association before the Indian National Congress?",
+    "options": [
+      "Poona Sarvajanik Sabha",
+      "Indian Association of Calcutta",
+      "Madras Mahajan Sabha",
+      "Bombay Presidency Association"
+    ],
+    "answer": 1,
+    "explanation": "The description “most famous political association before the Congress” is applied to the Indian Association of Calcutta. Poona Sarvajanik Sabha is instead described through its role as a bridge between government and people. Madras Mahajan Sabha and Bombay Presidency Association are listed with their founders and years, without this distinction. This wording is a specific characterisation, rather than a claim that no other associations existed.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 23,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "difficult",
+    "type": "match",
+    "question": "Match the associations with their founders:\nA. Poona Sarvajanik Sabha\nB. Madras Mahajan Sabha\nC. Bombay Presidency Association\n1. Badruddin Tyabji, Pherozshah Mehta and K. T. Telang\n2. M. G. Ranade and others\n3. M. Viraraghavachari, B. Subramaniya Aiyer and P. Anandacharlu",
+    "options": [
+      "A-1, B-2, C-3",
+      "A-2, B-1, C-3",
+      "A-3, B-2, C-1",
+      "A-2, B-3, C-1"
+    ],
+    "answer": 3,
+    "explanation": "Poona Sarvajanik Sabha is attributed to M. G. Ranade and others, giving A-2. Madras Mahajan Sabha is attributed to M. Viraraghavachari, B. Subramaniya Aiyer and P. Anandacharlu, giving B-3. Bombay Presidency Association is attributed to Badruddin Tyabji, Pherozshah Mehta and K. T. Telang, giving C-1. Each other code transfers at least one founder group to the wrong association. Standard accounts group the Poona and Bombay bodies under Bombay and treat the Madras body separately.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 24,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements:\n1. Surendranath Banerjee and Anand Mohan Bose founded the Indian Association of Calcutta.\n2. The same two persons were the main organisers of the Indian National Conference.\nWhich of the above is/are correct?",
+    "options": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "answer": 2,
+    "explanation": "Statement 1 is correct: both Surendranath Banerjee and Anand Mohan Bose are named for the Indian Association of Calcutta. Statement 2 is also correct because the summary list names the same pair for the Indian National Conference. The single-statement choices omit one correct attribution, while the fourth rejects both. Shared founders do not make these two separately listed organisations identical.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  },
+  {
+    "id": 25,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Political Associations Before Indian National Congress",
+    "difficulty": "moderate",
+    "type": "not-correct",
+    "question": "Which statement about the Indian League’s stated objective is NOT correct?",
+    "options": [
+      "It sought to stimulate a sense of nationalism.",
+      "It sought to encourage nationalist feeling among people.",
+      "It sought to awaken a sense of nationalism among people.",
+      "It sought to discourage a sense of nationalism among people."
+    ],
+    "answer": 3,
+    "explanation": "The Indian League was started to stimulate a sense of nationalism among the people. Discouraging nationalism contradicts the stated objective, so the fourth option is incorrect. The first three options are equivalent descriptions of the objective. The focus here is the League’s nationalist purpose rather than a landlord-specific or government–people bridging role.",
+    "tags": [
+      "History of India",
+      "Political Associations Before Indian National Congress"
+    ]
+  }
+]

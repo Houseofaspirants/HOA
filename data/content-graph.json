@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1241,
-  "edges": 10887,
+  "nodes": 1243,
+  "edges": 10909,
   "silos": 35,
   "clusters": 292,
   "pillars": 34
@@ -9589,6 +9589,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-political-associations-before-indian-national-congress-notes-eng",
+   "url": "/material-political-associations-before-indian-national-congress-notes-eng",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "url": "/material-political-associations-before-indian-national-congress-notes-eng.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Political Association Before Indian National (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-preamble-and-parts-of-the-constitution-notes-english",
    "url": "/material-preamble-and-parts-of-the-constitution-notes-english",
    "type": "document",
@@ -18144,6 +18168,12 @@
   {
    "from": "archive-category-history.html",
    "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-history.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30348,6 +30378,12 @@
   {
    "from": "archives.html",
    "to": "material-physical-features-and-rivers-of-punjab-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -50573,12 +50609,6 @@
   },
   {
    "from": "material-1857-revolt-notes-english.html",
-   "to": "material-1857-revolt-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-1857-revolt-notes-english.html",
    "to": "material-government-administration-after-1857-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -50586,6 +50616,12 @@
   {
    "from": "material-1857-revolt-notes-english.html",
    "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-1857-revolt-notes-english.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -50687,12 +50723,6 @@
   },
   {
    "from": "material-1857-revolt-notes-punjabi.html",
-   "to": "material-1857-revolt-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-1857-revolt-notes-punjabi.html",
    "to": "material-government-administration-after-1857-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -50700,6 +50730,12 @@
   {
    "from": "material-1857-revolt-notes-punjabi.html",
    "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-1857-revolt-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -50920,6 +50956,12 @@
    "weight": 1
   },
   {
+   "from": "material-arrival-of-europeans-in-india-notes-english.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
    "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -51011,12 +51053,6 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
-   "to": "material-1857-revolt-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
    "to": "material-government-administration-after-1857-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -51024,6 +51060,12 @@
   {
    "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
    "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -51592,6 +51634,12 @@
    "weight": 1
   },
   {
+   "from": "material-british-paramountcy-administrative-policy-notes-english.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
    "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -51689,12 +51737,6 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "to": "material-1857-revolt-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
    "to": "material-government-administration-after-1857-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -51702,6 +51744,12 @@
   {
    "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
    "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53428,6 +53476,12 @@
    "weight": 1
   },
   {
+   "from": "material-east-india-company-expansion-notes-english.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
    "from": "material-east-india-company-expansion-notes-punjabi.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -53525,12 +53579,6 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-punjabi.html",
-   "to": "material-1857-revolt-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-east-india-company-expansion-notes-punjabi.html",
    "to": "material-government-administration-after-1857-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -53538,6 +53586,12 @@
   {
    "from": "material-east-india-company-expansion-notes-punjabi.html",
    "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-east-india-company-expansion-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -55349,13 +55403,13 @@
   },
   {
    "from": "material-government-administration-after-1857-notes-english.html",
-   "to": "material-1857-revolt-notes-punjabi.html",
+   "to": "material-government-administration-after-1857-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-government-administration-after-1857-notes-english.html",
-   "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -55463,13 +55517,13 @@
   },
   {
    "from": "material-government-administration-after-1857-notes-punjabi.html",
-   "to": "material-1857-revolt-notes-punjabi.html",
+   "to": "material-government-administration-after-1857-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-government-administration-after-1857-notes-punjabi.html",
-   "to": "material-government-administration-after-1857-notes-english.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58678,6 +58732,102 @@
    "weight": 1
   },
   {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "quiz-gk-01-making-of-the-indian-constitution-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "study-history.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-arrival-of-europeans-in-india-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-british-paramountcy-administrative-policy-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-east-india-company-expansion-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-1857-revolt-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-government-administration-after-1857-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-government-administration-after-1857-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
    "from": "material-preamble-and-parts-of-the-constitution-notes-english.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -58985,13 +59135,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -59075,13 +59225,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "material-types-of-banks-in-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -82602,6 +82752,12 @@
   {
    "from": "study-material.html",
    "to": "material-physical-features-and-rivers-of-punjab-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "contextual",
    "weight": 1
   },
