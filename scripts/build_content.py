@@ -4963,8 +4963,10 @@ def render_item(record, cfg, pool, index, landing, ctx=None):
         # foot. Only the practice link stays up here.
         pdf_html = (f'<a class="btn btn-soft" href="{esc(practice_link(record, index, landing))}" '
                     f'data-practice-link>📝 Practice MCQs</a>')
-    elif record.get("pdf"):
+    elif record.get("pdf") and record["collection"] != "recruitment":
         # Read it here first, then practise; the file itself comes last.
+        # A recruitment page shows no reader at all: its notification is one
+        # download button in the last section (recruitment_engine.downloads).
         src = esc(pdf_href(record["pdf"]))
         read_href = (f'/{record["file"]}#read'
                      if record["lang"] == "pa" or "/" in record["file"] else "#read")
@@ -5120,6 +5122,9 @@ def render_item(record, cfg, pool, index, landing, ctx=None):
         <nav class="prev-next" aria-label="{pn_label}">{prev_card}{next_card}</nav>
       </div>
     </section>""")
+
+    if coll == "recruitment":
+        sections.append(recruitment_engine.downloads(record))   # always last
 
     # ---- assemble ---------------------------------------------------------
     toc_slot = toc_html or ""
@@ -8124,9 +8129,9 @@ def feed_html(kind, items, index):
 # destination — only the scroll it used to cost.
 DRAWER_HUBS = ("current-affairs.html",
                "live-sessions.html", "expected-mcqs.html")
-# Exams (exams.html) is a top-level item in the header and the drawer
+# Exams (exams.html) and Recruitment are top-level items in the header and the drawer
 # (hand-written in core.js), so the generated Study blocks leave it out.
-TOP_LEVEL_HUBS = ("exams.html",)
+TOP_LEVEL_HUBS = ("exams.html", "recruitment.html")
 
 
 def nav_lines(kind):

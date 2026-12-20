@@ -21,7 +21,7 @@
  },
  "counts": {
   "nodes": 1271,
-  "edges": 11161,
+  "edges": 11149,
   "silos": 35,
   "clusters": 293,
   "pillars": 34
@@ -80375,12 +80375,6 @@
   },
   {
    "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "practice.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
@@ -80483,12 +80477,6 @@
   },
   {
    "from": "pa/recruit-cupb-non-teaching-2026-27.html",
-   "to": "practice.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
@@ -80586,12 +80574,6 @@
   {
    "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
    "to": "pa/recruit-pstcl-apprentice-2026-27.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "practice.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80705,12 +80687,6 @@
   },
   {
    "from": "pa/recruit-pstcl-apprentice-2026-27.html",
-   "to": "practice.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
@@ -80796,12 +80772,6 @@
   {
    "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
    "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "practice.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80910,12 +80880,6 @@
   {
    "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
    "to": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "practice.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83159,12 +83123,6 @@
   },
   {
    "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "quiz-gk-reserve-bank-of-india-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
    "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27",
    "rel": "contextual",
    "weight": 1
@@ -83255,12 +83213,6 @@
   },
   {
    "from": "recruit-cupb-non-teaching-2026-27.html",
-   "to": "quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-cupb-non-teaching-2026-27.html",
    "to": "recruit-cupb-non-teaching-2026-27",
    "rel": "contextual",
    "weight": 1
@@ -83340,12 +83292,6 @@
   {
    "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "practice.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83453,12 +83399,6 @@
   },
   {
    "from": "recruit-pstcl-apprentice-2026-27.html",
-   "to": "practice.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-pstcl-apprentice-2026-27.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
@@ -83538,12 +83478,6 @@
   {
    "from": "recruit-sainik-school-kapurthala-2026-27.html",
    "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "practice.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83640,12 +83574,6 @@
   {
    "from": "recruit-sbs-nagar-court-stenographer-2026.html",
    "to": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "practice.html",
    "rel": "contextual",
    "weight": 1
   },

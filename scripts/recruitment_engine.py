@@ -378,11 +378,8 @@ def front(record):
     if meta.get("official_url"):
         btns.append(f'<a class="btn btn-soft" href="{esc(meta["official_url"])}" '
                     f'target="_blank" rel="noopener">{esc(u["official"])} ↗</a>')
-    anchor = (f'/{record["file"]}#downloads' if "/" in record["file"]
-              else "#downloads")
-    if meta.get("pdf"):
-        btns.append(f'<a class="btn btn-soft" href="{esc(anchor)}">'
-                    f'{esc(u["downloads"])} PDF</a>')
+    # The notification PDF is one download button at the foot of the page
+    # (owner's rule, 21 Dec 2026): no preview, no second link up here.
     glance = f"""<section class="section rec-glance" id="at-a-glance" style="padding-top:0">
       <div class="container">
         <div class="card card-pad">
@@ -530,8 +527,15 @@ def sections(record):
         items = "".join(f"<li>{_inline(x)}</li>" for x in _list(sel))
         out.append(_section(u["selection"], f'<div class="prose"><ol>{items}</ol></div>',
                             u["eb"], "selection"))
-    out.append(ad_slot(lang, "rec-before-downloads"))
-    # Downloads close the page: the notification is the source, read last.
+    return "".join(out)
+
+
+def downloads(record):
+    """The official notification: the page's last section, after the FAQ and
+    the reading links. One download button per PDF, never a preview."""
+    meta, lang = record["meta"], lang_of(record)
+    u = UI[lang]
+    out = [ad_slot(lang, "rec-before-downloads")]
     links = []
     src = str(meta.get("official_source") or meta.get("organisation") or "")
     pdfs = [{"file": meta["pdf"], "label": u["download"]}] if meta.get("pdf") else []
