@@ -6,6 +6,26 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/quiz-gk-baba-banda-singh-bahadur",
+      "destination": "/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-baba-banda-singh-bahadur.html",
+      "destination": "/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-guru-granth-sahib-ji.html",
+      "destination": "/quiz-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-guru-granth-sahib-ji",
+      "destination": "/quiz-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1",
+      "statusCode": 301
+    },
+    {
       "source": "/pa/study-current-affairs",
       "destination": "/current-affairs",
       "statusCode": 301
