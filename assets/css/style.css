@@ -512,9 +512,19 @@ a.ilink:hover { text-decoration-thickness: 3px; }
 /* max-width:none keeps the mark square on narrow desktop windows: without it
    the brand row squeezes the image (38x38 -> 36x38) and the aspect ratio no
    longer matches. The word beside it is what gives way, not the logo. */
-.brand-logo { width: 38px; height: 38px; flex: none; max-width: none; border-radius: 11px; box-shadow: var(--shadow); }
-/* Logo has its own black background — give it an edge on the dark header. */
-html[data-theme="dark"] .brand-logo { box-sizing: border-box; border: 1px solid var(--border); }
+/* BURST HOUSE: a solid house in eight orange rays, drawn on a transparent
+   ground (assets/img/logo.svg -> logo-sm.png). Dark mode turns the house
+   white: invert flips the ink, and the half-turn of hue puts the orange rays
+   back where they were. */
+.brand-logo { width: 40px; height: 40px; flex: none; max-width: none; }
+html[data-theme="dark"] .brand-logo { filter: invert(1) hue-rotate(180deg); }
+/* Stacked wordmark: a small, wide-tracked HOUSE OF over a bold Aspirants. */
+.brand .brand-name { display: inline-flex; flex-direction: column; gap: 2px; line-height: 1; }
+.brand-top {
+  font-size: 0.56rem; font-weight: 600; letter-spacing: 0.28em;
+  text-transform: uppercase; color: var(--text-2);
+}
+.brand-main { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text); }
 .brand-name { font-size: 1.02rem; letter-spacing: -0.02em; line-height: 1.1; min-width: 0; }
 .brand-sub { display: block; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brand); }
 
@@ -522,6 +532,7 @@ html[data-theme="dark"] .brand-logo { box-sizing: border-box; border: 1px solid 
   .brand { gap: 9px; }
   /* Two short lines beat a truncated one — the brand always reads in full. */
   .brand-name { font-size: 0.94rem; line-height: 1.16; }
+  .brand-main { font-size: 1.12rem; }
   .brand-sub { display: none; }
 }
 
@@ -537,22 +548,41 @@ html[data-theme="dark"] .brand-logo { box-sizing: border-box; border: 1px solid 
 
 /* Subject dropdown */
 .nav-drop { position: relative; }
+/* Hover menus: the panel fades and drops into place under the button. The
+   transparent ::before strip bridges the 10px gap, so the pointer never
+   "leaves" the menu on its way down into the panel. */
 .nav-drop-menu {
-  position: absolute; top: calc(100% + 10px); left: 0;
-  min-width: 250px; padding: 8px;
+  position: absolute; top: calc(100% + 10px); left: 0; z-index: 60;
+  min-width: 250px; padding: 10px;
   background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--r-md); box-shadow: var(--shadow-lg);
-  opacity: 0; visibility: hidden; transform: translateY(8px);
-  transition: all 0.2s var(--ease);
+  border-radius: 16px;
+  box-shadow: 0 18px 48px -12px rgba(15, 23, 42, 0.22), 0 4px 12px -4px rgba(15, 23, 42, 0.08);
+  opacity: 0; visibility: hidden; transform: translateY(6px) scale(0.985);
+  transform-origin: top left;
+  transition: opacity 0.18s var(--ease), transform 0.18s var(--ease), visibility 0s linear 0.18s;
   max-height: min(70vh, 460px); overflow: auto;
 }
-.nav-drop.open .nav-drop-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+.nav-drop-menu::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px;
+}
+.nav-drop.open .nav-drop-menu {
+  opacity: 1; visibility: visible; transform: translateY(0) scale(1);
+  transition: opacity 0.18s var(--ease), transform 0.18s var(--ease), visibility 0s;
+}
 .nav-drop-menu a {
   display: flex; align-items: center; gap: 10px;
   padding: 9px 12px; border-radius: 10px;
-  font-size: 0.9rem; font-weight: 600;
+  font-size: 0.9rem; font-weight: 600; color: var(--text-2);
+  transition: background 0.15s var(--ease), color 0.15s var(--ease);
 }
-.nav-drop-menu a:hover { background: color-mix(in srgb, var(--brand) 9%, transparent); color: var(--brand); }
+.nav-drop-menu a:hover, .nav-drop-menu a:focus-visible {
+  background: var(--surface-2); color: var(--text);
+}
+html[data-theme="dark"] .nav-drop-menu a:hover,
+html[data-theme="dark"] .nav-drop-menu a:focus-visible {
+  background: color-mix(in srgb, var(--text) 8%, transparent);
+}
+.nav-drop.open > .nav-drop-btn { color: var(--text); background: color-mix(in srgb, var(--text) 6%, transparent); }
 .nav-drop-menu .cnt { margin-left: auto; font-size: 0.74rem; color: var(--muted); font-weight: 700; }
 /* The global `img, svg { display: block }` reset (line 106) would otherwise
    push this caret onto a line of its own below its label — the dropdown button
@@ -863,7 +893,9 @@ html[data-theme="dark"] .lang-btn.is-on { color: #fff; }
   position: sticky; top: -18px; background: var(--bg);
   padding: 18px 0 8px; z-index: 1;
 }
-.mm-title { font-weight: 800; }
+.mm-title { font-weight: 800; display: inline-flex; align-items: center; gap: 8px; }
+.mm-logo { width: 26px; height: 26px; }
+html[data-theme="dark"] .mm-logo { filter: invert(1) hue-rotate(180deg); }
 .mm-group { font-size: 0.79rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 18px 0 6px; }
 .mm-link {
   display: flex; align-items: center; gap: 12px;
@@ -2832,6 +2864,61 @@ a.chain-step:hover { border-color: var(--brand); color: var(--brand); }
     display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
     width: min(560px, calc(100vw - 24px));
   }
+}
+
+/* MEGA MENUS (Study, MCQs, Topper's Diary, Exams, Previous Year Papers).
+   A wide panel of labelled columns with a full-width "all" link at its foot.
+   initNav() nudges a panel left when it would run past the window's edge. */
+@media (min-width: 900px) {
+  .nav-drop-menu.nav-mega {
+    display: grid; gap: 4px 10px; padding: 14px;
+    max-height: min(78vh, 620px);
+    grid-template-columns: repeat(var(--mega-cols, 2), minmax(0, 1fr));
+    width: min(calc(var(--mega-cols, 2) * 248px + 28px), calc(100vw - 24px));
+  }
+  .nav-mega-2 { --mega-cols: 2; }
+  .nav-mega-3 { --mega-cols: 3; }
+  .nav-mega-4 { --mega-cols: 4; }
+  /* A panel whose GK column is still hidden (data not loaded) or absent
+     simply has one column fewer. */
+  .nav-mega-3:has(> .nav-col[hidden]) { --mega-cols: 2; }
+  .nav-mega-3:has(> .nav-col[hidden] ~ .nav-col[hidden]) { --mega-cols: 1; }
+  .nav-mega-3:has(> .nav-col[hidden]):has(> .nav-col[hidden] + .nav-col[hidden]) { --mega-cols: 1; }
+  .nav-mega .nav-col[hidden] { display: none; }
+  .nav-mega .nav-col { display: flex; flex-direction: column; min-width: 0; }
+  .nav-mega .nav-col + .nav-col { border-left: 1px solid var(--border); padding-left: 10px; }
+  .nav-mega .nav-col-head { padding: 6px 12px 6px; }
+  .nav-mega .nav-col-head ~ .nav-col-head { margin-top: 10px; }
+  .nav-mega a { padding: 7px 10px; font-size: 0.86rem; line-height: 1.3; }
+  .nav-item-label { min-width: 0; }
+  .nav-ico { flex: none; width: 1.3em; text-align: center; }
+  .nav-mega .cnt {
+    flex: none; margin-left: auto; padding: 1px 7px; border-radius: 999px;
+    background: var(--surface-2); border: 1px solid var(--border);
+    font-size: 0.7rem; line-height: 1.5;
+  }
+  .nav-mega a.nav-more { color: var(--brand); font-weight: 700; font-size: 0.82rem; }
+  .nav-mega-foot {
+    grid-column: 1 / -1; margin-top: 6px; padding: 11px 12px !important;
+    border-top: 1px solid var(--border); border-radius: 0 0 10px 10px !important;
+    color: var(--brand) !important; font-weight: 700;
+  }
+  /* Topper's Diary "Start here" card. */
+  .nav-mega a.nav-feature {
+    display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: start;
+    padding: 14px; border-radius: 12px;
+    background: color-mix(in srgb, var(--brand) 7%, var(--surface));
+    border: 1px solid color-mix(in srgb, var(--brand) 18%, var(--border));
+  }
+  .nav-feature-ico { grid-row: span 2; font-size: 1.5rem; line-height: 1; }
+  .nav-feature-title { font-weight: 800; color: var(--text); }
+  .nav-feature-text { font-weight: 500; font-size: 0.8rem; color: var(--muted); white-space: normal; }
+}
+/* Three more dropdowns put three more carets on the second header row; it
+   keeps its 848px budget at the 900px floor by dropping the carets until the
+   window is wide enough for them (the menus still open on hover and click). */
+@media (min-width: 900px) and (max-width: 1099px) {
+  .nav-caret { display: none; }
 }
 
 /* search.html - the same tokens as the Ctrl+K field, on a page of its own. */

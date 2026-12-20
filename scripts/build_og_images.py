@@ -157,13 +157,13 @@ def logo():
     if LOGO is None:
         src = Image.open(ROOT / "assets" / "img" / "logo-mark.png").convert("RGBA")
         src = src.resize((300, 300), Image.LANCZOS)
-        # an app-icon tile: rounded corners and a thin gold edge, so the
-        # mark's own black square reads as a deliberate frame on the glow
+        # an app-icon tile: rounded corners and a thin light edge, so the
+        # flat indigo tile reads as a deliberate frame on the glow
         mask = Image.new("L", (300, 300), 0)
         ImageDraw.Draw(mask).rounded_rectangle((0, 0, 299, 299), radius=36, fill=255)
         src.putalpha(mask)
         ImageDraw.Draw(src).rounded_rectangle((1, 1, 298, 298), radius=36,
-                                              outline=(245, 192, 64, 150), width=2)
+                                              outline=(255, 255, 255, 90), width=2)
         LOGO = src
     return LOGO
 

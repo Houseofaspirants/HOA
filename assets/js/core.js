@@ -407,6 +407,39 @@ const HOA = (() => {
     "Both languages, honestly labelled": "ਦੋਵਾਂ ਭਾਸ਼ਾਵਾਂ, ਇਮਾਨਦਾਰ ਲੇਬਲ",
     "Written by someone who cleared it": "ਉਸ ਵਿਅਕਤੀ ਵੱਲੋਂ ਲਿਖਿਆ ਜਿਸਨੇ ਪਾਸ ਕੀਤਾ",
     "Built for the phone in your pocket": "ਤੁਹਾਡੀ ਜੇਬ ਦੇ ਫ਼ੋਨ ਲਈ ਬਣਾਇਆ ਗਿਆ",
+    /* --- header mega menus ---------------------------------------------- */
+    "Read by topic": "ਵਿਸ਼ੇ ਅਨੁਸਾਰ ਪੜ੍ਹੋ",
+    "Start here": "ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰੋ",
+    "My journey to SI Rank 2": "SI ਰੈਂਕ 2 ਤੱਕ ਮੇਰਾ ਸਫ਼ਰ",
+    "How I prepared, what worked, and what I would change.":
+      "ਮੈਂ ਕਿਵੇਂ ਤਿਆਰੀ ਕੀਤੀ, ਕੀ ਕੰਮ ਆਇਆ ਅਤੇ ਅੱਜ ਕੀ ਬਦਲਾਂਗਾ।",
+    "Exam strategy, PYQs and mock tests": "ਪ੍ਰੀਖਿਆ ਰਣਨੀਤੀ, PYQs ਅਤੇ ਮੌਕ ਟੈਸਟ",
+    "Current affairs": "ਕਰੰਟ ਅਫੇਅਰਜ਼",
+    "Study routine, timetable and revision": "ਪੜ੍ਹਾਈ ਦੀ ਰੁਟੀਨ, ਟਾਈਮ-ਟੇਬਲ ਅਤੇ ਦੁਹਰਾਈ",
+    "Fitness, diet and sleep": "ਫਿਟਨੈੱਸ, ਖੁਰਾਕ ਅਤੇ ਨੀਂਦ",
+    "Motivation and mindset": "ਪ੍ਰੇਰਨਾ ਅਤੇ ਸੋਚ",
+    "Family, career choices and Plan B": "ਪਰਿਵਾਰ, ਕਰੀਅਰ ਦੀ ਚੋਣ ਅਤੇ ਪਲੈਨ B",
+    "Books and money": "ਕਿਤਾਬਾਂ ਅਤੇ ਪੈਸਾ",
+    "All diary posts": "ਡਾਇਰੀ ਦੀਆਂ ਸਾਰੀਆਂ ਪੋਸਟਾਂ",
+    "General Knowledge topics": "ਜਨਰਲ ਨਾਲੇਜ ਦੇ ਵਿਸ਼ੇ",
+    "All exams": "ਸਾਰੀਆਂ ਪ੍ਰੀਖਿਆਵਾਂ",
+    "View all": "ਸਾਰੇ ਵੇਖੋ",
+    "All previous year papers": "ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਸਾਰੇ ਪੇਪਰ",
+    "Punjab Police": "ਪੰਜਾਬ ਪੁਲਿਸ",
+    "Teaching": "ਅਧਿਆਪਨ",
+    "Other exams": "ਹੋਰ ਪ੍ਰੀਖਿਆਵਾਂ",
+    "Punjabi qualifying paper": "ਪੰਜਾਬੀ ਯੋਗਤਾ ਪੇਪਰ",
+    "papers": "ਪੇਪਰ",
+    "Polity": "ਰਾਜਨੀਤੀ",
+    "History": "ਇਤਿਹਾਸ",
+    "Economy": "ਅਰਥਸ਼ਾਸਤਰ",
+    "Indian Polity": "ਭਾਰਤੀ ਰਾਜਨੀਤੀ",
+    "Indian Economy": "ਭਾਰਤੀ ਅਰਥਸ਼ਾਸਤਰ",
+    "Modern History": "ਆਧੁਨਿਕ ਇਤਿਹਾਸ",
+    "History of Punjab": "ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ",
+    "Culture of Punjab": "ਪੰਜਾਬ ਦਾ ਸੱਭਿਆਚਾਰ",
+    "Geography of Punjab": "ਪੰਜਾਬ ਦਾ ਭੂਗੋਲ",
+    "Economy of Punjab": "ਪੰਜਾਬ ਦੀ ਅਰਥਵਿਵਸਥਾ",
   };
 
   /** The language a page is pinned to by its URL, or "". Topic quizzes carry
@@ -576,6 +609,20 @@ const HOA = (() => {
   /* Current Affairs now lives in Study's "By subject" column (last row),
    * labelled "Monthly Current Affairs" and opening its hub, which carries the
    * month-by-month editions. It no longer has a separate top-level door. */
+  /* Topper's Diary menu: the topic sections of blogs.html, in its order.
+     Each id is a section anchor there (id="topic-<id>"). The first one is
+     the menu's "Start here" card, so the list itself starts at the second. */
+  const DIARY_TOPICS = [
+    ["story", "🏁", "My journey to SI Rank 2"],
+    ["strategy", "🎯", "Exam strategy, PYQs and mock tests"],
+    ["current-affairs", "📰", "Current affairs"],
+    ["routine", "⏰", "Study routine, timetable and revision"],
+    ["health", "💪", "Fitness, diet and sleep"],
+    ["mindset", "🔥", "Motivation and mindset"],
+    ["family-career", "🧭", "Family, career choices and Plan B"],
+    ["books-money", "📚", "Books and money"],
+  ];
+
   const STUDY_SUBJECT_LINKS = SUBJECT_LINKS.map(([id, icon, name]) =>
     id === "current-affairs" ? [id, icon, "Monthly Current Affairs"] : [id, icon, name]);
   const studySubjectHref = (id) =>
@@ -673,6 +720,168 @@ const HOA = (() => {
     if (foot) foot.innerHTML = FOOTER_HTML();
     demoteShelfLinks(head);
     demoteShelfLinks(foot);
+    if (head) fillMegaMenus(head);
+  }
+
+  /* HEADER MEGA MENUS ---------------------------------------------------------
+   * Exams, Previous Year Papers and the two General Knowledge columns are
+   * read from the data the builds already write, so a new exam page, paper or
+   * GK chapter appears in the menu on its own. Each column is painted again
+   * when the reader switches language in place (hoa:lang). A failed fetch
+   * leaves the panel with its static "all" link, which still works. */
+  function fillMegaMenus(/** @type {Element} */ head) {
+    const tr = (/** @type {string} */ en) =>
+      (getLang() === "pa" && /** @type {Record<string,string>} */ (I18N)[en]) || en;
+    const noHtml = (/** @type {string} */ f) => String(f || "").replace(/\.html$/, "").replace(/\/index$/, "");
+    const getJson = (/** @type {string} */ url) =>
+      fetch(url, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    /** @param {string} title @param {Array<{href:string,label:string,cnt?:any}>} items
+        @param {{href:string,label:string}|null} more */
+    const column = (title, items, more) =>
+      `<div class="nav-col"><span class="nav-col-head">${esc(title)}</span>` +
+      items.map((it) =>
+        `<a href="${esc(it.href)}"><span class="nav-item-label">${esc(it.label)}</span>` +
+        (it.cnt ? `<span class="cnt">${esc(String(it.cnt))}</span>` : "") + `</a>`).join("") +
+      (more ? `<a class="nav-more" href="${esc(more.href)}">${esc(more.label)} →</a>` : "") +
+      `</div>`;
+    /** Replace a panel's columns, keeping its static foot link. */
+    const paintPanel = (/** @type {Element} */ panel, /** @type {string} */ html) => {
+      panel.querySelectorAll(":scope > .nav-col").forEach((c) => c.remove());
+      panel.insertAdjacentHTML("afterbegin", html);
+    };
+
+    const BOARDS = [
+      ["punjab-police", "Punjab Police"],
+      ["psssb", "PSSSB"],
+      ["ppsc", "PPSC"],
+      ["teaching", "Teaching"],
+      ["other", "Other exams"],
+    ];
+    /* The PSSSB list runs to forty-odd posts: the menu shows the ones most
+       aspirants sit, and a link to the full board list on exams.html. */
+    const PSSSB_FIRST = [
+      "psssb-clerk", "punjab-patwari", "psssb-excise-inspector", "psssb-senior-assistant",
+      "psssb-jail-warder", "psssb-forest-guard", "psssb-clerk-it", "psssb-vdo",
+    ];
+    const LIMIT = 8;
+    const boardOf = (/** @type {string} */ slug) =>
+      /^(punjab-police|chandigarh-police)/.test(slug) ? "punjab-police"
+        : /^psssb-|^punjab-(patwari|panchayat)/.test(slug) ? "psssb"
+        : /^ppsc-|^punjab-(pcs|naib)/.test(slug) ? "ppsc"
+        : /^(pstet|punjab-ett|punjab-master)/.test(slug) ? "teaching"
+        : "other";
+    const firstOrder = (/** @type {string} */ slug) => {
+      const i = PSSSB_FIRST.indexOf(slug);
+      return i < 0 ? 99 : i;
+    };
+
+    /* Study's material column is the pipeline's HOA-NAV block after the
+       de-duplication above has taken its practice and current-affairs links:
+       when one link is left, it reads better as the panel's "all" foot than
+       as a column of one. */
+    const matCol = head.querySelector("[data-study-material-col]");
+    const matLinks = matCol ? matCol.querySelectorAll("a") : [];
+    if (matCol && matLinks.length <= 1) {
+      const a = matLinks[0];
+      if (a) {
+        a.className = "nav-mega-foot";
+        a.insertAdjacentText("beforeend", " →");
+        matCol.parentElement?.appendChild(a);
+      }
+      matCol.setAttribute("hidden", "");
+    }
+
+    const examPanel = head.querySelector("[data-exam-menu]");
+    const pyqPanel = head.querySelector("[data-pyq-menu]");
+    const hubsP = getJson("data/exam-hubs.json");
+
+    if (examPanel) hubsP.then((d) => {
+      const exams = (d && Array.isArray(d.exams)) ? d.exams : [];
+      if (!exams.length) return;
+      const paint = () => {
+        const pa = getLang() === "pa";
+        const cols = BOARDS.map(([board, title]) => {
+          let rows = exams.filter((e) => (board === "other" ? !["punjab-police", "psssb", "ppsc", "teaching"].includes(e.board) : e.board === board));
+          if (board === "psssb") rows = rows.slice().sort((x, y) => firstOrder(x.slug) - firstOrder(y.slug));
+          const shown = rows.slice(0, LIMIT).map((e) => ({
+            href: noHtml(pa && e.filePa ? e.filePa : e.file),
+            label: pa && e.namePa ? e.namePa : e.name,
+          }));
+          const more = rows.length > LIMIT
+            ? { href: `exams#board-${board}`, label: `${tr("View all")} (${rows.length})` } : null;
+          return { title: tr(title), shown, more };
+        }).filter((c) => c.shown.length);
+        // Teaching and Other are short: they share the fourth column.
+        const html = cols.map((c) => column(c.title, c.shown, c.more));
+        const tail = cols.length > 4 ? html.splice(3).join("").replace(/<\/div><div class="nav-col">/g, "") : "";
+        paintPanel(examPanel, html.join("") + tail);
+      };
+      paint();
+      document.addEventListener("hoa:lang", paint);
+    });
+
+    if (pyqPanel) Promise.all([getJson("data/pyq-manifest.json"), hubsP]).then(([d, h]) => {
+      const exams = (d && Array.isArray(d.exams)) ? d.exams.filter((e) => Number(e.count) > 0) : [];
+      if (!exams.length) return;
+      const hubName = new Map(((h && h.exams) || []).map((e) => [e.slug, e]));
+      const paint = () => {
+        const pa = getLang() === "pa";
+        const label = (/** @type {any} */ e) => {
+          const hub = hubName.get(e.slug) || hubName.get(e.exam);
+          if (hub) return pa && hub.namePa ? hub.namePa : hub.name;
+          return String(e.title || e.slug).replace(/\s*(Previous Year Papers?|Papers?)(\s*&\s*Syllabus)?$/i, "");
+        };
+        const cols = BOARDS.map(([board, title]) => {
+          const rows = exams.filter((e) => boardOf(e.slug) === board)
+            .sort((x, y) => Number(y.count) - Number(x.count));
+          const shown = rows.slice(0, LIMIT).map((e) => ({
+            href: `pyq/${e.slug}`, label: label(e), cnt: e.count,
+          }));
+          if (board === "psssb") shown.push({ href: "pyq/psssb-punjabi-qualifying-paper", label: tr("Punjabi qualifying paper"), cnt: "" });
+          const more = rows.length > LIMIT ? { href: "pyq", label: `${tr("View all")} (${rows.length})` } : null;
+          return { title: tr(title), shown, more };
+        }).filter((c) => c.shown.length);
+        const html = cols.map((c) => column(c.title, c.shown, c.more));
+        const tail = cols.length > 4 ? html.splice(3).join("").replace(/<\/div><div class="nav-col">/g, "") : "";
+        paintPanel(pyqPanel, html.join("") + tail);
+      };
+      paint();
+      document.addEventListener("hoa:lang", paint);
+    });
+
+    /* General Knowledge, one level deeper. Study: the GK chapters' own
+       shelves (rows the GK hierarchy claims in study-manifest.json). MCQs: the
+       GK categories that hold at least one quiz (data/index.json). */
+    const studyGk = head.querySelector('[data-gk-menu="study"]');
+    if (studyGk) loadStudySubjects().then((rows) => {
+      const subs = (rows || []).filter((r) => r && r.hidden && Number(r.count) > 0 && r.pages);
+      if (!subs.length) return;
+      const paint = () => {
+        const lang = getLang() === "pa" ? "pa" : "en";
+        studyGk.querySelectorAll("a").forEach((a) => a.remove());
+        studyGk.insertAdjacentHTML("beforeend", subs.map((r) =>
+          `<a href="${esc(noHtml(r.pages[lang] || r.pages.en))}"><span class="nav-ico" aria-hidden="true">${esc(r.icon || "📚")}</span> <span class="nav-item-label">${esc(tr(r.name))}</span><span class="cnt">${esc(String(r.count))}</span></a>`).join(""));
+        studyGk.removeAttribute("hidden");
+      };
+      paint();
+      document.addEventListener("hoa:lang", paint);
+    });
+    const mcqGk = head.querySelector('[data-gk-menu="mcq"]');
+    if (mcqGk) loadIndex().then((idx) => {
+      const gk = (idx.subjects || []).find((x) => x.id === "gk");
+      const cats = ((gk && gk.categories) || [])
+        .map((c) => ({ c, n: (c.topics || []).filter((t) => t.available !== false && Number(t.count) > 0).length }))
+        .filter((x) => x.n > 0);
+      if (!gk || !cats.length) return;
+      const paint = () => {
+        mcqGk.querySelectorAll("a").forEach((a) => a.remove());
+        mcqGk.insertAdjacentHTML("beforeend", cats.map(({ c, n }) =>
+          `<a href="${esc(hubHref(gk, c))}"><span class="nav-item-label">${esc(tr(c.name))}</span><span class="cnt">${n}</span></a>`).join(""));
+        mcqGk.removeAttribute("hidden");
+      };
+      paint();
+      document.addEventListener("hoa:lang", paint);
+    });
   }
 
   /* THIN ANNOUNCEMENT RAIL — the credibility line sits above the sticky header
@@ -689,9 +898,9 @@ const HOA = (() => {
   </div>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./" aria-label="House of Aspirants Exam Learning Platform - go to home">
+      <a class="brand" href="./" aria-label="House of Aspirants - go to home">
         <img class="brand-logo" src="assets/img/logo-sm.png" width="38" height="38" alt="House of Aspirants logo" title="House of Aspirants" decoding="async">
-        <span class="brand-name">House of Aspirants <span class="brand-sub">Exam Learning Platform</span></span>
+        <span class="brand-name"><span class="brand-top">House of</span> <span class="brand-main">Aspirants</span></span>
       </a>
 
       <!-- TWO-TIER ON DESKTOP. The .header-inner row wraps, so row 1 is the
@@ -707,7 +916,31 @@ const HOA = (() => {
           <li><a class="nav-link" data-nav="rank-2-blueprint" href="rank-2-blueprint"><span data-i18n="Rank 2 Blueprint">Rank 2 Blueprint</span></a></li>
           <!-- Topper's Diary: first-hand SI Rank 2 preparation posts (content/blogs),
                promoted out of the Study menu to its own top-level door. -->
-          <li><a class="nav-link" data-nav="blogs" href="blogs"><span data-i18n="Topper's Diary">Topper's Diary</span></a></li>
+          <li class="nav-drop" data-nav-drop>
+            <button class="nav-link nav-drop-btn" data-nav="blogs" aria-haspopup="true" aria-expanded="false">
+              <span data-i18n="Topper's Diary">Topper's Diary</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-drop-menu nav-mega nav-mega-2">
+              <div class="nav-col">
+                <span class="nav-col-head" data-i18n="Read by topic">Read by topic</span>
+                ${DIARY_TOPICS.slice(1).map(
+                  ([id, icon, name]) =>
+                    `<a href="blogs#topic-${id}"><span class="nav-ico" aria-hidden="true">${icon}</span> <span data-i18n="${name}">${name}</span></a>`
+                ).join("")}
+              </div>
+              <div class="nav-col">
+                <span class="nav-col-head" data-i18n="Start here">Start here</span>
+                <a class="nav-feature" href="blogs#topic-story">
+                  <span class="nav-feature-ico" aria-hidden="true">🏁</span>
+                  <span class="nav-feature-title" data-i18n="My journey to SI Rank 2">My journey to SI Rank 2</span>
+                  <span class="nav-feature-text" data-i18n="How I prepared, what worked, and what I would change.">How I prepared, what worked, and what I would change.</span>
+                </a>
+              </div>
+              <a class="nav-mega-foot" data-nav="blogs" href="blogs"><span data-i18n="All diary posts">All diary posts</span> →</a>
+            </div>
+          </li>
 
           <!-- STUDY — learning only. Column 1 is the subject tree opening the
                Study renderer; column 2 is the material the content build
@@ -719,15 +952,18 @@ const HOA = (() => {
               <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
                    stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
             </button>
-            <div class="nav-drop-menu nav-cols">
+            <div class="nav-drop-menu nav-cols nav-mega nav-mega-3">
               <div class="nav-col" data-subject-list data-subject-base="study-">
                 <span class="nav-col-head" data-i18n="By subject">By subject</span>
                 ${STUDY_SUBJECT_LINKS.map(
                   ([id, icon, name]) =>
-                    `<a data-nav-study="${id}" href="${studySubjectHref(id)}">${icon} <span data-i18n="${name}">${name}</span></a>`
+                    `<a data-nav-study="${id}" href="${studySubjectHref(id)}"><span class="nav-ico" aria-hidden="true">${icon}</span> <span data-i18n="${name}">${name}</span></a>`
                 ).join("")}
               </div>
-              <div class="nav-col">
+              <div class="nav-col nav-col-gk" data-gk-menu="study" hidden>
+                <span class="nav-col-head" data-i18n="General Knowledge topics">General Knowledge topics</span>
+              </div>
+              <div class="nav-col" data-study-material-col>
                 <span class="nav-col-head" data-i18n="Study material">Study material</span>
                 <!-- HOA-NAV:menu -->
                 <a data-nav="notes" href="study-material"><span data-i18n="Study Material">Study Material</span></a>
@@ -754,17 +990,24 @@ const HOA = (() => {
               <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
                    stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
             </button>
-            <div class="nav-drop-menu nav-cols nav-practice">
+            <div class="nav-drop-menu nav-cols nav-practice nav-mega nav-mega-3">
               <div class="nav-col" data-subject-list>
                 <span class="nav-col-head" data-i18n="By subject">By subject</span>
                 ${SUBJECT_LINKS.map(
                   ([id, icon, name]) =>
-                    `<a data-nav="${id}" href="subject-${id}">${icon} ${name}</a>`
+                    `<a data-nav="${id}" href="subject-${id}"><span class="nav-ico" aria-hidden="true">${icon}</span> <span data-i18n="${name}">${name}</span></a>`
                 ).join("")}
+              </div>
+              <div class="nav-col nav-col-gk" data-gk-menu="mcq" hidden>
+                <span class="nav-col-head" data-i18n="General Knowledge topics">General Knowledge topics</span>
               </div>
               <div class="nav-col">
                 <span class="nav-col-head" data-i18n="Tests">Tests</span>
-                <a data-nav="progress" href="progress"><span data-i18n="My Progress">My Progress</span></a>
+                <a href="quiz?mode=daily"><span class="nav-ico" aria-hidden="true">⚡</span> <span data-i18n="Daily Expected MCQs">Daily Expected MCQs</span></a>
+                <a href="revision"><span class="nav-ico" aria-hidden="true">🔁</span> <span data-i18n="Revision Tests">Revision Tests</span></a>
+                <a href="bookmarks"><span class="nav-ico" aria-hidden="true">🔖</span> <span data-i18n="Bookmarks">Bookmarks</span></a>
+                <a data-nav="progress" href="progress"><span class="nav-ico" aria-hidden="true">📈</span> <span data-i18n="My Progress">My Progress</span></a>
+                <a href="leaderboard"><span class="nav-ico" aria-hidden="true">🏆</span> <span data-i18n="Leaderboard">Leaderboard</span></a>
               </div>
             </div>
           </li>
@@ -775,8 +1018,31 @@ const HOA = (() => {
                Exam Pattern & Syllabus sit here at the top level (not in the
                Practice / Study dropdowns) so they are one click away. -->
           <li><a class="nav-link" data-nav="mock" href="mock"><span data-i18n="Mock Tests">Mock Tests</span></a></li>
-          <li><a class="nav-link" data-nav="strategy" href="exams"><span data-i18n="Exams">Exams</span></a></li>
-          <li><a class="nav-link" data-nav="pyq" href="pyq"><span data-i18n="Previous Year Papers">Previous Year Papers</span></a></li>
+          <!-- EXAMS and PREVIOUS YEAR PAPERS open a board-by-board panel.
+               The columns are filled from data/exam-hubs.json and
+               data/pyq-manifest.json (fillExamMenus), so a new exam page or
+               paper shows up here without touching this file. The "all"
+               link at the foot is static and works before the fetch lands. -->
+          <li class="nav-drop" data-nav-drop>
+            <button class="nav-link nav-drop-btn" data-nav="strategy" aria-haspopup="true" aria-expanded="false">
+              <span data-i18n="Exams">Exams</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-drop-menu nav-mega nav-mega-4" data-exam-menu>
+              <a class="nav-mega-foot" data-nav="strategy" href="exams"><span data-i18n="All exams">All exams</span> →</a>
+            </div>
+          </li>
+          <li class="nav-drop" data-nav-drop>
+            <button class="nav-link nav-drop-btn" data-nav="pyq" aria-haspopup="true" aria-expanded="false">
+              <span data-i18n="Previous Year Papers">Previous Year Papers</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-drop-menu nav-mega nav-mega-4" data-pyq-menu>
+              <a class="nav-mega-foot" data-nav="pyq" href="pyq"><span data-i18n="All previous year papers">All previous year papers</span> →</a>
+            </div>
+          </li>
           <li><a class="nav-link" data-nav="about" href="about"><span data-i18n="About">About</span></a></li>
         </ul>
       </nav>
@@ -810,7 +1076,7 @@ const HOA = (() => {
 
   <div class="mobile-menu" id="mobileMenu">
     <div class="mm-head">
-      <span class="mm-title">🏠 House of Aspirants</span>
+      <span class="mm-title"><img class="mm-logo" src="assets/img/logo-sm.png" width="26" height="26" alt="" decoding="async"> House of Aspirants</span>
       <div class="mm-head-actions">
         <div class="lang-switch" role="group" aria-label="Interface language / ਇੰਟਰਫੇਸ ਭਾਸ਼ਾ">
           <button type="button" class="lang-btn" data-lang-btn="pa" lang="pa"
@@ -910,12 +1176,12 @@ const HOA = (() => {
         <div class="footer-brand">
           <a class="brand" href="./">
             <img class="brand-logo" src="assets/img/logo-sm.png" width="38" height="38" alt="" title="House of Aspirants" loading="lazy" decoding="async">
-            <span class="brand-name">House of Aspirants<span class="brand-sub">Exam Learning Platform</span></span>
+            <span class="brand-name"><span class="brand-top">House of</span> <span class="brand-main">Aspirants</span></span>
           </a>
           <!-- Brief item 9: the standing brand statement, in both languages. -->
           <p class="footer-stand"
              data-i18n="House of Aspirants is dedicated to helping Punjab aspirants prepare confidently with high-quality bilingual learning resources in Punjabi and English.">House of Aspirants is dedicated to helping Punjab aspirants prepare confidently with high-quality bilingual learning resources in Punjabi and English.</p>
-          <p>A Competitive Exam Learning Platform — study notes, expected MCQs,
+          <p>Free study notes, expected MCQs,
              mock tests and current affairs for Punjab Police, PSSSB and Punjab
              Government aspirants, in Punjabi and English.</p>
           <div class="social-row">
@@ -1020,17 +1286,30 @@ const HOA = (() => {
     const body = document.body;
     const page = body.dataset.page || "";
 
-    // --- Desktop dropdowns (Subjects, Study) ------------------------------
-    // Every [data-nav-drop] is wired the same way: click opens, a click
-    // outside closes, Escape closes - one handler each, so the second dropdown
-    // behaves exactly like the first.
+    // --- Desktop dropdowns (Study, MCQs) ----------------------------------
+    // Every [data-nav-drop] is wired the same way. With a mouse, resting the
+    // pointer on the menu opens it and moving away closes it after a short
+    // grace period (so the diagonal trip into the panel never drops it).
+    // Click still opens it for touch and keyboard; a click outside closes,
+    // Escape closes - one handler each, so every dropdown behaves the same.
+    const canHover = window.matchMedia("(hover: hover) and (pointer: fine)");
     document.querySelectorAll("[data-nav-drop]").forEach((drop) => {
       const btn = drop.querySelector(".nav-drop-btn");
       if (!btn) return;
-      btn.addEventListener("click", (e) => {
-        e.stopPropagation();
-        const open = drop.classList.toggle("open");
+      /** @type {number | undefined} */
+      let closeTimer;
+      let byHover = false;
+      const setOpen = (/** @type {boolean} */ open) => {
+        drop.classList.toggle("open", open);
         btn.setAttribute("aria-expanded", String(open));
+        if (!open) return;
+        // Keep a wide panel inside the window: shift it left by its overflow.
+        const panel = /** @type {HTMLElement | null} */ (drop.querySelector(".nav-drop-menu"));
+        if (panel) {
+          panel.style.left = "";
+          const over = panel.getBoundingClientRect().right - (window.innerWidth - 12);
+          if (over > 0) panel.style.left = `${-Math.ceil(over)}px`;
+        }
         // never leave a sibling menu open behind this one
         document.querySelectorAll("[data-nav-drop]").forEach((other) => {
           if (other !== drop) {
@@ -1038,6 +1317,23 @@ const HOA = (() => {
             other.querySelector(".nav-drop-btn")?.setAttribute("aria-expanded", "false");
           }
         });
+      };
+      drop.addEventListener("mouseenter", () => {
+        if (!canHover.matches) return;
+        clearTimeout(closeTimer);
+        if (!drop.classList.contains("open")) { byHover = true; setOpen(true); }
+      });
+      drop.addEventListener("mouseleave", () => {
+        if (!canHover.matches) return;
+        clearTimeout(closeTimer);
+        closeTimer = window.setTimeout(() => { byHover = false; setOpen(false); }, 180);
+      });
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        // A click on a menu the pointer just opened keeps it open instead of
+        // snapping it shut under the reader's cursor.
+        if (byHover) { byHover = false; setOpen(true); return; }
+        setOpen(!drop.classList.contains("open"));
       });
       document.addEventListener("click", (e) => {
         if (!drop.contains(/** @type {Node} */ (e.target))) {
