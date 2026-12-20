@@ -2105,6 +2105,10 @@ const HOA = (() => {
      the production property. `startAnalytics()` applies that policy;
      `initAnalytics()` is the pure loader and stays callable on its own. */
   const GA_ID = "G-WHSFW3ZYZL";
+  /** Where consent is needed first: EEA, UK, Switzerland (ISO 3166-2 codes). */
+  const CONSENT_REGIONS = ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE",
+    "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO",
+    "SK", "SI", "ES", "SE", "GB", "CH"];
   let gaStatus = "idle"; // idle | active | skipped-local | blocked
 
   function isLocalHost() {
@@ -2141,6 +2145,15 @@ const HOA = (() => {
         : setTimeout(inject, 1500));
       if (document.readyState === "complete") idle();
       else window.addEventListener("load", idle, { once: true });
+      // Google Consent Mode v2. In the EEA, the UK and Switzerland, analytics
+      // and ad storage start denied; the consent message set up in AdSense
+      // (Privacy & messaging) updates them when the visitor chooses. Elsewhere
+      // nothing changes. Must come before "config".
+      window.gtag("consent", "default", {
+        ad_storage: "denied", ad_user_data: "denied",
+        ad_personalization: "denied", analytics_storage: "denied",
+        region: CONSENT_REGIONS, wait_for_update: 500,
+      });
       window.gtag("js", new Date());
       // The language the page is shown in (en / pa), as an event parameter and
       // as the GA4 content group, so reports split by edition.
@@ -2269,7 +2282,7 @@ const HOA = (() => {
      previews and file:// never do. */
   const CLARITY_ID = "yodrakwmyn";
   const CLARITY_PRODUCTION_HOSTS = ["houseofaspirants.in", "www.houseofaspirants.in"];
-  let clarityStatus = "idle"; // idle | active | skipped-non-prod | blocked
+  let clarityStatus = "idle"; // idle | active | skipped-non-prod | waiting-consent | blocked
 
   /** True only on the live domain — the Clarity gate. */
   function isProductionHost() {
@@ -2295,10 +2308,50 @@ const HOA = (() => {
     }
   }
 
-  /** Production entry point: Clarity never runs outside the live domain. */
+  /** Visitors who probably sit in the EEA, UK or Switzerland (from their time
+   *  zone, no network call). Clarity waits for their consent; everyone else
+   *  loads it as before. Over-inclusive on purpose: a visitor wrongly treated
+   *  as European only loses heatmaps, never gets tracked without consent. */
+  function likelyNeedsConsent() {
+    try {
+      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+      return /^Europe\//.test(tz) || /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+    } catch {
+      return false;
+    }
+  }
+
+  /** Runs `fn` once Google's consent message grants analytics_storage. */
+  function whenAnalyticsConsented(fn) {
+    try {
+      window.dataLayer = window.dataLayer || [];
+      const dl = window.dataLayer;
+      const seen = (e) => e && e[0] === "consent" && e[1] === "update" && e[2] &&
+        e[2].analytics_storage === "granted";
+      if (Array.prototype.some.call(dl, seen)) { fn(); return; }
+      const push = dl.push;
+      dl.push = function () {
+        const r = push.apply(dl, arguments);
+        for (let i = 0; i < arguments.length; i++) {
+          if (seen(arguments[i])) { dl.push = push; fn(); break; }
+        }
+        return r;
+      };
+    } catch {
+      /* no consent signal: Clarity simply stays off */
+    }
+  }
+
+  /** Production entry point: Clarity never runs outside the live domain, and
+   *  for visitors who need to consent first, never before they agree. */
   function startClarity() {
     if (!isProductionHost()) {
       clarityStatus = "skipped-non-prod";
+      return false;
+    }
+    if (likelyNeedsConsent()) {
+      clarityStatus = "waiting-consent";
+      whenAnalyticsConsented(() => initClarity(CLARITY_ID));
       return false;
     }
     return initClarity(CLARITY_ID);

@@ -2980,8 +2980,10 @@
 /quiz-gk-1857-revolt-part-2
 /quiz-gk-arrival-of-european-in-india-part-1
 /quiz-gk-arrival-of-european-in-india-part-2
+/quiz-gk-baba-banda-singh-bahadur
 /quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1
 /quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-2
+/quiz-gk-baba-banda-singh-bahadur.html
 /quiz-gk-banking-system-in-india-part-1
 /quiz-gk-banking-system-in-india-part-2
 /quiz-gk-basic-concepts-of-economy-part-1
@@ -3009,7 +3011,9 @@
 /quiz-gk-guru-angad-dev-ji
 /quiz-gk-guru-arjan-dev-ji
 /quiz-gk-guru-gobind-singh-ji
+/quiz-gk-guru-granth-sahib-ji
 /quiz-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1
+/quiz-gk-guru-granth-sahib-ji.html
 /quiz-gk-guru-har-krishan-ji
 /quiz-gk-guru-har-rai-ji
 /quiz-gk-guru-hargobind-ji

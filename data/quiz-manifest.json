@@ -258,7 +258,7 @@
       },
       "titles": {
         "en": "DPSP and Fundamental Duties - Part 1",
-        "pa": "DPSP and Fundamental Duties - Part 1"
+        "pa": "ਰਾਜ ਨੀਤੀ ਦੇ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਫ਼ਰਜ਼ - Part 1"
       },
       "variants": {
         "en": "questions/gk/polity/05-dpsp-and-fundamental-duties-part1-en.json",
@@ -280,7 +280,7 @@
       },
       "titles": {
         "en": "DPSP and Fundamental Duties - Part 2",
-        "pa": "DPSP and Fundamental Duties - Part 2"
+        "pa": "ਰਾਜ ਨੀਤੀ ਦੇ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਫ਼ਰਜ਼ - Part 2"
       },
       "variants": {
         "en": "questions/gk/polity/05-dpsp-and-fundamental-duties-part2-en.json",
@@ -302,7 +302,7 @@
       },
       "titles": {
         "en": "DPSP and Fundamental Duties - Part 3",
-        "pa": "DPSP and Fundamental Duties - Part 3"
+        "pa": "ਰਾਜ ਨੀਤੀ ਦੇ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਫ਼ਰਜ਼ - Part 3"
       },
       "variants": {
         "en": "questions/gk/polity/05-dpsp-and-fundamental-duties-part3-en.json",
@@ -566,7 +566,7 @@
       },
       "titles": {
         "en": "Fundamental Rights and Writs - Part 1",
-        "pa": "Fundamental Rights and Writs - Part 1"
+        "pa": "ਮੌਲਿਕ ਅਧਿਕਾਰ ਅਤੇ ਰਿੱਟਾਂ - Part 1"
       },
       "variants": {
         "en": "questions/gk/polity/04-fundamental-rights-and-writs-part1-en.json",
@@ -588,7 +588,7 @@
       },
       "titles": {
         "en": "Fundamental Rights and Writs - Part 2",
-        "pa": "Fundamental Rights and Writs - Part 2"
+        "pa": "ਮੌਲਿਕ ਅਧਿਕਾਰ ਅਤੇ ਰਿੱਟਾਂ - Part 2"
       },
       "variants": {
         "en": "questions/gk/polity/04-fundamental-rights-and-writs-part2-en.json",
@@ -610,7 +610,7 @@
       },
       "titles": {
         "en": "Fundamental Rights and Writs - Part 3",
-        "pa": "Fundamental Rights and Writs - Part 3"
+        "pa": "ਮੌਲਿਕ ਅਧਿਕਾਰ ਅਤੇ ਰਿੱਟਾਂ - Part 3"
       },
       "variants": {
         "en": "questions/gk/polity/04-fundamental-rights-and-writs-part3-en.json",
@@ -1226,7 +1226,7 @@
       },
       "titles": {
         "en": "Preamble and Parts of the Constitution - Part 1",
-        "pa": "Preamble and Parts of the Constitution - Part 1"
+        "pa": "ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਅਤੇ ਭਾਗ - Part 1"
       },
       "variants": {
         "en": "questions/gk/polity/02-preamble-and-parts-of-the-constitution-part1-en.json",
@@ -1248,7 +1248,7 @@
       },
       "titles": {
         "en": "Preamble and Parts of the Constitution - Part 2",
-        "pa": "Preamble and Parts of the Constitution - Part 2"
+        "pa": "ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਅਤੇ ਭਾਗ - Part 2"
       },
       "variants": {
         "en": "questions/gk/polity/02-preamble-and-parts-of-the-constitution-part2-en.json",
@@ -1314,7 +1314,7 @@
       },
       "titles": {
         "en": "Regions Administration And Location Of Punjab Part 1",
-        "pa": "Regions Administration And Location Of Punjab Part 1"
+        "pa": "ਪੰਜਾਬ ਦੇ ਖੇਤਰ, ਪ੍ਰਸ਼ਾਸਨ ਅਤੇ ਸਥਿਤੀ Part 1"
       },
       "variants": {
         "en": "questions/gk/geography-of-punjab/regions-administration-and-location-of-punjab-part-1.en.json",
@@ -1336,7 +1336,7 @@
       },
       "titles": {
         "en": "Regions Administration And Location Of Punjab Part 2",
-        "pa": "Regions Administration And Location Of Punjab Part 2"
+        "pa": "ਪੰਜਾਬ ਦੇ ਖੇਤਰ, ਪ੍ਰਸ਼ਾਸਨ ਅਤੇ ਸਥਿਤੀ Part 2"
       },
       "variants": {
         "en": "questions/gk/geography-of-punjab/regions-administration-and-location-of-punjab-part-2.en.json",
@@ -1424,7 +1424,7 @@
       },
       "titles": {
         "en": "System of Government in India - Part 1",
-        "pa": "System of Government in India - Part 1"
+        "pa": "ਭਾਰਤ ਵਿੱਚ ਸਰਕਾਰ ਦੀ ਪ੍ਰਣਾਲੀ - Part 1"
       },
       "variants": {
         "en": "questions/gk/polity/06-system-of-government-in-india-part1-en.json",
@@ -1446,7 +1446,7 @@
       },
       "titles": {
         "en": "System of Government in India - Part 2",
-        "pa": "System of Government in India - Part 2"
+        "pa": "ਭਾਰਤ ਵਿੱਚ ਸਰਕਾਰ ਦੀ ਪ੍ਰਣਾਲੀ - Part 2"
       },
       "variants": {
         "en": "questions/gk/polity/06-system-of-government-in-india-part2-en.json",
@@ -1578,7 +1578,7 @@
       },
       "titles": {
         "en": "Union and its Territory - Part 1",
-        "pa": "Union and its Territory - Part 1"
+        "pa": "ਸੰਘ ਅਤੇ ਇਸਦਾ ਖੇਤਰ - Part 1"
       },
       "variants": {
         "en": "questions/gk/polity/03-union-and-its-territory-part1-en.json",
@@ -1600,7 +1600,7 @@
       },
       "titles": {
         "en": "Union and its Territory - Part 2",
-        "pa": "Union and its Territory - Part 2"
+        "pa": "ਸੰਘ ਅਤੇ ਇਸਦਾ ਖੇਤਰ - Part 2"
       },
       "variants": {
         "en": "questions/gk/polity/03-union-and-its-territory-part2-en.json",
@@ -1622,7 +1622,7 @@
       },
       "titles": {
         "en": "Union and its Territory - Part 3",
-        "pa": "Union and its Territory - Part 3"
+        "pa": "ਸੰਘ ਅਤੇ ਇਸਦਾ ਖੇਤਰ - Part 3"
       },
       "variants": {
         "en": "questions/gk/polity/03-union-and-its-territory-part3-en.json",
@@ -1644,7 +1644,7 @@
       },
       "titles": {
         "en": "Union Executive - Part 1",
-        "pa": "Union Executive - Part 1"
+        "pa": "ਸੰਘੀ ਕਾਰਜਪਾਲਿਕਾ - Part 1"
       },
       "variants": {
         "en": "questions/gk/polity/07-union-executive-part1-en.json",
@@ -1666,7 +1666,7 @@
       },
       "titles": {
         "en": "Union Executive - Part 2",
-        "pa": "Union Executive - Part 2"
+        "pa": "ਸੰਘੀ ਕਾਰਜਪਾਲਿਕਾ - Part 2"
       },
       "variants": {
         "en": "questions/gk/polity/07-union-executive-part2-en.json",
@@ -1688,7 +1688,7 @@
       },
       "titles": {
         "en": "Union Executive - Part 3",
-        "pa": "Union Executive - Part 3"
+        "pa": "ਸੰਘੀ ਕਾਰਜਪਾਲਿਕਾ - Part 3"
       },
       "variants": {
         "en": "questions/gk/polity/07-union-executive-part3-en.json",
@@ -1710,7 +1710,7 @@
       },
       "titles": {
         "en": "Union Executive - Part 4",
-        "pa": "Union Executive - Part 4"
+        "pa": "ਸੰਘੀ ਕਾਰਜਪਾਲਿਕਾ - Part 4"
       },
       "variants": {
         "en": "questions/gk/polity/07-union-executive-part4-en.json",
@@ -3872,7 +3872,7 @@
       },
       "titles": {
         "en": "Computer System - Part 1",
-        "pa": "Computer System - Part 1"
+        "pa": "ਕੰਪਿਊਟਰ ਸਿਸਟਮ - Part 1"
       },
       "variants": {
         "en": "questions/computer/07 - Computer System/07-computer-system-part1-en.json",
@@ -3894,7 +3894,7 @@
       },
       "titles": {
         "en": "Computer System - Part 2",
-        "pa": "Computer System - Part 2"
+        "pa": "ਕੰਪਿਊਟਰ ਸਿਸਟਮ - Part 2"
       },
       "variants": {
         "en": "questions/computer/07 - Computer System/07-computer-system-part2-en.json",
@@ -4114,7 +4114,7 @@
       },
       "titles": {
         "en": "Software - Part 1",
-        "pa": "Software - Part 1"
+        "pa": "ਸਾਫਟਵੇਅਰ - Part 1"
       },
       "variants": {
         "en": "questions/computer/08 - Software/08-software-part1-en.json",
@@ -4136,7 +4136,7 @@
       },
       "titles": {
         "en": "Software - Part 2",
-        "pa": "Software - Part 2"
+        "pa": "ਸਾਫਟਵੇਅਰ - Part 2"
       },
       "variants": {
         "en": "questions/computer/08 - Software/08-software-part2-en.json",
