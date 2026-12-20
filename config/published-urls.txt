@@ -2206,6 +2206,12 @@
 /pa/quiz-reasoning-07-directions-part-4
 /pa/quiz-reasoning-07-directions-part-5
 /pa/quiz-reasoning-07-directions-part-6
+/pa/recruit-bank-of-maharashtra-generalist-officer-2026-27
+/pa/recruit-cupb-non-teaching-2026-27
+/pa/recruit-pspcl-lineman-apprentice-2026-27
+/pa/recruit-pstcl-apprentice-2026-27
+/pa/recruit-sainik-school-kapurthala-2026-27
+/pa/recruit-sbs-nagar-court-stenographer-2026
 /pa/result
 /pa/session-sunday-live-doubt-session-2026-10-04
 /pa/strategy-chandigarh-police-constable-2027-exam-pattern-eligibility
@@ -3293,6 +3299,12 @@
 /quiz-reasoning-number-series-part-4
 /rank-2-blueprint
 /reasoning-quant-preparation
+/recruit-bank-of-maharashtra-generalist-officer-2026-27
+/recruit-cupb-non-teaching-2026-27
+/recruit-pspcl-lineman-apprentice-2026-27
+/recruit-pstcl-apprentice-2026-27
+/recruit-sainik-school-kapurthala-2026-27
+/recruit-sbs-nagar-court-stenographer-2026
 /recruitment
 /result
 /revision

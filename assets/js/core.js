@@ -733,6 +733,7 @@ const HOA = (() => {
                 <a data-nav="notes" href="study-material"><span data-i18n="Study Material">Study Material</span></a>
                 <a data-nav="ca" href="current-affairs"><span data-i18n="Monthly Current Affairs">Monthly Current Affairs</span></a>
                 <a data-nav="sessions" href="live-sessions"><span data-i18n="Live Sessions">Live Sessions</span></a>
+                <a data-nav="recruitment" href="recruitment"><span data-i18n="Recruitment">Recruitment</span></a>
                 <a data-nav="expected-mcqs" href="expected-mcqs"><span data-i18n="Expected MCQs">Expected MCQs</span></a>
                 <a data-nav="previous-year-questions" href="previous-year-questions"><span data-i18n="Previous Year Questions">Previous Year Questions</span></a>
                 <a data-nav="blogs" href="blogs"><span data-i18n="Topper's Diary">Topper's Diary</span></a>
@@ -953,6 +954,7 @@ const HOA = (() => {
           <a href="current-affairs" data-i18n="Monthly Current Affairs">Monthly Current Affairs</a>
           <a href="exams" data-i18n="Exams">Exams</a>
           <a href="live-sessions" data-i18n="Live Sessions">Live Sessions</a>
+          <a href="recruitment" data-i18n="Recruitment">Recruitment</a>
           <a href="expected-mcqs" data-i18n="Expected MCQs">Expected MCQs</a>
           <a href="previous-year-questions" data-i18n="Previous Year Questions">Previous Year Questions</a>
           <a href="blogs" data-i18n="Topper's Diary">Topper's Diary</a>

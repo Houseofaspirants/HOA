@@ -35,6 +35,7 @@
   <url><loc>https://houseofaspirants.in/current-affairs</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/exams</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/live-sessions</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/recruitment</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/blogs</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/expected-mcqs</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/previous-year-questions</loc><priority>0.8</priority></url>
@@ -346,7 +347,19 @@
   <url><loc>https://houseofaspirants.in/pa/exams/punjab-police-intelligence-constable</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/pa/exams/punjab-police-sub-inspector</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/pa/exams/upsc-cse</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/recruit-bank-of-maharashtra-generalist-officer-2026-27</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/recruit-cupb-non-teaching-2026-27</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/recruit-pspcl-lineman-apprentice-2026-27</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/recruit-pstcl-apprentice-2026-27</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/recruit-sainik-school-kapurthala-2026-27</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/recruit-sbs-nagar-court-stenographer-2026</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/pa/session-sunday-live-doubt-session-2026-10-04</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/recruit-bank-of-maharashtra-generalist-officer-2026-27</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/recruit-cupb-non-teaching-2026-27</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/recruit-pspcl-lineman-apprentice-2026-27</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/recruit-pstcl-apprentice-2026-27</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/recruit-sainik-school-kapurthala-2026-27</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/recruit-sbs-nagar-court-stenographer-2026</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/session-sunday-live-doubt-session-2026-10-04</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/archives</loc><priority>0.7</priority></url>
   <url><loc>https://houseofaspirants.in/author-gurpreet-singh</loc><priority>0.7</priority></url>

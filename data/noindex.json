@@ -11,9 +11,7 @@
     "pyq-ppsc-pcs-2020-syllabus-and-information.html",
     "pyq-psssb-forest-guard-lab-attendant-combined-paper.html"
   ],
-  "emptyHubs": [
-    "recruitment.html"
-  ],
+  "emptyHubs": [],
   "patterns": [
     {
       "glob": "exams/*/*.html",

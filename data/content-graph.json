@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1246,
-  "edges": 10928,
+  "nodes": 1271,
+  "edges": 11161,
   "silos": 35,
   "clusters": 293,
   "pillars": 34
@@ -13862,6 +13862,150 @@
    "hub": ""
   },
   {
+   "id": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27",
+   "url": "/pa/recruit-bank-of-maharashtra-generalist-officer-2026-27",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "url": "/pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "ਬੈਂਕ ਆਫ ਮਹਾਰਾਸ਼ਟਰ ਜਨਰਲਿਸਟ ਅਫ਼ਸਰ ਸਕੇਲ II 2026-27",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "pa/recruit-cupb-non-teaching-2026-27",
+   "url": "/pa/recruit-cupb-non-teaching-2026-27",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "url": "/pa/recruit-cupb-non-teaching-2026-27.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "ਪੰਜਾਬ ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀ LDC, UDC ਅਤੇ ਕੁੱਕ ਭਰਤੀ 2026-27",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "pa/recruit-pspcl-lineman-apprentice-2026-27",
+   "url": "/pa/recruit-pspcl-lineman-apprentice-2026-27",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "url": "/pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "PSPCL ਲਾਈਨਮੈਨ ਅਪ੍ਰੈਂਟਿਸ 2026-27: 2,500 ਸੀਟਾਂ",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "pa/recruit-pstcl-apprentice-2026-27",
+   "url": "/pa/recruit-pstcl-apprentice-2026-27",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "url": "/pa/recruit-pstcl-apprentice-2026-27.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "PSTCL ਗ੍ਰੈਜੂਏਟ ਅਤੇ ਟੈਕਨੀਸ਼ੀਅਨ ਅਪ੍ਰੈਂਟਿਸ 2026-27",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "pa/recruit-sainik-school-kapurthala-2026-27",
+   "url": "/pa/recruit-sainik-school-kapurthala-2026-27",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "url": "/pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "ਸੈਨਿਕ ਸਕੂਲ ਕਪੂਰਥਲਾ TGT, LDC ਅਤੇ PEM ਭਰਤੀ 2026-27",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "pa/recruit-sbs-nagar-court-stenographer-2026",
+   "url": "/pa/recruit-sbs-nagar-court-stenographer-2026",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "url": "/pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "SBS ਨਗਰ ਅਦਾਲਤ ਸਟੈਨੋਗ੍ਰਾਫਰ ਗ੍ਰੇਡ III 2026: 6 ਅਸਾਮੀਆਂ",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
    "id": "pa/session-sunday-live-doubt-session-2026-10-04",
    "url": "/pa/session-sunday-live-doubt-session-2026-10-04",
    "type": "page",
@@ -15469,6 +15613,18 @@
   {
    "id": "pyq/pstet",
    "url": "/pyq/pstet",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pyq/pstet/",
+   "url": "/pyq/pstet/",
    "type": "page",
    "template": "",
    "title": "",
@@ -17273,11 +17429,155 @@
    "hub": ""
   },
   {
+   "id": "recruit-bank-of-maharashtra-generalist-officer-2026-27",
+   "url": "/recruit-bank-of-maharashtra-generalist-officer-2026-27",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "url": "/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "Bank of Maharashtra Generalist Officer Scale II 2026-27",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruit-cupb-non-teaching-2026-27",
+   "url": "/recruit-cupb-non-teaching-2026-27",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-cupb-non-teaching-2026-27.html",
+   "url": "/recruit-cupb-non-teaching-2026-27.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "Central University of Punjab LDC, UDC & Cook 2026-27",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruit-pspcl-lineman-apprentice-2026-27",
+   "url": "/recruit-pspcl-lineman-apprentice-2026-27",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "url": "/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "PSPCL Lineman Apprentice 2026-27: 2,500 Seats, Apply Online",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruit-pstcl-apprentice-2026-27",
+   "url": "/recruit-pstcl-apprentice-2026-27",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-pstcl-apprentice-2026-27.html",
+   "url": "/recruit-pstcl-apprentice-2026-27.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "PSTCL Graduate & Technician Apprentice 2026-27: 40 Seats",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruit-sainik-school-kapurthala-2026-27",
+   "url": "/recruit-sainik-school-kapurthala-2026-27",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-sainik-school-kapurthala-2026-27.html",
+   "url": "/recruit-sainik-school-kapurthala-2026-27.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "Sainik School Kapurthala TGT, LDC & PEM Recruitment 2026-27",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruit-sbs-nagar-court-stenographer-2026",
+   "url": "/recruit-sbs-nagar-court-stenographer-2026",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "url": "/recruit-sbs-nagar-court-stenographer-2026.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "SBS Nagar Court Stenographer Grade III 2026: 6 Posts",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
    "id": "recruitment.html",
    "url": "/recruitment.html",
    "type": "hub",
    "template": "",
-   "title": "Punjab Recruitment Updates | House of Aspirants",
+   "title": "Govt Recruitment 2026-27: Punjab & Central Jobs",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -31217,6 +31517,42 @@
   },
   {
    "from": "archives.html",
+   "to": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "pa/session-sunday-live-doubt-session-2026-10-04.html",
    "rel": "contextual",
    "weight": 1
@@ -31236,6 +31572,42 @@
   {
    "from": "archives.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "recruit-sbs-nagar-court-stenographer-2026.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79954,6 +80326,660 @@
    "weight": 1
   },
   {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "exam-banking.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "pa/recruit-cupb-non-teaching-2026-27",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "subject-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "exam-pspcl-jobs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "pa/recruit-pspcl-lineman-apprentice-2026-27",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "subject-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "exam-pspcl-jobs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "pa/recruit-pstcl-apprentice-2026-27",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "exams/pstet.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "pa/recruit-sainik-school-kapurthala-2026-27",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "pyq/pstet/",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "exams/punjab-haryana-high-court-clerk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "pa/recruit-sbs-nagar-court-stenographer-2026",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "subject-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
    "from": "pa/session-sunday-live-doubt-session-2026-10-04.html",
    "to": "archive-tag-doubt-session.html",
    "rel": "contextual",
@@ -82096,6 +83122,606 @@
    "weight": 1
   },
   {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "exam-banking.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "quiz-gk-reserve-bank-of-india-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "subject-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "exam-pspcl-jobs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "subject-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "exam-pspcl-jobs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruit-pstcl-apprentice-2026-27",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "exams/pstet.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "pyq/pstet/",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruit-sainik-school-kapurthala-2026-27",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "exams/punjab-haryana-high-court-clerk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruit-sbs-nagar-court-stenographer-2026",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "subject-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
    "from": "recruitment.html",
    "to": "exam-banking.html",
    "rel": "contextual",
@@ -82271,7 +83897,79 @@
   },
   {
    "from": "recruitment.html",
+   "to": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
    "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruit-sbs-nagar-court-stenographer-2026.html",
    "rel": "contextual",
    "weight": 1
   },
