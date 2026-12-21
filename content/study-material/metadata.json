@@ -167,14 +167,14 @@
       "name": "Polity",
       "icon": "⚖️",
       "color": "#6366f1",
-      "order": 8,
+      "order": 9,
       "description": "The Constitution, Parliament, judiciary and panchayati raj."
     },
     "history": {
       "name": "History",
       "icon": "📜",
       "color": "#f59e0b",
-      "order": 9,
+      "order": 8,
       "description": "Ancient, medieval and modern India with the freedom movement."
     },
     "geography": {

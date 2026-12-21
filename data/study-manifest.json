@@ -2289,12 +2289,186 @@
       "page": "study-computer.html"
     },
     {
+      "id": "history",
+      "name": "History",
+      "icon": "📜",
+      "color": "#f59e0b",
+      "description": "Ancient, medieval and modern India with the freedom movement.",
+      "order": 8,
+      "count": 12,
+      "newest": "2026-12-20",
+      "totalSize": 31724635,
+      "languages": [
+        {
+          "id": "pa",
+          "name": "Punjabi",
+          "native": "ਪੰਜਾਬੀ",
+          "flag": "🇵🇺",
+          "count": 6,
+          "chapters": [
+            {
+              "id": "modern-history/Chapter 01 - Arrival of European in India",
+              "name": "ਅਧਿਆਇ 01: ਭਾਰਤ ਵਿੱਚ ਯੂਰਪੀਅਨਾਂ ਦਾ ਆਗਮਨ",
+              "parts": [
+                {
+                  "file": "material-arrival-of-europeans-in-india-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 8
+            },
+            {
+              "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
+              "name": "ਅਧਿਆਇ 02: ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਦਾ ਵਿਸਥਾਰ",
+              "parts": [
+                {
+                  "file": "material-east-india-company-expansion-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
+              "name": "ਅਧਿਆਇ 03: ਪ੍ਰਸ਼ਾਸਕੀ ਨੀਤੀ ਰਾਹੀਂ ਬ੍ਰਿਟਿਸ਼ ਸਰਵਉੱਚਤਾ ਦਾ ਵਿਸਥਾਰ",
+              "parts": [
+                {
+                  "file": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 6
+            },
+            {
+              "id": "modern-history/Chapter 04 - 1857 Revolt",
+              "name": "ਅਧਿਆਇ 04: 1857 ਦੀ ਬਗਾਵਤ",
+              "parts": [
+                {
+                  "file": "material-1857-revolt-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 8
+            },
+            {
+              "id": "modern-history/Chapter 05 - Government Administration After 1857",
+              "name": "ਅਧਿਆਇ 05: 1857 ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਪ੍ਰਸ਼ਾਸਨ",
+              "parts": [
+                {
+                  "file": "material-government-administration-after-1857-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 5
+            },
+            {
+              "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
+              "name": "ਅਧਿਆਇ 06: ਕਾਂਗਰਸ ਤੋਂ ਪਹਿਲਾਂ ਦੀਆਂ ਰਾਜਨੀਤਿਕ ਸੰਸਥਾਵਾਂ",
+              "parts": [
+                {
+                  "file": "material-political-associations-before-indian-national-congress-notes-pun.html",
+                  "n": 1
+                }
+              ],
+              "pages": 5
+            }
+          ]
+        },
+        {
+          "id": "en",
+          "name": "English",
+          "native": "English",
+          "flag": "🇬🇧",
+          "count": 6,
+          "chapters": [
+            {
+              "id": "modern-history/Chapter 01 - Arrival of European in India",
+              "name": "Chapter 01: Arrival of European in India",
+              "parts": [
+                {
+                  "file": "material-arrival-of-europeans-in-india-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 8
+            },
+            {
+              "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
+              "name": "Chapter 02: Expansion of English East India Company in India",
+              "parts": [
+                {
+                  "file": "material-east-india-company-expansion-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
+              "name": "Chapter 03: Extension of British Paramountcy Through",
+              "parts": [
+                {
+                  "file": "material-british-paramountcy-administrative-policy-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 6
+            },
+            {
+              "id": "modern-history/Chapter 04 - 1857 Revolt",
+              "name": "Chapter 04: 1857 Revolt",
+              "parts": [
+                {
+                  "file": "material-1857-revolt-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 7
+            },
+            {
+              "id": "modern-history/Chapter 05 - Government Administration After 1857",
+              "name": "Chapter 05: Government Administration After 1857",
+              "parts": [
+                {
+                  "file": "material-government-administration-after-1857-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 5
+            },
+            {
+              "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
+              "name": "Chapter 06: Political Association Before Indian National",
+              "parts": [
+                {
+                  "file": "material-political-associations-before-indian-national-congress-notes-eng.html",
+                  "n": 1
+                }
+              ],
+              "pages": 3
+            }
+          ]
+        }
+      ],
+      "chapters": 12,
+      "hidden": true,
+      "counts": {
+        "en": 6,
+        "pa": 6
+      },
+      "pages": {
+        "en": "study-history.html",
+        "pa": "pa/study-history.html"
+      },
+      "page": "study-history.html"
+    },
+    {
       "id": "polity",
       "name": "Polity",
       "icon": "⚖️",
       "color": "#6366f1",
       "description": "The Constitution, Parliament, judiciary and panchayati raj.",
-      "order": 8,
+      "order": 9,
       "count": 14,
       "newest": "2026-12-14",
       "totalSize": 26754636,
@@ -2483,180 +2657,6 @@
         "pa": "pa/study-polity.html"
       },
       "page": "study-polity.html"
-    },
-    {
-      "id": "history",
-      "name": "History",
-      "icon": "📜",
-      "color": "#f59e0b",
-      "description": "Ancient, medieval and modern India with the freedom movement.",
-      "order": 9,
-      "count": 12,
-      "newest": "2026-12-20",
-      "totalSize": 31724635,
-      "languages": [
-        {
-          "id": "pa",
-          "name": "Punjabi",
-          "native": "ਪੰਜਾਬੀ",
-          "flag": "🇵🇺",
-          "count": 6,
-          "chapters": [
-            {
-              "id": "modern-history/Chapter 01 - Arrival of European in India",
-              "name": "ਅਧਿਆਇ 01: ਭਾਰਤ ਵਿੱਚ ਯੂਰਪੀਅਨਾਂ ਦਾ ਆਗਮਨ",
-              "parts": [
-                {
-                  "file": "material-arrival-of-europeans-in-india-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 8
-            },
-            {
-              "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
-              "name": "ਅਧਿਆਇ 02: ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਦਾ ਵਿਸਥਾਰ",
-              "parts": [
-                {
-                  "file": "material-east-india-company-expansion-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 11
-            },
-            {
-              "id": "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
-              "name": "ਅਧਿਆਇ 03: ਪ੍ਰਸ਼ਾਸਕੀ ਨੀਤੀ ਰਾਹੀਂ ਬ੍ਰਿਟਿਸ਼ ਸਰਵਉੱਚਤਾ ਦਾ ਵਿਸਥਾਰ",
-              "parts": [
-                {
-                  "file": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 6
-            },
-            {
-              "id": "modern-history/Chapter 04 - 1857 Revolt",
-              "name": "ਅਧਿਆਇ 04: 1857 ਦੀ ਬਗਾਵਤ",
-              "parts": [
-                {
-                  "file": "material-1857-revolt-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 8
-            },
-            {
-              "id": "modern-history/Chapter 05 - Government Administration After 1857",
-              "name": "ਅਧਿਆਇ 05: 1857 ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਪ੍ਰਸ਼ਾਸਨ",
-              "parts": [
-                {
-                  "file": "material-government-administration-after-1857-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 5
-            },
-            {
-              "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
-              "name": "ਅਧਿਆਇ 06: ਕਾਂਗਰਸ ਤੋਂ ਪਹਿਲਾਂ ਦੀਆਂ ਰਾਜਨੀਤਿਕ ਸੰਸਥਾਵਾਂ",
-              "parts": [
-                {
-                  "file": "material-political-associations-before-indian-national-congress-notes-pun.html",
-                  "n": 1
-                }
-              ],
-              "pages": 5
-            }
-          ]
-        },
-        {
-          "id": "en",
-          "name": "English",
-          "native": "English",
-          "flag": "🇬🇧",
-          "count": 6,
-          "chapters": [
-            {
-              "id": "modern-history/Chapter 01 - Arrival of European in India",
-              "name": "Chapter 01: Arrival of European in India",
-              "parts": [
-                {
-                  "file": "material-arrival-of-europeans-in-india-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 8
-            },
-            {
-              "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
-              "name": "Chapter 02: Expansion of English East India Company in India",
-              "parts": [
-                {
-                  "file": "material-east-india-company-expansion-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 11
-            },
-            {
-              "id": "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
-              "name": "Chapter 03: Extension of British Paramountcy Through",
-              "parts": [
-                {
-                  "file": "material-british-paramountcy-administrative-policy-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 6
-            },
-            {
-              "id": "modern-history/Chapter 04 - 1857 Revolt",
-              "name": "Chapter 04: 1857 Revolt",
-              "parts": [
-                {
-                  "file": "material-1857-revolt-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 7
-            },
-            {
-              "id": "modern-history/Chapter 05 - Government Administration After 1857",
-              "name": "Chapter 05: Government Administration After 1857",
-              "parts": [
-                {
-                  "file": "material-government-administration-after-1857-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 5
-            },
-            {
-              "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
-              "name": "Chapter 06: Political Association Before Indian National",
-              "parts": [
-                {
-                  "file": "material-political-associations-before-indian-national-congress-notes-eng.html",
-                  "n": 1
-                }
-              ],
-              "pages": 3
-            }
-          ]
-        }
-      ],
-      "chapters": 12,
-      "hidden": true,
-      "counts": {
-        "en": 6,
-        "pa": 6
-      },
-      "pages": {
-        "en": "study-history.html",
-        "pa": "pa/study-history.html"
-      },
-      "page": "study-history.html"
     },
     {
       "id": "geography",
