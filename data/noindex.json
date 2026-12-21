@@ -9,7 +9,13 @@
     "archive-category-punjabi.html",
     "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
     "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-    "pyq-psssb-forest-guard-lab-attendant-combined-paper.html"
+    "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+    "pa/subject-quant.html",
+    "pa/subject-computer.html",
+    "pa/subject-reasoning.html",
+    "pa/subject-current-affairs.html",
+    "pa/subject-gk.html",
+    "pa/subject-punjabi.html"
   ],
   "emptyHubs": [],
   "patterns": [
