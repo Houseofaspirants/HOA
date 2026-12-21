@@ -782,22 +782,6 @@ const HOA = (() => {
       return i < 0 ? 99 : i;
     };
 
-    /* Study's material column is the pipeline's HOA-NAV block after the
-       de-duplication above has taken its practice and current-affairs links:
-       when one link is left, it reads better as the panel's "all" foot than
-       as a column of one. */
-    const matCol = head.querySelector("[data-study-material-col]");
-    const matLinks = matCol ? matCol.querySelectorAll("a") : [];
-    if (matCol && matLinks.length <= 1) {
-      const a = matLinks[0];
-      if (a) {
-        a.className = "nav-mega-foot";
-        a.insertAdjacentText("beforeend", " →");
-        matCol.parentElement?.appendChild(a);
-      }
-      matCol.setAttribute("hidden", "");
-    }
-
     const examPanel = head.querySelector("[data-exam-menu]");
     const pyqPanel = head.querySelector("[data-pyq-menu]");
     const hubsP = getJson("data/exam-hubs.json");
@@ -856,6 +840,43 @@ const HOA = (() => {
       document.addEventListener("hoa:lang", paint);
     });
 
+    /* GK FLYOUT. The GK topics are not a standing column: they open beside
+       the "General Knowledge" row of By subject while the pointer (or
+       keyboard focus) is on that row or on the flyout itself, and close as
+       soon as it rests on another subject or leaves the panel. */
+    const wireGkFlyout = (/** @type {Element} */ flyEl) => {
+      const fly = /** @type {HTMLElement} */ (flyEl);
+      const panel = /** @type {HTMLElement | null} */ (fly.parentElement);
+      const list = panel && /** @type {HTMLElement | null} */ (panel.querySelector("[data-subject-list]"));
+      const row = list && /** @type {HTMLElement | null} */ (list.querySelector('a[data-nav-study="gk"], a[data-nav="gk"]'));
+      if (!panel || !list || !row) return;
+      row.classList.add("nav-has-sub");
+      row.setAttribute("aria-haspopup", "true");
+      if (!row.querySelector(".nav-sub-caret")) {
+        row.insertAdjacentHTML("beforeend", '<span class="nav-sub-caret" aria-hidden="true">›</span>');
+      }
+      if (panel.dataset.gkWired) return;
+      panel.dataset.gkWired = "1";
+      const show = (/** @type {boolean} */ open) => {
+        if (open) {
+          fly.style.left = `${list.offsetLeft + list.offsetWidth}px`;
+          fly.style.top = `${Math.max(0, row.offsetTop - 14)}px`;
+        }
+        fly.classList.toggle("is-open", open);
+        row.classList.toggle("is-active", open);
+        row.setAttribute("aria-expanded", String(open));
+      };
+      const track = (/** @type {Event} */ e) => {
+        const t = /** @type {Element} */ (e.target);
+        if (row.contains(t)) show(true);
+        else if (!fly.contains(t) && t.closest("a")) show(false);
+      };
+      panel.addEventListener("mouseover", track);
+      panel.addEventListener("focusin", track);
+      panel.addEventListener("mouseleave", () => show(false));
+      panel.closest("[data-nav-drop]")?.addEventListener("mouseleave", () => show(false));
+    };
+
     /* General Knowledge, one level deeper. Study: the GK chapters' own
        shelves (rows the GK hierarchy claims in study-manifest.json). MCQs: the
        GK categories that hold at least one quiz (data/index.json). */
@@ -869,6 +890,7 @@ const HOA = (() => {
         studyGk.insertAdjacentHTML("beforeend", subs.map((r) =>
           `<a href="${esc(noHtml(r.pages[lang] || r.pages.en))}"><span class="nav-ico" aria-hidden="true">${esc(r.icon || "📚")}</span> <span class="nav-item-label">${esc(tr(r.name))}</span><span class="cnt">${esc(String(r.count))}</span></a>`).join(""));
         studyGk.removeAttribute("hidden");
+        wireGkFlyout(studyGk);
       };
       paint();
       document.addEventListener("hoa:lang", paint);
@@ -885,6 +907,7 @@ const HOA = (() => {
         mcqGk.insertAdjacentHTML("beforeend", cats.map(({ c, n }) =>
           `<a href="${esc(hubHref(gk, c))}"><span class="nav-item-label">${esc(tr(c.name))}</span><span class="cnt">${n}</span></a>`).join(""));
         mcqGk.removeAttribute("hidden");
+        wireGkFlyout(mcqGk);
       };
       paint();
       document.addEventListener("hoa:lang", paint);
@@ -931,7 +954,7 @@ const HOA = (() => {
               <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
                    stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
             </button>
-            <div class="nav-drop-menu nav-cols nav-mega nav-mega-3">
+            <div class="nav-drop-menu nav-cols nav-mega nav-mega-1 nav-has-flyout">
               <div class="nav-col" data-subject-list data-subject-base="study-">
                 <span class="nav-col-head" data-i18n="By subject">By subject</span>
                 ${STUDY_SUBJECT_LINKS.map(
@@ -942,8 +965,12 @@ const HOA = (() => {
               <div class="nav-col nav-col-gk" data-gk-menu="study" hidden>
                 <span class="nav-col-head" data-i18n="General Knowledge topics">General Knowledge topics</span>
               </div>
-              <div class="nav-col" data-study-material-col>
-                <span class="nav-col-head" data-i18n="Study material">Study material</span>
+              <!-- The pipeline still writes its Study links between these
+                   markers, but the owner keeps them out of the Study menu
+                   (Topper's Diary has its own door; the footer indexes the
+                   rest). A <template> is inert: its links never render and
+                   the de-duplication below never sees them. -->
+              <template data-study-material-col>
                 <!-- HOA-NAV:menu -->
                 <a data-nav="notes" href="study-material"><span data-i18n="Study Material">Study Material</span></a>
                 <a data-nav="ca" href="current-affairs"><span data-i18n="Monthly Current Affairs">Monthly Current Affairs</span></a>
@@ -953,7 +980,7 @@ const HOA = (() => {
                 <a data-nav="blogs" href="blogs"><span data-i18n="Topper's Diary">Topper's Diary</span></a>
                 <a data-nav="archives" href="archives"><span data-i18n="Archives">Archives</span></a>
                 <!-- /HOA-NAV:menu -->
-              </div>
+              </template>
             </div>
           </li>
 
@@ -968,7 +995,7 @@ const HOA = (() => {
               <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
                    stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
             </button>
-            <div class="nav-drop-menu nav-cols nav-practice nav-mega nav-mega-3">
+            <div class="nav-drop-menu nav-cols nav-practice nav-mega nav-mega-2 nav-has-flyout">
               <div class="nav-col" data-subject-list>
                 <span class="nav-col-head" data-i18n="By subject">By subject</span>
                 ${SUBJECT_LINKS.map(

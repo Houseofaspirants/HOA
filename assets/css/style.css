@@ -2876,6 +2876,7 @@ a.chain-step:hover { border-color: var(--brand); color: var(--brand); }
     grid-template-columns: repeat(var(--mega-cols, 2), minmax(0, 1fr));
     width: min(calc(var(--mega-cols, 2) * 248px + 28px), calc(100vw - 24px));
   }
+  .nav-mega-1 { --mega-cols: 1; }
   .nav-mega-2 { --mega-cols: 2; }
   .nav-mega-3 { --mega-cols: 3; }
   .nav-mega-4 { --mega-cols: 4; }
@@ -2903,6 +2904,24 @@ a.chain-step:hover { border-color: var(--brand); color: var(--brand); }
     border-top: 1px solid var(--border); border-radius: 0 0 10px 10px !important;
     color: var(--brand) !important; font-weight: 700;
   }
+  /* GK flyout (Study, MCQs): the GK topics open beside the "General
+     Knowledge" row only while it is hovered or focused (core.js
+     wireGkFlyout). The panel lets it hang outside its own box. */
+  .nav-drop-menu.nav-has-flyout { overflow: visible; }
+  .nav-mega .nav-col.nav-col-gk {
+    display: none; position: absolute; z-index: 2;
+    width: 260px; padding: 14px; margin-left: 6px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: 0 18px 48px -12px rgba(15, 23, 42, 0.22), 0 4px 12px -4px rgba(15, 23, 42, 0.08);
+  }
+  .nav-mega .nav-col.nav-col-gk.is-open:not([hidden]) { display: flex; }
+  /* a bridge over the 6px gap so the pointer never falls between row and flyout */
+  .nav-mega .nav-col.nav-col-gk::before {
+    content: ""; position: absolute; top: 0; bottom: 0; left: -8px; width: 8px;
+  }
+  .nav-mega a.nav-has-sub.is-active { background: var(--surface-2); color: var(--text); }
+  .nav-sub-caret { order: 9; margin-left: 6px; font-size: 1.1rem; line-height: 1; color: var(--muted); }
+  .nav-has-sub > .nav-item-label, .nav-has-sub > span[data-i18n] { margin-right: auto; }
   /* Topper's Diary "Start here" card. */
   .nav-mega a.nav-feature {
     display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: start;
