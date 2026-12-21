@@ -1035,6 +1035,8 @@ if CONTENT_MANIFEST.exists():
                         if (ROOT / parent).exists() else "")
                 if not linked:
                     errors.append(f"{f}: not linked from {' or '.join(parents)}")
+            elif f in NOINDEX_PAGES:
+                pass      # a noindex page (an empty subject) needs no inbound link
             elif f.startswith(("study-", "pa/study-")):
                 # Study section pages hang off each other: the subject row on
                 # every one, the GK hub's category cards and a subject page's
