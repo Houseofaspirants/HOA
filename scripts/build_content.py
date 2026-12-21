@@ -6582,8 +6582,8 @@ def _study_note_li(rec, lang):
 STUDY_TPL_UI = {
     "en": {"read": "Read online", "pdf": "PDF", "ch": "Chapter", "updated": "Last updated",
            "about": "About {name}", "topics": "What you will study",
-           "topics_p": "The full {name} syllabus, grouped by topic. Chapters already "
-                       "published are linked; the rest are on their way.",
+           "topics_p": "The full {name} syllabus, grouped by topic. "
+                       "Chapters with a link open as notes you can read online.",
            "weight": "Weight in government exams", "study": "How to study {name}",
            "soon": "Coming soon", "complete": "Complete notes",
            "complete_p": "Every chapter in one file, for revision.",
@@ -6591,8 +6591,8 @@ STUDY_TPL_UI = {
            "head": ("Exam", "Weight", "What gets asked"), "ad": "Advertisement"},
     "pa": {"read": "ਆਨਲਾਈਨ ਪੜ੍ਹੋ", "pdf": "PDF", "ch": "ਅਧਿਆਇ", "updated": "ਆਖ਼ਰੀ ਅੱਪਡੇਟ",
            "about": "{name} ਬਾਰੇ", "topics": "ਤੁਸੀਂ ਕੀ ਪੜ੍ਹੋਗੇ",
-           "topics_p": "{name} ਦਾ ਪੂਰਾ ਸਿਲੇਬਸ, ਵਿਸ਼ੇ ਅਨੁਸਾਰ। ਜੋ ਅਧਿਆਇ ਛਪ ਚੁੱਕੇ ਹਨ ਉਹ "
-                       "ਲਿੰਕ ਹਨ; ਬਾਕੀ ਜਲਦੀ ਆ ਰਹੇ ਹਨ।",
+           "topics_p": "{name} ਦਾ ਪੂਰਾ ਸਿਲੇਬਸ, ਵਿਸ਼ੇ ਅਨੁਸਾਰ। "
+                       "ਲਿੰਕ ਵਾਲੇ ਅਧਿਆਇ ਆਨਲਾਈਨ ਪੜ੍ਹਨ ਲਈ ਖੁੱਲ੍ਹਦੇ ਹਨ।",
            "weight": "ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਮਹੱਤਤਾ", "study": "{name} ਕਿਵੇਂ ਪੜ੍ਹੀਏ",
            "soon": "ਜਲਦੀ ਆ ਰਿਹਾ", "complete": "ਪੂਰੇ ਨੋਟਸ",
            "complete_p": "ਸਾਰੇ ਅਧਿਆਇ ਇੱਕੋ ਫ਼ਾਈਲ ਵਿੱਚ, ਦੁਹਰਾਈ ਲਈ।",
@@ -6653,16 +6653,18 @@ def study_fixed_sections(cfg, lang, name, by_num):
             c = by_num.get(key)
             label = str(entry.get(lang) or entry.get("en")
                         or (c["title"] if c else num))
-            if not num:                      # a line of the syllabus with no number yet
-                lis.append(f'<li class="is-soon">{esc(label)} '
-                           f'<span class="topic-soon">{u["soon"]}</span></li>')
+            # The full syllabus stays listed so a reader sees what the subject
+            # covers. Published chapters are links; the others are plain lines
+            # with no "coming soon" badge (that wording reads as unfinished).
+            if not num:
+                lis.append(f'<li class="is-soon">{esc(label)}</li>')
                 continue
             if c:
                 lis.append(f'<li><a href="{esc(c["read"])}"><span class="topic-num">'
                            f'{esc(num)}</span> {esc(label)}</a></li>')
             else:
                 lis.append(f'<li class="is-soon"><span class="topic-num">{esc(num)}</span> '
-                           f'{esc(label)} <span class="topic-soon">{u["soon"]}</span></li>')
+                           f'{esc(label)}</li>')
         topic_html.append(f'<div class="topic-group"><h3>{esc(topic.get(lang) or topic.get("en") or "")}'
                           f'</h3><ul>{"".join(lis)}</ul></div>')
     head_row = "| " + " | ".join(u["head"]) + " |\n|---|---|---|\n"
@@ -6835,7 +6837,9 @@ def study_section_page(p, by_file, rows_by_id):
                 n = sub["counts"]["pa" if sub["pages"][lang].startswith("pa/") else "en"]
                 cname = (STUDY_SUBJECT_PA.get(folder) or STUDY_GK_PA.get(cat["id"])
                          or cat["name"]) if lang == "pa" else cat["name"]
-                meta = f'{n} {t["notes"] if n != 1 else t["note"]}' if n else t["soon"]
+                if not n:                    # no notes yet: no card, no empty page to open
+                    continue
+                meta = f'{n} {t["notes"] if n != 1 else t["note"]}'
                 cards.append(f'<a class="card card-pad reveal" href="{esc(sub["pages"][lang])}">'
                              f'<span class="eyebrow">{esc(meta)}</span>'
                              f'<h3>{esc(sub.get("icon") or "")} {esc(cname)}</h3>'
@@ -6843,6 +6847,8 @@ def study_section_page(p, by_file, rows_by_id):
                 if n:
                     items.append((cname, f"{DOMAIN}/{sub['pages'][lang][:-5]}"))
             rname = STUDY_GK_PA.get(reg["id"], reg["name"]) if lang == "pa" else reg["name"]
+            if not cards:
+                continue
             blocks.append(f"""    <section class="section" style="padding-top:0">
       <div class="container">
         <div class="section-head reveal"><div><h2>{esc(rname)}</h2></div></div>
@@ -7567,7 +7573,7 @@ def hub_page(coll, cfg, items, index, exams, pyq_exams=(), ca_section=None):
             return (f'<a class="card card-pad reveal" href="{esc(e["file"])}">'
                     f'<span class="eyebrow">📁 {esc(e["organization"])}</span>'
                     f'<h3>{esc(e["title"])}</h3>'
-                    f'<p class="text-sm muted">{esc(years) or "Papers coming soon"}</p>'
+                    f'<p class="text-sm muted">{esc(years)}</p>'
                     f'<p class="text-sm">{e["count"]} paper'
                     f'{"s" if e["count"] != 1 else ""} · {e["count"] + e.get("keyFiles", e["keys"])} PDFs</p>'
                     f'<p class="ilink">'

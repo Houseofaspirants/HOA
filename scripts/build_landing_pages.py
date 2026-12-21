@@ -3065,6 +3065,8 @@ def chapter_browser(s, lang="en", src=""):
             link_record(src, "subject-pa" if pa else "subject", href,
                         "category-pa" if pa and ch["href_pa"] else "category", title)
     soon_html = ""
+    # The rest of the syllabus stays listed, under a neutral heading: a
+    # "Coming soon" label makes the page look unfinished.
     if soon:
         items = []
         for ch in soon:
@@ -3075,7 +3077,7 @@ def chapter_browser(s, lang="en", src=""):
             if src and ch["href"]:
                 link_record(src, "subject-pa" if pa else "subject", ch["href"], "category", title)
         soon_html = ('        <div class="chx-soon">\n'
-                     f'          <span class="chx-soon-head">{"ਜਲਦੀ ਆ ਰਹੇ ਅਧਿਆਇ" if pa else "Coming soon"}'
+                     f'          <span class="chx-soon-head">{"ਸਿਲੇਬਸ ਦੇ ਹੋਰ ਅਧਿਆਇ" if pa else "More in the syllabus"}'
                      f' <span class="chx-count">{len(soon)}</span></span>\n'
                      f'          <ul>{"".join(items)}</ul>\n'
                      '        </div>')
