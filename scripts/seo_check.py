@@ -2133,7 +2133,10 @@ if landing_pages:
         if own == "en":
             n_pairs_all += 1
             if 'content="noindex' not in h:
-                for u_ in (en_url, pa_url):
+                # A Punjabi twin kept out of the index (data/noindex.json) is
+                # also kept out of the sitemap; only the English URL must be in it.
+                twin_noindex = 'content="noindex' in read_audit_source(twin, encoding="utf-8")
+                for u_ in ((en_url,) if twin_noindex else (en_url, pa_url)):
                     if u_ not in locs:
                         errors.append(f"{rel}: language pair URL missing from sitemap ({u_})")
     notes.append(f"languages: {n_pairs_all} en/pa page pair(s) link both ways")

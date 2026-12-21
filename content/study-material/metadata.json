@@ -6,7 +6,7 @@
       "short": "GK",
       "icon": "🏛️",
       "color": "#6366f1",
-      "order": 6,
+      "order": 1,
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "regions": [
         {
@@ -125,42 +125,42 @@
       "name": "Computer",
       "icon": "💻",
       "color": "#8b5cf6",
-      "order": 1,
+      "order": 6,
       "description": "MS Office, Internet, Networking, OS, AI Basics and Cyber Security."
     },
     "english": {
       "name": "English",
       "icon": "Aa",
       "color": "#10b981",
-      "order": 2,
+      "order": 5,
       "description": "Grammar, Vocabulary, Idioms, One Word and Error Detection."
     },
     "punjabi": {
       "name": "Punjabi",
       "icon": "ਸ",
       "color": "#ec4899",
-      "order": 3,
+      "order": 4,
       "description": "ਵਿਆਕਰਨ, ਮੁਹਾਵਰੇ, ਅਖਾਣ, ਸ਼ਬਦ-ਭੰਡਾਰ ਅਤੇ ਪੰਜਾਬੀ ਸਾਹਿਤ।"
     },
     "reasoning": {
       "name": "Reasoning",
       "icon": "🧠",
       "color": "#f59e0b",
-      "order": 4,
+      "order": 3,
       "description": "Analogy, Coding, Blood Relations, Syllogism and Puzzles."
     },
     "quant": {
       "name": "Quantitative Aptitude",
       "icon": "➗",
       "color": "#0ea5e9",
-      "order": 5,
+      "order": 2,
       "description": "Percentage, Profit & Loss, Time Speed Distance, DI and Arithmetic."
     },
     "gk": {
       "name": "General Knowledge",
       "icon": "🏛️",
       "color": "#6366f1",
-      "order": 6,
+      "order": 1,
       "description": "Static GK, Punjab GK, firsts, awards, books and important days."
     },
     "polity": {

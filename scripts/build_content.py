@@ -8223,7 +8223,7 @@ def nav_lines(kind):
     return out
 
 
-def patch_core_nav():
+def patch_core_nav(rec_records=()):
     """Regenerate the header menu, drawer and footer Study links from HUBS.
 
     Navigation is data, not markup: the three blocks between HOA-NAV markers in
@@ -8245,6 +8245,19 @@ def patch_core_nav():
         lines = nav_lines(kind)
         out = pre + start + "\n" + "\n".join(ws + ln for ln in lines) + \
             "\n" + ws + end + post
+    # The Recruitment dropdown: its folders and newest pages come from the
+    # recruitment records (scripts/recruitment_engine.py nav_menu()).
+    start, end = "<!-- HOA-NAV:recruit -->", "<!-- /HOA-NAV:recruit -->"
+    if start not in out or end not in out:
+        err(f"assets/js/core.js: navigation marker {start!r} missing - "
+            f"restore it before running the content build")
+        return
+    pre, rest = out.split(start, 1)
+    head_, post = rest.split(end, 1)
+    ws = re.search(r"[ \t]*$", head_).group(0)
+    out = pre + start + "\n" + "\n".join(
+        ws + ln for ln in recruitment_engine.nav_menu(list(rec_records))) + \
+        "\n" + ws + end + post
     # The front end's file host follows data/site.json -> files.pdfBase too.
     out, n = re.subn(r'const FILES_BASE = "[^"]*";',
                      f'const FILES_BASE = {json.dumps(PDF_BASE)};', out, count=1)
@@ -9648,7 +9661,7 @@ def main():
                 quiz_titles=_quiz_titles(index, landing))
 
     # ---- navigation -------------------------------------------------------
-    patch_core_nav()
+    patch_core_nav(all_records["recruitment"] + punjabi["recruitment"])
 
     # ---- Phase 2 artefacts ------------------------------------------------
     write_search_index(rendered, index, pyq_exams)

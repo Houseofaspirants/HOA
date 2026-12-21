@@ -1013,7 +1013,7 @@ def updates_feed(recs, limit=12):
             f'<time datetime="{esc(date)}">{esc(fmt(date, "en"))}</time></div>'
             f'<h3><a href="{esc(r["file"])}#updates">{esc(upd.get("title"))}</a></h3>'
             f'<p class="muted">{esc(r["title"])}</p></li>')
-    return f"""<div class="rec-feed" data-upd-feed>
+    return f"""<div class="rec-feed" id="latest-updates" data-upd-feed>
           <div class="section-head reveal"><div>
             <span class="eyebrow">Admit cards · answer keys · results</span>
             <h2>Latest recruitment updates</h2>
@@ -1053,6 +1053,34 @@ def directory(records, pa_files):
                        "Each page is written from the official notification: vacancies by "
                        "category, fee, age with an age checker, dates, selection, syllabus "
                        "and the PDF itself.", True))
+
+
+def nav_menu(records, latest=5):
+    """The header's Recruitment dropdown (the HOA-NAV:recruit block of
+    assets/js/core.js): the folders that exist, the newest recruitments and,
+    once a board has published one, a link to the latest updates."""
+    recs = _english(records)
+    folders = [lvl for lvl in FOLDERS if folder_records(records, lvl)]
+    cols = []
+    links = "".join(
+        f'<a href="{FOLDERS[l]["path"]}/"><span class="nav-ico" aria-hidden="true">{FOLDERS[l]["icon"]}</span> '
+        f'<span data-i18n="{esc(FOLDERS[l]["name"])}">{esc(FOLDERS[l]["name"])}</span></a>'
+        for l in folders)
+    has_upd = any(update_rows(r["meta"]) for r in recs)
+    if has_upd:
+        links += ('<a href="recruitment#latest-updates"><span class="nav-ico" aria-hidden="true">\U0001f514</span> '
+                  '<span data-i18n="Admit cards, answer keys, results">Admit cards, answer keys, results</span></a>')
+    cols.append('<div class="nav-col"><span class="nav-col-head" data-i18n="By level">By level</span>'
+                + links + '</div>')
+    newest = sorted(recs, key=lambda r: (str(r.get("published") or ""), key_date(r["meta"], "last")),
+                    reverse=True)[:latest]
+    if newest:
+        cols.append('<div class="nav-col"><span class="nav-col-head" data-i18n="Latest recruitments">Latest recruitments</span>'
+                    + "".join(f'<a href="{esc(r["file"][:-5] if r["file"].endswith(".html") else r["file"])}">{esc(r["title"])}</a>'
+                              for r in newest) + '</div>')
+    return [f'<div class="nav-drop-menu nav-mega nav-mega-{len(cols)}">'] + cols + [
+        '<a class="nav-mega-foot" data-nav="recruitment" href="recruitment">'
+        '<span data-i18n="All recruitments">All recruitments</span> →</a>', '</div>']
 
 
 def folder_records(records, level):

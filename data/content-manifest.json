@@ -2190,42 +2190,6 @@
       "description": "Punjab government jobs and apprenticeships: PSPCL, PSTCL, district courts and state boards, each with vacancies, fee, age and dates from the official notice."
     },
     {
-      "file": "study-computer.html",
-      "url": "https://houseofaspirants.in/study-computer",
-      "title": "Computer Study Notes in English - PDFs",
-      "description": "Free chapter-wise Computer notes in English for Punjab Police, PSSSB and other government exams. Read online or download the PDF, no sign-up needed."
-    },
-    {
-      "file": "pa/study-computer.html",
-      "url": "https://houseofaspirants.in/pa/study-computer",
-      "title": "ਕੰਪਿਊਟਰ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ - PDF",
-      "description": "ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਕੰਪਿਊਟਰ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ, ਕੋਈ ਸਾਈਨ-ਅੱਪ ਨਹੀਂ।"
-    },
-    {
-      "file": "study-english.html",
-      "url": "https://houseofaspirants.in/study-english",
-      "title": "English Study Notes - PDFs",
-      "description": "Free chapter-wise English grammar and vocabulary notes for Punjab Police, PSSSB and other government exams, explained simply. Read online or download."
-    },
-    {
-      "file": "pa/study-punjabi.html",
-      "url": "https://houseofaspirants.in/pa/study-punjabi",
-      "title": "ਪੰਜਾਬੀ ਦੇ ਨੋਟਸ - PDF",
-      "description": "PSSSB, ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ ਪੰਜਾਬੀ ਯੋਗਤਾ ਪੇਪਰ ਲਈ ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਸੌਖੀ ਭਾਸ਼ਾ ਵਿੱਚ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ।"
-    },
-    {
-      "file": "study-reasoning.html",
-      "url": "https://houseofaspirants.in/study-reasoning",
-      "title": "Reasoning Study Notes in English - PDFs",
-      "description": "Free chapter-wise Reasoning notes with tricks and solved examples for Punjab Police, PSSSB, Banking and SSC exams. Read online or download the PDF."
-    },
-    {
-      "file": "study-quant.html",
-      "url": "https://houseofaspirants.in/study-quant",
-      "title": "Quantitative Aptitude Study Notes in English - PDFs",
-      "description": "Free chapter-wise Maths notes with formulas, shortcuts and solved examples for Punjab Police, PSSSB, Banking and SSC exams. Read online or download."
-    },
-    {
       "file": "study-gk.html",
       "url": "https://houseofaspirants.in/study-gk",
       "title": "General Knowledge Study Notes - India GK and Punjab GK",
@@ -2238,6 +2202,42 @@
       "title": "ਜਨਰਲ ਨਾਲਿਜ (GK) ਦੇ ਨੋਟਸ - ਭਾਰਤ GK ਅਤੇ ਪੰਜਾਬ GK",
       "description": "ਪੰਜਾਬ GK, ਭਾਰਤੀ ਇਤਿਹਾਸ, ਰਾਜ-ਵਿਵਸਥਾ ਅਤੇ ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ। ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।",
       "noindex": true
+    },
+    {
+      "file": "study-quant.html",
+      "url": "https://houseofaspirants.in/study-quant",
+      "title": "Quantitative Aptitude Study Notes in English - PDFs",
+      "description": "Free chapter-wise Maths notes with formulas, shortcuts and solved examples for Punjab Police, PSSSB, Banking and SSC exams. Read online or download."
+    },
+    {
+      "file": "study-reasoning.html",
+      "url": "https://houseofaspirants.in/study-reasoning",
+      "title": "Reasoning Study Notes in English - PDFs",
+      "description": "Free chapter-wise Reasoning notes with tricks and solved examples for Punjab Police, PSSSB, Banking and SSC exams. Read online or download the PDF."
+    },
+    {
+      "file": "pa/study-punjabi.html",
+      "url": "https://houseofaspirants.in/pa/study-punjabi",
+      "title": "ਪੰਜਾਬੀ ਦੇ ਨੋਟਸ - PDF",
+      "description": "PSSSB, ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ ਪੰਜਾਬੀ ਯੋਗਤਾ ਪੇਪਰ ਲਈ ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਸੌਖੀ ਭਾਸ਼ਾ ਵਿੱਚ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ।"
+    },
+    {
+      "file": "study-english.html",
+      "url": "https://houseofaspirants.in/study-english",
+      "title": "English Study Notes - PDFs",
+      "description": "Free chapter-wise English grammar and vocabulary notes for Punjab Police, PSSSB and other government exams, explained simply. Read online or download."
+    },
+    {
+      "file": "study-computer.html",
+      "url": "https://houseofaspirants.in/study-computer",
+      "title": "Computer Study Notes in English - PDFs",
+      "description": "Free chapter-wise Computer notes in English for Punjab Police, PSSSB and other government exams. Read online or download the PDF, no sign-up needed."
+    },
+    {
+      "file": "pa/study-computer.html",
+      "url": "https://houseofaspirants.in/pa/study-computer",
+      "title": "ਕੰਪਿਊਟਰ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ - PDF",
+      "description": "ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਕੰਪਿਊਟਰ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ, ਕੋਈ ਸਾਈਨ-ਅੱਪ ਨਹੀਂ।"
     },
     {
       "file": "study-polity.html",

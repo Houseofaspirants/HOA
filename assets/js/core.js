@@ -276,6 +276,13 @@ const HOA = (() => {
     "Exams": "ਪ੍ਰੀਖਿਆਵਾਂ",
     "Live Sessions": "ਲਾਈਵ ਸੈਸ਼ਨ",
     "Recruitment": "ਭਰਤੀ",
+    "By level": "ਪੱਧਰ ਮੁਤਾਬਕ",
+    "Latest recruitments": "ਨਵੀਆਂ ਭਰਤੀਆਂ",
+    "All recruitments": "ਸਾਰੀਆਂ ਭਰਤੀਆਂ",
+    "Central Government Jobs": "ਕੇਂਦਰ ਸਰਕਾਰ ਦੀਆਂ ਨੌਕਰੀਆਂ",
+    "Punjab Government Jobs": "ਪੰਜਾਬ ਸਰਕਾਰ ਦੀਆਂ ਨੌਕਰੀਆਂ",
+    "Other States Government Jobs": "ਹੋਰ ਰਾਜਾਂ ਦੀਆਂ ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ",
+    "Admit cards, answer keys, results": "ਐਡਮਿਟ ਕਾਰਡ, ਆਂਸਰ ਕੀ, ਨਤੀਜੇ",
     "PDFs": "PDFs",
     "Blog": "ਬਲੌਗ",
     "Topper's Diary": "ਟੌਪਰ ਦੀ ਡਾਇਰੀ",
@@ -913,34 +920,6 @@ const HOA = (() => {
       <nav class="main-nav" aria-label="Primary">
         <ul class="nav-list">
           <li><a class="nav-link" data-nav="home" href="./"><span data-i18n="Home">Home</span></a></li>
-          <li><a class="nav-link" data-nav="rank-2-blueprint" href="rank-2-blueprint"><span data-i18n="Rank 2 Blueprint">Rank 2 Blueprint</span></a></li>
-          <!-- Topper's Diary: first-hand SI Rank 2 preparation posts (content/blogs),
-               promoted out of the Study menu to its own top-level door. -->
-          <li class="nav-drop" data-nav-drop>
-            <button class="nav-link nav-drop-btn" data-nav="blogs" aria-haspopup="true" aria-expanded="false">
-              <span data-i18n="Topper's Diary">Topper's Diary</span>
-              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
-                   stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-            </button>
-            <div class="nav-drop-menu nav-mega nav-mega-2">
-              <div class="nav-col">
-                <span class="nav-col-head" data-i18n="Read by topic">Read by topic</span>
-                ${DIARY_TOPICS.slice(1).map(
-                  ([id, icon, name]) =>
-                    `<a href="blogs#topic-${id}"><span class="nav-ico" aria-hidden="true">${icon}</span> <span data-i18n="${name}">${name}</span></a>`
-                ).join("")}
-              </div>
-              <div class="nav-col">
-                <span class="nav-col-head" data-i18n="Start here">Start here</span>
-                <a class="nav-feature" href="blogs#topic-story">
-                  <span class="nav-feature-ico" aria-hidden="true">🏁</span>
-                  <span class="nav-feature-title" data-i18n="My journey to SI Rank 2">My journey to SI Rank 2</span>
-                  <span class="nav-feature-text" data-i18n="How I prepared, what worked, and what I would change.">How I prepared, what worked, and what I would change.</span>
-                </a>
-              </div>
-              <a class="nav-mega-foot" data-nav="blogs" href="blogs"><span data-i18n="All diary posts">All diary posts</span> →</a>
-            </div>
-          </li>
 
           <!-- STUDY — learning only. Column 1 is the subject tree opening the
                Study renderer; column 2 is the material the content build
@@ -1017,6 +996,16 @@ const HOA = (() => {
                Exam Pattern & Syllabus sit here at the top level (not in the
                Practice / Study dropdowns) so they are one click away. -->
           <li><a class="nav-link" data-nav="mock" href="mock"><span data-i18n="Mock Tests">Mock Tests</span></a></li>
+          <li class="nav-drop" data-nav-drop>
+            <button class="nav-link nav-drop-btn" data-nav="pyq" aria-haspopup="true" aria-expanded="false">
+              <span data-i18n="Previous Year Papers">Previous Year Papers</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-drop-menu nav-mega nav-mega-4" data-pyq-menu>
+              <a class="nav-mega-foot" data-nav="pyq" href="pyq"><span data-i18n="All previous year papers">All previous year papers</span> →</a>
+            </div>
+          </li>
           <!-- EXAMS and PREVIOUS YEAR PAPERS open a board-by-board panel.
                The columns are filled from data/exam-hubs.json and
                data/pyq-manifest.json (fillExamMenus), so a new exam page or
@@ -1032,20 +1021,51 @@ const HOA = (() => {
               <a class="nav-mega-foot" data-nav="strategy" href="exams"><span data-i18n="All exams">All exams</span> →</a>
             </div>
           </li>
-          <li class="nav-drop" data-nav-drop>
-            <button class="nav-link nav-drop-btn" data-nav="pyq" aria-haspopup="true" aria-expanded="false">
-              <span data-i18n="Previous Year Papers">Previous Year Papers</span>
-              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
-                   stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-            </button>
-            <div class="nav-drop-menu nav-mega nav-mega-4" data-pyq-menu>
-              <a class="nav-mega-foot" data-nav="pyq" href="pyq"><span data-i18n="All previous year papers">All previous year papers</span> →</a>
-            </div>
-          </li>
           <!-- RECRUITMENT is a top level item of its own (owner's request,
                21 Dec 2026), so the content build leaves it out of the Study
                dropdown and the drawer list (TOP_LEVEL_HUBS). -->
-          <li><a class="nav-link" data-nav="recruitment" href="recruitment"><span data-i18n="Recruitment">Recruitment</span></a></li>
+          <li class="nav-drop" data-nav-drop>
+            <button class="nav-link nav-drop-btn" data-nav="recruitment" aria-haspopup="true" aria-expanded="false">
+              <span data-i18n="Recruitment">Recruitment</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <!-- HOA-NAV:recruit -->
+            <div class="nav-drop-menu nav-mega nav-mega-2">
+            <div class="nav-col"><span class="nav-col-head" data-i18n="By level">By level</span><a href="recruitment/central/"><span class="nav-ico" aria-hidden="true">🏛️</span> <span data-i18n="Central Government Jobs">Central Government Jobs</span></a><a href="recruitment/punjab/"><span class="nav-ico" aria-hidden="true">🌾</span> <span data-i18n="Punjab Government Jobs">Punjab Government Jobs</span></a></div>
+            <div class="nav-col"><span class="nav-col-head" data-i18n="Latest recruitments">Latest recruitments</span><a href="recruit-pstcl-apprentice-2026-27">PSTCL Graduate &amp; Technician Apprentice 2026-27: 40 Seats</a><a href="recruit-sainik-school-kapurthala-2026-27">Sainik School Kapurthala TGT, LDC &amp; PEM Recruitment 2026-27</a><a href="recruit-cupb-non-teaching-2026-27">Central University of Punjab LDC, UDC &amp; Cook 2026-27</a><a href="recruit-sbs-nagar-court-stenographer-2026">SBS Nagar Court Stenographer Grade III 2026: 6 Posts</a><a href="recruit-bank-of-maharashtra-generalist-officer-2026-27">Bank of Maharashtra Generalist Officer Scale II 2026-27</a></div>
+            <a class="nav-mega-foot" data-nav="recruitment" href="recruitment"><span data-i18n="All recruitments">All recruitments</span> →</a>
+            </div>
+            <!-- /HOA-NAV:recruit -->
+          </li>
+          <!-- Topper's Diary: first-hand SI Rank 2 preparation posts (content/blogs),
+               promoted out of the Study menu to its own top-level door. -->
+          <li class="nav-drop" data-nav-drop>
+            <button class="nav-link nav-drop-btn" data-nav="blogs" aria-haspopup="true" aria-expanded="false">
+              <span data-i18n="Topper's Diary">Topper's Diary</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-drop-menu nav-mega nav-mega-2">
+              <div class="nav-col">
+                <span class="nav-col-head" data-i18n="Read by topic">Read by topic</span>
+                ${DIARY_TOPICS.slice(1).map(
+                  ([id, icon, name]) =>
+                    `<a href="blogs#topic-${id}"><span class="nav-ico" aria-hidden="true">${icon}</span> <span data-i18n="${name}">${name}</span></a>`
+                ).join("")}
+              </div>
+              <div class="nav-col">
+                <span class="nav-col-head" data-i18n="Start here">Start here</span>
+                <a class="nav-feature" href="blogs#topic-story">
+                  <span class="nav-feature-ico" aria-hidden="true">🏁</span>
+                  <span class="nav-feature-title" data-i18n="My journey to SI Rank 2">My journey to SI Rank 2</span>
+                  <span class="nav-feature-text" data-i18n="How I prepared, what worked, and what I would change.">How I prepared, what worked, and what I would change.</span>
+                </a>
+              </div>
+              <a class="nav-mega-foot" data-nav="blogs" href="blogs"><span data-i18n="All diary posts">All diary posts</span> →</a>
+            </div>
+          </li>
+          <li><a class="nav-link" data-nav="rank-2-blueprint" href="rank-2-blueprint"><span data-i18n="Rank 2 Blueprint">Rank 2 Blueprint</span></a></li>
           <li><a class="nav-link" data-nav="about" href="about"><span data-i18n="About">About</span></a></li>
         </ul>
       </nav>
@@ -1095,11 +1115,11 @@ const HOA = (() => {
       </div>
     </div>
     <a class="mm-link" data-nav="home" href="./"><span aria-hidden="true">🏠</span> <span data-i18n="Home">Home</span></a>
-    <a class="mm-link" data-nav="rank-2-blueprint" href="rank-2-blueprint"><span aria-hidden="true">🏅</span> <span data-i18n="Rank 2 Blueprint">Rank 2 Blueprint</span></a>
-    <a class="mm-link" data-nav="blogs" href="blogs"><span aria-hidden="true">📔</span> <span data-i18n="Topper's Diary">Topper's Diary</span></a>
     <a class="mm-link" data-nav="mock" href="mock"><span aria-hidden="true">🧪</span> <span data-i18n="Mock Tests">Mock Tests</span></a>
     <a class="mm-link" data-nav="strategy" href="exams"><span aria-hidden="true">🎯</span> <span data-i18n="Exams">Exams</span></a>
     <a class="mm-link" data-nav="recruitment" href="recruitment"><span aria-hidden="true">📋</span> <span data-i18n="Recruitment">Recruitment</span></a>
+    <a class="mm-link" data-nav="blogs" href="blogs"><span aria-hidden="true">📔</span> <span data-i18n="Topper's Diary">Topper's Diary</span></a>
+    <a class="mm-link" data-nav="rank-2-blueprint" href="rank-2-blueprint"><span aria-hidden="true">🏅</span> <span data-i18n="Rank 2 Blueprint">Rank 2 Blueprint</span></a>
 
     <!-- The drawer mirrors the header exactly: same ten items, same order,
          same two subject trees. Study's tree opens the Study renderer and

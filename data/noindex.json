@@ -56,6 +56,10 @@
       "reason": "Punjabi quiz shells; pa/topic-* is indexed"
     },
     {
+      "glob": "pa/subject-*.html",
+      "reason": "Punjabi subject hubs: kept out of the index (see pages); the English subject-* page is the indexed one"
+    },
+    {
       "glob": "exam-punjab-police-constable.html",
       "reason": "same exam as the indexed guide exams/punjab-police-constable; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
     },

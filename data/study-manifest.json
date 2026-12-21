@@ -17,862 +17,12 @@
   ],
   "subjects": [
     {
-      "id": "computer",
-      "name": "Computer",
-      "icon": "💻",
-      "color": "#8b5cf6",
-      "description": "MS Office, Internet, Networking, OS, AI Basics and Cyber Security.",
-      "order": 1,
-      "count": 16,
-      "newest": "2026-12-11",
-      "totalSize": 54889356,
-      "languages": [
-        {
-          "id": "pa",
-          "name": "Punjabi",
-          "native": "ਪੰਜਾਬੀ",
-          "flag": "🇵🇺",
-          "count": 8,
-          "chapters": [
-            {
-              "id": "01 - ਫੰਡਾਮੈਂਟਲਜ਼ ਆਫ ਕੰਪਿਊਟਰਸ (Computer Basics)",
-              "name": "ਅਧਿਆਇ 1: ਫੰਡਾਮੈਂਟਲਜ਼ ਆਫ ਕੰਪਿਊਟਰਸ (Computer Basics)",
-              "parts": [
-                {
-                  "file": "material-computer-fundamentals-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 11
-            },
-            {
-              "id": "02 - ਐਵੋਲੂਸ਼ਨ ਆਫ ਕੰਪਿਊਟਰਸ (Evolution of Computers)",
-              "name": "ਅਧਿਆਇ 2: ਐਵੋਲੂਸ਼ਨ ਆਫ ਕੰਪਿਊਟਰਸ (Evolution of Computers)",
-              "parts": [
-                {
-                  "file": "material-evolution-of-computers-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 9
-            },
-            {
-              "id": "03 - ਜੈਨਰੇਸ਼ਨਜ਼ ਆਫ ਕੰਪਿਊਟਰਸ (Generations of Computers)",
-              "name": "ਅਧਿਆਇ 3: ਜੈਨਰੇਸ਼ਨਜ਼ ਆਫ ਕੰਪਿਊਟਰਸ (Generations of Computers)",
-              "parts": [
-                {
-                  "file": "material-generations-of-computer-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 9
-            },
-            {
-              "id": "04 - ਇੰਪੁੱਟ ਡਿਵਾਈਸਾਂ (Input Devices)",
-              "name": "ਅਧਿਆਇ 4: ਇੰਪੁੱਟ ਡਿਵਾਈਸਾਂ (Input Devices)",
-              "parts": [
-                {
-                  "file": "material-computer-input-devices-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 18
-            },
-            {
-              "id": "05 - ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ (Output Devices)",
-              "name": "ਅਧਿਆਇ 5: ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ (Output Devices)",
-              "parts": [
-                {
-                  "file": "material-computer-output-devices-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 15
-            },
-            {
-              "id": "06 - ਕੇਂਦਰੀ ਪ੍ਰੋਸੈਸਿੰਗ ਯੂਨਿਟ (Processor)",
-              "name": "ਅਧਿਆਇ 6: ਕੇਂਦਰੀ ਪ੍ਰੋਸੈਸਿੰਗ ਯੂਨਿਟ (Processor)",
-              "parts": [
-                {
-                  "file": "material-cpu-central-processing-unit-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 10
-            },
-            {
-              "id": "07 - ਕੰਪਿਊਟਰ ਸਿਸਟਮ (Computer System)",
-              "name": "ਅਧਿਆਇ 7: ਕੰਪਿਊਟਰ ਸਿਸਟਮ (Computer System)",
-              "parts": [
-                {
-                  "file": "material-computer-system-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 13
-            },
-            {
-              "id": "08 - ਸਾਫਟਵੇਅਰ (Software)",
-              "name": "ਅਧਿਆਇ 8: ਸਾਫਟਵੇਅਰ (Software)",
-              "parts": [
-                {
-                  "file": "material-computer-software-notes-punjabi.html",
-                  "n": 1
-                }
-              ],
-              "pages": 13
-            }
-          ]
-        },
-        {
-          "id": "en",
-          "name": "English",
-          "native": "English",
-          "flag": "🇬🇧",
-          "count": 8,
-          "chapters": [
-            {
-              "id": "01 - Fundamentals of Computers",
-              "name": "Chapter 1: Fundamentals of Computers",
-              "parts": [
-                {
-                  "file": "material-computer-fundamentals-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 10
-            },
-            {
-              "id": "02 - Evolution of Computers",
-              "name": "Chapter 2: Evolution of Computers",
-              "parts": [
-                {
-                  "file": "material-evolution-of-computers-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 7
-            },
-            {
-              "id": "03 - Generations of Computers",
-              "name": "Chapter 3: Generations of Computers",
-              "parts": [
-                {
-                  "file": "material-generations-of-computer-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 9
-            },
-            {
-              "id": "04 - Input Devices",
-              "name": "Chapter 4: Input Devices",
-              "parts": [
-                {
-                  "file": "material-computer-input-devices-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 13
-            },
-            {
-              "id": "05 - Output Devices",
-              "name": "Chapter 5: Output Devices",
-              "parts": [
-                {
-                  "file": "material-computer-output-devices-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 12
-            },
-            {
-              "id": "06 - Central Processing Unit",
-              "name": "Chapter 6: Central Processing Unit",
-              "parts": [
-                {
-                  "file": "material-cpu-central-processing-unit-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 9
-            },
-            {
-              "id": "07 - Computer System",
-              "name": "Chapter 7: Computer System",
-              "parts": [
-                {
-                  "file": "material-computer-system-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 12
-            },
-            {
-              "id": "08 - Software",
-              "name": "Chapter 8: Software",
-              "parts": [
-                {
-                  "file": "material-computer-software-notes-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 12
-            }
-          ]
-        }
-      ],
-      "chapters": 16,
-      "counts": {
-        "en": 8,
-        "pa": 8
-      },
-      "pages": {
-        "en": "study-computer.html",
-        "pa": "pa/study-computer.html"
-      },
-      "page": "study-computer.html"
-    },
-    {
-      "id": "english",
-      "name": "English",
-      "icon": "Aa",
-      "color": "#10b981",
-      "description": "Grammar, Vocabulary, Idioms, One Word and Error Detection.",
-      "order": 2,
-      "count": 7,
-      "newest": "2026-11-22",
-      "totalSize": 18789245,
-      "languages": [
-        {
-          "id": "pa",
-          "name": "Punjabi",
-          "native": "ਪੰਜਾਬੀ",
-          "flag": "🇵🇺",
-          "count": 0,
-          "chapters": []
-        },
-        {
-          "id": "en",
-          "name": "English",
-          "native": "English",
-          "flag": "🇬🇧",
-          "count": 7,
-          "chapters": [
-            {
-              "id": "01 - Subject and Predicate",
-              "name": "Chapter 1: Subject and Predicate",
-              "parts": [
-                {
-                  "file": "material-english-grammar-subject-and-predicate-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 13
-            },
-            {
-              "id": "02 - Clauses and Phrases",
-              "name": "Chapter 2: Clauses and Phrases",
-              "parts": [
-                {
-                  "file": "material-english-grammar-clauses-and-phrases-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 13
-            },
-            {
-              "id": "03 - Types of Sentences",
-              "name": "Chapter 3: Types of Sentences",
-              "parts": [
-                {
-                  "file": "material-english-grammar-types-of-sentences-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 13
-            },
-            {
-              "id": "04 - Simple, Compound and Complex Sentences",
-              "name": "Chapter 4: Simple Compound and Complex Sentences",
-              "parts": [
-                {
-                  "file": "material-english-grammar-simple-compound-complex-sentences-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 13
-            },
-            {
-              "id": "05 - Subject and Predicate (Complete and Simple Forms)",
-              "name": "Chapter 5: Subject and Predicate (Complete and Simple Forms)",
-              "parts": [
-                {
-                  "file": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 18
-            },
-            {
-              "id": "06 - Subject Verb Agreement",
-              "name": "Chapter 6: Subject Verb Agreement",
-              "parts": [
-                {
-                  "file": "material-english-grammar-subject-verb-agreement-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 15
-            },
-            {
-              "id": "07 - Parts of Speech (Nouns and Pronouns)",
-              "name": "Chapter 7: Parts of Speech (Nouns and Pronouns)",
-              "parts": [
-                {
-                  "file": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 14
-            }
-          ]
-        }
-      ],
-      "chapters": 7,
-      "counts": {
-        "en": 7,
-        "pa": 0
-      },
-      "pages": {
-        "en": "study-english.html",
-        "pa": "study-english.html"
-      },
-      "page": "study-english.html"
-    },
-    {
-      "id": "punjabi",
-      "name": "Punjabi",
-      "icon": "ਸ",
-      "color": "#ec4899",
-      "description": "ਵਿਆਕਰਨ, ਮੁਹਾਵਰੇ, ਅਖਾਣ, ਸ਼ਬਦ-ਭੰਡਾਰ ਅਤੇ ਪੰਜਾਬੀ ਸਾਹਿਤ।",
-      "order": 3,
-      "count": 21,
-      "newest": "2026-10-08",
-      "totalSize": 53621411,
-      "languages": [
-        {
-          "id": "pa",
-          "name": "Punjabi",
-          "native": "ਪੰਜਾਬੀ",
-          "flag": "🇵🇺",
-          "count": 21,
-          "chapters": [
-            {
-              "id": "01 - ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Language)",
-              "name": "ਅਧਿਆਇ 1: ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Language)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-punjabi-bhasha-language-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 10
-            },
-            {
-              "id": "02 - ਲਿਪੀ ਬੋਧ (Gurmukhi Script)",
-              "name": "ਅਧਿਆਇ 2: ਲਿਪੀ ਬੋਧ (Gurmukhi Script)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-gurmukhi-lipi-bodh-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 11
-            },
-            {
-              "id": "03 - ਸ਼ਬਦ ਬੋਧ (Words)",
-              "name": "ਅਧਿਆਇ 3: ਸ਼ਬਦ ਬੋਧ (Words)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-shabad-bodh-words-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 10
-            },
-            {
-              "id": "04 - ਨਾਂਵ (Noun)",
-              "name": "ਅਧਿਆਇ 4: ਨਾਂਵ (Noun)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-nanv-noun-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 10
-            },
-            {
-              "id": "05 - ਲਿੰਗ (Gender)",
-              "name": "ਅਧਿਆਇ 5: ਲਿੰਗ (Gender)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-ling-gender-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 10
-            },
-            {
-              "id": "06 - ਵਚਨ (Number)",
-              "name": "ਅਧਿਆਇ 6: ਵਚਨ (Number)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-vachan-number-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 11
-            },
-            {
-              "id": "07 - ਕਾਰਕ (Case)",
-              "name": "ਅਧਿਆਇ 7: ਕਾਰਕ (Case)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-karak-case-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 11
-            },
-            {
-              "id": "08 - ਪੜਨਾਂਵ (Pronoun)",
-              "name": "ਅਧਿਆਇ 8: ਪੜਨਾਂਵ (Pronoun)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-parnanv-pronoun-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 11
-            },
-            {
-              "id": "09 - ਵਿਸ਼ੇਸ਼ਣ (Adjective)",
-              "name": "ਅਧਿਆਇ 9: ਵਿਸ਼ੇਸ਼ਣ (Adjective)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-visheshan-adjective-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 11
-            },
-            {
-              "id": "10 - ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ (Adverb)",
-              "name": "ਅਧਿਆਇ 10: ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ (Adverb)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-kiriya-visheshan-adverb-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 11
-            },
-            {
-              "id": "11 - ਸੰਬੰਧਕ (Preposition)",
-              "name": "ਅਧਿਆਇ 11: ਸੰਬੰਧਕ (Preposition)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-sambandhak-preposition-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 10
-            },
-            {
-              "id": "12 - ਯੋਜਕ (Conjunction)",
-              "name": "ਅਧਿਆਇ 12: ਯੋਜਕ (Conjunction)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-yojak-conjunction-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 9
-            },
-            {
-              "id": "13 - ਵਿਸਮਿਕ (Interjection)",
-              "name": "ਅਧਿਆਇ 13: ਵਿਸਮਿਕ (Interjection)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-vismik-interjection-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 10
-            },
-            {
-              "id": "14 - ਸਮਾਸ ਰਚਨਾ (Compound Words)",
-              "name": "ਅਧਿਆਇ 14: ਸਮਾਸ ਰਚਨਾ (Compound Words)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-samas-compound-words-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 11
-            },
-            {
-              "id": "15 - ਵਾਕ ਬੋਧ (Sentence)",
-              "name": "ਅਧਿਆਇ 15: ਵਾਕ ਬੋਧ (Sentence)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-vak-bodh-sentence-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 11
-            },
-            {
-              "id": "16 - ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ (Correct Usage)",
-              "name": "ਅਧਿਆਇ 16: ਸ਼ੁੱਧ ਅਸ਼ੁੱਧ (Correct Usage)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 10
-            },
-            {
-              "id": "17 - ਮੁਹਾਵਰੇ (Idioms)",
-              "name": "ਅਧਿਆਇ 17: ਮੁਹਾਵਰੇ (Idioms)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-muhavre-idioms-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 17
-            },
-            {
-              "id": "18 - ਸਮਾਨਾਰਥਕ ਅਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ (Synonyms and Antonyms)",
-              "name": "ਅਧਿਆਇ 18: ਸਮਾਨਾਰਥਕ ਅਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ (Synonyms and Antonyms)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-samanarthak-virodhi-shabad-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 16
-            },
-            {
-              "id": "19 - ਅਖਾਣ (Proverbs)",
-              "name": "ਅਧਿਆਇ 19: ਅਖਾਣ (Proverbs)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-akhan-proverbs-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 16
-            },
-            {
-              "id": "20 - ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ (Translation)",
-              "name": "ਅਧਿਆਇ 20: ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ (Translation)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-english-to-punjabi-translation-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 21
-            },
-            {
-              "id": "21 - ਸ਼ਬਦ ਬਦਲ (One Word Substitution)",
-              "name": "ਅਧਿਆਇ 21: ਸ਼ਬਦ ਬਦਲ (One Word Substitution)",
-              "parts": [
-                {
-                  "file": "material-punjabi-grammar-shabad-badal-one-word-substitution-notes.html",
-                  "n": 1
-                }
-              ],
-              "pages": 12
-            }
-          ]
-        },
-        {
-          "id": "en",
-          "name": "English",
-          "native": "English",
-          "flag": "🇬🇧",
-          "count": 0,
-          "chapters": []
-        }
-      ],
-      "chapters": 21,
-      "counts": {
-        "en": 0,
-        "pa": 21
-      },
-      "pages": {
-        "en": "pa/study-punjabi.html",
-        "pa": "pa/study-punjabi.html"
-      },
-      "page": "pa/study-punjabi.html"
-    },
-    {
-      "id": "reasoning",
-      "name": "Reasoning",
-      "icon": "🧠",
-      "color": "#f59e0b",
-      "description": "Analogy, Coding, Blood Relations, Syllogism and Puzzles.",
-      "order": 4,
-      "count": 8,
-      "newest": "2026-12-21",
-      "totalSize": 41961782,
-      "languages": [
-        {
-          "id": "pa",
-          "name": "Punjabi",
-          "native": "ਪੰਜਾਬੀ",
-          "flag": "🇵🇺",
-          "count": 0,
-          "chapters": []
-        },
-        {
-          "id": "en",
-          "name": "English",
-          "native": "English",
-          "flag": "🇬🇧",
-          "count": 8,
-          "chapters": [
-            {
-              "id": "01 - Number Series",
-              "name": "Chapter 1: Number Series",
-              "parts": [
-                {
-                  "file": "material-reasoning-number-series-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 159
-            },
-            {
-              "id": "02 - Analogy",
-              "name": "Chapter 2: Analogy",
-              "parts": [
-                {
-                  "file": "material-reasoning-analogy-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 217
-            },
-            {
-              "id": "03 - Verbal Classifications",
-              "name": "Chapter 3: Verbal Classifications",
-              "parts": [
-                {
-                  "file": "material-reasoning-verbal-classification-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 133
-            },
-            {
-              "id": "04 - Coding and Decoding",
-              "name": "Chapter 4: Coding and Decoding",
-              "parts": [
-                {
-                  "file": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 153
-            },
-            {
-              "id": "05 - Ranking and Time Sequence Test",
-              "name": "Chapter 5: Ranking and Time Sequence Test",
-              "parts": [
-                {
-                  "file": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 151
-            },
-            {
-              "id": "06 - Blood Relations",
-              "name": "Chapter 6: Blood Relations",
-              "parts": [
-                {
-                  "file": "material-reasoning-blood-relations-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 129
-            },
-            {
-              "id": "07 - Directions",
-              "name": "Chapter 7: Directions",
-              "parts": [
-                {
-                  "file": "material-reasoning-directions-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 166
-            },
-            {
-              "id": "08 - Sequencing",
-              "name": "Chapter 8: Sequencing",
-              "parts": [
-                {
-                  "file": "material-reasoning-sequencing-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 41
-            }
-          ]
-        }
-      ],
-      "chapters": 8,
-      "counts": {
-        "en": 8,
-        "pa": 0
-      },
-      "pages": {
-        "en": "study-reasoning.html",
-        "pa": "study-reasoning.html"
-      },
-      "page": "study-reasoning.html"
-    },
-    {
-      "id": "quant",
-      "name": "Quantitative Aptitude",
-      "icon": "➗",
-      "color": "#0ea5e9",
-      "description": "Percentage, Profit & Loss, Time Speed Distance, DI and Arithmetic.",
-      "order": 5,
-      "count": 7,
-      "newest": "2026-12-10",
-      "totalSize": 34019098,
-      "languages": [
-        {
-          "id": "pa",
-          "name": "Punjabi",
-          "native": "ਪੰਜਾਬੀ",
-          "flag": "🇵🇺",
-          "count": 0,
-          "chapters": []
-        },
-        {
-          "id": "en",
-          "name": "English",
-          "native": "English",
-          "flag": "🇬🇧",
-          "count": 7,
-          "chapters": [
-            {
-              "id": "01 - Number System",
-              "name": "Chapter 1: Number System",
-              "parts": [
-                {
-                  "file": "material-maths-number-system-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 67
-            },
-            {
-              "id": "02 - HCF and LCM of Numbers",
-              "name": "Chapter 2: Hcf and Lcm of Numbers",
-              "parts": [
-                {
-                  "file": "material-maths-hcf-and-lcm-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 62
-            },
-            {
-              "id": "03 - Decimal Fractions",
-              "name": "Chapter 3: Decimal Fractions",
-              "parts": [
-                {
-                  "file": "material-maths-decimal-fractions-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 43
-            },
-            {
-              "id": "04 - Simplification",
-              "name": "Chapter 4: Simplification",
-              "parts": [
-                {
-                  "file": "material-maths-simplification-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 219
-            },
-            {
-              "id": "05 - Average",
-              "name": "Chapter 5: Average",
-              "parts": [
-                {
-                  "file": "material-maths-average-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 167
-            },
-            {
-              "id": "06 - Problems on Numbers",
-              "name": "Chapter 6: Problems on Numbers",
-              "parts": [
-                {
-                  "file": "material-maths-problems-on-numbers-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 137
-            },
-            {
-              "id": "07 - Problems on Ages",
-              "name": "Chapter 7: Problems on Ages",
-              "parts": [
-                {
-                  "file": "material-maths-problems-on-ages-notes-punjabi-english.html",
-                  "n": 1
-                }
-              ],
-              "pages": 119
-            }
-          ]
-        }
-      ],
-      "chapters": 7,
-      "counts": {
-        "en": 7,
-        "pa": 0
-      },
-      "pages": {
-        "en": "study-quant.html",
-        "pa": "study-quant.html"
-      },
-      "page": "study-quant.html"
-    },
-    {
       "id": "gk",
       "name": "General Knowledge",
       "icon": "🏛️",
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
-      "order": 6,
+      "order": 1,
       "count": 68,
       "newest": "2026-12-20",
       "totalSize": 133834689,
@@ -2287,6 +1437,856 @@
         "pa": "pa/study-gk.html"
       },
       "page": "study-gk.html"
+    },
+    {
+      "id": "quant",
+      "name": "Quantitative Aptitude",
+      "icon": "➗",
+      "color": "#0ea5e9",
+      "description": "Percentage, Profit & Loss, Time Speed Distance, DI and Arithmetic.",
+      "order": 2,
+      "count": 7,
+      "newest": "2026-12-10",
+      "totalSize": 34019098,
+      "languages": [
+        {
+          "id": "pa",
+          "name": "Punjabi",
+          "native": "ਪੰਜਾਬੀ",
+          "flag": "🇵🇺",
+          "count": 0,
+          "chapters": []
+        },
+        {
+          "id": "en",
+          "name": "English",
+          "native": "English",
+          "flag": "🇬🇧",
+          "count": 7,
+          "chapters": [
+            {
+              "id": "01 - Number System",
+              "name": "Chapter 1: Number System",
+              "parts": [
+                {
+                  "file": "material-maths-number-system-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 67
+            },
+            {
+              "id": "02 - HCF and LCM of Numbers",
+              "name": "Chapter 2: Hcf and Lcm of Numbers",
+              "parts": [
+                {
+                  "file": "material-maths-hcf-and-lcm-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 62
+            },
+            {
+              "id": "03 - Decimal Fractions",
+              "name": "Chapter 3: Decimal Fractions",
+              "parts": [
+                {
+                  "file": "material-maths-decimal-fractions-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 43
+            },
+            {
+              "id": "04 - Simplification",
+              "name": "Chapter 4: Simplification",
+              "parts": [
+                {
+                  "file": "material-maths-simplification-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 219
+            },
+            {
+              "id": "05 - Average",
+              "name": "Chapter 5: Average",
+              "parts": [
+                {
+                  "file": "material-maths-average-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 167
+            },
+            {
+              "id": "06 - Problems on Numbers",
+              "name": "Chapter 6: Problems on Numbers",
+              "parts": [
+                {
+                  "file": "material-maths-problems-on-numbers-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 137
+            },
+            {
+              "id": "07 - Problems on Ages",
+              "name": "Chapter 7: Problems on Ages",
+              "parts": [
+                {
+                  "file": "material-maths-problems-on-ages-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 119
+            }
+          ]
+        }
+      ],
+      "chapters": 7,
+      "counts": {
+        "en": 7,
+        "pa": 0
+      },
+      "pages": {
+        "en": "study-quant.html",
+        "pa": "study-quant.html"
+      },
+      "page": "study-quant.html"
+    },
+    {
+      "id": "reasoning",
+      "name": "Reasoning",
+      "icon": "🧠",
+      "color": "#f59e0b",
+      "description": "Analogy, Coding, Blood Relations, Syllogism and Puzzles.",
+      "order": 3,
+      "count": 8,
+      "newest": "2026-12-21",
+      "totalSize": 41961782,
+      "languages": [
+        {
+          "id": "pa",
+          "name": "Punjabi",
+          "native": "ਪੰਜਾਬੀ",
+          "flag": "🇵🇺",
+          "count": 0,
+          "chapters": []
+        },
+        {
+          "id": "en",
+          "name": "English",
+          "native": "English",
+          "flag": "🇬🇧",
+          "count": 8,
+          "chapters": [
+            {
+              "id": "01 - Number Series",
+              "name": "Chapter 1: Number Series",
+              "parts": [
+                {
+                  "file": "material-reasoning-number-series-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 159
+            },
+            {
+              "id": "02 - Analogy",
+              "name": "Chapter 2: Analogy",
+              "parts": [
+                {
+                  "file": "material-reasoning-analogy-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 217
+            },
+            {
+              "id": "03 - Verbal Classifications",
+              "name": "Chapter 3: Verbal Classifications",
+              "parts": [
+                {
+                  "file": "material-reasoning-verbal-classification-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 133
+            },
+            {
+              "id": "04 - Coding and Decoding",
+              "name": "Chapter 4: Coding and Decoding",
+              "parts": [
+                {
+                  "file": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 153
+            },
+            {
+              "id": "05 - Ranking and Time Sequence Test",
+              "name": "Chapter 5: Ranking and Time Sequence Test",
+              "parts": [
+                {
+                  "file": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 151
+            },
+            {
+              "id": "06 - Blood Relations",
+              "name": "Chapter 6: Blood Relations",
+              "parts": [
+                {
+                  "file": "material-reasoning-blood-relations-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 129
+            },
+            {
+              "id": "07 - Directions",
+              "name": "Chapter 7: Directions",
+              "parts": [
+                {
+                  "file": "material-reasoning-directions-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 166
+            },
+            {
+              "id": "08 - Sequencing",
+              "name": "Chapter 8: Sequencing",
+              "parts": [
+                {
+                  "file": "material-reasoning-sequencing-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 41
+            }
+          ]
+        }
+      ],
+      "chapters": 8,
+      "counts": {
+        "en": 8,
+        "pa": 0
+      },
+      "pages": {
+        "en": "study-reasoning.html",
+        "pa": "study-reasoning.html"
+      },
+      "page": "study-reasoning.html"
+    },
+    {
+      "id": "punjabi",
+      "name": "Punjabi",
+      "icon": "ਸ",
+      "color": "#ec4899",
+      "description": "ਵਿਆਕਰਨ, ਮੁਹਾਵਰੇ, ਅਖਾਣ, ਸ਼ਬਦ-ਭੰਡਾਰ ਅਤੇ ਪੰਜਾਬੀ ਸਾਹਿਤ।",
+      "order": 4,
+      "count": 21,
+      "newest": "2026-10-08",
+      "totalSize": 53621411,
+      "languages": [
+        {
+          "id": "pa",
+          "name": "Punjabi",
+          "native": "ਪੰਜਾਬੀ",
+          "flag": "🇵🇺",
+          "count": 21,
+          "chapters": [
+            {
+              "id": "01 - ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Language)",
+              "name": "ਅਧਿਆਇ 1: ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Language)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-punjabi-bhasha-language-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
+            },
+            {
+              "id": "02 - ਲਿਪੀ ਬੋਧ (Gurmukhi Script)",
+              "name": "ਅਧਿਆਇ 2: ਲਿਪੀ ਬੋਧ (Gurmukhi Script)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-gurmukhi-lipi-bodh-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "03 - ਸ਼ਬਦ ਬੋਧ (Words)",
+              "name": "ਅਧਿਆਇ 3: ਸ਼ਬਦ ਬੋਧ (Words)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-shabad-bodh-words-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
+            },
+            {
+              "id": "04 - ਨਾਂਵ (Noun)",
+              "name": "ਅਧਿਆਇ 4: ਨਾਂਵ (Noun)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-nanv-noun-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
+            },
+            {
+              "id": "05 - ਲਿੰਗ (Gender)",
+              "name": "ਅਧਿਆਇ 5: ਲਿੰਗ (Gender)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-ling-gender-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
+            },
+            {
+              "id": "06 - ਵਚਨ (Number)",
+              "name": "ਅਧਿਆਇ 6: ਵਚਨ (Number)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-vachan-number-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "07 - ਕਾਰਕ (Case)",
+              "name": "ਅਧਿਆਇ 7: ਕਾਰਕ (Case)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-karak-case-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "08 - ਪੜਨਾਂਵ (Pronoun)",
+              "name": "ਅਧਿਆਇ 8: ਪੜਨਾਂਵ (Pronoun)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-parnanv-pronoun-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "09 - ਵਿਸ਼ੇਸ਼ਣ (Adjective)",
+              "name": "ਅਧਿਆਇ 9: ਵਿਸ਼ੇਸ਼ਣ (Adjective)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-visheshan-adjective-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "10 - ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ (Adverb)",
+              "name": "ਅਧਿਆਇ 10: ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ (Adverb)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-kiriya-visheshan-adverb-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "11 - ਸੰਬੰਧਕ (Preposition)",
+              "name": "ਅਧਿਆਇ 11: ਸੰਬੰਧਕ (Preposition)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-sambandhak-preposition-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
+            },
+            {
+              "id": "12 - ਯੋਜਕ (Conjunction)",
+              "name": "ਅਧਿਆਇ 12: ਯੋਜਕ (Conjunction)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-yojak-conjunction-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 9
+            },
+            {
+              "id": "13 - ਵਿਸਮਿਕ (Interjection)",
+              "name": "ਅਧਿਆਇ 13: ਵਿਸਮਿਕ (Interjection)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-vismik-interjection-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
+            },
+            {
+              "id": "14 - ਸਮਾਸ ਰਚਨਾ (Compound Words)",
+              "name": "ਅਧਿਆਇ 14: ਸਮਾਸ ਰਚਨਾ (Compound Words)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-samas-compound-words-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "15 - ਵਾਕ ਬੋਧ (Sentence)",
+              "name": "ਅਧਿਆਇ 15: ਵਾਕ ਬੋਧ (Sentence)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-vak-bodh-sentence-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "16 - ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ (Correct Usage)",
+              "name": "ਅਧਿਆਇ 16: ਸ਼ੁੱਧ ਅਸ਼ੁੱਧ (Correct Usage)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
+            },
+            {
+              "id": "17 - ਮੁਹਾਵਰੇ (Idioms)",
+              "name": "ਅਧਿਆਇ 17: ਮੁਹਾਵਰੇ (Idioms)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-muhavre-idioms-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 17
+            },
+            {
+              "id": "18 - ਸਮਾਨਾਰਥਕ ਅਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ (Synonyms and Antonyms)",
+              "name": "ਅਧਿਆਇ 18: ਸਮਾਨਾਰਥਕ ਅਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ (Synonyms and Antonyms)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-samanarthak-virodhi-shabad-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 16
+            },
+            {
+              "id": "19 - ਅਖਾਣ (Proverbs)",
+              "name": "ਅਧਿਆਇ 19: ਅਖਾਣ (Proverbs)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-akhan-proverbs-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 16
+            },
+            {
+              "id": "20 - ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ (Translation)",
+              "name": "ਅਧਿਆਇ 20: ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ (Translation)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-english-to-punjabi-translation-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 21
+            },
+            {
+              "id": "21 - ਸ਼ਬਦ ਬਦਲ (One Word Substitution)",
+              "name": "ਅਧਿਆਇ 21: ਸ਼ਬਦ ਬਦਲ (One Word Substitution)",
+              "parts": [
+                {
+                  "file": "material-punjabi-grammar-shabad-badal-one-word-substitution-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 12
+            }
+          ]
+        },
+        {
+          "id": "en",
+          "name": "English",
+          "native": "English",
+          "flag": "🇬🇧",
+          "count": 0,
+          "chapters": []
+        }
+      ],
+      "chapters": 21,
+      "counts": {
+        "en": 0,
+        "pa": 21
+      },
+      "pages": {
+        "en": "pa/study-punjabi.html",
+        "pa": "pa/study-punjabi.html"
+      },
+      "page": "pa/study-punjabi.html"
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "icon": "Aa",
+      "color": "#10b981",
+      "description": "Grammar, Vocabulary, Idioms, One Word and Error Detection.",
+      "order": 5,
+      "count": 7,
+      "newest": "2026-11-22",
+      "totalSize": 18789245,
+      "languages": [
+        {
+          "id": "pa",
+          "name": "Punjabi",
+          "native": "ਪੰਜਾਬੀ",
+          "flag": "🇵🇺",
+          "count": 0,
+          "chapters": []
+        },
+        {
+          "id": "en",
+          "name": "English",
+          "native": "English",
+          "flag": "🇬🇧",
+          "count": 7,
+          "chapters": [
+            {
+              "id": "01 - Subject and Predicate",
+              "name": "Chapter 1: Subject and Predicate",
+              "parts": [
+                {
+                  "file": "material-english-grammar-subject-and-predicate-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
+            },
+            {
+              "id": "02 - Clauses and Phrases",
+              "name": "Chapter 2: Clauses and Phrases",
+              "parts": [
+                {
+                  "file": "material-english-grammar-clauses-and-phrases-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
+            },
+            {
+              "id": "03 - Types of Sentences",
+              "name": "Chapter 3: Types of Sentences",
+              "parts": [
+                {
+                  "file": "material-english-grammar-types-of-sentences-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
+            },
+            {
+              "id": "04 - Simple, Compound and Complex Sentences",
+              "name": "Chapter 4: Simple Compound and Complex Sentences",
+              "parts": [
+                {
+                  "file": "material-english-grammar-simple-compound-complex-sentences-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
+            },
+            {
+              "id": "05 - Subject and Predicate (Complete and Simple Forms)",
+              "name": "Chapter 5: Subject and Predicate (Complete and Simple Forms)",
+              "parts": [
+                {
+                  "file": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 18
+            },
+            {
+              "id": "06 - Subject Verb Agreement",
+              "name": "Chapter 6: Subject Verb Agreement",
+              "parts": [
+                {
+                  "file": "material-english-grammar-subject-verb-agreement-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 15
+            },
+            {
+              "id": "07 - Parts of Speech (Nouns and Pronouns)",
+              "name": "Chapter 7: Parts of Speech (Nouns and Pronouns)",
+              "parts": [
+                {
+                  "file": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 14
+            }
+          ]
+        }
+      ],
+      "chapters": 7,
+      "counts": {
+        "en": 7,
+        "pa": 0
+      },
+      "pages": {
+        "en": "study-english.html",
+        "pa": "study-english.html"
+      },
+      "page": "study-english.html"
+    },
+    {
+      "id": "computer",
+      "name": "Computer",
+      "icon": "💻",
+      "color": "#8b5cf6",
+      "description": "MS Office, Internet, Networking, OS, AI Basics and Cyber Security.",
+      "order": 6,
+      "count": 16,
+      "newest": "2026-12-11",
+      "totalSize": 54889356,
+      "languages": [
+        {
+          "id": "pa",
+          "name": "Punjabi",
+          "native": "ਪੰਜਾਬੀ",
+          "flag": "🇵🇺",
+          "count": 8,
+          "chapters": [
+            {
+              "id": "01 - ਫੰਡਾਮੈਂਟਲਜ਼ ਆਫ ਕੰਪਿਊਟਰਸ (Computer Basics)",
+              "name": "ਅਧਿਆਇ 1: ਫੰਡਾਮੈਂਟਲਜ਼ ਆਫ ਕੰਪਿਊਟਰਸ (Computer Basics)",
+              "parts": [
+                {
+                  "file": "material-computer-fundamentals-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "02 - ਐਵੋਲੂਸ਼ਨ ਆਫ ਕੰਪਿਊਟਰਸ (Evolution of Computers)",
+              "name": "ਅਧਿਆਇ 2: ਐਵੋਲੂਸ਼ਨ ਆਫ ਕੰਪਿਊਟਰਸ (Evolution of Computers)",
+              "parts": [
+                {
+                  "file": "material-evolution-of-computers-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 9
+            },
+            {
+              "id": "03 - ਜੈਨਰੇਸ਼ਨਜ਼ ਆਫ ਕੰਪਿਊਟਰਸ (Generations of Computers)",
+              "name": "ਅਧਿਆਇ 3: ਜੈਨਰੇਸ਼ਨਜ਼ ਆਫ ਕੰਪਿਊਟਰਸ (Generations of Computers)",
+              "parts": [
+                {
+                  "file": "material-generations-of-computer-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 9
+            },
+            {
+              "id": "04 - ਇੰਪੁੱਟ ਡਿਵਾਈਸਾਂ (Input Devices)",
+              "name": "ਅਧਿਆਇ 4: ਇੰਪੁੱਟ ਡਿਵਾਈਸਾਂ (Input Devices)",
+              "parts": [
+                {
+                  "file": "material-computer-input-devices-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 18
+            },
+            {
+              "id": "05 - ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ (Output Devices)",
+              "name": "ਅਧਿਆਇ 5: ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ (Output Devices)",
+              "parts": [
+                {
+                  "file": "material-computer-output-devices-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 15
+            },
+            {
+              "id": "06 - ਕੇਂਦਰੀ ਪ੍ਰੋਸੈਸਿੰਗ ਯੂਨਿਟ (Processor)",
+              "name": "ਅਧਿਆਇ 6: ਕੇਂਦਰੀ ਪ੍ਰੋਸੈਸਿੰਗ ਯੂਨਿਟ (Processor)",
+              "parts": [
+                {
+                  "file": "material-cpu-central-processing-unit-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
+            },
+            {
+              "id": "07 - ਕੰਪਿਊਟਰ ਸਿਸਟਮ (Computer System)",
+              "name": "ਅਧਿਆਇ 7: ਕੰਪਿਊਟਰ ਸਿਸਟਮ (Computer System)",
+              "parts": [
+                {
+                  "file": "material-computer-system-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
+            },
+            {
+              "id": "08 - ਸਾਫਟਵੇਅਰ (Software)",
+              "name": "ਅਧਿਆਇ 8: ਸਾਫਟਵੇਅਰ (Software)",
+              "parts": [
+                {
+                  "file": "material-computer-software-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
+            }
+          ]
+        },
+        {
+          "id": "en",
+          "name": "English",
+          "native": "English",
+          "flag": "🇬🇧",
+          "count": 8,
+          "chapters": [
+            {
+              "id": "01 - Fundamentals of Computers",
+              "name": "Chapter 1: Fundamentals of Computers",
+              "parts": [
+                {
+                  "file": "material-computer-fundamentals-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
+            },
+            {
+              "id": "02 - Evolution of Computers",
+              "name": "Chapter 2: Evolution of Computers",
+              "parts": [
+                {
+                  "file": "material-evolution-of-computers-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 7
+            },
+            {
+              "id": "03 - Generations of Computers",
+              "name": "Chapter 3: Generations of Computers",
+              "parts": [
+                {
+                  "file": "material-generations-of-computer-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 9
+            },
+            {
+              "id": "04 - Input Devices",
+              "name": "Chapter 4: Input Devices",
+              "parts": [
+                {
+                  "file": "material-computer-input-devices-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
+            },
+            {
+              "id": "05 - Output Devices",
+              "name": "Chapter 5: Output Devices",
+              "parts": [
+                {
+                  "file": "material-computer-output-devices-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 12
+            },
+            {
+              "id": "06 - Central Processing Unit",
+              "name": "Chapter 6: Central Processing Unit",
+              "parts": [
+                {
+                  "file": "material-cpu-central-processing-unit-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 9
+            },
+            {
+              "id": "07 - Computer System",
+              "name": "Chapter 7: Computer System",
+              "parts": [
+                {
+                  "file": "material-computer-system-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 12
+            },
+            {
+              "id": "08 - Software",
+              "name": "Chapter 8: Software",
+              "parts": [
+                {
+                  "file": "material-computer-software-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 12
+            }
+          ]
+        }
+      ],
+      "chapters": 16,
+      "counts": {
+        "en": 8,
+        "pa": 8
+      },
+      "pages": {
+        "en": "study-computer.html",
+        "pa": "pa/study-computer.html"
+      },
+      "page": "study-computer.html"
     },
     {
       "id": "polity",
