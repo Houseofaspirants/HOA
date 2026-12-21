@@ -1961,9 +1961,9 @@
       "color": "#10b981",
       "description": "Grammar, Vocabulary, Idioms, One Word and Error Detection.",
       "order": 5,
-      "count": 7,
-      "newest": "2026-11-22",
-      "totalSize": 18789245,
+      "count": 8,
+      "newest": "2026-12-21",
+      "totalSize": 21442120,
       "languages": [
         {
           "id": "pa",
@@ -1978,7 +1978,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 7,
+          "count": 8,
           "chapters": [
             {
               "id": "01 - Subject and Predicate",
@@ -2056,13 +2056,24 @@
                 }
               ],
               "pages": 14
+            },
+            {
+              "id": "08 - Verbs",
+              "name": "Chapter 8: Verbs",
+              "parts": [
+                {
+                  "file": "material-english-grammar-verbs-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
             }
           ]
         }
       ],
-      "chapters": 7,
+      "chapters": 8,
       "counts": {
-        "en": 7,
+        "en": 8,
         "pa": 0
       },
       "pages": {
@@ -3451,6 +3462,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 127,
+  "total": 128,
   "generatedBy": "scripts/study_material.py"
 }

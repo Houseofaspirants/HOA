@@ -3924,6 +3924,60 @@
       }
     },
     {
+      "id": "08-verbs-part-1",
+      "subject": "english",
+      "category": "08-verbs",
+      "availableLanguages": [
+        "en"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25
+      },
+      "titles": {
+        "en": "08 Verbs Part 1"
+      },
+      "variants": {
+        "en": "questions/english/08 - Verbs/08-verbs-part-1-en.json"
+      }
+    },
+    {
+      "id": "08-verbs-part-2",
+      "subject": "english",
+      "category": "08-verbs",
+      "availableLanguages": [
+        "en"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25
+      },
+      "titles": {
+        "en": "08 Verbs Part 2"
+      },
+      "variants": {
+        "en": "questions/english/08 - Verbs/08-verbs-part-2-en.json"
+      }
+    },
+    {
+      "id": "08-verbs-part-3",
+      "subject": "english",
+      "category": "08-verbs",
+      "availableLanguages": [
+        "en"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25
+      },
+      "titles": {
+        "en": "08 Verbs Part 3"
+      },
+      "variants": {
+        "en": "questions/english/08 - Verbs/08-verbs-part-3-en.json"
+      }
+    },
+    {
       "id": "06-central-processing-unit-part1",
       "subject": "computer",
       "category": "06-central-processing-unit",

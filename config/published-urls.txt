@@ -378,6 +378,7 @@
 /category-english-04-simple-compound-and-complex-sentences
 /category-english-06-subject-verb-agreement
 /category-english-07-parts-of-speech-nouns-and-pronouns
+/category-english-08-verbs
 /category-gk-ancient-history
 /category-gk-culture-of-punjab
 /category-gk-economy
@@ -1147,6 +1148,7 @@
 /material-english-grammar-subject-predicate-complete-simple-forms-notes
 /material-english-grammar-subject-verb-agreement-notes
 /material-english-grammar-types-of-sentences-notes
+/material-english-grammar-verbs-notes
 /material-evolution-of-computer-en
 /material-evolution-of-computers-en
 /material-evolution-of-computers-notes-english
@@ -2979,6 +2981,9 @@
 /quiz-english-07-parts-of-speech-nouns-and-pronouns-part-1
 /quiz-english-07-parts-of-speech-nouns-and-pronouns-part-2
 /quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3
+/quiz-english-08-verbs-part-1
+/quiz-english-08-verbs-part-2
+/quiz-english-08-verbs-part-3
 /quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1
 /quiz-gk-01-financial-position-and-agriculture-of-punjab-part-2
 /quiz-gk-01-making-of-the-indian-constitution-part1
@@ -3494,6 +3499,9 @@
 /topic-english-07-parts-of-speech-nouns-and-pronouns-part-1
 /topic-english-07-parts-of-speech-nouns-and-pronouns-part-2
 /topic-english-07-parts-of-speech-nouns-and-pronouns-part-3
+/topic-english-08-verbs-part-1
+/topic-english-08-verbs-part-2
+/topic-english-08-verbs-part-3
 /topic-gk-01-financial-position-and-agriculture-of-punjab-part-1
 /topic-gk-01-financial-position-and-agriculture-of-punjab-part-2
 /topic-gk-01-making-of-the-indian-constitution-part1

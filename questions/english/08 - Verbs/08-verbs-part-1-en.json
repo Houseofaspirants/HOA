@@ -1,0 +1,502 @@
+[
+  {
+    "id": "english-08-1-01",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the correct form: The milk in the hostel kitchen smells _____.",
+    "options": [
+      "sourly",
+      "sourness",
+      "sour",
+      "souring"
+    ],
+    "answer": 2,
+    "explanation": "'Smells' is a linking verb here and takes an adjective describing the milk. 'Sourly' is an adverb and would describe an action rather than the subject's condition.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Smells' ਇੱਥੇ linking verb ਹੈ ਅਤੇ ਦੁੱਧ ਦੀ ਹਾਲਤ ਦੱਸਣ ਲਈ adjective ਲੈਂਦਾ ਹੈ। 'Sourly' adverb ਹੈ, ਜੋ ਕਿਸੇ action ਨੂੰ ਦੱਸਦਾ ਹੈ, subject ਦੀ ਹਾਲਤ ਨੂੰ ਨਹੀਂ।"
+  },
+  {
+    "id": "english-08-1-02",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the correct form: The witness refused _____ the statement without reading it.",
+    "options": [
+      "signing",
+      "sign",
+      "to sign",
+      "signed"
+    ],
+    "answer": 2,
+    "explanation": "'Refuse' takes a to-infinitive when followed by another verb. 'Signing' cannot directly follow 'refused' in this sentence.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਜਦੋਂ 'refuse' ਤੋਂ ਬਾਅਦ ਹੋਰ verb ਆਵੇ, ਤਾਂ ਇਸ ਨਾਲ to-infinitive ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਇਸ sentence ਵਿੱਚ 'refused' ਤੋਂ ਬਾਅਦ 'signing' ਸਿੱਧਾ ਨਹੀਂ ਆ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-08-1-03",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the correct form: The instructor made the trainees _____ the drill.",
+    "options": [
+      "repeat",
+      "to repeat",
+      "repeating",
+      "repeated"
+    ],
+    "answer": 0,
+    "explanation": "Active causative 'make' takes an object followed by a bare infinitive. 'To repeat' is required in the corresponding passive construction, not here.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "active causative 'make' ਤੋਂ ਬਾਅਦ object ਅਤੇ bare infinitive ਆਉਂਦਾ ਹੈ। 'To repeat' ਇਸ ਦੇ passive construction ਵਿੱਚ ਲੋੜੀਂਦਾ ਹੈ, ਇੱਥੇ ਨਹੀਂ।"
+  },
+  {
+    "id": "english-08-1-04",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Hard",
+    "question": "Choose the sentence that correctly uses 'help' followed directly by a bare infinitive.",
+    "options": [
+      "The librarian helped arrange the reference books.",
+      "The librarian helped arranging the reference books.",
+      "The librarian helped arranged the reference books.",
+      "The librarian helped to arranging the reference books."
+    ],
+    "answer": 0,
+    "explanation": "'Help' can be followed by either a bare infinitive or a to-infinitive; 'helped arrange' uses the bare form requested. 'Helped arranging' incorrectly substitutes a gerund in this construction.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Help' ਤੋਂ ਬਾਅਦ bare infinitive ਜਾਂ to-infinitive ਦੋਵੇਂ ਆ ਸਕਦੇ ਹਨ; 'helped arrange' ਵਿੱਚ ਲੋੜ ਅਨੁਸਾਰ bare form ਹੈ। ਇਸ construction ਵਿੱਚ 'helped arranging' ਗ਼ਲਤੀ ਨਾਲ gerund ਵਰਤਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-08-1-05",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Hard",
+    "question": "Choose the correct form: The recruits were made _____ the obstacle course again.",
+    "options": [
+      "complete",
+      "completed",
+      "completing",
+      "to complete"
+    ],
+    "answer": 3,
+    "explanation": "When causative 'make' becomes passive, the following infinitive takes 'to'. The bare infinitive 'complete' belongs to the active pattern 'made the recruits complete'.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਜਦੋਂ causative 'make' passive ਬਣਦਾ ਹੈ, ਤਾਂ ਅਗਲੇ infinitive ਨਾਲ 'to' ਲੱਗਦਾ ਹੈ। bare infinitive 'complete' active pattern 'made the recruits complete' ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-08-1-06",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the sentence in which the verb 'runs' is used transitively.",
+    "options": [
+      "Gurpreet runs a coaching centre in Moga.",
+      "Gurpreet runs along the canal.",
+      "Gurpreet runs before sunrise.",
+      "Gurpreet runs very quickly."
+    ],
+    "answer": 0,
+    "explanation": "A transitive verb takes a direct object; 'a coaching centre' is the object of 'runs'. 'Along the canal' is a prepositional phrase, not a direct object.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "transitive verb ਨਾਲ direct object ਹੁੰਦਾ ਹੈ; 'a coaching centre', 'runs' ਦਾ object ਹੈ। 'Along the canal' prepositional phrase ਹੈ, direct object ਨਹੀਂ।"
+  },
+  {
+    "id": "english-08-1-07",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Easy",
+    "question": "Choose the correct verb form: Candidates must _____ their admit cards at the entrance.",
+    "options": [
+      "showing",
+      "show",
+      "showed",
+      "shown"
+    ],
+    "answer": 1,
+    "explanation": "A modal such as 'must' takes the base form of the main verb. 'Shown' is a past participle and cannot directly follow 'must'.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Must' ਵਰਗੇ modal ਤੋਂ ਬਾਅਦ main verb ਦਾ base form ਆਉਂਦਾ ਹੈ। 'Shown' past participle ਹੈ ਅਤੇ ਇਹ ਸਿੱਧਾ 'must' ਤੋਂ ਬਾਅਦ ਨਹੀਂ ਆ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-08-1-08",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the correct pair: Yesterday, the attendant _____ the files on the desk and then _____ down to rest.",
+    "options": [
+      "laid; lay",
+      "lay; laid",
+      "laid; laid",
+      "lain; lay"
+    ],
+    "answer": 0,
+    "explanation": "'Lay' meaning 'place' takes an object and has the past form 'laid'; 'lie' meaning 'recline' has the past form 'lay'. The second blank has no object, so 'laid' is incorrect there.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Lay' ਦੇ ਅਰਥ 'place' ਹੋਣ ਤੇ ਇਸ ਨਾਲ object ਆਉਂਦਾ ਹੈ ਅਤੇ ਇਸ ਦਾ past form 'laid' ਹੈ; 'lie' ਦੇ ਅਰਥ 'recline' ਹੋਣ ਤੇ ਇਸ ਦਾ past form 'lay' ਹੈ। ਦੂਜੀ blank ਨਾਲ ਕੋਈ object ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਉੱਥੇ 'laid' ਗ਼ਲਤ ਹੈ।"
+  },
+  {
+    "id": "english-08-1-09",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Hard",
+    "question": "Choose the correct pair: The officer was _____ in Bathinda, and the cost of his training was _____ by the department.",
+    "options": [
+      "borne; born",
+      "born; born",
+      "born; borne",
+      "borne; borne"
+    ],
+    "answer": 2,
+    "explanation": "'Born' is used in the passive expression of birth; 'borne' is the past participle of 'bear' when it means carry or meet a cost. Expenses are 'borne', not 'born'.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਜਨਮ ਦੇ passive expression ਵਿੱਚ 'born' ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ; 'borne', 'bear' ਦਾ past participle ਹੈ ਜਦੋਂ ਅਰਥ carry ਕਰਨਾ ਜਾਂ ਖ਼ਰਚ ਝੱਲਣਾ ਹੋਵੇ। Expenses ਨੂੰ 'borne' ਕਿਹਾ ਜਾਂਦਾ ਹੈ, 'born' ਨਹੀਂ।"
+  },
+  {
+    "id": "english-08-1-10",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Easy",
+    "question": "Choose the correct form: The applicant decided _____ for the clerk's post.",
+    "options": [
+      "to apply",
+      "applying",
+      "apply",
+      "applied"
+    ],
+    "answer": 0,
+    "explanation": "'Decide' is followed by a to-infinitive when it introduces an intended action. 'Applying' cannot directly complete this construction.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਜਦੋਂ 'decide' ਕਿਸੇ ਕਰਨ ਵਾਲੀ action ਨੂੰ ਦੱਸੇ, ਤਾਂ ਇਸ ਤੋਂ ਬਾਅਦ to-infinitive ਆਉਂਦਾ ਹੈ। 'Applying' ਇਸ construction ਨੂੰ ਸਿੱਧਾ ਪੂਰਾ ਨਹੀਂ ਕਰ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-08-1-11",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Hard",
+    "question": "Choose the pair that correctly completes both sentences: The condemned prisoner was _____ at dawn. His portrait was later _____ in the museum.",
+    "options": [
+      "hung; hanged",
+      "hanged; hung",
+      "hung; hung",
+      "hanged; hanged"
+    ],
+    "answer": 1,
+    "explanation": "In standard examination usage, 'hanged' refers to execution by hanging, while 'hung' refers to suspending an object. Using 'hung' for the execution misses this distinction.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "standard examination usage ਵਿੱਚ 'hanged' ਦਾ ਅਰਥ ਫਾਂਸੀ ਦੇ ਕੇ ਮਾਰਨਾ ਹੈ, ਜਦਕਿ 'hung' ਦਾ ਅਰਥ ਕਿਸੇ ਚੀਜ਼ ਨੂੰ ਲਟਕਾਉਣਾ ਹੈ। ਫਾਂਸੀ ਲਈ 'hung' ਵਰਤਣ ਨਾਲ ਇਹ ਫ਼ਰਕ ਖਤਮ ਹੋ ਜਾਂਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-08-1-12",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the correct form: To prevent duplication, the clerk avoided _____ the same entry twice.",
+    "options": [
+      "to record",
+      "recording",
+      "record",
+      "recorded"
+    ],
+    "answer": 1,
+    "explanation": "'Avoid' is followed by a gerund. 'To record' is a common but incorrect infinitive complement after this verb.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Avoid' ਤੋਂ ਬਾਅਦ gerund ਆਉਂਦਾ ਹੈ। ਇਸ verb ਤੋਂ ਬਾਅਦ 'to record' ਵਰਤਣਾ ਆਮ ਪਰ ਗ਼ਲਤ infinitive complement ਹੈ।"
+  },
+  {
+    "id": "english-08-1-13",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Hard",
+    "question": "Choose the correct form: The missing ledger has _____ unnoticed beneath that cupboard for months.",
+    "options": [
+      "lain",
+      "laid",
+      "lay",
+      "lied"
+    ],
+    "answer": 0,
+    "explanation": "'Lie' meaning remain in a position has the forms 'lie, lay, lain', so the perfect tense requires 'lain'. 'Laid' belongs to transitive 'lay' and would require an object.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Lie' ਦੇ ਅਰਥ ਕਿਸੇ ਸਥਿਤੀ ਵਿੱਚ ਰਹਿਣਾ ਹੋਣ ਤੇ ਇਸ ਦੇ forms 'lie, lay, lain' ਹਨ, ਇਸ ਲਈ perfect tense ਵਿੱਚ 'lain' ਚਾਹੀਦਾ ਹੈ। 'Laid' transitive 'lay' ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ ਅਤੇ ਇਸ ਲਈ object ਚਾਹੀਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-08-1-14",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the correct pair: When the chairperson entered, the members _____ from their seats and the marshal _____ the flag.",
+    "options": [
+      "raised; rose",
+      "risen; raised",
+      "rose; risen",
+      "rose; raised"
+    ],
+    "answer": 3,
+    "explanation": "'Rise' is intransitive and its past form is 'rose'; 'raise' takes an object and its past form is 'raised'. 'Raised from their seats' incorrectly uses the transitive verb without an object.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Rise' intransitive verb ਹੈ ਅਤੇ ਇਸ ਦਾ past form 'rose' ਹੈ; 'raise' ਨਾਲ object ਆਉਂਦਾ ਹੈ ਅਤੇ ਇਸ ਦਾ past form 'raised' ਹੈ। 'Raised from their seats' ਵਿੱਚ ਬਿਨਾਂ object ਦੇ transitive verb ਵਰਤਿਆ ਗਿਆ ਹੈ, ਜੋ ਗ਼ਲਤ ਹੈ।"
+  },
+  {
+    "id": "english-08-1-15",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Easy",
+    "question": "Choose the correct past participle: The courier has _____ the sealed packet to the office.",
+    "options": [
+      "took",
+      "taken",
+      "taking",
+      "take"
+    ],
+    "answer": 1,
+    "explanation": "'Has' requires a past participle to form the present perfect. The principal parts are 'take, took, taken'; 'took' is the simple past form.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "present perfect ਬਣਾਉਣ ਲਈ 'has' ਤੋਂ ਬਾਅਦ past participle ਚਾਹੀਦਾ ਹੈ। 'Take, took, taken' ਇਸ ਦੇ principal parts ਹਨ; 'took' simple past form ਹੈ।"
+  },
+  {
+    "id": "english-08-1-16",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the correct pair: The receptionist _____ the parcel beside the counter and _____ on a stool.",
+    "options": [
+      "sat; set",
+      "set; sat",
+      "set; set",
+      "sat; sat"
+    ],
+    "answer": 1,
+    "explanation": "'Set' means 'place' and takes the object 'the parcel'; its past form remains 'set'. 'Sat' is the past of 'sit' and correctly describes taking a seat.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Set' ਦਾ ਅਰਥ 'place' ਹੈ ਅਤੇ ਇਹ 'the parcel' object ਲੈਂਦਾ ਹੈ; ਇਸ ਦਾ past form ਵੀ 'set' ਹੀ ਰਹਿੰਦਾ ਹੈ। 'Sat', 'sit' ਦਾ past form ਹੈ ਅਤੇ ਬੈਠਣ ਦੀ ਕਿਰਿਆ ਲਈ ਸਹੀ ਹੈ।"
+  },
+  {
+    "id": "english-08-1-17",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the correct form: Would you mind _____ outside until your token number is called?",
+    "options": [
+      "waiting",
+      "to wait",
+      "wait",
+      "waited"
+    ],
+    "answer": 0,
+    "explanation": "'Mind' takes a gerund when followed by a verb. The polite opening 'Would you' does not change this requirement to a to-infinitive.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਜਦੋਂ 'mind' ਤੋਂ ਬਾਅਦ verb ਆਵੇ, ਤਾਂ ਇਸ ਨਾਲ gerund ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। polite opening 'Would you' ਇਸ ਨਿਯਮ ਨੂੰ to-infinitive ਵਿੱਚ ਨਹੀਂ ਬਦਲਦਾ।"
+  },
+  {
+    "id": "english-08-1-18",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Hard",
+    "question": "Choose the correct form: The courier was seen _____ the restricted enclosure.",
+    "options": [
+      "enter",
+      "to enter",
+      "entered",
+      "to entering"
+    ],
+    "answer": 1,
+    "explanation": "When a perception verb construction with a bare infinitive becomes passive, 'to' is restored: 'was seen to enter'. 'Enter' alone would fit the active construction 'someone saw the courier enter'.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਜਦੋਂ bare infinitive ਵਾਲਾ perception verb construction passive ਬਣਦਾ ਹੈ, ਤਾਂ 'to' ਮੁੜ ਆ ਜਾਂਦਾ ਹੈ: 'was seen to enter'। ਇਕੱਲਾ 'enter' active construction 'someone saw the courier enter' ਵਿੱਚ ਠੀਕ ਹੈ।"
+  },
+  {
+    "id": "english-08-1-19",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Hard",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "You need not to submit another affidavit.",
+      "You do not need submit another affidavit.",
+      "You need not submit another affidavit.",
+      "You need not submitting another affidavit."
+    ],
+    "answer": 2,
+    "explanation": "Modal 'need' in 'need not' takes a bare infinitive. With ordinary 'do not need', the complement must instead be 'to submit'.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Need not' ਵਿੱਚ modal 'need' ਨਾਲ bare infinitive ਆਉਂਦਾ ਹੈ। ਆਮ 'do not need' ਨਾਲ ਇਸ ਦੀ ਥਾਂ 'to submit' ਵਰਤਣਾ ਲਾਜ਼ਮੀ ਹੈ।"
+  },
+  {
+    "id": "english-08-1-20",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the correct form: Before the inspection, the manager had the faulty scanner _____ by a technician.",
+    "options": [
+      "repair",
+      "repairing",
+      "repaired",
+      "to repair"
+    ],
+    "answer": 2,
+    "explanation": "The causative pattern 'have + object + past participle' describes arranging for work to be done. 'Repair' would require a person as the object, as in 'had a technician repair it'.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "causative pattern 'have + object + past participle' ਦਾ ਅਰਥ ਹੈ ਕਿ ਕੰਮ ਕਰਵਾਉਣ ਦਾ ਪ੍ਰਬੰਧ ਕੀਤਾ ਗਿਆ ਹੈ। 'Repair' ਲਈ object ਵਜੋਂ ਵਿਅਕਤੀ ਚਾਹੀਦਾ ਹੈ, ਜਿਵੇਂ 'had a technician repair it' ਵਿੱਚ ਹੈ।"
+  },
+  {
+    "id": "english-08-1-21",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Easy",
+    "question": "Choose the correct form: Harleen enjoys _____ crossword puzzles after work.",
+    "options": [
+      "solve",
+      "to solve",
+      "solved",
+      "solving"
+    ],
+    "answer": 3,
+    "explanation": "'Enjoy' takes a gerund as its complement. The infinitive 'to solve' cannot follow 'enjoy' in this construction.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Enjoy' ਆਪਣੇ complement ਵਜੋਂ gerund ਲੈਂਦਾ ਹੈ। ਇਸ construction ਵਿੱਚ 'enjoy' ਤੋਂ ਬਾਅਦ infinitive 'to solve' ਨਹੀਂ ਆ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-08-1-22",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Hard",
+    "question": "Choose the correct form: The supervisor finally got the contractor _____ the damaged railing.",
+    "options": [
+      "replace",
+      "replaced",
+      "replacing",
+      "to replace"
+    ],
+    "answer": 3,
+    "explanation": "Causative 'get + person' takes a to-infinitive. The bare infinitive 'replace' follows causative 'have' or 'make', but not 'get' in this pattern.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "causative 'get + person' ਤੋਂ ਬਾਅਦ to-infinitive ਆਉਂਦਾ ਹੈ। bare infinitive 'replace', causative 'have' ਜਾਂ 'make' ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਹੈ, ਇਸ pattern ਵਿੱਚ 'get' ਤੋਂ ਬਾਅਦ ਨਹੀਂ।"
+  },
+  {
+    "id": "english-08-1-23",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Easy",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "I am knowing the answer.",
+      "I have knowing the answer.",
+      "I know the answer.",
+      "I do knowing the answer."
+    ],
+    "answer": 2,
+    "explanation": "'Know' expresses a state and normally takes a simple tense. 'Am knowing' incorrectly presents that state as an ongoing action.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Know' ਇੱਕ state ਦੱਸਦਾ ਹੈ ਅਤੇ ਆਮ ਤੌਰ ਉੱਤੇ simple tense ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। 'Am knowing' ਇਸ state ਨੂੰ ਚੱਲ ਰਹੀ action ਵਾਂਗ ਗ਼ਲਤ ਢੰਗ ਨਾਲ ਦੱਸਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-08-1-24",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the sentence in which 'have' functions as a main verb.",
+    "options": [
+      "We have received the circular.",
+      "They have completed the survey.",
+      "You have signed the register.",
+      "The volunteers have enough blankets."
+    ],
+    "answer": 3,
+    "explanation": "'Have' is a main verb when it expresses possession. In 'have received', it is an auxiliary forming the perfect tense.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਜਦੋਂ 'have' ਮਾਲਕੀ ਦੱਸਦਾ ਹੈ, ਤਾਂ ਇਹ main verb ਹੁੰਦਾ ਹੈ। 'Have received' ਵਿੱਚ ਇਹ perfect tense ਬਣਾਉਣ ਵਾਲਾ auxiliary ਹੈ।"
+  },
+  {
+    "id": "english-08-1-25",
+    "subject": "English",
+    "topic": "Verbs",
+    "difficulty": "Moderate",
+    "question": "Choose the correct form: The invigilator let the candidate _____ a spare pen.",
+    "options": [
+      "to borrow",
+      "borrowed",
+      "borrowing",
+      "borrow"
+    ],
+    "answer": 3,
+    "explanation": "'Let' takes an object followed by a bare infinitive. Adding 'to' before 'borrow' is incorrect in this pattern.",
+    "tags": [
+      "verbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Let' ਤੋਂ ਬਾਅਦ object ਅਤੇ bare infinitive ਆਉਂਦਾ ਹੈ। ਇਸ pattern ਵਿੱਚ 'borrow' ਤੋਂ ਪਹਿਲਾਂ 'to' ਲਗਾਉਣਾ ਗ਼ਲਤ ਹੈ।"
+  }
+]

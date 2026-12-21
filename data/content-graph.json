@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1277,
-  "edges": 11189,
+  "nodes": 1279,
+  "edges": 11208,
   "silos": 35,
-  "clusters": 298,
+  "clusters": 302,
   "pillars": 34
  },
  "nodes": [
@@ -8701,6 +8701,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-english-grammar-verbs-notes",
+   "url": "/material-english-grammar-verbs-notes",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-english-grammar-verbs-notes.html",
+   "url": "/material-english-grammar-verbs-notes.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 8: Verbs (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-evolution-of-computers-notes-english",
    "url": "/material-evolution-of-computers-notes-english",
    "type": "document",
@@ -16577,6 +16601,42 @@
    "hub": ""
   },
   {
+   "id": "quiz-english-08-verbs-part-1.html",
+   "url": "/quiz-english-08-verbs-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-08-verbs-part-2.html",
+   "url": "/quiz-english-08-verbs-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-08-verbs-part-3.html",
+   "url": "/quiz-english-08-verbs-part-3.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1.html",
    "url": "/quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1.html",
    "type": "quiz",
@@ -17371,42 +17431,6 @@
   {
    "id": "quiz-reasoning-07-directions-part-1.html",
    "url": "/quiz-reasoning-07-directions-part-1.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-reasoning-07-directions-part-2.html",
-   "url": "/quiz-reasoning-07-directions-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-reasoning-07-directions-part-3.html",
-   "url": "/quiz-reasoning-07-directions-part-3.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-reasoning-07-directions-part-4.html",
-   "url": "/quiz-reasoning-07-directions-part-4.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -18360,6 +18384,12 @@
   {
    "from": "archive-category-english.html",
    "to": "material-english-grammar-types-of-sentences-notes.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-english.html",
+   "to": "material-english-grammar-verbs-notes.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30576,6 +30606,12 @@
   {
    "from": "archives.html",
    "to": "material-english-grammar-types-of-sentences-notes.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-english-grammar-verbs-notes.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -50213,6 +50249,24 @@
   },
   {
    "from": "expected-mcqs.html",
+   "to": "quiz-english-08-verbs-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-english-08-verbs-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-english-08-verbs-part-3.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
    "to": "quiz-gk-07-union-executive-part1.html",
    "rel": "contextual",
    "weight": 1
@@ -50298,24 +50352,6 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-reasoning-07-directions-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-reasoning-07-directions-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-reasoning-07-directions-part-3.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-reasoning-07-directions-part-4.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -54437,13 +54473,13 @@
   },
   {
    "from": "material-english-grammar-clauses-and-phrases-notes.html",
-   "to": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
+   "to": "material-english-grammar-subject-verb-agreement-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-clauses-and-phrases-notes.html",
-   "to": "material-english-grammar-subject-verb-agreement-notes.html",
+   "to": "material-english-grammar-verbs-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -54545,12 +54581,6 @@
   },
   {
    "from": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
-   "to": "material-english-grammar-simple-compound-complex-sentences-notes.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
    "to": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
    "rel": "related-study-material",
    "weight": 1
@@ -54558,6 +54588,12 @@
   {
    "from": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
    "to": "material-english-grammar-subject-verb-agreement-notes.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
+   "to": "material-english-grammar-verbs-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -54671,13 +54707,13 @@
   },
   {
    "from": "material-english-grammar-simple-compound-complex-sentences-notes.html",
-   "to": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
+   "to": "material-english-grammar-subject-verb-agreement-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-simple-compound-complex-sentences-notes.html",
-   "to": "material-english-grammar-subject-verb-agreement-notes.html",
+   "to": "material-english-grammar-verbs-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -54785,13 +54821,13 @@
   },
   {
    "from": "material-english-grammar-subject-and-predicate-notes.html",
-   "to": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
+   "to": "material-english-grammar-subject-verb-agreement-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-subject-and-predicate-notes.html",
-   "to": "material-english-grammar-subject-verb-agreement-notes.html",
+   "to": "material-english-grammar-verbs-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -54905,13 +54941,13 @@
   },
   {
    "from": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
-   "to": "material-english-grammar-simple-compound-complex-sentences-notes.html",
+   "to": "material-english-grammar-subject-verb-agreement-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
-   "to": "material-english-grammar-subject-verb-agreement-notes.html",
+   "to": "material-english-grammar-verbs-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -55019,13 +55055,13 @@
   },
   {
    "from": "material-english-grammar-subject-verb-agreement-notes.html",
-   "to": "material-english-grammar-simple-compound-complex-sentences-notes.html",
+   "to": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-subject-verb-agreement-notes.html",
-   "to": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
+   "to": "material-english-grammar-verbs-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -55133,12 +55169,108 @@
   },
   {
    "from": "material-english-grammar-types-of-sentences-notes.html",
-   "to": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
+   "to": "material-english-grammar-subject-verb-agreement-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-types-of-sentences-notes.html",
+   "to": "material-english-grammar-verbs-notes.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "material-english-grammar-verbs-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "quiz-english-06-subject-verb-agreement-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "study-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "material-english-grammar-clauses-and-phrases-notes.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "material-english-grammar-subject-and-predicate-notes.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "material-english-grammar-types-of-sentences-notes.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
    "to": "material-english-grammar-subject-verb-agreement-notes.html",
    "rel": "related-study-material",
    "weight": 1
@@ -59735,7 +59867,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-english-grammar-verbs-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -59825,7 +59957,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-english-grammar-verbs-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -84611,6 +84743,12 @@
   },
   {
    "from": "study-material.html",
+   "to": "material-english-grammar-verbs-notes.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
    "to": "material-evolution-of-computers-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -85543,6 +85681,7 @@
     "category-english-04-simple-compound-and-complex-sentences.html",
     "category-english-06-subject-verb-agreement.html",
     "category-english-07-parts-of-speech-nouns-and-pronouns.html",
+    "category-english-08-verbs.html",
     "topic-english-01-subject-and-predicate-part-1.html",
     "topic-english-02-clauses-and-phrases-part-1.html",
     "topic-english-03-types-of-sentences-part-1.html",
@@ -85552,7 +85691,10 @@
     "topic-english-06-subject-verb-agreement-part-3.html",
     "topic-english-07-parts-of-speech-nouns-and-pronouns-part-1.html",
     "topic-english-07-parts-of-speech-nouns-and-pronouns-part-2.html",
-    "topic-english-07-parts-of-speech-nouns-and-pronouns-part-3.html"
+    "topic-english-07-parts-of-speech-nouns-and-pronouns-part-3.html",
+    "topic-english-08-verbs-part-1.html",
+    "topic-english-08-verbs-part-2.html",
+    "topic-english-08-verbs-part-3.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",

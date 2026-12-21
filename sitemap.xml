@@ -178,6 +178,7 @@
   <url><loc>https://houseofaspirants.in/material-english-grammar-subject-predicate-complete-simple-forms-notes</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/material-english-grammar-subject-verb-agreement-notes</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/material-english-grammar-types-of-sentences-notes</loc><priority>0.6</priority></url>
+  <url><loc>https://houseofaspirants.in/material-english-grammar-verbs-notes</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/material-evolution-of-computers-notes-english</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/material-evolution-of-computers-notes-punjabi</loc><priority>0.6</priority></url>
   <url><loc>https://houseofaspirants.in/material-fundamental-rights-and-writs-notes-english</loc><priority>0.6</priority></url>
@@ -548,6 +549,7 @@
   <url><loc>https://houseofaspirants.in/category-english-04-simple-compound-and-complex-sentences</loc><priority>0.85</priority></url>
   <url><loc>https://houseofaspirants.in/category-english-06-subject-verb-agreement</loc><priority>0.85</priority></url>
   <url><loc>https://houseofaspirants.in/category-english-07-parts-of-speech-nouns-and-pronouns</loc><priority>0.85</priority></url>
+  <url><loc>https://houseofaspirants.in/category-english-08-verbs</loc><priority>0.85</priority></url>
   <url><loc>https://houseofaspirants.in/subject-computer</loc><priority>0.9</priority></url>
   <url><loc>https://houseofaspirants.in/category-computer-01-fundamentals-of-computers</loc><priority>0.85</priority></url>
   <url><loc>https://houseofaspirants.in/category-computer-02-evolution-of-computers</loc><priority>0.85</priority></url>
@@ -704,6 +706,9 @@
   <url><loc>https://houseofaspirants.in/topic-english-07-parts-of-speech-nouns-and-pronouns-part-1</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/topic-english-07-parts-of-speech-nouns-and-pronouns-part-2</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/topic-english-07-parts-of-speech-nouns-and-pronouns-part-3</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/topic-english-08-verbs-part-1</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/topic-english-08-verbs-part-2</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/topic-english-08-verbs-part-3</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/topic-gk-01-financial-position-and-agriculture-of-punjab-part-1</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/topic-gk-01-financial-position-and-agriculture-of-punjab-part-2</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/topic-gk-01-making-of-the-indian-constitution-part1</loc><priority>0.8</priority></url>
