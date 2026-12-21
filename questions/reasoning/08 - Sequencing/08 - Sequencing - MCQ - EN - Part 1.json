@@ -1,0 +1,637 @@
+{
+  "schema_version": "1.0",
+  "language": "en",
+  "chapter": {
+    "number": 8,
+    "title": "Sequencing"
+  },
+  "part": 1,
+  "total_questions": 25,
+  "questions": [
+    {
+      "id": "08-001",
+      "number": 1,
+      "question": "If all the numbers are removed from the arrangement © S @ 7 2 & A & U W B 3 B 9 © M A C G 6 K 2, which element will be 10th from the left end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "©"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "S"
+        },
+        {
+          "label": "D",
+          "text": "W"
+        }
+      ],
+      "answer": "B",
+      "explanation": "After removal, counting from the left: © S @ & A & U W B B. The 10th element is B."
+    },
+    {
+      "id": "08-002",
+      "number": 2,
+      "question": "Which group of letters replaces the question mark? IWA, JYE, KAI, ?, MEQ",
+      "options": [
+        {
+          "label": "A",
+          "text": "LCM"
+        },
+        {
+          "label": "B",
+          "text": "LBM"
+        },
+        {
+          "label": "C",
+          "text": "LCN"
+        },
+        {
+          "label": "D",
+          "text": "MCM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Track each position separately: the 1st letters move +1, the 2nd +2, the 3rd +4. The missing group is LCM."
+    },
+    {
+      "id": "08-003",
+      "number": 3,
+      "question": "Which letter of the English alphabet lies exactly midway between the 8th letter from the left and the 13th letter from the right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "L"
+        },
+        {
+          "label": "B",
+          "text": "J"
+        },
+        {
+          "label": "C",
+          "text": "P"
+        },
+        {
+          "label": "D",
+          "text": "K"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The letters are at positions 8 (H) and 27 − 13 = 14 (N). Midway is (8 + 14) ÷ 2 = 11, i.e. K."
+    },
+    {
+      "id": "08-004",
+      "number": 4,
+      "question": "Which group of letters replaces the question mark? NPR, OQW, PRB, ?, RTL",
+      "options": [
+        {
+          "label": "A",
+          "text": "QSH"
+        },
+        {
+          "label": "B",
+          "text": "QRG"
+        },
+        {
+          "label": "C",
+          "text": "RSG"
+        },
+        {
+          "label": "D",
+          "text": "QSG"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Track each position separately: the 1st letters move +1, the 2nd +1, the 3rd +5. The missing group is QSG."
+    },
+    {
+      "id": "08-005",
+      "number": 5,
+      "question": "How many pairs of letters in the word CHEMISTRY have as many letters between them in the word as in the English alphabet? Count both forward and backward order.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A pair qualifies when its gap in the word equals the gap of alphabet positions. The pairs are CE, ST: 2 in all."
+    },
+    {
+      "id": "08-006",
+      "number": 6,
+      "question": "Find the missing letter in the series H, K, P, W, F, ? (counting continues from Z back to A).",
+      "options": [
+        {
+          "label": "A",
+          "text": "S"
+        },
+        {
+          "label": "B",
+          "text": "Q"
+        },
+        {
+          "label": "C",
+          "text": "P"
+        },
+        {
+          "label": "D",
+          "text": "R"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Using alphabet positions, the gaps increase by 2: +3, +5, +7, +9, +11. The missing letter is Q."
+    },
+    {
+      "id": "08-007",
+      "number": 7,
+      "question": "In the word BRIGHTEN, the 1st and 2nd letters are interchanged, the 3rd and 4th are interchanged, and so on. In the new arrangement, which letter is 4th from the left?",
+      "options": [
+        {
+          "label": "A",
+          "text": "B"
+        },
+        {
+          "label": "B",
+          "text": "G"
+        },
+        {
+          "label": "C",
+          "text": "I"
+        },
+        {
+          "label": "D",
+          "text": "R"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The new arrangement is RBGITHNE. Its 4th letter from the left is I."
+    },
+    {
+      "id": "08-008",
+      "number": 8,
+      "question": "Select the term that continues the series: EH, FI, HK, KN, ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NR"
+        },
+        {
+          "label": "B",
+          "text": "PR"
+        },
+        {
+          "label": "C",
+          "text": "OR"
+        },
+        {
+          "label": "D",
+          "text": "OS"
+        }
+      ],
+      "answer": "C",
+      "explanation": "First letters move with gaps +1, +2, +3, +4, reaching O; the second letter is always 3 places after the first. So the term is OR."
+    },
+    {
+      "id": "08-009",
+      "number": 9,
+      "question": "Select the term that continues the series: BY, CX, EV, HS, ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "KO"
+        },
+        {
+          "label": "B",
+          "text": "MO"
+        },
+        {
+          "label": "C",
+          "text": "LP"
+        },
+        {
+          "label": "D",
+          "text": "LO"
+        }
+      ],
+      "answer": "D",
+      "explanation": "First letters move with gaps +1, +2, +3, +4, reaching L; the second letter is the alphabet-opposite of the first (positions add to 27). So the term is LO."
+    },
+    {
+      "id": "08-010",
+      "number": 10,
+      "question": "Find the missing letter in the series F, H, K, P, W, ? (counting continues from Z back to A).",
+      "options": [
+        {
+          "label": "A",
+          "text": "H"
+        },
+        {
+          "label": "B",
+          "text": "I"
+        },
+        {
+          "label": "C",
+          "text": "G"
+        },
+        {
+          "label": "D",
+          "text": "J"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Using alphabet positions, the gaps are consecutive primes 2, 3, 5, 7, 11. The missing letter is H."
+    },
+    {
+      "id": "08-011",
+      "number": 11,
+      "question": "Starting with C, every 5th letter of the English alphabet (C, H, M, …) is deleted. In the remaining series, which letter is 7th from the right end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "T"
+        },
+        {
+          "label": "B",
+          "text": "Q"
+        },
+        {
+          "label": "C",
+          "text": "U"
+        },
+        {
+          "label": "D",
+          "text": "S"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Counting the surviving letters from the right: Z, Y, X, V, U, T, S. The 7th is S."
+    },
+    {
+      "id": "08-012",
+      "number": 12,
+      "question": "If in the English alphabet every pair of letters (AB, CD, EF, …) is interchanged, giving B A D C F E …, which letter will be 2nd to the left of the 23rd letter from the right end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "F"
+        },
+        {
+          "label": "C",
+          "text": "D"
+        },
+        {
+          "label": "D",
+          "text": "B"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Positions are counted in the new arrangement: the 23rd from the right is position 4, and moving 2 to the left gives position 2. That position holds A."
+    },
+    {
+      "id": "08-013",
+      "number": 13,
+      "question": "If the words Fortune, Fossil, Forward, Formula, Foster are arranged in reverse dictionary order (Z to A), which word will be fourth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Formula"
+        },
+        {
+          "label": "B",
+          "text": "Foster"
+        },
+        {
+          "label": "C",
+          "text": "Forward"
+        },
+        {
+          "label": "D",
+          "text": "Fortune"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The reverse dictionary order is Foster, Fossil, Forward, Fortune, Formula. The fourth word is Fortune."
+    },
+    {
+      "id": "08-014",
+      "number": 14,
+      "question": "Choose the most logical sequence of the following: 1. Driving test is taken  2. Learner's licence is issued  3. Applicant submits documents  4. Permanent licence is issued  5. Documents are verified",
+      "options": [
+        {
+          "label": "A",
+          "text": "3, 5, 1, 2, 4"
+        },
+        {
+          "label": "B",
+          "text": "3, 2, 5, 1, 4"
+        },
+        {
+          "label": "C",
+          "text": "3, 5, 2, 1, 4"
+        },
+        {
+          "label": "D",
+          "text": "5, 3, 2, 1, 4"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The process runs: Applicant submits documents → Documents are verified → Learner's licence is issued → Driving test is taken → Permanent licence is issued. Hence 3, 5, 2, 1, 4."
+    },
+    {
+      "id": "08-015",
+      "number": 15,
+      "question": "What comes next in the series H16, L24, P32, T40, ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "W46"
+        },
+        {
+          "label": "B",
+          "text": "X48"
+        },
+        {
+          "label": "C",
+          "text": "Y48"
+        },
+        {
+          "label": "D",
+          "text": "X49"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Letters advance by 4 each time, giving X; each number is twice the letter's position. Hence X48."
+    },
+    {
+      "id": "08-016",
+      "number": 16,
+      "question": "In the arrangement % L $ L 6 C 2 B T T U 4 # & R M @ U % 9, the first 10 elements are written in reverse order and the rest are unchanged. Which element is then 4th from the left?",
+      "options": [
+        {
+          "label": "A",
+          "text": "B"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "L"
+        },
+        {
+          "label": "D",
+          "text": "C"
+        }
+      ],
+      "answer": "B",
+      "explanation": "After reversal, position 4 holds the original element at position 10 − 4 + 1 = 7, which is 2."
+    },
+    {
+      "id": "08-017",
+      "number": 17,
+      "question": "A letter series is formed by repeating one block of letters. Which set of letters, in order, fills the blanks? a a c b a _ _ _ a a c _",
+      "options": [
+        {
+          "label": "A",
+          "text": "acbb"
+        },
+        {
+          "label": "B",
+          "text": "abbb"
+        },
+        {
+          "label": "C",
+          "text": "bcbc"
+        },
+        {
+          "label": "D",
+          "text": "ccbb"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The repeating block is 'aacb', giving aacb / aacb / aacb. Reading the blank positions gives acbb."
+    },
+    {
+      "id": "08-018",
+      "number": 18,
+      "question": "Choose the most logical sequence of the following: 1. Act is notified in the Gazette  2. Bill is passed by both Houses  3. Rules are framed under the Act  4. Bill is introduced in Parliament  5. President gives assent",
+      "options": [
+        {
+          "label": "A",
+          "text": "4, 3, 5, 1, 2"
+        },
+        {
+          "label": "B",
+          "text": "1, 2, 5, 4, 3"
+        },
+        {
+          "label": "C",
+          "text": "4, 2, 5, 1, 3"
+        },
+        {
+          "label": "D",
+          "text": "5, 2, 4, 1, 3"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The process runs: Bill is introduced in Parliament → Bill is passed by both Houses → President gives assent → Act is notified in the Gazette → Rules are framed under the Act. Hence 4, 2, 5, 1, 3."
+    },
+    {
+      "id": "08-019",
+      "number": 19,
+      "question": "In the arrangement $ $ H $ © 5 € € C 5 % Y Y 5 A 5 N 5 K M, which element is 3rd to the left of the 8th element from the left end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$"
+        },
+        {
+          "label": "B",
+          "text": "©"
+        },
+        {
+          "label": "C",
+          "text": "%"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "answer": "B",
+      "explanation": "There are 20 elements. Start at position 8; moving 3 to the left reaches position 5, which is ©."
+    },
+    {
+      "id": "08-020",
+      "number": 20,
+      "question": "The words Tomb, Tomato, Tongue, Tonight, Tolerant are arranged in dictionary order. Which word comes immediately after Tolerant?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tomato"
+        },
+        {
+          "label": "B",
+          "text": "Tonight"
+        },
+        {
+          "label": "C",
+          "text": "Tomb"
+        },
+        {
+          "label": "D",
+          "text": "Tongue"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The dictionary order is Tolerant, Tomato, Tomb, Tongue, Tonight. After Tolerant comes Tomato."
+    },
+    {
+      "id": "08-021",
+      "number": 21,
+      "question": "Study the arrangement: H $ % C M K R Z % A # * E € F M # 6 # 2  How many such even numbers each of which is immediately preceded by a symbol are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Scanning each element with its neighbours, the qualifying cases are #6#, #2: 2 in all."
+    },
+    {
+      "id": "08-022",
+      "number": 22,
+      "question": "If the letters of the word COMPLAINT are arranged in alphabetical order from left to right, how many letters will remain in the same position as before?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "0"
+        },
+        {
+          "label": "D",
+          "text": "1"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The arranged form is ACILMNOPT. Comparing position by position with COMPLAINT, the letters T stay: 1."
+    },
+    {
+      "id": "08-023",
+      "number": 23,
+      "question": "In the English alphabet, which letter is 6th to the right of the 6th letter from the left end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Z"
+        },
+        {
+          "label": "B",
+          "text": "L"
+        },
+        {
+          "label": "C",
+          "text": "A"
+        },
+        {
+          "label": "D",
+          "text": "M"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The 6th letter from the left is position 6. Moving 6 to the right gives position 12, which is L."
+    },
+    {
+      "id": "08-024",
+      "number": 24,
+      "question": "Study the arrangement: 5 9 K V V % € * V % H # U © % $ 4 Q 4 W 3 F 7 %  How many such consonants each of which has a number on both sides are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Scanning each element with its neighbours, the qualifying cases are 4Q4, 4W3, 3F7: 3 in all."
+    },
+    {
+      "id": "08-025",
+      "number": 25,
+      "question": "What comes next in the series H16, K22, N28, Q34, ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "T40"
+        },
+        {
+          "label": "B",
+          "text": "S38"
+        },
+        {
+          "label": "C",
+          "text": "T41"
+        },
+        {
+          "label": "D",
+          "text": "U40"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Letters advance by 3 each time, giving T; each number is twice the letter's position. Hence T40."
+    }
+  ]
+}

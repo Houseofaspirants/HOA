@@ -6,7 +6,15 @@
   <description>Study notes, current affairs, magazine issues, live sessions and recruitment updates for Punjab competitive exams - in Punjabi and English.</description>
   <language>en-in</language>
   <atom:link href="https://houseofaspirants.in/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Chapter 8: Sequencing (English)</title>
+    <link>https://houseofaspirants.in/material-reasoning-sequencing-notes-punjabi-english</link>
+    <guid isPermaLink="true">https://houseofaspirants.in/material-reasoning-sequencing-notes-punjabi-english</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Chapter 8: Sequencing (English) - study material from House of Aspirants. Reasoning material, filed under its subject, language and chapter.</description>
+    <language>en-in</language>
+  </item>
   <item>
     <title>ਸੈਨਿਕ ਸਕੂਲ ਕਪੂਰਥਲਾ TGT, LDC ਅਤੇ PEM ਭਰਤੀ 2026-27</title>
     <link>https://houseofaspirants.in/pa/recruit-sainik-school-kapurthala-2026-27</link>
@@ -157,14 +165,6 @@
     <guid isPermaLink="true">https://houseofaspirants.in/material-computer-software-notes-punjabi</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <description>ਸਾਫਟਵੇਅਰ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ: ਸਿਸਟਮ ਤੇ ਐਪਲੀਕੇਸ਼ਨ ਸਾਫਟਵੇਅਰ, BIOS, POST, ਬੂਟਿੰਗ, ਕੰਪਾਈਲਰ ਤੇ ਇੰਟਰਪ੍ਰੈਟਰ, ਨਾਲ ਪੰਜਾਬ ਪੁਲਿਸ ਦੇ ਪੇਪਰਾਂ ਵਿੱਚ ਪੁੱਛੇ ਅਸਲੀ ਸਵਾਲ।</description>
-    <language>en-in</language>
-  </item>
-  <item>
-    <title>Chapter 8: Software (English)</title>
-    <link>https://houseofaspirants.in/material-computer-software-notes-english</link>
-    <guid isPermaLink="true">https://houseofaspirants.in/material-computer-software-notes-english</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Computer software notes: system vs application software, BIOS, POST and booting, compiler vs interpreter, freeware vs shareware, with real exam questions.</description>
     <language>en-in</language>
   </item>
 </channel>

@@ -628,9 +628,9 @@
       "color": "#f59e0b",
       "description": "Analogy, Coding, Blood Relations, Syllogism and Puzzles.",
       "order": 4,
-      "count": 7,
-      "newest": "2026-12-10",
-      "totalSize": 38180000,
+      "count": 8,
+      "newest": "2026-12-21",
+      "totalSize": 41961782,
       "languages": [
         {
           "id": "pa",
@@ -645,7 +645,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 7,
+          "count": 8,
           "chapters": [
             {
               "id": "01 - Number Series",
@@ -723,13 +723,24 @@
                 }
               ],
               "pages": 166
+            },
+            {
+              "id": "08 - Sequencing",
+              "name": "Chapter 8: Sequencing",
+              "parts": [
+                {
+                  "file": "material-reasoning-sequencing-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 41
             }
           ]
         }
       ],
-      "chapters": 7,
+      "chapters": 8,
       "counts": {
-        "en": 7,
+        "en": 8,
         "pa": 0
       },
       "pages": {
@@ -3440,6 +3451,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 126,
+  "total": 127,
   "generatedBy": "scripts/study_material.py"
 }

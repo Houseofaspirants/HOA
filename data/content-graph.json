@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1271,
-  "edges": 11149,
+  "nodes": 1274,
+  "edges": 11168,
   "silos": 35,
-  "clusters": 293,
+  "clusters": 298,
   "pillars": 34
  },
  "nodes": [
@@ -10381,6 +10381,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-reasoning-sequencing-notes-punjabi-english",
+   "url": "/material-reasoning-sequencing-notes-punjabi-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "url": "/material-reasoning-sequencing-notes-punjabi-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 8: Sequencing (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-reasoning-verbal-classification-notes-punjabi-english",
    "url": "/material-reasoning-verbal-classification-notes-punjabi-english",
    "type": "document",
@@ -16805,18 +16829,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.html",
-   "url": "/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-economic-planning-five-year-plans-part-1.html",
    "url": "/quiz-gk-economic-planning-five-year-plans-part-1.html",
    "type": "quiz",
@@ -17393,8 +17405,8 @@
    "hub": ""
   },
   {
-   "id": "quiz-reasoning-07-directions-part-5.html",
-   "url": "/quiz-reasoning-07-directions-part-5.html",
+   "id": "quiz-reasoning-08-sequencing-part-1.html",
+   "url": "/quiz-reasoning-08-sequencing-part-1.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -17405,8 +17417,32 @@
    "hub": ""
   },
   {
-   "id": "quiz-reasoning-07-directions-part-6.html",
-   "url": "/quiz-reasoning-07-directions-part-6.html",
+   "id": "quiz-reasoning-08-sequencing-part-2.html",
+   "url": "/quiz-reasoning-08-sequencing-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-reasoning-08-sequencing-part-3.html",
+   "url": "/quiz-reasoning-08-sequencing-part-3.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-reasoning-08-sequencing-part-4.html",
+   "url": "/quiz-reasoning-08-sequencing-part-4.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -19350,6 +19386,12 @@
   {
    "from": "archive-category-reasoning.html",
    "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-reasoning.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30918,6 +30960,12 @@
   {
    "from": "archives.html",
    "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -50153,18 +50201,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-gk-political-association-before-indian-national-congress-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -50249,13 +50285,25 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-reasoning-07-directions-part-5.html",
+   "to": "quiz-reasoning-08-sequencing-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-reasoning-07-directions-part-6.html",
+   "to": "quiz-reasoning-08-sequencing-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-reasoning-08-sequencing-part-3.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-reasoning-08-sequencing-part-4.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -59657,7 +59705,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -59747,7 +59795,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62435,7 +62483,7 @@
   },
   {
    "from": "material-reasoning-analogy-notes-punjabi-english.html",
-   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62537,12 +62585,6 @@
   },
   {
    "from": "material-reasoning-blood-relations-notes-punjabi-english.html",
-   "to": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-reasoning-blood-relations-notes-punjabi-english.html",
    "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -62550,6 +62592,12 @@
   {
    "from": "material-reasoning-blood-relations-notes-punjabi-english.html",
    "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62669,7 +62717,7 @@
   },
   {
    "from": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
-   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62777,13 +62825,13 @@
   },
   {
    "from": "material-reasoning-directions-notes-punjabi-english.html",
-   "to": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
+   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-reasoning-directions-notes-punjabi-english.html",
-   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62897,7 +62945,7 @@
   },
   {
    "from": "material-reasoning-number-series-notes-punjabi-english.html",
-   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -63011,13 +63059,109 @@
   },
   {
    "from": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
-   "to": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "quiz-reasoning-08-sequencing-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "study-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "material-reasoning-analogy-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "material-reasoning-number-series-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "material-reasoning-verbal-classification-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
    "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -63131,7 +63275,7 @@
   },
   {
    "from": "material-reasoning-verbal-classification-notes-punjabi-english.html",
-   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -84725,6 +84869,12 @@
   },
   {
    "from": "study-material.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
    "to": "material-reasoning-verbal-classification-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
@@ -85648,6 +85798,7 @@
     "category-reasoning-05-ranking-and-time-sequence-test.html",
     "category-reasoning-06-blood-relations.html",
     "category-reasoning-07-directions.html",
+    "category-reasoning-08-sequencing.html",
     "topic-reasoning-01-number-series-part-1.html",
     "topic-reasoning-01-number-series-part-2.html",
     "topic-reasoning-01-number-series-part-3.html",
@@ -85683,7 +85834,11 @@
     "topic-reasoning-07-directions-part-3.html",
     "topic-reasoning-07-directions-part-4.html",
     "topic-reasoning-07-directions-part-5.html",
-    "topic-reasoning-07-directions-part-6.html"
+    "topic-reasoning-07-directions-part-6.html",
+    "topic-reasoning-08-sequencing-part-1.html",
+    "topic-reasoning-08-sequencing-part-2.html",
+    "topic-reasoning-08-sequencing-part-3.html",
+    "topic-reasoning-08-sequencing-part-4.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",

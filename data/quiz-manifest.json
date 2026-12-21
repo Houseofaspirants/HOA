@@ -3280,6 +3280,94 @@
       }
     },
     {
+      "id": "08 - Sequencing - MCQ - EN - Part 1",
+      "subject": "reasoning",
+      "category": "08-sequencing",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Sequencing MCQ – Part 1",
+        "pa": "ਕ੍ਰਮਬੱਧਤਾ MCQ – Part 1"
+      },
+      "variants": {
+        "en": "questions/reasoning/08 - Sequencing/08 - Sequencing - MCQ - EN - Part 1.json",
+        "pa": "questions/reasoning/08 - Sequencing/08 - Sequencing - MCQ - PA - Part 1.json"
+      }
+    },
+    {
+      "id": "08 - Sequencing - MCQ - EN - Part 2",
+      "subject": "reasoning",
+      "category": "08-sequencing",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Sequencing MCQ – Part 2",
+        "pa": "ਕ੍ਰਮਬੱਧਤਾ MCQ – Part 2"
+      },
+      "variants": {
+        "en": "questions/reasoning/08 - Sequencing/08 - Sequencing - MCQ - EN - Part 2.json",
+        "pa": "questions/reasoning/08 - Sequencing/08 - Sequencing - MCQ - PA - Part 2.json"
+      }
+    },
+    {
+      "id": "08 - Sequencing - MCQ - EN - Part 3",
+      "subject": "reasoning",
+      "category": "08-sequencing",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Sequencing MCQ – Part 3",
+        "pa": "ਕ੍ਰਮਬੱਧਤਾ MCQ – Part 3"
+      },
+      "variants": {
+        "en": "questions/reasoning/08 - Sequencing/08 - Sequencing - MCQ - EN - Part 3.json",
+        "pa": "questions/reasoning/08 - Sequencing/08 - Sequencing - MCQ - PA - Part 3.json"
+      }
+    },
+    {
+      "id": "08 - Sequencing - MCQ - EN - Part 4",
+      "subject": "reasoning",
+      "category": "08-sequencing",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Sequencing MCQ – Part 4",
+        "pa": "ਕ੍ਰਮਬੱਧਤਾ MCQ – Part 4"
+      },
+      "variants": {
+        "en": "questions/reasoning/08 - Sequencing/08 - Sequencing - MCQ - EN - Part 4.json",
+        "pa": "questions/reasoning/08 - Sequencing/08 - Sequencing - MCQ - PA - Part 4.json"
+      }
+    },
+    {
       "id": "03 - Verbal Classifications - MCQ - EN - Part 1",
       "subject": "reasoning",
       "category": "03-verbal-classifications",
