@@ -15,7 +15,17 @@
     "pa/subject-reasoning.html",
     "pa/subject-current-affairs.html",
     "pa/subject-gk.html",
-    "pa/subject-punjabi.html"
+    "pa/subject-punjabi.html",
+    "book-arihant-computer-awareness.html",
+    "book-arihant-new-approach-reasoning.html",
+    "book-laxmikanth-indian-polity.html",
+    "book-lucent-general-knowledge.html",
+    "book-punjabi-vyakaran-manish-chalana.html",
+    "book-rs-aggarwal-quantitative-aptitude.html",
+    "book-sadda-punjab-munish-jindal.html",
+    "book-spectrum-modern-india.html",
+    "book-wren-martin-english-grammar.html",
+    "books.html"
   ],
   "emptyHubs": [],
   "patterns": [

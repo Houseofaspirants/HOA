@@ -1507,7 +1507,7 @@ if BOOKS_MANIFEST.exists() and book_pages:
                           f"{bp.get('title')!r}")
         if html_mod.unescape(meta(src, "description")) != str(bp.get("description", "")):
             errors.append(f"{f}: meta description != the manifest's description")
-        if want not in locs:
+        if want not in locs and f not in NOINDEX_PAGES:   # noindex books stay out of the sitemap
             errors.append(f"sitemap: missing book page {want}")
         # The shelf now links straight to the store, so the destination is
         # necessarily in the href - the /go/ hop that used to hide it is gone.
