@@ -78,6 +78,31 @@ selection_pa:
   - "ਮੈਰਿਟ ਲਿਸਟ ਅੰਕਾਂ ਨਾਲ; ਬਰਾਬਰ ਅੰਕਾਂ ਉੱਤੇ ਵੱਡੀ ਉਮਰ ਵਾਲਾ ਅੱਗੇ"
   - "ਅਸਲੀ ਸਰਟੀਫਿਕੇਟਾਂ ਅਤੇ ਆਪਣੀਆਂ ਤਸਦੀਕ ਕੀਤੀਆਂ ਕਾਪੀਆਂ ਨਾਲ ਡਾਕੂਮੈਂਟ ਚੈਕਿੰਗ"
   - "ਸਟੇਸ਼ਨ ਉੱਤੇ ਜੁਆਇਨ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ apprenticeshipindia.gov.in ਉੱਤੇ ਰਜਿਸਟ੍ਰੇਸ਼ਨ"
+syllabus:
+  - block: "Online test: 100 questions, 2 hours"
+    block_pa: "ਆਨਲਾਈਨ ਟੈਸਟ: 100 ਸਵਾਲ, 2 ਘੰਟੇ"
+    note: "One mark per question and no negative marking. You choose English or Punjabi for the paper; the Punjabi grammar questions come in Punjabi only. Pass mark 20% for every category."
+    note_pa: "ਹਰ ਸਵਾਲ ਦਾ ਇੱਕ ਅੰਕ, ਕੋਈ ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਨਹੀਂ। ਪੇਪਰ ਅੰਗਰੇਜ਼ੀ ਜਾਂ ਪੰਜਾਬੀ ਵਿੱਚ, ਤੁਹਾਡੀ ਮਰਜ਼ੀ; ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ ਸਵਾਲ ਸਿਰਫ਼ ਪੰਜਾਬੀ ਵਿੱਚ। ਹਰ ਵਰਗ ਲਈ ਪਾਸ ਅੰਕ 20%।"
+    part: Wireman / Electrician trade
+    part_pa: ਵਾਇਰਮੈਨ / ਇਲੈਕਟ੍ਰੀਸ਼ੀਅਨ ਟ੍ਰੇਡ
+    questions: 70
+    covers: "Theory of the ITI Electrician and Wireman trades, following the DGT craftsmen training (CTS) syllabus of both trades"
+    covers_pa: "ITI ਦੀ ਇਲੈਕਟ੍ਰੀਸ਼ੀਅਨ ਅਤੇ ਵਾਇਰਮੈਨ ਟ੍ਰੇਡ ਦੀ ਥਿਊਰੀ, ਦੋਵਾਂ ਟ੍ਰੇਡਾਂ ਦੇ DGT ਕ੍ਰਾਫਟਸਮੈਨ ਟ੍ਰੇਨਿੰਗ (CTS) ਸਿਲੇਬਸ ਮੁਤਾਬਕ"
+  - part: Punjabi grammar
+    part_pa: ਪੰਜਾਬੀ ਵਿਆਕਰਨ
+    questions: 10
+    covers: "Punjabi grammar, asked in Punjabi"
+    covers_pa: "ਪੰਜਾਬੀ ਵਿਆਕਰਨ, ਪੰਜਾਬੀ ਵਿੱਚ"
+  - part: General knowledge
+    part_pa: ਆਮ ਗਿਆਨ
+    questions: 10
+    covers: General knowledge
+    covers_pa: ਆਮ ਗਿਆਨ
+  - part: Reasoning and arithmetic
+    part_pa: ਰੀਜ਼ਨਿੰਗ ਅਤੇ ਹਿਸਾਬ
+    questions: 10
+    covers: Reasoning and arithmetic
+    covers_pa: ਰੀਜ਼ਨਿੰਗ ਅਤੇ ਹਿਸਾਬ
 faq:
   - q: Is PSPCL Lineman Apprentice a permanent job?
     a: No. It is one year of paid training under the Apprentices Act. The notification says plainly that it gives no claim to a PSPCL or PSTCL job; regular posts are filled through separate recruitments.
@@ -119,12 +144,7 @@ The seats are not filled in one go. PSPCL first fills half of its own seats in e
 
 ## The online test: where the marks are
 
-| Part | Questions | What it means for you |
-|---|---|---|
-| Wireman / Electrician trade | 70 | Your ITI theory decides your rank |
-| Punjabi grammar | 10 | Asked only in Punjabi |
-| General knowledge | 10 | Punjab and India basics |
-| Reasoning and arithmetic | 10 | School-level speed questions |
+The full pattern, part by part, is in the [syllabus table](#syllabus) below.
 
 Seventy per cent of the paper is your own trade, from the DGT syllabus for Electrician and Wireman. Revise the ITI theory books first: earthing, cables and conductors, transformers, motors, wiring systems, measuring instruments and safety. The other 30 marks are the same for every candidate, and that is where a well-prepared student pulls ahead of one who knows only the trade.
 

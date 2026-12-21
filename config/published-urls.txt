@@ -3345,6 +3345,8 @@
 /recruit-sainik-school-kapurthala-2026-27
 /recruit-sbs-nagar-court-stenographer-2026
 /recruitment
+/recruitment/central
+/recruitment/punjab
 /result
 /revision
 /search

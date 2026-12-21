@@ -82,6 +82,39 @@ selection_pa:
   - "ਟੈਸਟ ਪਾਸ ਕਰਨ ਵਾਲਿਆਂ ਦੀਆਂ ਅਰਜ਼ੀਆਂ ਦੀ ਜਾਂਚ"
   - "ਹਰ ਅਸਾਮੀ ਲਈ ਲਗਭਗ ਤਿੰਨ ਉਮੀਦਵਾਰਾਂ ਦੀ ਇੰਟਰਵਿਊ"
   - "ਅੰਤਿਮ ਮੈਰਿਟ: ਲਿਖਤੀ 75% ਅਤੇ ਇੰਟਰਵਿਊ 25%; ਹਰ ਇੱਕ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ 50% (SC, ST, OBC, PwBD ਲਈ 45%)"
+syllabus:
+  - block: "Online test: 150 questions, 150 marks, 2 hours"
+    block_pa: "ਆਨਲਾਈਨ ਟੈਸਟ: 150 ਸਵਾਲ, 150 ਅੰਕ, 2 ਘੰਟੇ"
+    note: "Each section has its own time. A wrong answer costs a quarter of the question's marks; a blank costs nothing. Scores from different shifts are normalised."
+    note_pa: "ਹਰ ਹਿੱਸੇ ਦਾ ਆਪਣਾ ਸਮਾਂ ਹੈ। ਗਲਤ ਜਵਾਬ ਉੱਤੇ ਸਵਾਲ ਦੇ ਅੰਕਾਂ ਦਾ ਚੌਥਾ ਹਿੱਸਾ ਕੱਟਦਾ ਹੈ; ਖਾਲੀ ਛੱਡੇ ਸਵਾਲ ਦਾ ਕੁਝ ਨਹੀਂ ਕੱਟਦਾ। ਵੱਖ-ਵੱਖ ਸ਼ਿਫਟਾਂ ਦੇ ਅੰਕ normalise ਹੁੰਦੇ ਹਨ।"
+    part: English language
+    part_pa: ਅੰਗਰੇਜ਼ੀ ਭਾਸ਼ਾ
+    questions: 20
+    time: 20 minutes
+    time_pa: 20 ਮਿੰਟ
+    covers: English language
+    covers_pa: ਅੰਗਰੇਜ਼ੀ ਭਾਸ਼ਾ
+  - part: Quantitative aptitude
+    part_pa: ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਟਿਊਡ
+    questions: 20
+    time: 20 minutes
+    time_pa: 20 ਮਿੰਟ
+    covers: Quantitative aptitude
+    covers_pa: ਹਿਸਾਬ (ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਟਿਊਡ)
+  - part: Reasoning ability
+    part_pa: ਰੀਜ਼ਨਿੰਗ
+    questions: 20
+    time: 20 minutes
+    time_pa: 20 ਮਿੰਟ
+    covers: Reasoning ability
+    covers_pa: ਰੀਜ਼ਨਿੰਗ
+  - part: Professional knowledge
+    part_pa: ਪ੍ਰੋਫੈਸ਼ਨਲ ਨੌਲੇਜ
+    questions: 90
+    time: 60 minutes
+    time_pa: 60 ਮਿੰਟ
+    covers: Banking and management
+    covers_pa: ਬੈਂਕਿੰਗ ਅਤੇ ਮੈਨੇਜਮੈਂਟ
 faq:
   - q: Can a fresher apply for Bank of Maharashtra Generalist Officer Scale II?
     a: No. You need three years of full-time, permanent work as an officer in a scheduled public or private sector bank after your degree. Contract work and clerical service do not count.
@@ -126,13 +159,7 @@ Twenty of these posts, five each for orthopedic, visual, hearing and intellectua
 
 ## The online test
 
-| Section | Questions | Time |
-|---|---|---|
-| English language | 20 | 20 minutes |
-| Quantitative aptitude | 20 | 20 minutes |
-| Reasoning ability | 20 | 20 minutes |
-| Professional knowledge (banking and management) | 90 | 60 minutes |
-| **Total** | **150 (150 marks)** | **2 hours** |
+The full pattern, part by part, is in the [syllabus table](#syllabus) below.
 
 Each section has its own clock, so you cannot carry spare minutes from English into professional knowledge. That section carries **90 of the 150 marks**, which makes this test very different from the PO exams most candidates know. The notice describes it only as banking and management, but the job profile it lists is a fair guide: credit appraisal and recovery, KYC and AML rules, branch operations, compliance and audit. An officer who keeps up with RBI circulars starts ahead.
 

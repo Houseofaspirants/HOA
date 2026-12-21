@@ -6,3 +6,7 @@ dist/
 .wrangler/
 Claude outputs/
 .venv-pdf/
+
+# recruitment bot (token + inbox)
+.env.recruitment.local
+inbox/

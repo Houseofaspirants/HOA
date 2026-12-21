@@ -78,6 +78,89 @@ selection_pa:
   - "ਪੇਪਰ II ਤੋਂ ਬਾਅਦ ਯੋਗਤਾ ਦੀ ਜਾਂਚ, ਫਿਰ ਪਾਸ ਹੋਣ ਵਾਲਾ ਸਕਿੱਲ ਟੈਸਟ (ਕਲਰਕਾਂ ਲਈ ਟਾਈਪਿੰਗ ਅਤੇ MS Office)"
   - "ਅੰਤਿਮ ਮੈਰਿਟ ਸਿਰਫ਼ ਪੇਪਰ II ਦੇ ਅੰਕਾਂ ਨਾਲ; ਬਰਾਬਰ ਅੰਕਾਂ ਉੱਤੇ ਵੱਡੀ ਉਮਰ ਵਾਲਾ ਅੱਗੇ"
   - "ਜੁਆਇਨ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਮੈਡੀਕਲ ਅਤੇ ਪੁਲਿਸ ਵੈਰੀਫਿਕੇਸ਼ਨ"
+syllabus:
+  - block: "Paper I: the same gate for every post"
+    block_pa: "ਪੇਪਰ I: ਹਰ ਅਸਾਮੀ ਲਈ ਇੱਕੋ ਦਰਵਾਜ਼ਾ"
+    note: "Qualifying only: 50% to pass, 45% for an SC, ST, OBC, EWS, PwBD or ex-serviceman candidate on a post reserved for that category. Paper II is checked only for those who pass. Papers are in English; the Hindi questions are in Hindi."
+    note_pa: "ਸਿਰਫ਼ ਪਾਸ ਕਰਨਾ ਹੈ: 50% ਅੰਕ, ਅਤੇ SC, ST, OBC, EWS, PwBD ਜਾਂ ਸਾਬਕਾ ਫੌਜੀ ਉਮੀਦਵਾਰ ਲਈ ਆਪਣੇ ਵਰਗ ਲਈ ਰਾਖਵੀਂ ਅਸਾਮੀ ਉੱਤੇ 45%। ਪੇਪਰ II ਸਿਰਫ਼ ਪਾਸ ਹੋਣ ਵਾਲਿਆਂ ਦਾ ਜਾਂਚਿਆ ਜਾਂਦਾ ਹੈ। ਪੇਪਰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ; ਹਿੰਦੀ ਵਾਲੇ ਸਵਾਲ ਹਿੰਦੀ ਵਿੱਚ।"
+    part: Paper I (objective)
+    part_pa: ਪੇਪਰ I (ਬਹੁ-ਵਿਕਲਪੀ)
+    questions: 100
+    marks: 100
+    time: 2 hours
+    time_pa: 2 ਘੰਟੇ
+    covers: "Clerks and Technical Assistants: reasoning, mathematics, general knowledge, general studies or general science, current affairs, English and Hindi, computer knowledge. Cook: simple reasoning, simple arithmetic, general knowledge, English and Hindi."
+    covers_pa: "ਕਲਰਕ ਅਤੇ ਟੈਕਨੀਕਲ ਅਸਿਸਟੈਂਟ: ਰੀਜ਼ਨਿੰਗ, ਹਿਸਾਬ, ਆਮ ਗਿਆਨ, ਜਨਰਲ ਸਟੱਡੀਜ਼ ਜਾਂ ਜਨਰਲ ਸਾਇੰਸ, ਕਰੰਟ ਅਫੇਅਰਜ਼, ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਹਿੰਦੀ, ਕੰਪਿਊਟਰ। ਕੁੱਕ: ਸੌਖੀ ਰੀਜ਼ਨਿੰਗ, ਸੌਖਾ ਹਿਸਾਬ, ਆਮ ਗਿਆਨ, ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਹਿੰਦੀ।"
+  - block: "Lower and Upper Division Clerk"
+    block_pa: "ਲੋਅਰ ਅਤੇ ਅੱਪਰ ਡਿਵੀਜ਼ਨ ਕਲਰਕ"
+    note: "The merit list is made on Paper II marks alone; the skill test only has to be passed."
+    note_pa: "ਮੈਰਿਟ ਲਿਸਟ ਸਿਰਫ਼ ਪੇਪਰ II ਦੇ ਅੰਕਾਂ ਨਾਲ ਬਣਦੀ ਹੈ; ਸਕਿੱਲ ਟੈਸਟ ਸਿਰਫ਼ ਪਾਸ ਕਰਨਾ ਹੈ।"
+    part: Paper II (descriptive)
+    part_pa: ਪੇਪਰ II (ਲਿਖਤੀ)
+    questions: 5 to 10
+    questions_pa: 5 ਤੋਂ 10
+    marks: 100
+    time: 2 hours
+    time_pa: 2 ਘੰਟੇ
+    covers: "Computer knowledge; the Central Universities Act, statutes and ordinances; Government of India, UGC and university rules; CCS rules, GFR and FRSR; office procedure, noting, drafting, précis, comprehension and letter writing"
+    covers_pa: "ਕੰਪਿਊਟਰ; ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀਆਂ ਦਾ ਐਕਟ, ਸਟੈਚੂਟ ਅਤੇ ਆਰਡੀਨੈਂਸ; ਭਾਰਤ ਸਰਕਾਰ, UGC ਅਤੇ ਯੂਨੀਵਰਸਿਟੀ ਦੇ ਨਿਯਮ; CCS ਨਿਯਮ, GFR ਅਤੇ FRSR; ਦਫ਼ਤਰੀ ਕਾਰਵਾਈ, ਨੋਟਿੰਗ, ਡ੍ਰਾਫਟਿੰਗ, ਸਾਰ, ਪੈਰਾ ਸਮਝਣਾ ਅਤੇ ਚਿੱਠੀ ਲਿਖਣਾ"
+  - part: Skill test, LDC
+    part_pa: ਸਕਿੱਲ ਟੈਸਟ, LDC
+    marks: 50
+    covers: "First a typing test on computer, 35 words a minute in English or 30 in Hindi. Those who pass take a 50-mark MS Office test and need 25 marks."
+    covers_pa: "ਪਹਿਲਾਂ ਕੰਪਿਊਟਰ ਉੱਤੇ ਟਾਈਪਿੰਗ ਟੈਸਟ, ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ 35 ਜਾਂ ਹਿੰਦੀ ਵਿੱਚ 30 ਸ਼ਬਦ ਪ੍ਰਤੀ ਮਿੰਟ। ਪਾਸ ਹੋਣ ਵਾਲੇ 50 ਅੰਕਾਂ ਦਾ MS Office ਟੈਸਟ ਦਿੰਦੇ ਹਨ, ਜਿਸ ਵਿੱਚ 25 ਅੰਕ ਚਾਹੀਦੇ ਹਨ।"
+  - part: Skill test, UDC
+    part_pa: ਸਕਿੱਲ ਟੈਸਟ, UDC
+    covers: "Typing at 35 words a minute in English or 30 in Hindi, and MS Office for office work; 50% to pass"
+    covers_pa: "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ 35 ਜਾਂ ਹਿੰਦੀ ਵਿੱਚ 30 ਸ਼ਬਦ ਪ੍ਰਤੀ ਮਿੰਟ ਟਾਈਪਿੰਗ ਅਤੇ ਦਫ਼ਤਰੀ ਕੰਮ ਲਈ MS Office; ਪਾਸ ਲਈ 50%"
+  - block: "Technical Assistant (computer laboratory)"
+    block_pa: "ਟੈਕਨੀਕਲ ਅਸਿਸਟੈਂਟ (ਕੰਪਿਊਟਰ ਲੈਬ)"
+    part: Paper II (descriptive)
+    part_pa: ਪੇਪਰ II (ਲਿਖਤੀ)
+    questions: 5 to 10
+    questions_pa: 5 ਤੋਂ 10
+    marks: 100
+    time: 2 hours
+    time_pa: 2 ਘੰਟੇ
+    covers: "PC, laptop, printer and scanner hardware and troubleshooting; C, object-oriented programming and data structures; HTML, CSS, JavaScript and SQL; operating systems and MS Office; networking and security; Windows and Linux server administration; database administration (Oracle, MySQL, SQL Server, PostgreSQL); AI and machine learning, from basic models to neural networks and generative AI"
+    covers_pa: "PC, ਲੈਪਟਾਪ, ਪ੍ਰਿੰਟਰ ਅਤੇ ਸਕੈਨਰ ਦਾ ਹਾਰਡਵੇਅਰ ਅਤੇ ਖਰਾਬੀ ਠੀਕ ਕਰਨਾ; C, ਆਬਜੈਕਟ-ਓਰੀਐਂਟਡ ਪ੍ਰੋਗਰਾਮਿੰਗ ਅਤੇ ਡਾਟਾ ਸਟ੍ਰਕਚਰ; HTML, CSS, JavaScript ਅਤੇ SQL; ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਅਤੇ MS Office; ਨੈੱਟਵਰਕਿੰਗ ਅਤੇ ਸੁਰੱਖਿਆ; Windows ਅਤੇ Linux ਸਰਵਰ; ਡਾਟਾਬੇਸ (Oracle, MySQL, SQL Server, PostgreSQL); AI ਅਤੇ ਮਸ਼ੀਨ ਲਰਨਿੰਗ, ਮੁੱਢਲੇ ਮਾਡਲਾਂ ਤੋਂ ਨਿਊਰਲ ਨੈੱਟਵਰਕ ਅਤੇ ਜਨਰੇਟਿਵ AI ਤੱਕ"
+  - part: Skill test
+    part_pa: ਸਕਿੱਲ ਟੈਸਟ
+    marks: 50
+    covers: "Hardware and software troubleshooting, basic web design, installing an operating system, managing Windows and Linux servers, setting up a network"
+    covers_pa: "ਹਾਰਡਵੇਅਰ ਅਤੇ ਸਾਫਟਵੇਅਰ ਦੀ ਖਰਾਬੀ ਠੀਕ ਕਰਨਾ, ਮੁੱਢਲਾ ਵੈੱਬ ਡਿਜ਼ਾਈਨ, ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਪਾਉਣਾ, Windows ਅਤੇ Linux ਸਰਵਰ ਸੰਭਾਲਣਾ, ਨੈੱਟਵਰਕ ਬਣਾਉਣਾ"
+  - block: "Technical Assistant (science laboratory)"
+    block_pa: "ਟੈਕਨੀਕਲ ਅਸਿਸਟੈਂਟ (ਸਾਇੰਸ ਲੈਬ)"
+    part: Paper II (descriptive)
+    part_pa: ਪੇਪਰ II (ਲਿਖਤੀ)
+    questions: 5 to 10
+    questions_pa: 5 ਤੋਂ 10
+    marks: 100
+    time: 2 hours
+    time_pa: 2 ਘੰਟੇ
+    covers: "Laboratory SOPs and good laboratory practice, first aid, handling and maintaining instruments, analytical tools and techniques, safety, lab symbols and signs, inventory, records and procurement, computer skills, office procedure, noting and drafting"
+    covers_pa: "ਲੈਬ ਦੇ SOP ਅਤੇ ਚੰਗੀ ਲੈਬ ਪ੍ਰੈਕਟਿਸ, ਮੁੱਢਲੀ ਸਹਾਇਤਾ, ਯੰਤਰ ਵਰਤਣਾ ਅਤੇ ਸੰਭਾਲਣਾ, ਵਿਸ਼ਲੇਸ਼ਣ ਦੇ ਤਰੀਕੇ, ਸੁਰੱਖਿਆ, ਲੈਬ ਦੇ ਚਿੰਨ੍ਹ, ਸਟਾਕ, ਰਿਕਾਰਡ ਅਤੇ ਖਰੀਦ, ਕੰਪਿਊਟਰ, ਦਫ਼ਤਰੀ ਕਾਰਵਾਈ, ਨੋਟਿੰਗ ਅਤੇ ਡ੍ਰਾਫਟਿੰਗ"
+  - part: Skill test
+    part_pa: ਸਕਿੱਲ ਟੈਸਟ
+    marks: 50
+    covers: "MS Office and data entry, handling laboratory equipment, keeping chemicals and preparing reagents, good laboratory practice and basic experiments"
+    covers_pa: "MS Office ਅਤੇ ਡਾਟਾ ਐਂਟਰੀ, ਲੈਬ ਦੇ ਯੰਤਰ ਵਰਤਣਾ, ਕੈਮੀਕਲ ਸੰਭਾਲਣਾ ਅਤੇ ਰੀਏਜੈਂਟ ਬਣਾਉਣਾ, ਚੰਗੀ ਲੈਬ ਪ੍ਰੈਕਟਿਸ ਅਤੇ ਮੁੱਢਲੇ ਤਜਰਬੇ"
+  - block: Cook
+    block_pa: ਕੁੱਕ
+    part: Paper II (descriptive)
+    part_pa: ਪੇਪਰ II (ਲਿਖਤੀ)
+    questions: 5 to 10
+    questions_pa: 5 ਤੋਂ 10
+    marks: 100
+    time: 2 hours
+    time_pa: 2 ਘੰਟੇ
+    covers: "Buying ingredients, cooking and baking techniques, preparing and serving food, catering for events, food quality, clean kitchens and utensils, kitchen stock"
+    covers_pa: "ਸਮਾਨ ਖਰੀਦਣਾ, ਖਾਣਾ ਬਣਾਉਣ ਅਤੇ ਬੇਕਿੰਗ ਦੇ ਤਰੀਕੇ, ਖਾਣਾ ਤਿਆਰ ਕਰਨਾ ਅਤੇ ਪਰੋਸਣਾ, ਸਮਾਗਮਾਂ ਲਈ ਖਾਣਾ, ਖਾਣੇ ਦੀ ਗੁਣਵੱਤਾ, ਰਸੋਈ ਅਤੇ ਭਾਂਡਿਆਂ ਦੀ ਸਫ਼ਾਈ, ਰਸੋਈ ਦਾ ਸਟਾਕ"
+  - part: Skill test
+    part_pa: ਸਕਿੱਲ ਟੈਸਟ
+    marks: 50
+    covers: "Cooking and baking, preparing and serving, food quality and a clean workplace; 50% to pass"
+    covers_pa: "ਖਾਣਾ ਬਣਾਉਣਾ ਅਤੇ ਬੇਕਿੰਗ, ਤਿਆਰ ਕਰਨਾ ਅਤੇ ਪਰੋਸਣਾ, ਗੁਣਵੱਤਾ ਅਤੇ ਸਾਫ਼ ਕੰਮ ਵਾਲੀ ਥਾਂ; ਪਾਸ ਲਈ 50%"
 faq:
   - q: What is the qualification for LDC at Central University of Punjab?
     a: Class 12 or equivalent, typing on a computer at 35 words a minute in English or 30 in Hindi, and working knowledge of MS Office. No degree is needed.
@@ -115,11 +198,7 @@ Three posts carry a catch the notice marks with an asterisk: the UDC post, the c
 
 Every post goes through the same three steps.
 
-| Step | What it is | What decides it |
-|---|---|---|
-| Paper I | 100 objective questions in 2 hours: reasoning, maths, general knowledge, current affairs, English and Hindi, computer | Qualifying: 50%, or 45% for a reserved candidate on a reserved post |
-| Paper II | 5 to 10 descriptive questions in 2 hours, on the post's own work | **Your rank comes from these marks alone** |
-| Skill test | Typing plus MS Office for clerks; lab, computer or cooking skills for the others | Qualifying only |
+The full pattern, part by part, is in the [syllabus table](#syllabus) below.
 
 This order changes how you should prepare. Paper I is a gate: a strong all-round candidate clears it, but extra marks there do nothing for your rank. Paper II decides the list, and it is written, not multiple choice. For the clerk posts it covers office procedure, noting and drafting, précis, letter writing, the Central Universities Act and the government's service and finance rules (CCS rules, GFR, FRSR). Practise writing short, correct official notes and letters by hand, against the clock.
 

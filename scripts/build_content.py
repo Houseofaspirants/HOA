@@ -3257,6 +3257,12 @@ def build_record(coll, cfg, slug, path, index, lang, meta=None, body=None,
     validate_meta(coll, slug, meta, where, required=required)
     if coll == "recruitment":
         recruitment_engine.validate(meta, where, err)
+        # A board update (admit card, result...) is a change to the page:
+        # its date becomes the page's "updated" date when it is newer.
+        _newest = recruitment_engine.latest_update(meta)
+        if _newest and str(_newest["date"]) > str(meta.get("updated") or
+                                                  meta.get("published") or ""):
+            meta["updated"] = str(_newest["date"])
     if errors:
         return None
 
@@ -5213,7 +5219,9 @@ def recruitment_sections(record):
         blocks.append(block("Eligibility",
                             f'<div class="prose">{md_to_html(str(record["meta"]["eligibility"]))[0]}</div>',
                             anchor="eligibility"))
-    if record["meta"].get("syllabus"):
+    # Structured syllabus blocks (dicts) are recruitment_engine's table.
+    if record["meta"].get("syllabus") and not any(
+            isinstance(b, dict) for b in recruitment_engine._list(record["meta"]["syllabus"])):
         blocks.append(block("Syllabus", list_html(record["meta"]["syllabus"]),
                             anchor="syllabus"))
     if record["meta"].get("expected_questions"):
@@ -5240,6 +5248,8 @@ def recruitment_anchors(record):
                 "expected_questions", "previous_papers"):
         if record["meta"].get(key):
             out.add(key)
+    if any(isinstance(b, dict) for b in recruitment_engine._list(record["meta"].get("syllabus"))):
+        out.discard("syllabus")             # rendered by recruitment_engine
     return out
 
 
@@ -7708,6 +7718,55 @@ def hub_page(coll, cfg, items, index, exams, pyq_exams=(), ca_section=None):
     return html, live
 
 
+def recruitment_folder_page(level, records, pa_files):
+    """recruitment/<folder>/index.html: one level's recruitments, its board
+    updates and what is different about applying at that level."""
+    f = recruitment_engine.FOLDERS[level]
+    path = f["path"]
+    url = f"{DOMAIN}/{path}"
+    hub_url = f"{DOMAIN}/recruitment"
+    recs = recruitment_engine.folder_records(records, level)
+    crumbs = {"id": f"{url}#breadcrumb",
+              "items": [("Home", f"{DOMAIN}/"), ("Recruitment Updates", hub_url),
+                        (f["name"], url)]}
+    page_node = webpage_node(url, f["title"], f["description"],
+                             f"{url}#breadcrumb", "CollectionPage")
+    page_node["mainEntity"] = {"@id": f"{url}#list"}
+    nodes = [page_node, {
+        "@type": "ItemList", "@id": f"{url}#list", "name": f["name"],
+        "numberOfItems": len(recs),
+        "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                             "name": r["title"], "item": r["url"]}
+                            for i, r in enumerate(recs)],
+    }, breadcrumb_node(crumbs)]
+    keywords = ", ".join([f["name"].lower(), f"{f['name'].lower()} 2026-27",
+                          "government jobs", "sarkari naukri", "recruitment 2026-27"])
+    html = head(f["title"], f["description"], keywords, url, "website",
+                graph(nodes), nested=True)
+    html += f"""  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><a href="recruitment.html">Recruitment Updates</a><span>/</span><span>{esc(f["name"])}</span>
+        </nav>
+        <span class="eyebrow">Written from the official notification</span>
+        <h1>{esc(f["name"])} <span lang="pa" class="rec-h1-pa">{esc(f["name_pa"])}</span></h1>
+        <p class="muted" style="max-width:70ch">{esc(f["lead"])}</p>
+        <div class="answer-box">
+          <span class="ab-label">Quick answer</span>
+          <p>{esc(f["description"])}</p>
+        </div>
+      </div>
+    </section>
+{recruitment_engine.folder_body(level, records, pa_files)}
+  </main>
+"""
+    html = enforce_link_floor(html, "recruitment", f"{path}/index.html")
+    html = recruitment_assets(html + TAIL)
+    return html, {"file": f"{path}/index.html", "url": url,
+                  "title": f["title"], "description": f["description"]}
+
+
 def hub_href(sid):
     """A subject's clean landing page (subject-<id>.html, the URL Google
     indexes) when build_landing_pages.py has made one, else the app view."""
@@ -9169,7 +9228,7 @@ def main():
     global RECRUITMENT, CHAIN_TARGETS
     recruitment_engine.HOOKS.update(
         md_inline=md_inline, official_url_ok=official_url_ok,
-        hosted_pdf=hosted_pdf, plain_body=lambda r: r["bodyHtml"])
+        hosted_pdf=hosted_pdf, plain_body=lambda r: r["bodyHtml"], root=ROOT)
     RECRUITMENT = []
     CHAIN_TARGETS = {}
 
@@ -9718,6 +9777,31 @@ def main():
         info(f"current affairs pages: {len(ca_page_entries)} page(s) written "
              f"under current-affairs/")
 
+    # ---- Recruitment folders ----------------------------------------------
+    # recruitment/central/, recruitment/punjab/, recruitment/other-states/:
+    # one page per level that has a recruitment (an empty folder is never
+    # published; the hub shows it as "none published yet").
+    rec_page_entries = []
+    _rec_pool = all_records["recruitment"] + punjabi["recruitment"]
+    _rec_pa = {r["slug"]: r["file"] for r in _rec_pool if r.get("lang") == "pa"}
+    for _lvl in recruitment_engine.FOLDERS:
+        if not recruitment_engine.folder_records(_rec_pool, _lvl):
+            continue
+        _f = recruitment_engine.folder_file(_lvl)
+        _html, _node = recruitment_folder_page(_lvl, _rec_pool, _rec_pa)
+        (ROOT / _f).parent.mkdir(parents=True, exist_ok=True)
+        (ROOT / _f).write_text(_html, encoding="utf-8")
+        expected.add(_f)
+        rec_page_entries.append(_node)
+        ctx["pages"].append((_f, page_main(_html), {
+            "id": _f, "url": f"/{_f}", "type": "page", "template": "",
+            "title": _node["title"], "lang": "en", "subjects": [], "exams": [],
+            "tags": [], "hub": "recruitment.html",
+        }))
+    if rec_page_entries:
+        info(f"recruitment folders: {len(rec_page_entries)} page(s) written "
+             f"under recruitment/")
+
     # ---- Study subject registry + study section pages ---------------------
     # data/study-manifest.json: the folders on disk plus the counts above, for
     # the Study menu in core.js and the subject grid on study.html. The
@@ -9851,6 +9935,19 @@ def main():
     # see into: a language folder, or a month folder, that no longer exists on
     # disk is cleaned up here - and the directories they leave empty go with
     # them, so no empty route survives.
+    rec_dir = ROOT / "recruitment"
+    if rec_dir.is_dir():
+        for sub in sorted(p for p in rec_dir.rglob("*.html") if p.is_file()):
+            rel = sub.relative_to(ROOT).as_posix()
+            if rel not in expected:
+                sub.unlink()
+                removed.append(rel)
+        for sub in sorted((p for p in rec_dir.rglob("*") if p.is_dir()),
+                          key=lambda p: len(p.parts), reverse=True) + [rec_dir]:
+            try:
+                sub.rmdir()
+            except OSError:
+                pass
     ca_dir = ROOT / "current-affairs"
     if ca_dir.is_dir():
         for sub in sorted(p for p in ca_dir.rglob("*") if p.is_file()):
@@ -9919,6 +10016,7 @@ def main():
             "title": ARCHIVES_TITLE,
             "description": ARCHIVES_DESC,
         }] + phase4_manifest + pyq_page_entries + ca_page_entries
+          + rec_page_entries
           + study_page_entries + exam_hubs.manifest_entries(exam_parts),
         "items": sorted(manifest_items, key=lambda r: r["file"]),
         "pdfs": pdfs,

@@ -2178,6 +2178,18 @@
       "description": "The July 2026 current affairs archive in English: 1 document to read online or download as a PDF, plus the magazine issue and the practice set."
     },
     {
+      "file": "recruitment/central/index.html",
+      "url": "https://houseofaspirants.in/recruitment/central",
+      "title": "Central Government Jobs 2026-27: Open Recruitments",
+      "description": "Central government jobs open to Punjab candidates: banks, central universities, defence schools and PSUs, each with vacancies, fee, age and dates from the notice."
+    },
+    {
+      "file": "recruitment/punjab/index.html",
+      "url": "https://houseofaspirants.in/recruitment/punjab",
+      "title": "Punjab Government Jobs 2026-27: Open Recruitments",
+      "description": "Punjab government jobs and apprenticeships: PSPCL, PSTCL, district courts and state boards, each with vacancies, fee, age and dates from the official notice."
+    },
+    {
       "file": "study-computer.html",
       "url": "https://houseofaspirants.in/study-computer",
       "title": "Computer Study Notes in English - PDFs",
@@ -13631,7 +13643,7 @@
       "subjects": [],
       "tags": [],
       "exams": [],
-      "readingMinutes": 5,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/recruitment/cupb-non-teaching-2026-27.pa.md",
@@ -13875,7 +13887,7 @@
       "subjects": [],
       "tags": [],
       "exams": [],
-      "readingMinutes": 5,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/recruitment/cupb-non-teaching-2026-27.md",

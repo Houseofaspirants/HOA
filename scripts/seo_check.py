@@ -1011,6 +1011,13 @@ if CONTENT_MANIFEST.exists():
                         errors.append(f"{f}: not linked from its exam page")
                 elif f'href="{f}"' not in pyq_hub_src:
                     errors.append(f"{f}: not linked from {PYQ_HUB}")
+            elif f.startswith("recruitment/"):
+                # A recruitment folder (recruitment/<level>/) hangs off the
+                # recruitment hub's folder tiles.
+                rec_hub = ROOT / "recruitment.html"
+                if not (rec_hub.exists() and f'href="{f}"' in
+                        read_audit_source(rec_hub, encoding="utf-8")):
+                    errors.append(f"{f}: not linked from recruitment.html")
             elif f.startswith("current-affairs/"):
                 # Same rule, one level deeper. current-affairs.html lists the
                 # language pages; a month page is listed by the language page

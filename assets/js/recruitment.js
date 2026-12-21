@@ -170,4 +170,19 @@
     });
   });
   apply();
+
+  /* ---- update feed: admit cards / answer keys / results -------------- */
+  document.querySelectorAll("[data-upd-feed]").forEach((feed) => {
+    const chips = feed.querySelectorAll("[data-upd-filter]");
+    chips.forEach((c) => {
+      c.addEventListener("click", () => {
+        const want = (/** @type {HTMLElement} */ (c).dataset.updFilter || "").split(" ").filter(Boolean);
+        feed.querySelectorAll("[data-upd-type]").forEach((li) => {
+          const el = /** @type {HTMLElement} */ (li);
+          el.hidden = want.length > 0 && !want.includes(el.dataset.updType || "");
+        });
+        chips.forEach((o) => o.setAttribute("aria-pressed", String(o === c)));
+      });
+    });
+  });
 })();

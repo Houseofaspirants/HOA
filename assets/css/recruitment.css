@@ -48,3 +48,27 @@
 .rec-card[hidden] { display: none; }
 .rec-soon:empty { display: none; }
 .rec-soon-wrap[hidden] { display: none; }
+
+/* folders, board updates, syllabus */
+.rec-folder { display: flex; flex-direction: column; gap: 4px; color: inherit; text-decoration: none; }
+.rec-folder-ico { font-size: 1.6rem; }
+.rec-folder-name { font-weight: 700; font-size: 1.08rem; }
+.rec-folder-pa { color: var(--text-2); }
+.rec-folder-count { margin-top: 8px; font-size: 0.9rem; font-weight: 600; }
+.rec-folder-empty { opacity: 0.6; }
+.rec-h1-pa { display: block; font-size: 0.6em; font-weight: 600; color: var(--text-2); margin-top: 6px; }
+.rec-upd-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 12px; }
+.rec-upd { border: 1px solid var(--border); border-radius: var(--r-sm); padding: 12px 14px; background: var(--surface); }
+.rec-upd[hidden] { display: none; }
+.rec-upd-new { border-color: var(--success); }
+.rec-upd-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 0.85rem; color: var(--text-2); }
+.rec-upd h3 { margin: 6px 0 4px; font-size: 1rem; }
+.rec-upd h3 a { color: inherit; }
+.rec-upd p { margin: 4px 0 0; }
+.rec-upd .btn-row { margin-top: 10px; }
+.rec-upd-badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.76rem; font-weight: 700;
+  border: 1px solid var(--success); color: var(--success-text); white-space: nowrap; }
+.rec-card-upd { margin-top: 8px; font-size: 0.88rem; }
+.rec-card-upd a { color: inherit; }
+.rec-syl-list { display: grid; gap: 16px; }
+.rec-syl h3 { margin: 0 0 10px; font-size: 1.02rem; }

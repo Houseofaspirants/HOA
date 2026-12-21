@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1274,
-  "edges": 11168,
+  "nodes": 1277,
+  "edges": 11189,
   "silos": 35,
   "clusters": 298,
   "pillars": 34
@@ -15405,6 +15405,18 @@
    "hub": ""
   },
   {
+   "id": "pyq/psssb-punjabi-qualifying-paper/",
+   "url": "/pyq/psssb-punjabi-qualifying-paper/",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "pyq/psssb-restorer-lab-assistant",
    "url": "/pyq/psssb-restorer-lab-assistant",
    "type": "page",
@@ -17614,6 +17626,30 @@
    "type": "hub",
    "template": "",
    "title": "Govt Recruitment 2026-27: Punjab & Central Jobs",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruitment/central/index.html",
+   "url": "/recruitment/central/index.html",
+   "type": "page",
+   "template": "",
+   "title": "Central Government Jobs 2026-27: Open Recruitments",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruitment/punjab/index.html",
+   "url": "/recruitment/punjab/index.html",
+   "type": "page",
+   "template": "",
+   "title": "Punjab Government Jobs 2026-27: Open Recruitments",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -84042,6 +84078,132 @@
   {
    "from": "recruitment.html",
    "to": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruitment/central/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruitment/punjab/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "recruitment/punjab/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "pyq/psssb-punjabi-qualifying-paper/",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "recruitment/central/index.html",
    "rel": "contextual",
    "weight": 1
   },

@@ -69,6 +69,109 @@ CAT_LABELS = {
     "ff": ("Freedom fighter", "ਸੁਤੰਤਰਤਾ ਸੈਨਾਨੀ"),
 }
 
+# What a later notice of the board can be (front matter `updates:`). The
+# English label, the Punjabi label and the short card badge.
+UPDATE_TYPES = {
+    "admit-card": ("Admit card", "ਐਡਮਿਟ ਕਾਰਡ"),
+    "answer-key": ("Answer key", "ਆਂਸਰ ਕੀ"),
+    "result": ("Result", "ਨਤੀਜਾ"),
+    "exam-date": ("Exam date", "ਪ੍ਰੀਖਿਆ ਦੀ ਤਾਰੀਖ"),
+    "date-extended": ("Last date extended", "ਆਖਰੀ ਤਾਰੀਖ ਵਧੀ"),
+    "corrigendum": ("Corrigendum", "ਸੋਧ (Corrigendum)"),
+    "merit-list": ("Merit list", "ਮੈਰਿਟ ਸੂਚੀ"),
+    "interview": ("Interview / skill test", "ਇੰਟਰਵਿਊ / ਸਕਿੱਲ ਟੈਸਟ"),
+    "document-verification": ("Document verification", "ਦਸਤਾਵੇਜ਼ਾਂ ਦੀ ਜਾਂਚ"),
+    "notice": ("Notice", "ਨੋਟਿਸ"),
+}
+# The groups the hub's update list can be narrowed to.
+UPDATE_GROUPS = (("admit-card", ("admit-card",)),
+                 ("answer-key", ("answer-key",)),
+                 ("result", ("result", "merit-list")),
+                 ("other", ("exam-date", "date-extended", "corrigendum",
+                            "interview", "document-verification", "notice")))
+
+# One folder per level on the hub: recruitment/<folder>/ (owner's request,
+# 22 Dec 2026). Each carries its own guidance, written for that level.
+FOLDERS = {
+    "central": {
+        "path": "recruitment/central", "name": "Central Government Jobs",
+        "name_pa": "ਕੇਂਦਰ ਸਰਕਾਰ ਦੀਆਂ ਨੌਕਰੀਆਂ", "icon": "\U0001f3db\ufe0f",
+        "title": "Central Government Jobs 2026-27: Open Recruitments",
+        "description": ("Central government jobs open to Punjab candidates: "
+                        "banks, central universities, defence schools and PSUs, "
+                        "each with vacancies, fee, age and dates from the notice."),
+        "lead": ("Recruitments by central ministries, central universities, public "
+                 "sector banks, defence-run schools and central PSUs. Any Indian "
+                 "citizen can apply, wherever they live."),
+        "points": [
+            ("Open to the whole country",
+             "Your state does not matter for eligibility. Competition is national, "
+             "so the cut-off is set by candidates from every state, not just Punjab."),
+            ("Your reservation needs the central certificate",
+             "OBC reservation here needs a non-creamy-layer certificate in the "
+             "Government of India format, issued for central posts. A Punjab BC "
+             "certificate is a different document; check which one the notice asks "
+             "for before you apply in a reserved category."),
+            ("Exam language",
+             "Most central papers are set in English and Hindi. Some boards add "
+             "regional languages, and each notice says which ones it allows."),
+            ("Postings can be anywhere",
+             "Many central posts can be transferred across India. Read the posting "
+             "clause in the notice before you accept an offer."),
+        ],
+    },
+    "punjab": {
+        "path": "recruitment/punjab", "name": "Punjab Government Jobs",
+        "name_pa": "ਪੰਜਾਬ ਸਰਕਾਰ ਦੀਆਂ ਨੌਕਰੀਆਂ", "icon": "\U0001f33e",
+        "title": "Punjab Government Jobs 2026-27: Open Recruitments",
+        "description": ("Punjab government jobs and apprenticeships: PSPCL, PSTCL, "
+                        "district courts and state boards, each with vacancies, "
+                        "fee, age and dates from the official notice."),
+        "lead": ("Recruitments by Punjab departments, boards and corporations, the "
+                 "district courts of Punjab and the state's recruiting boards."),
+        "points": [
+            ("Punjabi up to Matric",
+             "Most Punjab government posts ask for Punjabi passed at Matric level or "
+             "an equivalent test. Keep that certificate ready with your degree."),
+            ("Reserved seats are for Punjab residents",
+             "SC, BC, ex-servicemen, sports and freedom-fighter seats in Punjab "
+             "recruitments go to residents of Punjab. A candidate from another "
+             "state who is allowed to apply competes for the general seats."),
+            ("The Punjabi qualifying paper",
+             "PSSSB recruitments start with a qualifying Punjabi paper. Its pattern "
+             "and past questions are on our Punjabi qualifying paper page.",
+             "pyq/psssb-punjabi-qualifying-paper/", "PSSSB Punjabi qualifying paper"),
+            ("Read the domicile clause",
+             "Some Punjab notices, such as the PSPCL and PSTCL apprenticeships, are "
+             "open only to Punjab domicile holders. Each page here says so when the "
+             "notice does."),
+        ],
+    },
+    "other-state": {
+        "path": "recruitment/other-states", "name": "Other States Government Jobs",
+        "name_pa": "ਹੋਰ ਰਾਜਾਂ ਦੀਆਂ ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ", "icon": "\U0001f5fa\ufe0f",
+        "title": "Other States Government Jobs 2026-27: Open Recruitments",
+        "description": ("Government jobs in Haryana, Himachal, Chandigarh and other "
+                        "states that Punjab candidates can apply for, with vacancies, "
+                        "fee, age and dates from each notice."),
+        "lead": ("Recruitments by other states and union territories that a Punjab "
+                 "candidate can apply for."),
+        "points": [
+            ("Check who may apply",
+             "Many states open their posts to everyone but keep reserved seats for "
+             "their own residents. Some ask for a local language or a state "
+             "domicile. Each page here quotes what the notice says."),
+            ("Your category may not carry over",
+             "Reservation from your home state does not apply in another state. "
+             "Unless the notice says otherwise, plan to compete for the general seats."),
+            ("A different syllabus",
+             "State papers ask about that state's history, geography and economy. "
+             "Our Punjab GK will not cover it; prepare that part from the state's own "
+             "board books."),
+        ],
+    },
+}
+
 # Front-matter keys this module reads. The Punjabi page inherits every one it
 # does not set itself.
 FACT_KEYS = ("organisation", "official_source", "official_url", "apply_url",
@@ -76,7 +179,7 @@ FACT_KEYS = ("organisation", "official_source", "official_url", "apply_url",
              "qualification", "qual_level", "age_min", "age_max", "age_on",
              "age_relax", "posts", "fees", "dates", "selection", "pay",
              "apply_mode", "pdf", "pdfs", "exam", "eligibility", "syllabus",
-             "previous_papers", "expected_questions", "age_note",
+             "previous_papers", "expected_questions", "age_note", "updates",
              # Punjabi wording of the free-text facts (numbers stay shared)
              "post_pa", "qualification_pa", "pay_pa", "apply_mode_pa",
              "organisation_pa", "selection_pa", "age_note_pa")
@@ -113,6 +216,11 @@ UI = {
         "not_stated": "Not stated in the notification",
         "eb": "Recruitment details", "ad": "Advertisement",
         "open": "Open", "upcoming": "Opens soon", "closed": "Closed",
+        "updates": "Latest updates", "updates_eb": "From the board, newest first",
+        "upd_link": "Official notice", "upd_pdf": "Download (PDF)",
+        "syl": "Syllabus and exam pattern", "syl_eb": "From the official notification",
+        "syl_part": "Paper / section", "syl_q": "Questions", "syl_m": "Marks",
+        "syl_t": "Time", "syl_c": "What it covers",
     },
     "pa": {
         "glance": "ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ", "glance_eb": "ਸਰਕਾਰੀ ਨੋਟੀਫਿਕੇਸ਼ਨ ਤੋਂ",
@@ -143,6 +251,11 @@ UI = {
         "not_stated": "ਨੋਟੀਫਿਕੇਸ਼ਨ ਵਿੱਚ ਨਹੀਂ ਦੱਸੀ",
         "eb": "ਭਰਤੀ ਦੇ ਵੇਰਵੇ", "ad": "ਇਸ਼ਤਿਹਾਰ",
         "open": "ਖੁੱਲ੍ਹੀ ਹੈ", "upcoming": "ਜਲਦੀ ਖੁੱਲ੍ਹੇਗੀ", "closed": "ਬੰਦ",
+        "updates": "ਨਵੀਆਂ ਅਪਡੇਟਾਂ", "updates_eb": "ਬੋਰਡ ਵੱਲੋਂ, ਨਵੀਂ ਸਭ ਤੋਂ ਪਹਿਲਾਂ",
+        "upd_link": "ਸਰਕਾਰੀ ਨੋਟਿਸ", "upd_pdf": "ਡਾਊਨਲੋਡ ਕਰੋ (PDF)",
+        "syl": "ਸਿਲੇਬਸ ਅਤੇ ਪ੍ਰੀਖਿਆ ਦਾ ਢਾਂਚਾ", "syl_eb": "ਸਰਕਾਰੀ ਨੋਟੀਫਿਕੇਸ਼ਨ ਤੋਂ",
+        "syl_part": "ਪੇਪਰ / ਭਾਗ", "syl_q": "ਸਵਾਲ", "syl_m": "ਅੰਕ",
+        "syl_t": "ਸਮਾਂ", "syl_c": "ਕੀ ਪੁੱਛਿਆ ਜਾਵੇਗਾ",
     },
 }
 
@@ -270,6 +383,29 @@ def validate(meta, where, err):
     for row in _list(meta.get("posts")):
         if not isinstance(row, dict) or not row.get("name"):
             err(f"{where}: every posts row needs `name`")
+    for i, upd in enumerate(_list(meta.get("updates")), 1):
+        tag = f"{where}: updates #{i}"
+        if not isinstance(upd, dict):
+            err(f"{tag} must be a mapping (date, type, title)")
+            continue
+        if not ISO.match(str(upd.get("date", ""))):
+            err(f"{tag}: date must be YYYY-MM-DD")
+        if str(upd.get("type", "")) not in UPDATE_TYPES:
+            err(f"{tag}: type must be one of {', '.join(UPDATE_TYPES)}")
+        if not upd.get("title"):
+            err(f"{tag}: needs a title")
+        if upd.get("link") and ok and not ok(str(upd["link"])):
+            err(f"{tag}: link must be on the recruiting body's own website "
+                f"(got {upd['link']!r})")
+        if upd.get("pdf") and HOOKS.get("root") is not None and \
+                not (HOOKS["root"] / str(upd["pdf"])).is_file():
+            err(f"{tag}: pdf {upd['pdf']!r} not found")
+    for i, row in enumerate(_list(meta.get("syllabus")), 1):
+        if isinstance(row, dict):
+            if not row.get("part"):
+                err(f"{where}: syllabus row #{i} needs `part`")
+            if row.get("link") and ok and not ok(str(row["link"])):
+                err(f"{where}: syllabus row #{i} link must be an official website")
     for row in _list(meta.get("fees")):
         if not isinstance(row, dict) or not row.get("category") or \
                 row.get("amount") in (None, ""):
@@ -344,6 +480,123 @@ def status_pill(meta, lang):
             f'data-l-days="{esc(u["days"])}"></span>')
 
 
+def update_rows(meta):
+    """`updates:` newest first (a later row wins a tie)."""
+    rows = [u for u in _list(meta.get("updates"))
+            if isinstance(u, dict) and ISO.match(str(u.get("date", "")))]
+    return sorted(rows, key=lambda u: str(u["date"]), reverse=True)
+
+
+def latest_update(meta):
+    rows = update_rows(meta)
+    return rows[0] if rows else None
+
+
+def update_label(kind, lang):
+    pair = UPDATE_TYPES.get(str(kind), UPDATE_TYPES["notice"])
+    return pair[1] if lang == "pa" else pair[0]
+
+
+def _update_buttons(upd, lang):
+    u = UI[lang]
+    out = []
+    if upd.get("link"):
+        out.append(f'<a class="btn btn-primary btn-sm" href="{esc(upd["link"])}" '
+                   f'target="_blank" rel="noopener">{esc(u["upd_link"])} ↗</a>')
+    if upd.get("pdf"):
+        hosted = HOOKS.get("hosted_pdf") or (lambda x: x)
+        out.append(f'<a class="btn btn-soft btn-sm" href="{esc(hosted(str(upd["pdf"])))}" '
+                   f'download>{esc(u["upd_pdf"])}</a>')
+    return out
+
+
+def updates_section(record):
+    """Admit card, answer key, result... the reason a reader comes back, so
+    it sits above everything else on the page. Each notice is a download or
+    a link to the board's own page, never a preview."""
+    meta, lang = record["meta"], lang_of(record)
+    rows = update_rows(meta)
+    if not rows:
+        return ""
+    u = UI[lang]
+    items = []
+    for i, upd in enumerate(rows):
+        title = tr(upd, "title", lang)
+        text = tr(upd, "text", lang)
+        btns = _update_buttons(upd, lang)
+        items.append(
+            f'<li class="rec-upd{" rec-upd-new" if i == 0 else ""}" data-upd-type="{esc(upd.get("type"))}">'
+            f'<div class="rec-upd-head"><span class="rec-upd-badge">{esc(update_label(upd.get("type"), lang))}</span>'
+            f'<time datetime="{esc(upd["date"])}">{esc(fmt(upd["date"], lang))}</time></div>'
+            f'<h3>{esc(title)}</h3>'
+            + (f'<p>{_inline(text)}</p>' if text else "")
+            + (f'<p class="btn-row">{"".join(btns)}</p>' if btns else "")
+            + '</li>')
+    return f"""<section class="section rec-updates" id="updates" style="padding-top:0">
+      <div class="container">
+        <div class="card card-pad">
+          <span class="eyebrow">{esc(u["updates_eb"])}</span>
+          <h2>{esc(u["updates"])}</h2>
+          <ol class="rec-upd-list">{"".join(items)}</ol>
+        </div>
+      </div>
+    </section>"""
+
+
+def syllabus_blocks(meta):
+    """`syllabus:` rows grouped into tables. A row with `block:` starts a new
+    table (its `note`/`link` belong to that table); rows without it join the
+    one before. Plain strings (the older form) are not tables."""
+    blocks = []
+    for row in _list(meta.get("syllabus")):
+        if not isinstance(row, dict):
+            continue
+        if row.get("block") or not blocks:
+            blocks.append({"head": row, "rows": []})
+        blocks[-1]["rows"].append(row)
+    return blocks
+
+
+def syllabus_section(record):
+    meta, lang = record["meta"], lang_of(record)
+    blocks = syllabus_blocks(meta)
+    if not blocks:
+        return ""
+    u = UI[lang]
+    out = []
+    for blk in blocks:
+        b, rows = blk["head"], blk["rows"]
+        has = {k: any(r.get(k) not in (None, "") for r in rows)
+               for k in ("questions", "marks", "time")}
+        head = (f'<th scope="col">{esc(u["syl_part"])}</th>'
+                + "".join(f'<th scope="col">{esc(u[c])}</th>'
+                          for k, c in (("questions", "syl_q"), ("marks", "syl_m"),
+                                       ("time", "syl_t")) if has[k])
+                + f'<th scope="col">{esc(u["syl_c"])}</th>')
+        trs = []
+        for r in rows:
+            cells = f'<th scope="row">{esc(tr(r, "part", lang))}</th>'
+            for k in ("questions", "marks", "time"):
+                if has[k]:
+                    v = tr(r, k, lang)
+                    cells += f'<td>{esc(v if v not in (None, "") else "-")}</td>'
+            cells += f'<td>{_inline(tr(r, "covers", lang))}</td>'
+            trs.append(f"<tr>{cells}</tr>")
+        title, note = tr(b, "block", lang), tr(b, "note", lang)
+        link = (f'<p class="btn-row" style="margin-top:10px"><a class="btn btn-soft btn-sm" '
+                f'href="{esc(b["link"])}" target="_blank" rel="noopener">'
+                f'{esc(tr(b, "link_label", lang) or u["official"])} ↗</a></p>'
+                if b.get("link") else "")
+        out.append('<div class="card card-pad rec-syl">'
+                   + (f'<h3>{esc(title)}</h3>' if title else "")
+                   + f'<div class="table-wrap"><table class="rec-table"><thead><tr>{head}</tr></thead>'
+                   f'<tbody>{"".join(trs)}</tbody></table></div>'
+                   + (f'<p class="muted" style="margin-top:10px">{_inline(note)}</p>' if note else "")
+                   + link + '</div>')
+    return _section(u["syl"], f'<div class="rec-syl-list">{"".join(out)}</div>',
+                    u["syl_eb"], "syllabus")
+
+
 def front(record):
     """At a glance + the dates, above the reading."""
     meta, lang = record["meta"], lang_of(record)
@@ -390,7 +643,8 @@ def front(record):
         </div>
       </div>
     </section>"""
-    return glance + dates_section(record) + ad_slot(lang, "rec-after-glance")
+    return (updates_section(record) + glance + dates_section(record)
+            + ad_slot(lang, "rec-after-glance"))
 
 
 def dates_section(record):
@@ -527,6 +781,7 @@ def sections(record):
         items = "".join(f"<li>{_inline(x)}</li>" for x in _list(sel))
         out.append(_section(u["selection"], f'<div class="prose"><ol>{items}</ol></div>',
                             u["eb"], "selection"))
+    out.append(syllabus_section(record))
     return "".join(out)
 
 
@@ -575,6 +830,10 @@ def anchors(record):
         out.add("eligibility")
     if meta.get("official_url") or meta.get("pdf") or meta.get("official_source"):
         out.add("downloads")
+    if update_rows(meta):
+        out.add("updates")
+    if any(isinstance(b, dict) for b in _list(meta.get("syllabus"))):
+        out.add("syllabus")
     return out
 
 
@@ -633,56 +892,80 @@ def job_posting(record, url):
 # recruitment.html
 # ---------------------------------------------------------------------------
 
-def directory(records, pa_files):
-    """The hub list: every English record as a card, newest last date first
-    (the browser re-orders open ones by the nearest last date)."""
-    recs = [r for r in records if r.get("lang") != "pa"]
-    recs.sort(key=lambda r: (key_date(r["meta"], "last"), r["slug"]), reverse=True)
-    levels, sectors, quals = set(), set(), set()
-    cards = []
-    for r in recs:
-        m = r["meta"]
-        lvl, sec = str(m.get("level") or ""), str(m.get("sector") or "")
-        qls = [str(q) for q in _list(m.get("qual_level"))]
-        levels.add(lvl), sectors.add(sec), quals.update(qls)
-        last = key_date(m, "last")
-        bits = []
-        if lvl in LEVELS:
-            bits.append(LEVELS[lvl][0] if lvl != "other-state" else str(m.get("state") or LEVELS[lvl][0]))
-        if sec in SECTORS:
-            bits.append(SECTORS[sec][0])
-        vac = (f'<span class="rec-card-vac">{esc(_num(m["vacancies"]))} posts</span>'
-               if str(m.get("vacancies", "")).isdigit() else "")
-        pa = pa_files.get(r["slug"])
-        pa_link = (f' · <a href="{esc(pa)}" lang="pa">ਪੰਜਾਬੀ ਵਿੱਚ ਪੜ੍ਹੋ</a>' if pa else "")
-        cards.append(f"""<article class="card card-pad rec-card" data-rec-card
+def folder_of(meta):
+    lvl = str(meta.get("level") or "")
+    return lvl if lvl in FOLDERS else ""
+
+
+def folder_file(level):
+    return FOLDERS[level]["path"] + "/index.html"
+
+
+def _card(r, pa_files):
+    m = r["meta"]
+    lvl, sec = str(m.get("level") or ""), str(m.get("sector") or "")
+    qls = [str(q) for q in _list(m.get("qual_level"))]
+    last = key_date(m, "last")
+    bits = []
+    if lvl in LEVELS:
+        bits.append(LEVELS[lvl][0] if lvl != "other-state" else str(m.get("state") or LEVELS[lvl][0]))
+    if sec in SECTORS:
+        bits.append(SECTORS[sec][0])
+    vac = (f'<span class="rec-card-vac">{esc(_num(m["vacancies"]))} posts</span>'
+           if str(m.get("vacancies", "")).isdigit() else "")
+    pa = pa_files.get(r["slug"])
+    pa_link = (f' · <a href="{esc(pa)}" lang="pa">ਪੰਜਾਬੀ ਵਿੱਚ ਪੜ੍ਹੋ</a>' if pa else "")
+    upd = latest_update(m)
+    upd_html = (f'<p class="rec-card-upd"><a href="{esc(r["file"])}#updates">'
+                f'<span class="rec-upd-badge">{esc(update_label(upd.get("type"), "en"))}</span> '
+                f'{esc(upd.get("title"))} · {esc(fmt(upd["date"], "en"))}</a></p>'
+                if upd else "")
+    return f"""<article class="card card-pad rec-card" data-rec-card
             data-level="{esc(lvl)}" data-sector="{esc(sec)}" data-qual="{esc(' '.join(qls))}"
             data-open="{esc(key_date(m, 'open'))}" data-last="{esc(last)}">
             <div class="rec-card-top"><span class="eyebrow">{esc(' · '.join(bits))}</span>{status_pill(m, 'en')}</div>
             <h3><a href="{esc(r['file'])}">{esc(r['title'])}</a></h3>
             <p class="muted">{esc(m.get('organisation') or m.get('official_source') or '')}</p>
+            {upd_html}
             <p class="rec-card-meta">{vac}{(' · ' if vac and last else '')}{('Last date ' + esc(fmt(last, 'en'))) if last else ''}{pa_link}</p>
             {f'<p class="rec-card-qual">{esc(m.get("qualification"))}</p>' if m.get("qualification") else ''}
-          </article>""")
+          </article>"""
 
-    def chips(name, values, labels, all_label):
-        vals = [v for v in labels if v in values]
-        if len(vals) < 2:
-            return ""
-        b = [f'<button type="button" class="filter-chip" aria-pressed="true" data-rec-filter="{name}" data-value="">{esc(all_label)}</button>']
-        b += [f'<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="{name}" '
-              f'data-value="{esc(v)}">{esc(labels[v][0])}</button>' for v in vals]
-        return f'<div class="rec-chips" role="group" aria-label="{esc(name)}">{"".join(b)}</div>'
 
-    status_chips = ('<div class="rec-chips" role="group" aria-label="status">'
-                    '<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="status" data-value="">All</button>'
-                    '<button type="button" class="filter-chip" aria-pressed="true" data-rec-filter="status" data-value="open">Open now</button>'
-                    '<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="status" data-value="upcoming">Opens soon</button>'
-                    '<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="status" data-value="closed">Closed</button>'
-                    '</div>')
-    bar = (status_chips + chips("level", levels, LEVELS, "All levels")
-           + chips("sector", sectors, SECTORS, "All departments")
-           + chips("qual", quals, QUAL_LEVELS, "Any qualification"))
+def _chips(name, values, labels, all_label):
+    vals = [v for v in labels if v in values]
+    if len(vals) < 2:
+        return ""
+    b = [f'<button type="button" class="filter-chip" aria-pressed="true" data-rec-filter="{name}" data-value="">{esc(all_label)}</button>']
+    b += [f'<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="{name}" '
+          f'data-value="{esc(v)}">{esc(labels[v][0])}</button>' for v in vals]
+    return f'<div class="rec-chips" role="group" aria-label="{esc(name)}">{"".join(b)}</div>'
+
+
+STATUS_CHIPS = ('<div class="rec-chips" role="group" aria-label="status">'
+                '<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="status" data-value="">All</button>'
+                '<button type="button" class="filter-chip" aria-pressed="true" data-rec-filter="status" data-value="open">Open now</button>'
+                '<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="status" data-value="upcoming">Opens soon</button>'
+                '<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="status" data-value="closed">Closed</button>'
+                '</div>')
+
+
+def _english(records):
+    recs = [r for r in records if r.get("lang") != "pa"]
+    recs.sort(key=lambda r: (key_date(r["meta"], "last"), r["slug"]), reverse=True)
+    return recs
+
+
+def _listing(recs, pa_files, eyebrow, heading, lead, with_level):
+    levels, sectors, quals = set(), set(), set()
+    for r in recs:
+        m = r["meta"]
+        levels.add(str(m.get("level") or "")), sectors.add(str(m.get("sector") or ""))
+        quals.update(str(q) for q in _list(m.get("qual_level")))
+    bar = (STATUS_CHIPS
+           + (_chips("level", levels, LEVELS, "All levels") if with_level else "")
+           + _chips("sector", sectors, SECTORS, "All departments")
+           + _chips("qual", quals, QUAL_LEVELS, "Any qualification"))
     return f"""<div class="rec-soon-wrap" data-rec-soon-wrap hidden>
           <div class="section-head"><div>
             <span class="eyebrow">Closing soon</span>
@@ -691,13 +974,118 @@ def directory(records, pa_files):
           <div class="grid grid-3 rec-soon" data-rec-soon></div>
           </div>
           <div class="section-head reveal" style="margin-top:32px"><div>
-            <span class="eyebrow">Central · Punjab · other states</span>
-            <h2>All recruitments</h2>
-            <p>Each page is written from the official notification: vacancies by category, fee, age with an age checker, dates, selection and the PDF itself.</p>
+            <span class="eyebrow">{esc(eyebrow)}</span>
+            <h2>{esc(heading)}</h2>
+            <p>{esc(lead)}</p>
           </div></div>
           <div class="rec-filters" data-rec-filters>{bar}</div>
-          <div class="grid grid-3 rec-list" data-rec-list>{"".join(cards)}</div>
+          <div class="grid grid-3 rec-list" data-rec-list>{"".join(_card(r, pa_files) for r in recs)}</div>
           <p class="muted rec-empty" data-rec-empty hidden>No recruitment matches these filters.</p>"""
+
+
+def updates_feed(recs, limit=12):
+    """Every board update across `recs`, newest first: admit cards, answer
+    keys, results. Empty string when there is none (no placeholder)."""
+    rows = []
+    for r in recs:
+        for upd in update_rows(r["meta"]):
+            rows.append((str(upd["date"]), r, upd))
+    if not rows:
+        return ""
+    rows.sort(key=lambda x: (x[0], x[1]["slug"]), reverse=True)
+    rows = rows[:limit]
+    present = {str(u.get("type")) for _, _, u in rows}
+    groups = [(g, kinds) for g, kinds in UPDATE_GROUPS if present & set(kinds)]
+    names = {"admit-card": "Admit cards", "answer-key": "Answer keys",
+             "result": "Results", "other": "Other notices"}
+    chips = ""
+    if len(groups) > 1:
+        chips = ('<div class="rec-chips" role="group" aria-label="update type">'
+                 '<button type="button" class="filter-chip" aria-pressed="true" data-upd-filter="">All updates</button>'
+                 + "".join(f'<button type="button" class="filter-chip" aria-pressed="false" '
+                           f'data-upd-filter="{esc(" ".join(k))}">{esc(names[g])}</button>'
+                           for g, k in groups) + '</div>')
+    items = []
+    for date, r, upd in rows:
+        items.append(
+            f'<li class="rec-upd" data-upd-type="{esc(upd.get("type"))}">'
+            f'<div class="rec-upd-head"><span class="rec-upd-badge">{esc(update_label(upd.get("type"), "en"))}</span>'
+            f'<time datetime="{esc(date)}">{esc(fmt(date, "en"))}</time></div>'
+            f'<h3><a href="{esc(r["file"])}#updates">{esc(upd.get("title"))}</a></h3>'
+            f'<p class="muted">{esc(r["title"])}</p></li>')
+    return f"""<div class="rec-feed" data-upd-feed>
+          <div class="section-head reveal"><div>
+            <span class="eyebrow">Admit cards · answer keys · results</span>
+            <h2>Latest recruitment updates</h2>
+            <p>Every notice a board publishes after the form - admit card, answer key, result, a changed date - is added to its recruitment page and listed here, newest first.</p>
+          </div></div>
+          {chips}
+          <ol class="rec-upd-list rec-upd-feed">{"".join(items)}</ol>
+        </div>"""
+
+
+def directory(records, pa_files):
+    """The hub: the three folders, the latest updates, then every English
+    record as a card, newest last date first (the browser re-orders open
+    ones by the nearest last date)."""
+    recs = _english(records)
+    tiles = []
+    for lvl, f in FOLDERS.items():
+        n = sum(1 for r in recs if folder_of(r["meta"]) == lvl)
+        inner = (f'<span class="rec-folder-ico" aria-hidden="true">{f["icon"]}</span>'
+                 f'<span class="rec-folder-name">{esc(f["name"])}</span>'
+                 f'<span class="rec-folder-pa" lang="pa">{esc(f["name_pa"])}</span>')
+        if n:
+            tiles.append(f'<a class="card card-pad rec-folder" href="{esc(folder_file(lvl))}">{inner}'
+                         f'<span class="rec-folder-count">{n} recruitment{"s" if n != 1 else ""} →</span></a>')
+        else:
+            tiles.append(f'<div class="card card-pad rec-folder rec-folder-empty">{inner}'
+                         f'<span class="rec-folder-count">None published yet</span></div>')
+    folders = f"""<div class="section-head reveal"><div>
+            <span class="eyebrow">Choose a folder</span>
+            <h2>Central, Punjab or other states</h2>
+          </div></div>
+          <div class="grid grid-3 rec-folders">{"".join(tiles)}</div>"""
+    feed = updates_feed(recs)
+    return (folders
+            + (f'<div style="margin-top:40px">{feed}</div>' if feed else "")
+            + _listing(recs, pa_files, "Central · Punjab · other states", "All recruitments",
+                       "Each page is written from the official notification: vacancies by "
+                       "category, fee, age with an age checker, dates, selection, syllabus "
+                       "and the PDF itself.", True))
+
+
+def folder_records(records, level):
+    return [r for r in _english(records) if folder_of(r["meta"]) == level]
+
+
+def folder_body(level, records, pa_files):
+    """recruitment/<folder>/: what is different about this level, its
+    updates and its recruitments. Built only when it has a recruitment."""
+    f = FOLDERS[level]
+    recs = folder_records(records, level)
+    others = [o for o in FOLDERS if o != level and folder_records(records, o)]
+    pts = "".join(f'<div class="card card-pad"><h3>{esc(p[0])}</h3><p class="muted">{esc(p[1])}</p>'
+                  + (f'<p><a class="ilink" href="{esc(p[2])}">{esc(p[3])} →</a></p>' if len(p) > 2 else "")
+                  + '</div>' for p in f["points"])
+    nav = "".join(f'<a class="btn btn-soft" href="{esc(folder_file(o))}">{esc(FOLDERS[o]["name"])}</a>'
+                  for o in others)
+    feed = updates_feed(recs)
+    return f"""<section class="section">
+      <div class="container">{_listing(recs, pa_files, f["name"], "Open and recent recruitments",
+                                         f["lead"], False)}</div>
+    </section>""" + (f"""<section class="section" style="padding-top:0">
+      <div class="container">{feed}</div>
+    </section>""" if feed else "") + f"""<section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal"><div>
+          <span class="eyebrow">Before you apply</span>
+          <h2>What to know before you apply</h2>
+        </div></div>
+        <div class="grid grid-2">{pts}</div>
+        <p class="btn-row" style="margin-top:20px"><a class="btn btn-primary" href="recruitment.html">All recruitments</a>{nav}</p>
+      </div>
+    </section>"""
 
 
 PA_LABELS = [
