@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1291,
-  "edges": 11322,
+  "nodes": 1296,
+  "edges": 11402,
   "silos": 35,
   "clusters": 310,
   "pillars": 34
@@ -2564,6 +2564,20 @@
    "hub": "archives.html"
   },
   {
+   "id": "archive-tag-social-media.html",
+   "url": "/archive-tag-social-media.html",
+   "type": "archive",
+   "template": "",
+   "title": "social media",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "social-media"
+   ],
+   "hub": "archives.html"
+  },
+  {
    "id": "archive-tag-social-security-women-and-child.html",
    "url": "/archive-tag-social-security-women-and-child.html",
    "type": "archive",
@@ -3734,6 +3748,39 @@
     "government job",
     "mock tests",
     "punjab police"
+   ],
+   "hub": "blogs.html"
+  },
+  {
+   "id": "blog-social-media-during-exam-preparation",
+   "url": "/blog-social-media-during-exam-preparation",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "blog-social-media-during-exam-preparation.html",
+   "url": "/blog-social-media-during-exam-preparation.html",
+   "type": "blogs",
+   "template": "motivation",
+   "title": "Social Media and Exam Preparation: I Quit It for 6 Years",
+   "lang": "en",
+   "subjects": [],
+   "exams": [
+    "Punjab Police Sub Inspector",
+    "PSSSB"
+   ],
+   "tags": [
+    "social media",
+    "mindset",
+    "exam motivation",
+    "study routine",
+    "government job"
    ],
    "hub": "blogs.html"
   },
@@ -11683,6 +11730,39 @@
    "hub": "blogs.html"
   },
   {
+   "id": "pa/blog-social-media-during-exam-preparation",
+   "url": "/pa/blog-social-media-during-exam-preparation",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/blog-social-media-during-exam-preparation.html",
+   "url": "/pa/blog-social-media-during-exam-preparation.html",
+   "type": "blogs",
+   "template": "motivation",
+   "title": "ਸੋਸ਼ਲ ਮੀਡੀਆ ਅਤੇ ਤਿਆਰੀ: ਮੈਂ 6 ਸਾਲ ਇਸ ਤੋਂ ਦੂਰ ਕਿਉਂ ਰਿਹਾ",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [
+    "Punjab Police Sub Inspector",
+    "PSSSB"
+   ],
+   "tags": [
+    "social media",
+    "mindset",
+    "exam motivation",
+    "study routine",
+    "government job"
+   ],
+   "hub": "blogs.html"
+  },
+  {
    "id": "pa/blog-study-with-a-job",
    "url": "/pa/blog-study-with-a-job",
    "type": "page",
@@ -18869,6 +18949,12 @@
   },
   {
    "from": "archive-category-motivation.html",
+   "to": "blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-motivation.html",
    "to": "blog-your-circle-decides-your-preparation.html",
    "rel": "contextual",
    "weight": 1
@@ -22103,6 +22189,12 @@
   },
   {
    "from": "archive-tag-exam-motivation.html",
+   "to": "blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-exam-motivation.html",
    "to": "blog-your-circle-decides-your-preparation.html",
    "rel": "contextual",
    "weight": 1
@@ -23040,6 +23132,12 @@
   {
    "from": "archive-tag-government-job.html",
    "to": "blog-should-you-apply-for-every-government-exam.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-government-job.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -25007,6 +25105,12 @@
   },
   {
    "from": "archive-tag-mindset.html",
+   "to": "blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-mindset.html",
    "to": "blog-your-circle-decides-your-preparation.html",
    "rel": "contextual",
    "weight": 1
@@ -27412,6 +27516,48 @@
    "weight": 1
   },
   {
+   "from": "archive-tag-social-media.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-social-media.html",
+   "to": "blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-social-media.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-social-media.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-social-media.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-social-media.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-social-media.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
    "from": "archive-tag-social-security-women-and-child.html",
    "to": "archives.html",
    "rel": "contextual",
@@ -27720,6 +27866,12 @@
   {
    "from": "archive-tag-study-routine.html",
    "to": "blog-read-in-your-mother-tongue.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-study-routine.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -29795,6 +29947,12 @@
   },
   {
    "from": "archives.html",
+   "to": "archive-tag-social-media.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "archive-tag-social-security-women-and-child.html",
    "rel": "contextual",
    "weight": 1
@@ -30090,6 +30248,12 @@
   {
    "from": "archives.html",
    "to": "blog-should-you-apply-for-every-government-exam.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -31481,6 +31645,12 @@
   },
   {
    "from": "archives.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "pa/blog-study-with-a-job.html",
    "rel": "contextual",
    "weight": 1
@@ -32249,13 +32419,13 @@
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "blog-how-many-hours-i-studied-daily.html",
+   "to": "blog-non-syllabus-books-for-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "blog-non-syllabus-books-for-aspirants.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -33029,6 +33199,12 @@
   },
   {
    "from": "blog-dealing-with-relatives-during-preparation.html",
+   "to": "blog-how-to-stay-motivated.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-dealing-with-relatives-during-preparation.html",
    "to": "blog-previous-year-papers-613-to-713",
    "rel": "contextual",
    "weight": 1
@@ -33083,13 +33259,13 @@
   },
   {
    "from": "blog-dealing-with-relatives-during-preparation.html",
-   "to": "blog-how-to-stay-motivated.html",
+   "to": "blog-parents-guide-supporting-exam-aspirant.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-dealing-with-relatives-during-preparation.html",
-   "to": "blog-parents-guide-supporting-exam-aspirant.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -33251,13 +33427,13 @@
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "blog-campus-placement-vs-government-exam.html",
+   "to": "blog-fitness-while-preparing-for-exams.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "blog-fitness-while-preparing-for-exams.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -33731,7 +33907,7 @@
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "blog-non-syllabus-books-for-aspirants.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -34223,6 +34399,12 @@
   },
   {
    "from": "blog-money-lessons-for-new-government-employees.html",
+   "to": "blog-social-media-during-exam-preparation.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-money-lessons-for-new-government-employees.html",
    "to": "blog-plan-b-for-government-job-aspirants.html",
    "rel": "related-pdf",
    "weight": 1
@@ -34409,7 +34591,7 @@
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "blog-your-circle-decides-your-preparation.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -34559,7 +34741,7 @@
   },
   {
    "from": "blog-non-syllabus-books-for-aspirants.html",
-   "to": "blog-money-lessons-for-new-government-employees.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -34722,6 +34904,12 @@
   {
    "from": "blog-parents-guide-supporting-exam-aspirant.html",
    "to": "blog-dealing-with-relatives-during-preparation.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-parents-guide-supporting-exam-aspirant.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -34998,6 +35186,12 @@
   {
    "from": "blog-plus2-to-government-job-3-year-roadmap.html",
    "to": "blog-self-study-vs-coaching",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -36148,6 +36342,168 @@
    "weight": 1
   },
   {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "archive-tag-exam-motivation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "archive-tag-mindset.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "archive-tag-social-media.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "archive-tag-study-routine.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "author-gurpreet-singh.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "blog-how-to-stay-motivated",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "blog-social-media-during-exam-preparation",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "blog-your-circle-decides-your-preparation",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "blogs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "blog-non-syllabus-books-for-aspirants.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "blog-parents-guide-supporting-exam-aspirant.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "blog-your-circle-decides-your-preparation.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "exams/psssb-labour-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
    "from": "blog-study-with-a-job.html",
    "to": "archive-tag-government-job.html",
    "rel": "contextual",
@@ -36551,12 +36907,6 @@
   },
   {
    "from": "blog-your-circle-decides-your-preparation.html",
-   "to": "blog-dealing-with-relatives-during-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-your-circle-decides-your-preparation.html",
    "to": "blog-non-syllabus-books-for-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
@@ -36564,6 +36914,12 @@
   {
    "from": "blog-your-circle-decides-your-preparation.html",
    "to": "blog-parents-guide-supporting-exam-aspirant.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-your-circle-decides-your-preparation.html",
+   "to": "blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -36755,6 +37111,12 @@
   },
   {
    "from": "blogs.html",
+   "to": "blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blogs.html",
    "to": "blog-study-with-a-job.html",
    "rel": "contextual",
    "weight": 1
@@ -36918,6 +37280,12 @@
   {
    "from": "blogs.html",
    "to": "pa/blog-should-you-apply-for-every-government-exam.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blogs.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -65609,13 +65977,13 @@
   },
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "pa/blog-how-many-hours-i-studied-daily.html",
+   "to": "pa/blog-non-syllabus-books-for-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "pa/blog-non-syllabus-books-for-aspirants.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -66497,13 +66865,13 @@
   },
   {
    "from": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "to": "pa/blog-how-to-stay-motivated.html",
+   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -66677,13 +67045,13 @@
   },
   {
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "pa/blog-campus-placement-vs-government-exam.html",
+   "to": "pa/blog-fitness-while-preparing-for-exams.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "pa/blog-fitness-while-preparing-for-exams.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -67181,7 +67549,7 @@
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "pa/blog-non-syllabus-books-for-aspirants.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -67655,6 +68023,12 @@
   },
   {
    "from": "pa/blog-money-lessons-for-new-government-employees.html",
+   "to": "pa/blog-plan-b-for-government-job-aspirants.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-money-lessons-for-new-government-employees.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
@@ -67691,7 +68065,7 @@
   },
   {
    "from": "pa/blog-money-lessons-for-new-government-employees.html",
-   "to": "pa/blog-plan-b-for-government-job-aspirants.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -67883,7 +68257,7 @@
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/blog-your-circle-decides-your-preparation.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -67997,6 +68371,12 @@
   },
   {
    "from": "pa/blog-non-syllabus-books-for-aspirants.html",
+   "to": "pa/blog-money-lessons-for-new-government-employees.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-non-syllabus-books-for-aspirants.html",
    "to": "pa/blog-non-syllabus-books-for-aspirants",
    "rel": "contextual",
    "weight": 1
@@ -68051,7 +68431,7 @@
   },
   {
    "from": "pa/blog-non-syllabus-books-for-aspirants.html",
-   "to": "pa/blog-money-lessons-for-new-government-employees.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -68189,6 +68569,12 @@
   },
   {
    "from": "pa/blog-parents-guide-supporting-exam-aspirant.html",
+   "to": "pa/blog-plan-b-for-government-job-aspirants.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-parents-guide-supporting-exam-aspirant.html",
    "to": "pa/blog-read-in-your-mother-tongue.html",
    "rel": "contextual",
    "weight": 1
@@ -68225,7 +68611,7 @@
   },
   {
    "from": "pa/blog-parents-guide-supporting-exam-aspirant.html",
-   "to": "pa/blog-plan-b-for-government-job-aspirants.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -68538,6 +68924,12 @@
   {
    "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "to": "pa/blog-self-study-vs-coaching",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69682,6 +70074,174 @@
    "weight": 1
   },
   {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "archive-tag-exam-motivation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "archive-tag-mindset.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "archive-tag-social-media.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "archive-tag-study-routine.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "author-gurpreet-singh.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "blogs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-how-to-stay-motivated",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-social-media-during-exam-preparation",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-your-circle-decides-your-preparation",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-non-syllabus-books-for-aspirants.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-your-circle-decides-your-preparation.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/exams/psssb-labour-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/exams/upsc-cse.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
    "from": "pa/blog-study-with-a-job.html",
    "to": "archive-tag-government-job.html",
    "rel": "contextual",
@@ -70127,12 +70687,6 @@
   },
   {
    "from": "pa/blog-your-circle-decides-your-preparation.html",
-   "to": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-your-circle-decides-your-preparation.html",
    "to": "pa/blog-non-syllabus-books-for-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
@@ -70140,6 +70694,12 @@
   {
    "from": "pa/blog-your-circle-decides-your-preparation.html",
    "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-your-circle-decides-your-preparation.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -86213,6 +86773,7 @@
     "blog-read-in-your-mother-tongue.html",
     "blog-self-study-vs-coaching.html",
     "blog-should-you-apply-for-every-government-exam.html",
+    "blog-social-media-during-exam-preparation.html",
     "blog-which-stream-after-10th-for-government-jobs.html",
     "blog-your-circle-decides-your-preparation.html"
    ]

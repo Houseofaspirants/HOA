@@ -48,7 +48,7 @@
       "url": "https://houseofaspirants.in/blogs",
       "title": "Topper's Diary - Punjab Police SI Tips | House of Aspirants",
       "description": "Topper's Diary by Punjab Police SI Rank 2 (713/800): timetable, revision, current affairs, mock tests, fitness and mindset that took me from 613 to 713.",
-      "count": 54
+      "count": 56
     },
     {
       "collection": "expected-mcqs",
@@ -1331,6 +1331,13 @@
       "url": "https://houseofaspirants.in/archive-tag-sleep",
       "title": "sleep | House of Aspirants",
       "description": "Every document tagged sleep on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab competitive exams,",
+      "noindex": true
+    },
+    {
+      "file": "archive-tag-social-media.html",
+      "url": "https://houseofaspirants.in/archive-tag-social-media",
+      "title": "social media | House of Aspirants",
+      "description": "Every document tagged social media on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab competitive",
       "noindex": true
     },
     {
@@ -3140,6 +3147,39 @@
         "lang": "pa",
         "file": "pa/blog-should-you-apply-for-every-government-exam.html",
         "url": "https://houseofaspirants.in/pa/blog-should-you-apply-for-every-government-exam"
+      }
+    },
+    {
+      "collection": "blogs",
+      "file": "blog-social-media-during-exam-preparation.html",
+      "url": "https://houseofaspirants.in/blog-social-media-during-exam-preparation",
+      "title": "Social Media and Exam Preparation: I Quit It for 6 Years",
+      "description": "I stayed off social media for six years while preparing. If you want to keep it, here is how to train your feed, stop comparing and protect your study mood.",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "subjects": [],
+      "tags": [
+        "social media",
+        "mindset",
+        "exam motivation",
+        "study routine",
+        "government job"
+      ],
+      "exams": [
+        "Punjab Police Sub Inspector",
+        "PSSSB"
+      ],
+      "readingMinutes": 6,
+      "lang": "en",
+      "featured": false,
+      "path": "content/blogs/social-media-during-exam-preparation.md",
+      "category": "motivation",
+      "author": "Gurpreet Singh",
+      "difficulty": "Beginner",
+      "alt": {
+        "lang": "pa",
+        "file": "pa/blog-social-media-during-exam-preparation.html",
+        "url": "https://houseofaspirants.in/pa/blog-social-media-during-exam-preparation"
       }
     },
     {
@@ -11490,6 +11530,39 @@
         "lang": "en",
         "file": "blog-should-you-apply-for-every-government-exam.html",
         "url": "https://houseofaspirants.in/blog-should-you-apply-for-every-government-exam"
+      }
+    },
+    {
+      "collection": "blogs",
+      "file": "pa/blog-social-media-during-exam-preparation.html",
+      "url": "https://houseofaspirants.in/pa/blog-social-media-during-exam-preparation",
+      "title": "ਸੋਸ਼ਲ ਮੀਡੀਆ ਅਤੇ ਤਿਆਰੀ: ਮੈਂ 6 ਸਾਲ ਇਸ ਤੋਂ ਦੂਰ ਕਿਉਂ ਰਿਹਾ",
+      "description": "ਤਿਆਰੀ ਦੌਰਾਨ ਮੈਂ ਛੇ ਸਾਲ ਸੋਸ਼ਲ ਮੀਡੀਆ ਤੋਂ ਦੂਰ ਰਿਹਾ। ਜੇ ਤੁਸੀਂ ਇਸਨੂੰ ਚਲਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ, ਤਾਂ ਫੀਡ ਕਿਵੇਂ ਬਦਲੀਏ, ਤੁਲਨਾ ਕਿਵੇਂ ਛੱਡੀਏ ਅਤੇ ਪੜ੍ਹਾਈ ਦਾ ਮੂਡ ਕਿਵੇਂ ਬਚਾਈਏ।",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "subjects": [],
+      "tags": [
+        "social media",
+        "mindset",
+        "exam motivation",
+        "study routine",
+        "government job"
+      ],
+      "exams": [
+        "Punjab Police Sub Inspector",
+        "PSSSB"
+      ],
+      "readingMinutes": 6,
+      "lang": "pa",
+      "featured": false,
+      "path": "content/blogs/social-media-during-exam-preparation.pa.md",
+      "category": "motivation",
+      "author": "Gurpreet Singh",
+      "difficulty": "Beginner",
+      "alt": {
+        "lang": "en",
+        "file": "blog-social-media-during-exam-preparation.html",
+        "url": "https://houseofaspirants.in/blog-social-media-during-exam-preparation"
       }
     },
     {
@@ -21156,7 +21229,7 @@
     "strategy": 118,
     "sessions": 2,
     "recruitment": 12,
-    "blogs": 54,
+    "blogs": 56,
     "news": 0,
     "announcements": 0,
     "expected-mcqs": 0,

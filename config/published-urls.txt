@@ -242,6 +242,7 @@
 /archive-tag-sikh-misls
 /archive-tag-sikh-takhts
 /archive-tag-sleep
+/archive-tag-social-media
 /archive-tag-social-security-women-and-child
 /archive-tag-speed-distance
 /archive-tag-statistics
@@ -312,6 +313,7 @@
 /blog-self-study-vs-coaching
 /blog-should-you-apply-for-every-government-exam
 /blog-sleep-during-exam-preparation
+/blog-social-media-during-exam-preparation
 /blog-study-in-90-minute-shifts
 /blog-study-with-a-job
 /blog-weak-student-to-rank-2
@@ -1364,6 +1366,7 @@
 /pa/blog-self-study-vs-coaching
 /pa/blog-should-you-apply-for-every-government-exam
 /pa/blog-sleep-during-exam-preparation
+/pa/blog-social-media-during-exam-preparation
 /pa/blog-study-in-90-minute-shifts
 /pa/blog-study-with-a-job
 /pa/blog-weak-student-to-rank-2
