@@ -443,7 +443,8 @@ Any static server works: `npx serve .` · `php -S localhost:8000` · VS Code
   "url": "https://your-domain.com",   // used for sitemap + canonical tags
   "telegram": "https://t.me/HouseOfAspirant",
   "instagram": "https://instagram.com/si.gurpreetsingh.pp",
-  "youtube": "https://youtube.com/@houseofaspirants-y5s",
+  "youtube": "https://www.youtube.com/@SIGurpreetSingh",
+  "whatsapp": "https://whatsapp.com/channel/0029Vb8qSi76GcGHeywAS63Q",
   "questionSeconds": 30,               // per-question timer
   "dailyQuizSize": 20,                 // questions in Daily Challenge
   "passPercent": 40,                   // pass line on result page

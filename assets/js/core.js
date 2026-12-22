@@ -334,6 +334,7 @@ const HOA = (() => {
     "Disclaimer": "ਬੇਦਾਅਵਾ",
     "Editorial Policy": "ਸੰਪਾਦਕੀ ਨੀਤੀ",
     "Telegram": "ਟੈਲੀਗ੍ਰਾਮ",
+    "WhatsApp": "ਵਟਸਐਪ",
     "Join thousands of aspirants preparing together.":
       "ਇੱਕੋਜਿਹੇ ਹਜ਼ਾਰਾਂ ਅਸਪਿਰੈਂਟਾਂ ਨਾਲ ਮਿਲ ਕੇ ਤਿਆਰੀ ਕਰੋ।",
     "House of Aspirants Telegram Community":
@@ -1238,7 +1239,8 @@ const HOA = (() => {
           <div class="social-row">
             <a class="social-link" href="https://t.me/HouseOfAspirant" target="_blank" rel="noopener"><span aria-hidden="true">✈</span> <span data-i18n="Telegram">Telegram</span></a>
             <a class="social-link" href="https://instagram.com/si.gurpreetsingh.pp" target="_blank" rel="noopener">📸 Instagram</a>
-            <a class="social-link" href="https://youtube.com/@houseofaspirants-y5s" target="_blank" rel="noopener">▶ YouTube</a>
+            <a class="social-link" href="https://www.youtube.com/@SIGurpreetSingh" target="_blank" rel="noopener">▶ YouTube</a>
+            <a class="social-link" href="https://whatsapp.com/channel/0029Vb8qSi76GcGHeywAS63Q" target="_blank" rel="noopener"><span aria-hidden="true">💬</span> <span data-i18n="WhatsApp">WhatsApp</span></a>
           </div>
         </div>
 
