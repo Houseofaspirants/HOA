@@ -48,7 +48,7 @@
       "url": "https://houseofaspirants.in/blogs",
       "title": "Topper's Diary - Punjab Police SI Tips | House of Aspirants",
       "description": "Topper's Diary by Punjab Police SI Rank 2 (713/800): timetable, revision, current affairs, mock tests, fitness and mindset that took me from 613 to 713.",
-      "count": 58
+      "count": 60
     },
     {
       "collection": "expected-mcqs",
@@ -3039,6 +3039,39 @@
         "lang": "pa",
         "file": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
         "url": "https://houseofaspirants.in/pa/blog-punjab-police-asi-2027-preparation-roadmap"
+      }
+    },
+    {
+      "collection": "blogs",
+      "file": "blog-punjab-police-constable-2027-preparation-roadmap.html",
+      "url": "https://houseofaspirants.in/blog-punjab-police-constable-2027-preparation-roadmap",
+      "title": "Punjab Police Constable 2027: 3,400 Posts, Start Preparing",
+      "description": "About 3,400 constable posts are coming in Punjab Police in 2027. Who should apply after +2, why graduates should still aim for ASI, and a plan to the exam.",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "subjects": [],
+      "tags": [
+        "punjab police constable",
+        "punjab police recruitment 2027",
+        "after 12th",
+        "study plan",
+        "government job"
+      ],
+      "exams": [
+        "Punjab Police Constable",
+        "Punjab Police ASI"
+      ],
+      "readingMinutes": 6,
+      "lang": "en",
+      "featured": false,
+      "path": "content/blogs/punjab-police-constable-2027-preparation-roadmap.md",
+      "category": "strategy-articles",
+      "author": "Gurpreet Singh",
+      "difficulty": "Beginner",
+      "alt": {
+        "lang": "pa",
+        "file": "pa/blog-punjab-police-constable-2027-preparation-roadmap.html",
+        "url": "https://houseofaspirants.in/pa/blog-punjab-police-constable-2027-preparation-roadmap"
       }
     },
     {
@@ -11459,6 +11492,39 @@
     },
     {
       "collection": "blogs",
+      "file": "pa/blog-punjab-police-constable-2027-preparation-roadmap.html",
+      "url": "https://houseofaspirants.in/pa/blog-punjab-police-constable-2027-preparation-roadmap",
+      "title": "ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ 2027: 3,400 ਅਸਾਮੀਆਂ, ਤਿਆਰੀ ਸ਼ੁਰੂ ਕਰੋ",
+      "description": "2027 ਵਿੱਚ ਪੰਜਾਬ ਪੁਲਿਸ ਵਿੱਚ ਲਗਭਗ 3,400 ਕਾਂਸਟੇਬਲ ਅਸਾਮੀਆਂ ਆ ਰਹੀਆਂ ਹਨ। +2 ਤੋਂ ਬਾਅਦ ਕੌਣ ਭਰੇ, ਗ੍ਰੈਜੂਏਟ ASI ਨੂੰ ਨਿਸ਼ਾਨਾ ਕਿਉਂ ਰੱਖਣ, ਅਤੇ ਪੇਪਰ ਤੱਕ ਦਾ ਪਲਾਨ।",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "subjects": [],
+      "tags": [
+        "punjab police constable",
+        "punjab police recruitment 2027",
+        "after 12th",
+        "study plan",
+        "government job"
+      ],
+      "exams": [
+        "Punjab Police Constable",
+        "Punjab Police ASI"
+      ],
+      "readingMinutes": 6,
+      "lang": "pa",
+      "featured": false,
+      "path": "content/blogs/punjab-police-constable-2027-preparation-roadmap.pa.md",
+      "category": "strategy-articles",
+      "author": "Gurpreet Singh",
+      "difficulty": "Beginner",
+      "alt": {
+        "lang": "en",
+        "file": "blog-punjab-police-constable-2027-preparation-roadmap.html",
+        "url": "https://houseofaspirants.in/blog-punjab-police-constable-2027-preparation-roadmap"
+      }
+    },
+    {
+      "collection": "blogs",
       "file": "pa/blog-punjab-police-si-preparation-strategy.html",
       "url": "https://houseofaspirants.in/pa/blog-punjab-police-si-preparation-strategy",
       "title": "ਪੰਜਾਬ ਪੁਲਿਸ SI ਦੀ ਤਿਆਰੀ: ਮੇਰਾ 613 ਤੋਂ 713 ਵਾਲਾ ਪਲਾਨ",
@@ -13838,7 +13904,7 @@
       "exams": [
         "Punjab Police Constable"
       ],
-      "readingMinutes": 6,
+      "readingMinutes": 7,
       "lang": "pa",
       "featured": false,
       "path": "content/strategy/punjab-police-constable-syllabus-exam-pattern-2026.pa.md",
@@ -21316,7 +21382,7 @@
     "strategy": 118,
     "sessions": 2,
     "recruitment": 12,
-    "blogs": 58,
+    "blogs": 60,
     "news": 0,
     "announcements": 0,
     "expected-mcqs": 0,

@@ -81,6 +81,7 @@ I cleared the Punjab Police Sub Inspector exam with Rank 2. The single biggest l
 
 Punjab Police has been recruiting constables every year: 1,746 posts in each of the 2024 and 2025 cycles, then 3,297 posts in 2026. The next constable recruitment is expected in 2027.
 
+- **Posts announced:** about 3,400 constable posts, announced by the Chief Minister and the DGP along with 450 direct ASI posts
 - **Status:** no official 2027 notification yet
 - **What to expect:** the notification usually comes early in the year, with the CBT a few months later
 - **What to do now:** if you are aiming for 2027, start now. The 2026 pattern below is the one to prepare for until the 2027 notification says otherwise.

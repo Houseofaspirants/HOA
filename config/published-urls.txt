@@ -311,6 +311,7 @@
 /blog-plus2-to-government-job-3-year-roadmap
 /blog-previous-year-papers-613-to-713
 /blog-punjab-police-asi-2027-preparation-roadmap
+/blog-punjab-police-constable-2027-preparation-roadmap
 /blog-punjab-police-si-preparation-strategy
 /blog-punjab-police-si-training-phillaur
 /blog-read-in-your-mother-tongue
@@ -1365,6 +1366,7 @@
 /pa/blog-plus2-to-government-job-3-year-roadmap
 /pa/blog-previous-year-papers-613-to-713
 /pa/blog-punjab-police-asi-2027-preparation-roadmap
+/pa/blog-punjab-police-constable-2027-preparation-roadmap
 /pa/blog-punjab-police-si-preparation-strategy
 /pa/blog-punjab-police-si-training-phillaur
 /pa/blog-read-in-your-mother-tongue
