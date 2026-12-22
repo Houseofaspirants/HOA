@@ -30,6 +30,15 @@ def audit_html_exists(target):
         return False
 
 
+@lru_cache(maxsize=None)
+def _dir_names(folder):
+    """File names in a folder, spelled as stored on disk (case kept)."""
+    try:
+        return frozenset(p.name for p in folder.iterdir())
+    except OSError:
+        return frozenset()
+
+
 def read_audit_source(path, **kwargs):
     """Compare equivalent clean URLs and .html links using existing site files.
 
@@ -2325,7 +2334,10 @@ if landing_pages:
                 # 301 still lands somewhere real, it is just not indexed
                 if (r["destination"].lstrip("/") + ".html") not in THIN_PAGES:
                     errors.append(f"redirect target not in sitemap: {r['destination']}")
-            if (ROOT / (r["source"].lstrip("/") + ".html")).exists():
+            # exact-case match: on a case-insensitive disk (macOS) an old
+            # "09A" URL would otherwise "exist" because the new "09a" page does
+            old = ROOT / (r["source"].lstrip("/") + ".html")
+            if old.exists() and old.name in _dir_names(old.parent):
                 errors.append(f"renamed page still on disk: {r['source']}.html")
         notes.append(f"redirects: {len(owned)} exact 301(s) for renamed pages")
 
