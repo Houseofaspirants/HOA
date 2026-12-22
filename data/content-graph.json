@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1296,
-  "edges": 11402,
+  "nodes": 1304,
+  "edges": 11498,
   "silos": 35,
   "clusters": 310,
   "pillars": 34
@@ -404,6 +404,20 @@
    "exams": [],
    "tags": [
     "animal-husbandry"
+   ],
+   "hub": "archives.html"
+  },
+  {
+   "id": "archive-tag-assistant-sub-inspector.html",
+   "url": "/archive-tag-assistant-sub-inspector.html",
+   "type": "archive",
+   "template": "",
+   "title": "assistant sub inspector",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "assistant-sub-inspector"
    ],
    "hub": "archives.html"
   },
@@ -2242,6 +2256,20 @@
    "hub": "archives.html"
   },
   {
+   "id": "archive-tag-punjab-police-asi.html",
+   "url": "/archive-tag-punjab-police-asi.html",
+   "type": "archive",
+   "template": "",
+   "title": "punjab police asi",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "punjab-police-asi"
+   ],
+   "hub": "archives.html"
+  },
+  {
    "id": "archive-tag-punjab-police-constable.html",
    "url": "/archive-tag-punjab-police-constable.html",
    "type": "archive",
@@ -2280,6 +2308,20 @@
    "exams": [],
    "tags": [
     "punjab-police-physical"
+   ],
+   "hub": "archives.html"
+  },
+  {
+   "id": "archive-tag-punjab-police-recruitment-2027.html",
+   "url": "/archive-tag-punjab-police-recruitment-2027.html",
+   "type": "archive",
+   "template": "",
+   "title": "punjab police recruitment 2027",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "punjab-police-recruitment-2027"
    ],
    "hub": "archives.html"
   },
@@ -3586,6 +3628,39 @@
     "pyq",
     "punjab police si",
     "exam strategy"
+   ],
+   "hub": "blogs.html"
+  },
+  {
+   "id": "blog-punjab-police-asi-2027-preparation-roadmap",
+   "url": "/blog-punjab-police-asi-2027-preparation-roadmap",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "url": "/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "type": "blogs",
+   "template": "exam-analysis",
+   "title": "Punjab Police ASI 2027: 450 Posts and How to Prepare Now",
+   "lang": "en",
+   "subjects": [],
+   "exams": [
+    "Punjab Police ASI",
+    "Punjab Police Sub Inspector"
+   ],
+   "tags": [
+    "punjab police asi",
+    "assistant sub inspector",
+    "punjab police recruitment 2027",
+    "study plan",
+    "government job"
    ],
    "hub": "blogs.html"
   },
@@ -11568,6 +11643,39 @@
    "hub": "blogs.html"
   },
   {
+   "id": "pa/blog-punjab-police-asi-2027-preparation-roadmap",
+   "url": "/pa/blog-punjab-police-asi-2027-preparation-roadmap",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "url": "/pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "type": "blogs",
+   "template": "exam-analysis",
+   "title": "ਪੰਜਾਬ ਪੁਲਿਸ ASI 2027: 450 ਅਸਾਮੀਆਂ, ਤਿਆਰੀ ਹੁਣੇ ਕਿਵੇਂ ਕਰੀਏ",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [
+    "Punjab Police ASI",
+    "Punjab Police Sub Inspector"
+   ],
+   "tags": [
+    "punjab police asi",
+    "assistant sub inspector",
+    "punjab police recruitment 2027",
+    "study plan",
+    "government job"
+   ],
+   "hub": "blogs.html"
+  },
+  {
    "id": "pa/blog-punjab-police-si-preparation-strategy",
    "url": "/pa/blog-punjab-police-si-preparation-strategy",
    "type": "page",
@@ -18058,6 +18166,18 @@
    "hub": ""
   },
   {
+   "id": "study-material",
+   "url": "/study-material",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "study-material.html",
    "url": "/study-material.html",
    "type": "hub",
@@ -19753,6 +19873,12 @@
   },
   {
    "from": "archive-category-strategy-articles.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-strategy-articles.html",
    "to": "blog-punjab-police-si-preparation-strategy.html",
    "rel": "contextual",
    "weight": 1
@@ -20269,6 +20395,48 @@
   },
   {
    "from": "archive-tag-animal-husbandry.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-assistant-sub-inspector.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-assistant-sub-inspector.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-assistant-sub-inspector.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-assistant-sub-inspector.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-assistant-sub-inspector.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-assistant-sub-inspector.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-assistant-sub-inspector.html",
    "to": "study-material.html",
    "rel": "contextual",
    "weight": 1
@@ -23125,6 +23293,12 @@
   },
   {
    "from": "archive-tag-government-job.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-government-job.html",
    "to": "blog-self-study-vs-coaching.html",
    "rel": "contextual",
    "weight": 1
@@ -26544,6 +26718,48 @@
    "weight": 1
   },
   {
+   "from": "archive-tag-punjab-police-asi.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-asi.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-asi.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-asi.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-asi.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-asi.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-asi.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
    "from": "archive-tag-punjab-police-constable.html",
    "to": "archives.html",
    "rel": "contextual",
@@ -26665,6 +26881,48 @@
   },
   {
    "from": "archive-tag-punjab-police-physical.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-recruitment-2027.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-recruitment-2027.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-recruitment-2027.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-recruitment-2027.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-recruitment-2027.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-recruitment-2027.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-police-recruitment-2027.html",
    "to": "study-material.html",
    "rel": "contextual",
    "weight": 1
@@ -27788,6 +28046,12 @@
   {
    "from": "archive-tag-study-plan.html",
    "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-study-plan.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -29023,6 +29287,12 @@
   },
   {
    "from": "archives.html",
+   "to": "archive-tag-assistant-sub-inspector.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "archive-tag-aviation.html",
    "rel": "contextual",
    "weight": 1
@@ -29809,6 +30079,12 @@
   },
   {
    "from": "archives.html",
+   "to": "archive-tag-punjab-police-asi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "archive-tag-punjab-police-constable.html",
    "rel": "contextual",
    "weight": 1
@@ -29822,6 +30098,12 @@
   {
    "from": "archives.html",
    "to": "archive-tag-punjab-police-physical.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "archive-tag-punjab-police-recruitment-2027.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30218,6 +30500,12 @@
   {
    "from": "archives.html",
    "to": "blog-previous-year-papers-613-to-713.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -31610,6 +31898,12 @@
   {
    "from": "archives.html",
    "to": "pa/blog-previous-year-papers-613-to-713.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -35508,6 +35802,192 @@
    "weight": 1
   },
   {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "archive-tag-assistant-sub-inspector.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "archive-tag-punjab-police-asi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "archive-tag-punjab-police-recruitment-2027.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "archive-tag-study-plan.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "author-gurpreet-singh.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-fitness-while-preparing-for-exams",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-last-3-months-strategy",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-previous-year-papers-613-to-713",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-punjab-police-si-preparation-strategy",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blogs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "exams/punjab-police-sub-inspector",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "mock",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pyq/punjab-police-sub-inspector",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "study-material",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-self-study-vs-coaching.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "exams/punjab-police-constable.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "exams/punjab-police-head-constable.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
    "from": "blog-punjab-police-si-preparation-strategy.html",
    "to": "archive-tag-exam-strategy.html",
    "rel": "contextual",
@@ -36391,6 +36871,12 @@
   },
   {
    "from": "blog-social-media-during-exam-preparation.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-social-media-during-exam-preparation.html",
    "to": "blog-social-media-during-exam-preparation",
    "rel": "contextual",
    "weight": 1
@@ -37081,6 +37567,12 @@
   },
   {
    "from": "blogs.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blogs.html",
    "to": "blog-punjab-police-si-preparation-strategy.html",
    "rel": "contextual",
    "weight": 1
@@ -37250,6 +37742,12 @@
   {
    "from": "blogs.html",
    "to": "pa/blog-previous-year-papers-613-to-713.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blogs.html",
+   "to": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69204,6 +69702,198 @@
    "weight": 1
   },
   {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "archive-tag-assistant-sub-inspector.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "archive-tag-punjab-police-asi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "archive-tag-punjab-police-recruitment-2027.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "archive-tag-study-plan.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "author-gurpreet-singh.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blogs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "mock",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-fitness-while-preparing-for-exams",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-last-3-months-strategy",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-previous-year-papers-613-to-713",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-punjab-police-asi-2027-preparation-roadmap",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-punjab-police-si-preparation-strategy",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/exams/punjab-police-sub-inspector",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pyq/punjab-police-sub-inspector",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "study-material",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-plan-b-for-government-job-aspirants.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-self-study-vs-coaching.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/exams/punjab-police-constable.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/exams/punjab-police-head-constable.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
    "to": "archive-tag-exam-strategy.html",
    "rel": "contextual",
@@ -70136,6 +70826,12 @@
   {
    "from": "pa/blog-social-media-during-exam-preparation.html",
    "to": "pa/blog-how-to-stay-motivated",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-social-media-during-exam-preparation.html",
+   "to": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86809,7 +87505,9 @@
    "pillar": "punjab-police-exam-preparation.html",
    "hub": "exam-punjab-police-asi.html",
    "clusters": [],
-   "leaves": []
+   "leaves": [
+    "blog-punjab-police-asi-2027-preparation-roadmap.html"
+   ]
   },
   {
    "id": "exam:punjab-police-constable",

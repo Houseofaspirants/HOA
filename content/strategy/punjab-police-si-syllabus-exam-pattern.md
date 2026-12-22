@@ -48,7 +48,7 @@ The next graduate-level entry into Punjab Police is expected at the **Assistant 
   - Graduation
   - Matriculation-level Punjabi
   - Age 18 to 28 years
-- **Posts:** about 300 to 350 ASI posts are expected, as announced by the DGP and reported in the media. The exact number will be in the official notification.
+- **Posts:** 450 ASI posts. Chief Minister Bhagwant Mann approved their direct recruitment on 24 September 2026. The final post split will be in the official notification.
 - **Expected pattern:** written and physical tests on the same lines as the SI pattern below. This is our expectation, not an official pattern yet.
 
 If you are a graduate, the SI pattern on this page is the best way to prepare for ASI right now. We will update this page the day the ASI notification is published.

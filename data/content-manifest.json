@@ -48,7 +48,7 @@
       "url": "https://houseofaspirants.in/blogs",
       "title": "Topper's Diary - Punjab Police SI Tips | House of Aspirants",
       "description": "Topper's Diary by Punjab Police SI Rank 2 (713/800): timetable, revision, current affairs, mock tests, fitness and mindset that took me from 613 to 713.",
-      "count": 56
+      "count": 58
     },
     {
       "collection": "expected-mcqs",
@@ -272,6 +272,13 @@
       "url": "https://houseofaspirants.in/archive-tag-animal-husbandry",
       "title": "animal husbandry | House of Aspirants",
       "description": "Every document tagged animal husbandry on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab Read",
+      "noindex": true
+    },
+    {
+      "file": "archive-tag-assistant-sub-inspector.html",
+      "url": "https://houseofaspirants.in/archive-tag-assistant-sub-inspector",
+      "title": "assistant sub inspector | House of Aspirants",
+      "description": "Every document tagged assistant sub inspector on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab",
       "noindex": true
     },
     {
@@ -1183,6 +1190,13 @@
       "description": "Every document tagged punjab police on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab Read"
     },
     {
+      "file": "archive-tag-punjab-police-asi.html",
+      "url": "https://houseofaspirants.in/archive-tag-punjab-police-asi",
+      "title": "punjab police asi | House of Aspirants",
+      "description": "Every document tagged punjab police asi on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab Read",
+      "noindex": true
+    },
+    {
       "file": "archive-tag-punjab-police-constable.html",
       "url": "https://houseofaspirants.in/archive-tag-punjab-police-constable",
       "title": "punjab police constable | House of Aspirants",
@@ -1201,6 +1215,13 @@
       "url": "https://houseofaspirants.in/archive-tag-punjab-police-physical",
       "title": "punjab police physical | House of Aspirants",
       "description": "Every document tagged punjab police physical on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab",
+      "noindex": true
+    },
+    {
+      "file": "archive-tag-punjab-police-recruitment-2027.html",
+      "url": "https://houseofaspirants.in/archive-tag-punjab-police-recruitment-2027",
+      "title": "punjab police recruitment 2027 | House of Aspirants",
+      "description": "Every document tagged punjab police recruitment 2027 on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for",
       "noindex": true
     },
     {
@@ -2985,6 +3006,39 @@
         "lang": "pa",
         "file": "pa/blog-previous-year-papers-613-to-713.html",
         "url": "https://houseofaspirants.in/pa/blog-previous-year-papers-613-to-713"
+      }
+    },
+    {
+      "collection": "blogs",
+      "file": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+      "url": "https://houseofaspirants.in/blog-punjab-police-asi-2027-preparation-roadmap",
+      "title": "Punjab Police ASI 2027: 450 Posts and How to Prepare Now",
+      "description": "450 ASI posts are coming in Punjab Police. An SI Rank 2 on what is known, what to expect, which syllabus to follow and a monthly plan before the notification.",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "subjects": [],
+      "tags": [
+        "punjab police asi",
+        "assistant sub inspector",
+        "punjab police recruitment 2027",
+        "study plan",
+        "government job"
+      ],
+      "exams": [
+        "Punjab Police ASI",
+        "Punjab Police Sub Inspector"
+      ],
+      "readingMinutes": 6,
+      "lang": "en",
+      "featured": false,
+      "path": "content/blogs/punjab-police-asi-2027-preparation-roadmap.md",
+      "category": "strategy-articles",
+      "author": "Gurpreet Singh",
+      "difficulty": "Beginner",
+      "alt": {
+        "lang": "pa",
+        "file": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+        "url": "https://houseofaspirants.in/pa/blog-punjab-police-asi-2027-preparation-roadmap"
       }
     },
     {
@@ -11368,6 +11422,39 @@
         "lang": "en",
         "file": "blog-previous-year-papers-613-to-713.html",
         "url": "https://houseofaspirants.in/blog-previous-year-papers-613-to-713"
+      }
+    },
+    {
+      "collection": "blogs",
+      "file": "pa/blog-punjab-police-asi-2027-preparation-roadmap.html",
+      "url": "https://houseofaspirants.in/pa/blog-punjab-police-asi-2027-preparation-roadmap",
+      "title": "ਪੰਜਾਬ ਪੁਲਿਸ ASI 2027: 450 ਅਸਾਮੀਆਂ, ਤਿਆਰੀ ਹੁਣੇ ਕਿਵੇਂ ਕਰੀਏ",
+      "description": "ਪੰਜਾਬ ਪੁਲਿਸ ਵਿੱਚ 450 ASI ਅਸਾਮੀਆਂ ਆ ਰਹੀਆਂ ਹਨ। SI ਰੈਂਕ 2 ਤੋਂ: ਕੀ ਪੱਕਾ ਹੈ, ਕੀ ਉਮੀਦ ਹੈ, ਕਿਹੜਾ ਸਿਲੇਬਸ ਪੜ੍ਹੀਏ, ਅਤੇ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਤੋਂ ਪਹਿਲਾਂ ਮਹੀਨੇ-ਵਾਰ ਪਲਾਨ।",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "subjects": [],
+      "tags": [
+        "punjab police asi",
+        "assistant sub inspector",
+        "punjab police recruitment 2027",
+        "study plan",
+        "government job"
+      ],
+      "exams": [
+        "Punjab Police ASI",
+        "Punjab Police Sub Inspector"
+      ],
+      "readingMinutes": 6,
+      "lang": "pa",
+      "featured": false,
+      "path": "content/blogs/punjab-police-asi-2027-preparation-roadmap.pa.md",
+      "category": "strategy-articles",
+      "author": "Gurpreet Singh",
+      "difficulty": "Beginner",
+      "alt": {
+        "lang": "en",
+        "file": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+        "url": "https://houseofaspirants.in/blog-punjab-police-asi-2027-preparation-roadmap"
       }
     },
     {
@@ -21229,7 +21316,7 @@
     "strategy": 118,
     "sessions": 2,
     "recruitment": 12,
-    "blogs": 56,
+    "blogs": 58,
     "news": 0,
     "announcements": 0,
     "expected-mcqs": 0,

@@ -7225,7 +7225,7 @@ DIARY_TOPICS = (
       "punjab-police-si-preparation-strategy", "previous-year-papers-613-to-713",
       "punjab-police-si-training-phillaur")),
     ("strategy", "Exam strategy, PYQs and mock tests", "ਪੇਪਰ ਦੀ ਰਣਨੀਤੀ, ਪੁਰਾਣੇ ਪੇਪਰ ਅਤੇ ਮੌਕ ਟੈਸਟ", "🎯",
-     ("last-3-months-strategy", "importance-of-mock-tests", "common-preparation-mistakes",
+     ("punjab-police-asi-2027-preparation-roadmap", "last-3-months-strategy", "importance-of-mock-tests", "common-preparation-mistakes",
       "self-study-vs-coaching", "should-you-apply-for-every-government-exam")),
     ("current-affairs", "Current affairs", "ਕਰੰਟ ਅਫੇਅਰਜ਼", "📰",
      ("current-affairs-monthly-magazine-method", "how-many-months-current-affairs-punjab-exams")),

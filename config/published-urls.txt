@@ -42,6 +42,7 @@
 /archive-tag-anglo-sikh-wars
 /archive-tag-animal-husbandry
 /archive-tag-articles
+/archive-tag-assistant-sub-inspector
 /archive-tag-aviation
 /archive-tag-b-ed
 /archive-tag-bijli-saz
@@ -211,9 +212,11 @@
 /archive-tag-punjab-patwari
 /archive-tag-punjab-pcs
 /archive-tag-punjab-police
+/archive-tag-punjab-police-asi
 /archive-tag-punjab-police-constable
 /archive-tag-punjab-police-head-constable
 /archive-tag-punjab-police-physical
+/archive-tag-punjab-police-recruitment-2027
 /archive-tag-punjab-police-si
 /archive-tag-punjab-tet
 /archive-tag-punjabi-steno
@@ -307,6 +310,7 @@
 /blog-plan-b-for-government-job-aspirants
 /blog-plus2-to-government-job-3-year-roadmap
 /blog-previous-year-papers-613-to-713
+/blog-punjab-police-asi-2027-preparation-roadmap
 /blog-punjab-police-si-preparation-strategy
 /blog-punjab-police-si-training-phillaur
 /blog-read-in-your-mother-tongue
@@ -1360,6 +1364,7 @@
 /pa/blog-plan-b-for-government-job-aspirants
 /pa/blog-plus2-to-government-job-3-year-roadmap
 /pa/blog-previous-year-papers-613-to-713
+/pa/blog-punjab-police-asi-2027-preparation-roadmap
 /pa/blog-punjab-police-si-preparation-strategy
 /pa/blog-punjab-police-si-training-phillaur
 /pa/blog-read-in-your-mother-tongue
