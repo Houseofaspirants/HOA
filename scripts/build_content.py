@@ -302,11 +302,25 @@ _INLINE_ITALIC = re.compile(r"(?<!\*)\*([^*\n]+)\*(?!\*)")
 _LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 
 
+_AFFILIATE_HOST = re.compile(
+    r"^https?://(?:[a-z0-9-]+\.)*(?:link\.amazon|amzn\.to|amzn\.in|amazon\.in|amazon\.com)(?:/|$)",
+    re.I)
+
+
+def _md_link(m):
+    href = hosted_pdf(esc(m.group(2)))
+    # A store link is an affiliate link: Google wants it marked sponsored,
+    # and it opens in a new tab so the reader keeps the page.
+    if _AFFILIATE_HOST.match(m.group(2)):
+        return (f'<a href="{href}" target="_blank" '
+                f'rel="sponsored noopener nofollow">{m.group(1)}</a>')
+    return f'<a href="{href}">{m.group(1)}</a>'
+
+
 def md_inline(text):
     s = esc(text)
     s = _INLINE_CODE.sub(lambda m: f"<code>{m.group(1)}</code>", s)
-    s = _LINK.sub(
-        lambda m: f'<a href="{hosted_pdf(esc(m.group(2)))}">{m.group(1)}</a>', s)
+    s = _LINK.sub(_md_link, s)
     s = _INLINE_BOLD.sub(lambda m: f"<strong>{m.group(1)}</strong>", s)
     s = _INLINE_ITALIC.sub(lambda m: f"<em>{m.group(1)}</em>", s)
     return s

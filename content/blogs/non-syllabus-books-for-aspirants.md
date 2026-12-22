@@ -2,7 +2,7 @@
 title: "5 Non-Syllabus Books Every Exam Aspirant Should Read"
 description: "Books on money and habits helped me as much as syllabus books. The five I recommend to every aspirant, what each taught me, and how to fit them in."
 published: 2026-11-19
-updated: 2026-12-04
+updated: 2026-12-22
 language: en
 author: Gurpreet Singh
 category: book-reviews
@@ -32,21 +32,31 @@ Here are the five I recommend most, in the order I would read them.
 
 **What it gave me:** a method. The book shows that small habits repeated daily change you more than big plans. It is the reason the gym became part of my day, and why missing it now feels like something is incomplete. I liked it so much that I read it in all three languages. How I use it for studying is in [The 10-Minute Study Rule](blog-atomic-habits-10-minute-study-rule).
 
+**Buy on Amazon:** [English edition](https://link.amazon/B0fxSsdkJ) · [Punjabi edition](https://link.amazon/B08iWsnKo)
+
 ## 2. The Psychology of Money (Morgan Housel)
 
 **What it gave me:** respect for money. It explains that handling money is more about behaviour than intelligence. Most people around us earn but never learn how to manage, invest and spend; this book starts that thinking.
+
+**Buy on Amazon:** [English edition](https://link.amazon/B0gJTA0lW) · [Punjabi edition](https://link.amazon/B0h0NLmD1)
 
 ## 3. The Richest Man in Babylon (George S. Clason)
 
 **What it gave me:** the simplest money rules I know, through short stories. It is only around a hundred pages, and of all the money books I have read, it is my favourite.
 
+**Buy on Amazon:** [English edition](https://link.amazon/B07IvOHoq) · [Punjabi edition](https://link.amazon/B02MI6gfq)
+
 ## 4. Think and Grow Rich (Napoleon Hill)
 
 **What it gave me:** the power of a fixed goal and a burning desire for it. Useful when your preparation is long and you need to keep the target in front of you.
 
+**Buy on Amazon:** [English edition](https://link.amazon/B0cdxkVRR) · [Punjabi edition](https://link.amazon/B00cL04bO)
+
 ## 5. Rich Dad Poor Dad (Robert Kiyosaki)
 
 **What it gave me:** a change in point of view. After reading it I felt I had been thinking about money in the wrong way all along, and that nobody had taught us these things.
+
+**Buy on Amazon:** [English edition](https://link.amazon/B02AaF0F7) · [Punjabi edition](https://link.amazon/B0c7NkeuF)
 
 ## Which book first, for your problem
 
@@ -65,7 +75,7 @@ Here are the five I recommend most, in the order I would read them.
 - **Write one line per chapter.** The lesson in your own words, not a quote.
 - **Never during the last 3 months.** Then it is only previous papers and revision ([my last 3 months plan](blog-last-3-months-strategy)).
 
-These are my personal picks, not exam books. For syllabus books, see the Books section on House of Aspirants.
+These are my personal picks, not exam books. The Amazon links above are affiliate links: if you buy through them, House of Aspirants earns a small commission at no extra cost to you. For syllabus books, see the Books section on House of Aspirants.
 
 ## Your task for this week
 
