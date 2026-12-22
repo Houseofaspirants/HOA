@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ਸੈਕੰਡਰੀ ਮੈਮਰੀ ਨੂੰ ਹੋਰ ਕਿਸ ਨਾਮ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਆਗਜ਼ੀਲਰੀ ਮੈਮਰੀ",
+      "ਮੇਨ ਮੈਮਰੀ",
+      "ਕੈਸ਼ ਮੈਮਰੀ",
+      "ਰਜਿਸਟਰ ਮੈਮਰੀ"
+    ],
+    "answer": 0,
+    "explanation": "ਸੈਕੰਡਰੀ ਮੈਮਰੀ ਨੂੰ ਆਗਜ਼ੀਲਰੀ ਮੈਮਰੀ, ਐਕਸਟਰਨਲ ਮੈਮਰੀ ਅਤੇ ਬੈਕਅੱਪ ਸਟੋਰੇਜ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "CPU ਸੈਕੰਡਰੀ ਮੈਮਰੀ ਨੂੰ ਸਿੱਧਾ ਐਕਸੈੱਸ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਡਾਟਾ ਪਹਿਲਾਂ ਕਿਸ ਵਿੱਚ ਭੇਜਿਆ ਜਾਣਾ ਜ਼ਰੂਰੀ ਹੈ?",
+    "options": [
+      "ROM",
+      "BIOS",
+      "ਮੈਗਨੈਟਿਕ ਟੇਪ",
+      "RAM"
+    ],
+    "answer": 3,
+    "explanation": "ਸੈਕੰਡਰੀ ਮੈਮਰੀ ਦਾ ਡਾਟਾ ਪਹਿਲਾਂ RAM ਵਿੱਚ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਫਿਰ CPU ਉਸਨੂੰ ਪ੍ਰੋਸੈਸ ਕਰਦਾ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "RAM ਦੇ ਉਲਟ, ਸੈਕੰਡਰੀ ਮੈਮਰੀ ਪਾਵਰ ਬੰਦ ਹੋਣ 'ਤੇ ਵੀ ਡਾਟਾ ਸੰਭਾਲ ਕੇ ਰੱਖਦੀ ਹੈ। ਇਸ ਲਈ ਇਹ ਹੈ:",
+    "options": [
+      "ਵੋਲੇਟਾਈਲ",
+      "ਅਸਥਾਈ",
+      "ਸਿਰਫ਼-ਰੀਡ",
+      "ਨਾਨ-ਵੋਲੇਟਾਈਲ"
+    ],
+    "answer": 3,
+    "explanation": "ਸੈਕੰਡਰੀ ਮੈਮਰੀ ਨਾਨ-ਵੋਲੇਟਾਈਲ ਹੈ; ਇਹ ਪਾਵਰ ਬੰਦ ਹੋਣ 'ਤੇ ਵੀ ਡਾਟਾ ਸੰਭਾਲਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਹਾਰਡ ਡਿਸਕ, ਫਲਾਪੀ ਡਿਸਕ, ਮੈਗਨੈਟਿਕ ਟੇਪ ਅਤੇ ZIP ਡਿਸਕ ਕਿਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+    "options": [
+      "ਮੈਗਨੈਟਿਕ ਸਟੋਰੇਜ",
+      "ਆਪਟੀਕਲ ਸਟੋਰੇਜ",
+      "ਸਾਲਿਡ ਸਟੇਟ ਸਟੋਰੇਜ",
+      "ਸੈਮੀਕੰਡਕਟਰ ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ"
+    ],
+    "answer": 0,
+    "explanation": "ਹਾਰਡ ਡਿਸਕ, ਫਲਾਪੀ ਡਿਸਕ, ਮੈਗਨੈਟਿਕ ਟੇਪ ਅਤੇ ZIP ਡਿਸਕ ਮੈਗਨੈਟਿਕ ਸਟੋਰੇਜ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਵਰਗੀਕਰਨ"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸਾਲਿਡ ਸਟੇਟ ਸਟੋਰੇਜ ਡਿਵਾਈਸ ਹੈ?",
+    "options": [
+      "ਫਲਾਪੀ ਡਿਸਕ",
+      "CD",
+      "ਪੈੱਨ ਡਰਾਈਵ",
+      "ZIP ਡਿਸਕ"
+    ],
+    "answer": 2,
+    "explanation": "ਸਾਲਿਡ ਸਟੇਟ ਸਟੋਰੇਜ ਵਿੱਚ SSD, ਪੈੱਨ ਡਰਾਈਵ ਅਤੇ ਮੈਮਰੀ ਕਾਰਡ ਸ਼ਾਮਲ ਹਨ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਵਰਗੀਕਰਨ"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ਹਾਰਡ ਡਿਸਕ ਡਰਾਈਵ (HDD) ਨੂੰ ਹੋਰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਫਲਾਪੀ ਡਿਸਕ",
+      "ਵਿੰਚੈਸਟਰ ਡਿਸਕ",
+      "ਕੰਪੈਕਟ ਡਿਸਕ",
+      "ZIP ਡਿਸਕ"
+    ],
+    "answer": 1,
+    "explanation": "HDD ਨੂੰ ਹਾਰਡ ਡਿਸਕ ਜਾਂ ਵਿੰਚੈਸਟਰ ਡਿਸਕ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ ਡਰਾਈਵ"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ਹਾਰਡ ਡਿਸਕ ਦੇ ਅੰਦਰ ਗੋਲ ਚੁੰਬਕੀ ਪਲੇਟਾਂ ਨੂੰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਸੈਕਟਰ",
+      "ਸਪਿੰਡਲ",
+      "ਪਲੈਟਰ",
+      "ਫ੍ਰੇਮ"
+    ],
+    "answer": 2,
+    "explanation": "ਹਾਰਡ ਡਿਸਕ ਵਿੱਚ ਕਈ ਗੋਲ ਚੁੰਬਕੀ ਪਲੇਟਾਂ ਹੁੰਦੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਪਲੈਟਰ ਕਹਿੰਦੇ ਹਨ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ ਦੀ ਬਣਤਰ"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "ਹਾਰਡ ਡਿਸਕ ਦੀ ਸਪੀਡ ਕਿਸ ਵਿੱਚ ਮਾਪੀ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+      "ਰਿਵੋਲਿਊਸ਼ਨ ਪ੍ਰਤੀ ਮਿੰਟ",
+      "ਬਾਈਟ ਪ੍ਰਤੀ ਇੰਚ",
+      "ਫ੍ਰੇਮ ਪ੍ਰਤੀ ਸੈਕਿੰਡ",
+      "ਡੌਟ ਪ੍ਰਤੀ ਇੰਚ"
+    ],
+    "answer": 0,
+    "explanation": "ਹਾਰਡ ਡਿਸਕ ਦੀ ਸਪੀਡ ਰਿਵੋਲਿਊਸ਼ਨ ਪ੍ਰਤੀ ਮਿੰਟ (RPM) ਵਿੱਚ ਮਾਪੀ ਜਾਂਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ ਦੀ ਬਣਤਰ"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ਡਿਸਕ ਦੀ ਸਤ੍ਹਾ ਉੱਤੇ ਗੋਲ ਰਸਤੇ ਜਿੱਥੇ ਡਾਟਾ ਸਟੋਰ ਹੁੰਦਾ ਹੈ, ਉਨ੍ਹਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+      "ਸੈਕਟਰ",
+      "ਟ੍ਰੈਕ",
+      "ਸਿਲੰਡਰ",
+      "ਬਲਾਕ"
+    ],
+    "answer": 1,
+    "explanation": "ਟ੍ਰੈਕ ਡਿਸਕ ਦੀ ਸਤ੍ਹਾ ਉੱਤੇ ਗੋਲ ਰਸਤੇ ਹੁੰਦੇ ਹਨ ਜਿੱਥੇ ਡਾਟਾ ਸਟੋਰ ਹੁੰਦਾ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਡਾਟਾ ਸੰਗਠਨ"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ਟ੍ਰੈਕ ਦੇ ਛੋਟੇ ਹਿੱਸੇ ਨੂੰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਪਲੈਟਰ",
+      "ਸਿਲੰਡਰ",
+      "ਸੈਕਟਰ",
+      "ਫ੍ਰੇਮ"
+    ],
+    "answer": 2,
+    "explanation": "ਸੈਕਟਰ ਟ੍ਰੈਕ ਦਾ ਇੱਕ ਛੋਟਾ ਹਿੱਸਾ ਹੁੰਦਾ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਡਾਟਾ ਸੰਗਠਨ"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਰਵਾਇਤੀ ਤੌਰ 'ਤੇ ਹਾਰਡ ਡਿਸਕ ਦਾ ਇੱਕ ਸੈਕਟਰ ਕਿੰਨਾ ਡਾਟਾ ਸਟੋਰ ਕਰਦਾ ਹੈ?",
+    "options": [
+      "256 ਬਾਈਟ",
+      "512 ਬਾਈਟ",
+      "1024 ਬਾਈਟ",
+      "128 ਬਾਈਟ"
+    ],
+    "answer": 1,
+    "explanation": "ਰਵਾਇਤੀ ਤੌਰ 'ਤੇ 1 ਸੈਕਟਰ = 512 ਬਾਈਟ = 2^9 ਬਾਈਟ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਡਾਟਾ ਸੰਗਠਨ"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "ਆਧੁਨਿਕ ਹਾਰਡ ਡਰਾਈਵਾਂ ਕਿੰਨੇ ਸਾਈਜ਼ ਦੇ ਸੈਕਟਰ ਵਰਤ ਸਕਦੀਆਂ ਹਨ?",
+    "options": [
+      "512 KB",
+      "1 MB",
+      "4 KB",
+      "64 ਬਾਈਟ"
+    ],
+    "answer": 2,
+    "explanation": "ਰਵਾਇਤੀ ਸੈਕਟਰ 512 ਬਾਈਟ ਦੇ ਹੁੰਦੇ ਹਨ, ਪਰ ਆਧੁਨਿਕ ਡਰਾਈਵਾਂ 4 KB ਸੈਕਟਰ ਵਰਤ ਸਕਦੀਆਂ ਹਨ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਡਾਟਾ ਸੰਗਠਨ"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਸਾਰੇ ਪਲੈਟਰਾਂ ਉੱਤੇ ਇੱਕੋ ਰੇਡੀਅਸ ਵਾਲੇ ਟ੍ਰੈਕ ਮਿਲ ਕੇ ਕੀ ਬਣਾਉਂਦੇ ਹਨ?",
+    "options": [
+      "ਸਿਲੰਡਰ",
+      "ਸੈਕਟਰ",
+      "ਕਲੱਸਟਰ",
+      "ਬਲਾਕ"
+    ],
+    "answer": 0,
+    "explanation": "ਸਾਰੇ ਪਲੈਟਰਾਂ ਉੱਤੇ ਇੱਕੋ ਰੇਡੀਅਸ ਵਾਲੇ ਟ੍ਰੈਕ ਮਿਲ ਕੇ ਸਿਲੰਡਰ ਬਣਾਉਂਦੇ ਹਨ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਸਿਲੰਡਰ"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ਡਿਸਕ ਨੂੰ ਟ੍ਰੈਕਾਂ ਅਤੇ ਸੈਕਟਰਾਂ ਵਿੱਚ ਵੰਡਣ ਦੀ ਪ੍ਰਕਿਰਿਆ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+      "ਬੂਟਿੰਗ",
+      "ਬਲਾਕਿੰਗ",
+      "ਫਾਰਮੈਟਿੰਗ",
+      "ਰਿਫ੍ਰੈਸ਼ਿੰਗ"
+    ],
+    "answer": 2,
+    "explanation": "ਫਾਰਮੈਟਿੰਗ ਡਿਸਕ ਨੂੰ ਟ੍ਰੈਕਾਂ ਅਤੇ ਸੈਕਟਰਾਂ ਵਿੱਚ ਵੰਡਦੀ ਹੈ ਤਾਂ ਜੋ OS ਫਾਈਲਾਂ ਨੂੰ ਕੁਸ਼ਲਤਾ ਨਾਲ ਲੱਭ ਅਤੇ ਸੰਭਾਲ ਸਕੇ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਫਾਰਮੈਟਿੰਗ"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਰੀਡ/ਰਾਈਟ ਹੈੱਡ ਨੂੰ ਲੋੜੀਂਦੇ ਟ੍ਰੈਕ ਤੱਕ ਪਹੁੰਚਣ ਵਿੱਚ ਲੱਗਣ ਵਾਲੇ ਸਮੇਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+      "ਰੋਟੇਸ਼ਨਲ ਲੇਟੈਂਸੀ",
+      "ਡਾਟਾ ਟ੍ਰਾਂਸਫਰ ਟਾਈਮ",
+      "ਐਕਸੈੱਸ ਗੈਪ",
+      "ਸੀਕ ਟਾਈਮ"
+    ],
+    "answer": 3,
+    "explanation": "ਸੀਕ ਟਾਈਮ ਉਹ ਸਮਾਂ ਹੈ ਜੋ ਰੀਡ/ਰਾਈਟ ਹੈੱਡ ਨੂੰ ਲੋੜੀਂਦੇ ਟ੍ਰੈਕ ਤੱਕ ਪਹੁੰਚਣ ਵਿੱਚ ਲੱਗਦਾ ਹੈ; ਘੱਟ ਸੀਕ ਟਾਈਮ = ਤੇਜ਼ ਡਿਸਕ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ ਕਾਰਗੁਜ਼ਾਰੀ"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "ਡਿਸਕ ਨੂੰ ਲੋੜੀਂਦੇ ਸੈਕਟਰ ਨੂੰ ਰੀਡ/ਰਾਈਟ ਹੈੱਡ ਦੇ ਹੇਠਾਂ ਘੁਮਾ ਕੇ ਲਿਆਉਣ ਵਿੱਚ ਲੱਗਣ ਵਾਲੇ ਸਮੇਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+      "ਰੋਟੇਸ਼ਨਲ ਲੇਟੈਂਸੀ",
+      "ਸੀਕ ਟਾਈਮ",
+      "ਡਾਟਾ ਟ੍ਰਾਂਸਫਰ ਟਾਈਮ",
+      "ਐਕਸੈੱਸ ਗੈਪ"
+    ],
+    "answer": 0,
+    "explanation": "ਰੋਟੇਸ਼ਨਲ ਲੇਟੈਂਸੀ ਉਹ ਸਮਾਂ ਹੈ ਜੋ ਲੋੜੀਂਦੇ ਸੈਕਟਰ ਨੂੰ ਰੀਡ/ਰਾਈਟ ਹੈੱਡ ਦੇ ਹੇਠਾਂ ਘੁਮਾ ਕੇ ਲਿਆਉਣ ਵਿੱਚ ਲੱਗਦਾ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ ਕਾਰਗੁਜ਼ਾਰੀ"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "SATA ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Serial Advanced Transfer Attachment",
+      "Serial Advanced Technology Attachment",
+      "Standard Advanced Technology Attachment",
+      "Serial Automatic Technology Adapter"
+    ],
+    "answer": 1,
+    "explanation": "SATA = Serial Advanced Technology Attachment, ਜੋ ਸਭ ਤੋਂ ਵੱਧ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਇੰਟਰਫੇਸ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ ਇੰਟਰਫੇਸ"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਸਰਵਰਾਂ ਅਤੇ ਉੱਚ-ਕਾਰਗੁਜ਼ਾਰੀ ਸਿਸਟਮਾਂ ਵਿੱਚ ਕਿਹੜਾ ਹਾਰਡ ਡਿਸਕ ਇੰਟਰਫੇਸ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "PATA",
+      "SATA",
+      "SCSI",
+      "USB"
+    ],
+    "answer": 2,
+    "explanation": "SCSI (Small Computer System Interface) ਸਰਵਰਾਂ ਅਤੇ ਉੱਚ-ਕਾਰਗੁਜ਼ਾਰੀ ਸਿਸਟਮਾਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ ਇੰਟਰਫੇਸ"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਪੁਰਾਣੀ ਹਾਰਡ ਡਿਸਕ ਇੰਟਰਫੇਸ ਤਕਨੀਕ PATA ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Portable Advanced Technology Attachment",
+      "Parallel Automatic Transfer Adapter",
+      "Parallel Advanced Technology Attachment",
+      "Primary Advanced Technology Attachment"
+    ],
+    "answer": 2,
+    "explanation": "PATA = Parallel Advanced Technology Attachment, ਜੋ ਪੁਰਾਣੀ ਤਕਨੀਕ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ ਇੰਟਰਫੇਸ"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਹਾਰਡ ਡਿਸਕ ਐਡਰੈੱਸਿੰਗ ਵਿੱਚ CHS ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Cluster Head Sector",
+      "Cylinder Hard Sector",
+      "Cache Head System",
+      "Cylinder Head Sector"
+    ],
+    "answer": 3,
+    "explanation": "CHS = Cylinder – Head – Sector ਐਡਰੈੱਸਿੰਗ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ ਐਡਰੈੱਸਿੰਗ"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "CHS ਐਡਰੈੱਸਿੰਗ ਨੂੰ ਹੋਰ ਕਿਸ ਨਾਮ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਲਾਜੀਕਲ ਬਲਾਕ ਐਡਰੈੱਸਿੰਗ",
+      "ਡਿਸਕ ਫਾਰਮੈਟਿੰਗ",
+      "ਡਿਸਕ ਬਲਾਕਿੰਗ",
+      "ਡਿਸਕ ਜਿਓਮੈਟਰੀ"
+    ],
+    "answer": 3,
+    "explanation": "CHS (ਸਿਲੰਡਰ–ਹੈੱਡ–ਸੈਕਟਰ) ਐਡਰੈੱਸਿੰਗ ਨੂੰ ਡਿਸਕ ਜਿਓਮੈਟਰੀ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ ਐਡਰੈੱਸਿੰਗ"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਓਪਰੇਟਿੰਗ ਸਿਸਟਮਾਂ ਦੁਆਰਾ ਵਰਤੀ ਜਾਂਦੀ ਕਿਹੜੀ ਆਧੁਨਿਕ ਐਡਰੈੱਸਿੰਗ ਵਿਧੀ ਨੇ CHS ਦੀ ਥਾਂ ਲੈ ਲਈ ਹੈ?",
+    "options": [
+      "LBA (ਲਾਜੀਕਲ ਬਲਾਕ ਐਡਰੈੱਸਿੰਗ)",
+      "SCSI",
+      "SATA",
+      "IRG"
+    ],
+    "answer": 0,
+    "explanation": "LBA (ਲਾਜੀਕਲ ਬਲਾਕ ਐਡਰੈੱਸਿੰਗ) ਆਧੁਨਿਕ ਵਿਧੀ ਹੈ ਅਤੇ ਇਸਨੇ ਵੱਡੇ ਪੱਧਰ 'ਤੇ CHS ਦੀ ਥਾਂ ਲੈ ਲਈ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ ਐਡਰੈੱਸਿੰਗ"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "SSD (ਸਾਲਿਡ ਸਟੇਟ ਡਰਾਈਵ) ਡਾਟਾ ਕਿਸ ਦੀ ਵਰਤੋਂ ਨਾਲ ਸਟੋਰ ਕਰਦੀ ਹੈ?",
+    "options": [
+      "ਮੈਗਨੈਟਿਕ ਪਲੈਟਰ",
+      "ਆਪਟੀਕਲ ਲੇਜ਼ਰ",
+      "ਮੈਗਨੈਟਿਕ ਟੇਪ",
+      "ਫਲੈਸ਼ ਮੈਮਰੀ"
+    ],
+    "answer": 3,
+    "explanation": "SSD ਇੱਕ ਨਾਨ-ਵੋਲੇਟਾਈਲ ਸਟੋਰੇਜ ਡਿਵਾਈਸ ਹੈ ਜੋ ਮੈਗਨੈਟਿਕ ਪਲੈਟਰਾਂ ਦੀ ਥਾਂ ਫਲੈਸ਼ ਮੈਮਰੀ ਵਰਤਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "SSD"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "SSD, HDD ਨਾਲੋਂ ਕਾਫ਼ੀ ਤੇਜ਼ ਕਿਉਂ ਹੈ?",
+    "options": [
+      "ਇਹ ਮੈਗਨੈਟਿਕ ਪਲੈਟਰ ਵਰਤਦੀ ਹੈ",
+      "ਇਸ ਵਿੱਚ ਕੋਈ ਹਿਲਣ ਵਾਲੇ ਮਕੈਨੀਕਲ ਪੁਰਜ਼ੇ ਨਹੀਂ ਹੁੰਦੇ",
+      "ਇਹ ਨੀਲੀ ਲੇਜ਼ਰ ਵਰਤਦੀ ਹੈ",
+      "ਇਹ ਟ੍ਰੈਕਾਂ ਅਤੇ ਸਿਲੰਡਰਾਂ ਉੱਤੇ ਡਾਟਾ ਸਟੋਰ ਕਰਦੀ ਹੈ"
+    ],
+    "answer": 1,
+    "explanation": "SSD ਵਿੱਚ ਕੋਈ ਹਿਲਣ ਵਾਲੇ ਮਕੈਨੀਕਲ ਪੁਰਜ਼ੇ ਨਹੀਂ ਹੁੰਦੇ, ਇਸ ਲਈ ਇਹ HDD ਨਾਲੋਂ ਕਾਫ਼ੀ ਤੇਜ਼ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "SSD"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "HDD ਅਤੇ SSD ਵਿੱਚੋਂ ਕਿਹੜੀ ਸਸਤੀ ਹੈ?",
+    "options": [
+      "SSD",
+      "HDD",
+      "ਦੋਵਾਂ ਦੀ ਕੀਮਤ ਬਰਾਬਰ ਹੈ",
+      "ਕੀਮਤ ਦੀ ਤੁਲਨਾ ਨਹੀਂ ਹੋ ਸਕਦੀ"
+    ],
+    "answer": 1,
+    "explanation": "HDD ਬਨਾਮ SSD ਸਾਰਣੀ ਅਨੁਸਾਰ HDD ਸਸਤੀ ਹੈ ਅਤੇ SSD ਮਹਿੰਗੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "HDD ਬਨਾਮ SSD"
+    ]
+  }
+]

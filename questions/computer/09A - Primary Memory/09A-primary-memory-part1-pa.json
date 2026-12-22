@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ ਨੂੰ ਹੋਰ ਕਿਸ ਨਾਮ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਆਗਜ਼ੀਲਰੀ ਮੈਮਰੀ",
+      "ਬੈਕਅੱਪ ਸਟੋਰੇਜ",
+      "ਐਕਸਟਰਨਲ ਮੈਮਰੀ",
+      "ਮੇਨ ਮੈਮਰੀ"
+    ],
+    "answer": 3,
+    "explanation": "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ ਨੂੰ ਮੇਨ ਮੈਮਰੀ, ਇੰਟਰਨਲ ਮੈਮਰੀ ਅਤੇ ਸੈਮੀਕੰਡਕਟਰ ਮੈਮਰੀ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਮੇਨ ਮੈਮਰੀ ਅਤੇ ਇੰਟਰਨਲ ਮੈਮਰੀ ਤੋਂ ਇਲਾਵਾ ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ ਨੂੰ ________ ਮੈਮਰੀ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।",
+    "options": [
+      "ਮੈਗਨੈਟਿਕ",
+      "ਆਪਟੀਕਲ",
+      "ਸੈਮੀਕੰਡਕਟਰ",
+      "ਹੋਲੋਗ੍ਰਾਫਿਕ"
+    ],
+    "answer": 2,
+    "explanation": "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ ਨੂੰ ਸੈਮੀਕੰਡਕਟਰ ਮੈਮਰੀ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "RAM ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Random Access Memory",
+      "Read Access Memory",
+      "Rapid Access Memory",
+      "Random Allocation Memory"
+    ],
+    "answer": 0,
+    "explanation": "RAM = Random Access Memory.",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "RAM"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "RAM ਨੂੰ ਰੈਂਡਮ ਐਕਸੈੱਸ ਮੈਮਰੀ ਕਿਉਂ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਯੂਜ਼ਰ ਦੁਆਰਾ ਡਾਟਾ ਬੇਤਰਤੀਬ ਥਾਵਾਂ 'ਤੇ ਸਟੋਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ",
+      "ਪਾਵਰ ਬੰਦ ਹੋਣ 'ਤੇ ਡਾਟਾ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਮਿਟ ਜਾਂਦਾ ਹੈ",
+      "ਮੈਮਰੀ ਲੋਕੇਸ਼ਨਾਂ ਨੂੰ ਸਿਰਫ਼ ਇੱਕ ਨਿਸ਼ਚਿਤ ਕ੍ਰਮ ਵਿੱਚ ਹੀ ਐਕਸੈੱਸ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ",
+      "ਕਿਸੇ ਵੀ ਮੈਮਰੀ ਲੋਕੇਸ਼ਨ ਨੂੰ ਕ੍ਰਮ ਦੀ ਪਾਲਣਾ ਕੀਤੇ ਬਿਨਾਂ ਸਿੱਧਾ ਐਕਸੈੱਸ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ"
+    ],
+    "answer": 3,
+    "explanation": "RAM ਵਿੱਚ ਕਿਸੇ ਵੀ ਲੋਕੇਸ਼ਨ ਨੂੰ ਕ੍ਰਮ ਦੀ ਪਾਲਣਾ ਕੀਤੇ ਬਿਨਾਂ ਸਿੱਧਾ ਐਕਸੈੱਸ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "RAM"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "RAM ਆਮ ਤੌਰ 'ਤੇ ਕਿੱਥੇ ਲਗਾਈ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+      "ਹਾਰਡ ਡਿਸਕ ਉੱਤੇ",
+      "ਪਾਵਰ ਸਪਲਾਈ ਯੂਨਿਟ ਉੱਤੇ",
+      "ਮਦਰਬੋਰਡ ਉੱਤੇ",
+      "ਮਾਨੀਟਰ ਉੱਤੇ"
+    ],
+    "answer": 2,
+    "explanation": "RAM ਆਮ ਤੌਰ 'ਤੇ ਮਦਰਬੋਰਡ ਉੱਤੇ ਲੱਗੀ ਹੁੰਦੀ ਹੈ ਅਤੇ CPU ਇਸਨੂੰ ਸਿੱਧਾ ਐਕਸੈੱਸ ਕਰਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "RAM"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "RAM ਇੱਕ ________ ਮੈਮਰੀ ਹੈ।",
+    "options": [
+      "ਨਾਨ-ਵੋਲੇਟਾਈਲ (Non-Volatile)",
+      "ਸਥਾਈ (Permanent)",
+      "ਕ੍ਰਮਵਾਰ (Sequential)",
+      "ਵੋਲੇਟਾਈਲ (Volatile)"
+    ],
+    "answer": 3,
+    "explanation": "RAM ਵੋਲੇਟਾਈਲ ਮੈਮਰੀ ਹੈ; ਪਾਵਰ ਬੰਦ ਹੋਣ 'ਤੇ ਇਸਦਾ ਡਾਟਾ ਮਿਟ ਜਾਂਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "RAM"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਜੇਕਰ ਦਸਤਾਵੇਜ਼ ਟਾਈਪ ਕਰਦੇ ਸਮੇਂ ਸੇਵ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਬਿਜਲੀ ਚਲੀ ਜਾਵੇ, ਤਾਂ ਅਣ-ਸੇਵ ਡਾਟਾ ਗੁਆਚ ਜਾਂਦਾ ਹੈ ਕਿਉਂਕਿ ਉਹ ਕਿਸ ਵਿੱਚ ਸਟੋਰ ਸੀ?",
+    "options": [
+      "RAM",
+      "ROM",
+      "ਹਾਰਡ ਡਿਸਕ",
+      "BIOS"
+    ],
+    "answer": 0,
+    "explanation": "ਅਣ-ਸੇਵ ਡਾਟਾ RAM ਵਿੱਚ ਹੁੰਦਾ ਹੈ, ਜੋ ਵੋਲੇਟਾਈਲ ਹੈ ਅਤੇ ਬਿਜਲੀ ਜਾਣ 'ਤੇ ਡਾਟਾ ਗੁਆ ਦਿੰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਵੋਲੇਟਾਈਲ ਮੈਮਰੀ"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਕੰਪਿਊਟਰ ਚਾਲੂ ਕਰਨ 'ਤੇ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਸਟੋਰੇਜ (HDD/SSD) ਤੋਂ ਕਿਸ ਵਿੱਚ ਲੋਡ ਹੁੰਦਾ ਹੈ?",
+    "options": [
+      "ROM",
+      "RAM",
+      "ਕੈਸ਼ ਮੈਮਰੀ",
+      "ਰਜਿਸਟਰ"
+    ],
+    "answer": 1,
+    "explanation": "ਕੰਪਿਊਟਰ ਚਾਲੂ ਹੋਣ 'ਤੇ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ HDD/SSD ਤੋਂ RAM ਵਿੱਚ ਲੋਡ ਹੁੰਦਾ ਹੈ ਅਤੇ CPU ਸਿੱਧਾ RAM ਤੋਂ ਡਾਟਾ ਪ੍ਰੋਸੈਸ ਕਰਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "RAM ਦੀ ਕਾਰਜ-ਪ੍ਰਣਾਲੀ"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਕੰਪਿਊਟਰ ਦੀ ਕਾਰਗੁਜ਼ਾਰੀ ਮੁੱਖ ਤੌਰ 'ਤੇ ਕਿਸ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ?",
+    "options": [
+      "ਮਾਨੀਟਰ ਦਾ ਆਕਾਰ",
+      "ਕੀਬੋਰਡ ਦੀ ਕਿਸਮ",
+      "RAM ਦੀ ਸਮਰੱਥਾ",
+      "ਕੈਬਿਨੇਟ ਦਾ ਆਕਾਰ"
+    ],
+    "answer": 2,
+    "explanation": "ਕੰਪਿਊਟਰ ਦੀ ਕਾਰਗੁਜ਼ਾਰੀ ਮੁੱਖ ਤੌਰ 'ਤੇ RAM ਦੀ ਸਮਰੱਥਾ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "RAM ਦੀ ਮਹੱਤਤਾ"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "SRAM ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Static Random Access Memory",
+      "Synchronous Random Access Memory",
+      "Serial Random Access Memory",
+      "Secondary Random Access Memory"
+    ],
+    "answer": 0,
+    "explanation": "SRAM = Static Random Access Memory.",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "SRAM"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "SRAM ਡਾਟਾ ਕਿਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਸਟੋਰ ਕਰਦੀ ਹੈ?",
+    "options": [
+      "ਫਲਿੱਪ-ਫਲਾਪ",
+      "ਕੈਪੇਸਿਟਰ",
+      "ਮੈਗਨੈਟਿਕ ਪਲੈਟਰ",
+      "ਅਲਟ੍ਰਾਵਾਇਲਟ ਸੈੱਲ"
+    ],
+    "answer": 0,
+    "explanation": "SRAM ਫਲਿੱਪ-ਫਲਾਪਾਂ ਦੀ ਵਰਤੋਂ ਨਾਲ ਡਾਟਾ ਸਟੋਰ ਕਰਦੀ ਹੈ ਅਤੇ ਇਸਨੂੰ ਲਗਾਤਾਰ ਰਿਫ੍ਰੈਸ਼ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "SRAM"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "DRAM ਡਾਟਾ ਕਿਸ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਸਟੋਰ ਕਰਦੀ ਹੈ?",
+    "options": [
+      "ਫਲਿੱਪ-ਫਲਾਪ",
+      "ਕੈਪੇਸਿਟਰ",
+      "ਰਜਿਸਟਰ",
+      "ਲੇਜ਼ਰ ਪਿਟ"
+    ],
+    "answer": 1,
+    "explanation": "DRAM (ਡਾਇਨਾਮਿਕ RAM) ਕੈਪੇਸਿਟਰਾਂ ਦੀ ਵਰਤੋਂ ਨਾਲ ਡਾਟਾ ਸਟੋਰ ਕਰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "DRAM"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "DRAM ਨੂੰ ਲਗਾਤਾਰ ਰਿਫ੍ਰੈਸ਼ ਕਰਨਾ ਕਿਉਂ ਜ਼ਰੂਰੀ ਹੈ?",
+    "options": [
+      "ਇਸਦੇ ਫਲਿੱਪ-ਫਲਾਪ ਜਲਦੀ ਗਰਮ ਹੋ ਜਾਂਦੇ ਹਨ",
+      "ਇਸਦੇ ਕੈਪੇਸਿਟਰ ਹੌਲੀ-ਹੌਲੀ ਚਾਰਜ ਗੁਆ ਦਿੰਦੇ ਹਨ",
+      "CPU ਕਲਾਕ ਇਸਦਾ ਡਾਟਾ ਰੀਸੈੱਟ ਕਰ ਦਿੰਦੀ ਹੈ",
+      "ਸਮੇਂ ਨਾਲ ਇਸਦਾ ਚੁੰਬਕੀ ਖੇਤਰ ਕਮਜ਼ੋਰ ਹੋ ਜਾਂਦਾ ਹੈ"
+    ],
+    "answer": 1,
+    "explanation": "ਕੈਪੇਸਿਟਰ ਹੌਲੀ-ਹੌਲੀ ਚਾਰਜ ਗੁਆ ਦਿੰਦੇ ਹਨ, ਇਸ ਲਈ DRAM ਨੂੰ ਲਗਾਤਾਰ ਰਿਫ੍ਰੈਸ਼ ਕਰਨਾ ਪੈਂਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "DRAM"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ਕੈਸ਼ ਮੈਮਰੀ ਆਮ ਤੌਰ 'ਤੇ ਕਿਸ ਤੋਂ ਬਣੀ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+      "DRAM",
+      "EPROM",
+      "PROM",
+      "SRAM"
+    ],
+    "answer": 3,
+    "explanation": "ਕੈਸ਼ ਮੈਮਰੀ ਆਮ ਤੌਰ 'ਤੇ SRAM ਤੋਂ ਬਣੀ ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "SRAM"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ਮੇਨ ਮੈਮਰੀ (RAM ਮਾਡਿਊਲ) ਆਮ ਤੌਰ 'ਤੇ ਕਿਸ ਤੋਂ ਬਣੀ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+      "SRAM",
+      "DRAM",
+      "MROM",
+      "EEPROM"
+    ],
+    "answer": 1,
+    "explanation": "ਮੇਨ ਮੈਮਰੀ ਆਮ ਤੌਰ 'ਤੇ DRAM ਤੋਂ ਬਣੀ ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "DRAM"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "DRAM ਦੇ ਮੁਕਾਬਲੇ SRAM ਕਿਹੋ ਜਿਹੀ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+      "ਜ਼ਿਆਦਾ ਹੌਲੀ",
+      "ਜ਼ਿਆਦਾ ਸਟੋਰੇਜ ਸਮਰੱਥਾ ਵਾਲੀ",
+      "ਸਮੇਂ-ਸਮੇਂ 'ਤੇ ਰਿਫ੍ਰੈਸ਼ਿੰਗ ਉੱਤੇ ਨਿਰਭਰ",
+      "ਜ਼ਿਆਦਾ ਮਹਿੰਗੀ"
+    ],
+    "answer": 3,
+    "explanation": "SRAM, DRAM ਨਾਲੋਂ ਤੇਜ਼ ਅਤੇ ਮਹਿੰਗੀ ਹੁੰਦੀ ਹੈ, ਇਸਦੀ ਸਮਰੱਥਾ ਘੱਟ ਹੁੰਦੀ ਹੈ ਅਤੇ ਰਿਫ੍ਰੈਸ਼ਿੰਗ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "SRAM ਬਨਾਮ DRAM"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "SRAM ਦੇ ਮੁਕਾਬਲੇ DRAM ਵਿੱਚ ਕੀ ਹੁੰਦਾ ਹੈ?",
+    "options": [
+      "ਜ਼ਿਆਦਾ ਸਟੋਰੇਜ ਸਮਰੱਥਾ",
+      "ਜ਼ਿਆਦਾ ਤੇਜ਼ ਸਪੀਡ",
+      "ਜ਼ਿਆਦਾ ਕੀਮਤ",
+      "ਰਿਫ੍ਰੈਸ਼ਿੰਗ ਦੀ ਲੋੜ ਨਹੀਂ"
+    ],
+    "answer": 0,
+    "explanation": "DRAM, SRAM ਨਾਲੋਂ ਹੌਲੀ ਅਤੇ ਸਸਤੀ ਹੁੰਦੀ ਹੈ ਪਰ ਇਸਦੀ ਸਟੋਰੇਜ ਸਮਰੱਥਾ ਜ਼ਿਆਦਾ ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "SRAM ਬਨਾਮ DRAM"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "SRAM ਅਤੇ DRAM ਦੀ ਤੁਲਨਾ ਅਨੁਸਾਰ ਕਿਸ ਦੀ ਬਿਜਲੀ ਖਪਤ ਜ਼ਿਆਦਾ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+      "SRAM",
+      "ਦੋਵਾਂ ਦੀ ਬਰਾਬਰ",
+      "DRAM",
+      "ਕਿਸੇ ਦੀ ਵੀ ਨਹੀਂ"
+    ],
+    "answer": 2,
+    "explanation": "SRAM ਘੱਟ ਬਿਜਲੀ ਖਪਤ ਕਰਦੀ ਹੈ, ਜਦਕਿ DRAM ਦੀ ਬਿਜਲੀ ਖਪਤ ਜ਼ਿਆਦਾ ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "SRAM ਬਨਾਮ DRAM"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "DRAM ਦੀ ਕਿਹੜੀ ਪੁਰਾਣੀ ਕਿਸਮ CPU ਕਲਾਕ ਨਾਲ ਸਿੰਕ੍ਰੋਨਾਈਜ਼ ਨਹੀਂ ਹੁੰਦੀ?",
+    "options": [
+      "ਐਸਿੰਕ੍ਰੋਨਸ DRAM (ADRAM)",
+      "ਸਿੰਕ੍ਰੋਨਸ DRAM (SDRAM)",
+      "DDR SDRAM",
+      "DDR5"
+    ],
+    "answer": 0,
+    "explanation": "ਐਸਿੰਕ੍ਰੋਨਸ DRAM ਪੁਰਾਣੀ ਕਿਸਮ ਹੈ ਜੋ CPU ਕਲਾਕ ਨਾਲ ਸਿੰਕ੍ਰੋਨਾਈਜ਼ ਨਹੀਂ ਹੁੰਦੀ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "DRAM ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "SDRAM ਵਿੱਚ ਅੱਖਰ 'S' ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+    "options": [
+      "Synchronous",
+      "Static",
+      "Serial",
+      "Secondary"
+    ],
+    "answer": 0,
+    "explanation": "SDRAM = Synchronous DRAM, ਜੋ CPU ਕਲਾਕ ਨਾਲ ਸਿੰਕ੍ਰੋਨਾਈਜ਼ ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "DRAM ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "DDR SDRAM ਵਿੱਚ DDR ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Dual Data Read",
+      "Double Dynamic RAM",
+      "Double Data Rate",
+      "Direct Data Rate"
+    ],
+    "answer": 2,
+    "explanation": "DDR = Double Data Rate.",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "DDR SDRAM"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "DDR SDRAM ਡਾਟਾ ਕਦੋਂ ਟ੍ਰਾਂਸਫਰ ਕਰਦੀ ਹੈ?",
+    "options": [
+      "ਸਿਰਫ਼ ਕਲਾਕ ਸਿਗਨਲ ਦੇ ਚੜ੍ਹਦੇ ਕਿਨਾਰੇ 'ਤੇ",
+      "ਸਿਰਫ਼ ਕਲਾਕ ਸਿਗਨਲ ਦੇ ਡਿੱਗਦੇ ਕਿਨਾਰੇ 'ਤੇ",
+      "ਕਲਾਕ ਸਿਗਨਲ ਦੇ ਚੜ੍ਹਦੇ ਅਤੇ ਡਿੱਗਦੇ ਦੋਵੇਂ ਕਿਨਾਰਿਆਂ 'ਤੇ",
+      "ਹਰ ਦੂਜੇ ਕਲਾਕ ਚੱਕਰ ਵਿੱਚ"
+    ],
+    "answer": 2,
+    "explanation": "DDR SDRAM ਕਲਾਕ ਸਿਗਨਲ ਦੇ ਚੜ੍ਹਦੇ (rising) ਅਤੇ ਡਿੱਗਦੇ (falling) ਦੋਵੇਂ ਕਿਨਾਰਿਆਂ 'ਤੇ ਡਾਟਾ ਟ੍ਰਾਂਸਫਰ ਕਰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "DDR SDRAM"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਤੇਜ਼ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+      "DDR4",
+      "DDR5",
+      "DDR3",
+      "DDR2"
+    ],
+    "answer": 1,
+    "explanation": "ਸਪੀਡ ਦਾ ਕ੍ਰਮ: DDR5 > DDR4 > DDR3 > DDR2 > DDR।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "DDR SDRAM"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ਕਿਹੜੀ ਮੈਮਰੀ CPU ਅਤੇ RAM ਦੇ ਵਿਚਕਾਰ ਸਥਿਤ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+      "ਰਜਿਸਟਰ",
+      "ਕੈਸ਼",
+      "ROM",
+      "ਹਾਰਡ ਡਿਸਕ"
+    ],
+    "answer": 1,
+    "explanation": "ਤੁਲਨਾ ਸਾਰਣੀ ਅਨੁਸਾਰ ਕੈਸ਼ CPU ਅਤੇ RAM ਦੇ ਵਿਚਕਾਰ ਸਥਿਤ ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਰਜਿਸਟਰ ਬਨਾਮ ਕੈਸ਼ ਬਨਾਮ RAM"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ਕਿਰਿਆਵਾਂ ਦੇ ਹਿਸਾਬ ਨਾਲ RAM ਇੱਕ:",
+    "options": [
+      "ਸਿਰਫ਼ ਰੀਡ ਮੈਮਰੀ ਹੈ",
+      "ਸਿਰਫ਼ ਰਾਈਟ ਮੈਮਰੀ ਹੈ",
+      "ਕ੍ਰਮਵਾਰ ਐਕਸੈੱਸ ਮੈਮਰੀ ਹੈ",
+      "ਰੀਡ ਅਤੇ ਰਾਈਟ ਮੈਮਰੀ ਹੈ"
+    ],
+    "answer": 3,
+    "explanation": "RAM ਇੱਕ ਰੀਡ ਅਤੇ ਰਾਈਟ ਮੈਮਰੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "RAM"
+    ]
+  }
+]

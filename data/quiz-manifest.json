@@ -4000,6 +4000,28 @@
       }
     },
     {
+      "id": "09-computer-memory-part1",
+      "subject": "computer",
+      "category": "09-computer-memory",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Computer Memory - Part 1",
+        "pa": "Computer Memory - Part 1"
+      },
+      "variants": {
+        "en": "questions/computer/09 - Computer Memory/09-computer-memory-part1-en.json",
+        "pa": "questions/computer/09 - Computer Memory/09-computer-memory-part1-pa.json"
+      }
+    },
+    {
       "id": "07-computer-system-part1",
       "subject": "computer",
       "category": "07-computer-system",
@@ -4239,6 +4261,94 @@
       "variants": {
         "en": "questions/computer/05 - Output Devices/05-output-devices-part2-en.json",
         "pa": "questions/computer/05 - Output Devices/05-output-devices-part2-pa.json"
+      }
+    },
+    {
+      "id": "09A-primary-memory-part1",
+      "subject": "computer",
+      "category": "09a-primary-memory",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Primary Memory - Part 1",
+        "pa": "Primary Memory - Part 1"
+      },
+      "variants": {
+        "en": "questions/computer/09A - Primary Memory/09A-primary-memory-part1-en.json",
+        "pa": "questions/computer/09A - Primary Memory/09A-primary-memory-part1-pa.json"
+      }
+    },
+    {
+      "id": "09A-primary-memory-part2",
+      "subject": "computer",
+      "category": "09a-primary-memory",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Primary Memory - Part 2",
+        "pa": "Primary Memory - Part 2"
+      },
+      "variants": {
+        "en": "questions/computer/09A - Primary Memory/09A-primary-memory-part2-en.json",
+        "pa": "questions/computer/09A - Primary Memory/09A-primary-memory-part2-pa.json"
+      }
+    },
+    {
+      "id": "09B-secondary-memory-part1",
+      "subject": "computer",
+      "category": "09b-secondary-memory",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Secondary Memory - Part 1",
+        "pa": "Secondary Memory - Part 1"
+      },
+      "variants": {
+        "en": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part1-en.json",
+        "pa": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part1-pa.json"
+      }
+    },
+    {
+      "id": "09B-secondary-memory-part2",
+      "subject": "computer",
+      "category": "09b-secondary-memory",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Secondary Memory - Part 2",
+        "pa": "Secondary Memory - Part 2"
+      },
+      "variants": {
+        "en": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part2-en.json",
+        "pa": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part2-pa.json"
       }
     },
     {

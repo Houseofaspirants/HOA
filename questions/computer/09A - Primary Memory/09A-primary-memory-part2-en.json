@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ROM stands for:",
+    "options": [
+      "Read Only Memory",
+      "Random Only Memory",
+      "Read Output Memory",
+      "Rewritable Only Memory"
+    ],
+    "answer": 0,
+    "explanation": "ROM = Read Only Memory.",
+    "tags": [
+      "Primary Memory",
+      "ROM"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "Why is ROM called Read Only Memory?",
+    "options": [
+      "It can be read only by the CPU during booting",
+      "It loses data as soon as it is read",
+      "It can store only text that is read on screen",
+      "Traditionally, its data could only be read and not modified by users"
+    ],
+    "answer": 3,
+    "explanation": "Traditionally, data in ROM could only be read and not modified by users; modern ROM allows limited rewriting.",
+    "tags": [
+      "Primary Memory",
+      "ROM"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "A memory that retains data even after power is switched off is called:",
+    "options": [
+      "Volatile Memory",
+      "Non-Volatile Memory",
+      "Virtual Memory",
+      "Buffer Memory"
+    ],
+    "answer": 1,
+    "explanation": "Non-volatile memory retains data even after power is switched off, e.g. phone settings remain saved.",
+    "tags": [
+      "Primary Memory",
+      "Non-Volatile Memory"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "BIOS stands for:",
+    "options": [
+      "Binary Input Output System",
+      "Basic Integrated Operating System",
+      "Basic Input Output System",
+      "Basic Internal Output Setup"
+    ],
+    "answer": 2,
+    "explanation": "BIOS = Basic Input Output System.",
+    "tags": [
+      "Primary Memory",
+      "BIOS"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "BIOS is stored in:",
+    "options": [
+      "RAM",
+      "ROM",
+      "Cache Memory",
+      "Register"
+    ],
+    "answer": 1,
+    "explanation": "BIOS is a firmware program stored in ROM.",
+    "tags": [
+      "Primary Memory",
+      "BIOS"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "BIOS is a ________ program.",
+    "options": [
+      "Application",
+      "Firmware",
+      "Antivirus",
+      "Compiler"
+    ],
+    "answer": 1,
+    "explanation": "BIOS is a firmware program stored in ROM.",
+    "tags": [
+      "Primary Memory",
+      "BIOS"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "When a computer is switched on, which memory provides the startup instructions?",
+    "options": [
+      "RAM",
+      "Cache Memory",
+      "ROM",
+      "Virtual Memory"
+    ],
+    "answer": 2,
+    "explanation": "When a computer is switched on, ROM provides startup instructions; it contains instructions required during booting.",
+    "tags": [
+      "Primary Memory",
+      "Booting Process"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "What is the correct sequence of the booting process?",
+    "options": [
+      "Hardware checked → OS loaded into RAM → BIOS executed → Computer ready",
+      "OS loaded into RAM → BIOS executed → Hardware checked → Computer ready",
+      "BIOS executed → Hardware checked → OS loaded into RAM → Computer ready",
+      "BIOS executed → OS loaded into RAM → Hardware checked → Computer ready"
+    ],
+    "answer": 2,
+    "explanation": "During booting: BIOS is executed, hardware is checked, OS is loaded into RAM and the computer becomes ready.",
+    "tags": [
+      "Primary Memory",
+      "Booting Process"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "Which of the following is a function of BIOS?",
+    "options": [
+      "Compiling programs",
+      "Refreshing DRAM capacitors",
+      "Erasing EPROM using UV light",
+      "Checking hardware components"
+    ],
+    "answer": 3,
+    "explanation": "Functions of BIOS: starts the computer, checks hardware, loads OS and controls basic I/O operations.",
+    "tags": [
+      "Primary Memory",
+      "BIOS"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "Firmware is:",
+    "options": [
+      "Software permanently embedded into hardware",
+      "Hardware temporarily stored in software",
+      "Temporary data stored in RAM",
+      "A type of input device"
+    ],
+    "answer": 0,
+    "explanation": "Firmware is software permanently embedded into hardware.",
+    "tags": [
+      "Primary Memory",
+      "Firmware"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "Firmware helps hardware communicate with:",
+    "options": [
+      "Only the power supply",
+      "The operating system and other devices",
+      "Only the user",
+      "Only the internet"
+    ],
+    "answer": 1,
+    "explanation": "Firmware helps hardware communicate with the operating system and other devices.",
+    "tags": [
+      "Primary Memory",
+      "Firmware"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "Which is the oldest ROM technology, programmed during manufacturing and cannot be modified?",
+    "options": [
+      "MROM (Masked ROM)",
+      "PROM",
+      "EPROM",
+      "Flash ROM"
+    ],
+    "answer": 0,
+    "explanation": "MROM is the oldest ROM technology, programmed during manufacturing and cannot be modified.",
+    "tags": [
+      "Primary Memory",
+      "Types of ROM"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "PROM is also known as:",
+    "options": [
+      "Ultraviolet Erasable Memory",
+      "Electrically Rewritable Memory",
+      "One-Time Programmable (OTP) Memory",
+      "Block Erasable Memory"
+    ],
+    "answer": 2,
+    "explanation": "PROM is manufactured blank, programmed once by the user, and is also called One-Time Programmable (OTP) memory.",
+    "tags": [
+      "Primary Memory",
+      "Types of ROM"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "PROM stands for:",
+    "options": [
+      "Programmable Read Only Memory",
+      "Permanent Read Only Memory",
+      "Primary Read Only Memory",
+      "Protected Read Only Memory"
+    ],
+    "answer": 0,
+    "explanation": "PROM = Programmable Read Only Memory.",
+    "tags": [
+      "Primary Memory",
+      "Types of ROM"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "RFID tags, medical devices and gaming consoles are common uses of which type of ROM?",
+    "options": [
+      "EPROM",
+      "MROM",
+      "EEPROM",
+      "PROM"
+    ],
+    "answer": 3,
+    "explanation": "Uses of PROM include mobile phones, medical devices, RFID tags and gaming consoles.",
+    "tags": [
+      "Primary Memory",
+      "Types of ROM"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "EPROM is erased using:",
+    "options": [
+      "Electricity",
+      "Magnetic field",
+      "Ultraviolet (UV) light",
+      "Infrared light"
+    ],
+    "answer": 2,
+    "explanation": "EPROM can be erased using Ultraviolet (UV) light and reprogrammed.",
+    "tags": [
+      "Primary Memory",
+      "Types of ROM"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "EPROM stands for:",
+    "options": [
+      "Electrically Programmable Read Only Memory",
+      "Extended Programmable Read Only Memory",
+      "Erasable Permanent Read Only Memory",
+      "Erasable Programmable Read Only Memory"
+    ],
+    "answer": 3,
+    "explanation": "EPROM = Erasable Programmable Read Only Memory.",
+    "tags": [
+      "Primary Memory",
+      "Types of ROM"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "EEPROM stands for:",
+    "options": [
+      "Extended Erasable Programmable Read Only Memory",
+      "Electrically Encoded Programmable Read Only Memory",
+      "Electrically Erasable Programmable Read Only Memory",
+      "Easily Erasable Programmable Read Only Memory"
+    ],
+    "answer": 2,
+    "explanation": "EEPROM = Electrically Erasable Programmable Read Only Memory.",
+    "tags": [
+      "Primary Memory",
+      "Types of ROM"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "Which ROM is electrically erasable, needs no ultraviolet light and can be rewritten thousands of times?",
+    "options": [
+      "EPROM",
+      "EEPROM",
+      "PROM",
+      "MROM"
+    ],
+    "answer": 1,
+    "explanation": "EEPROM is electrically erasable, needs no UV light and can be rewritten thousands of times.",
+    "tags": [
+      "Primary Memory",
+      "Types of ROM"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "Flash ROM is an advanced version of:",
+    "options": [
+      "PROM",
+      "EEPROM",
+      "MROM",
+      "SRAM"
+    ],
+    "answer": 1,
+    "explanation": "Flash ROM is an advanced version of EEPROM.",
+    "tags": [
+      "Primary Memory",
+      "Flash ROM"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "Why is Flash ROM much faster than EEPROM?",
+    "options": [
+      "Flash ROM is erased using UV light, while EEPROM uses electricity",
+      "Flash ROM never needs to be erased",
+      "Flash ROM stores data using capacitors",
+      "Flash ROM erases a block of data at a time, while EEPROM erases 1 byte at a time"
+    ],
+    "answer": 3,
+    "explanation": "EEPROM erases 1 byte at a time while Flash ROM erases a block at a time, so Flash ROM is much faster.",
+    "tags": [
+      "Primary Memory",
+      "Flash ROM"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "Which is the most commonly used ROM today?",
+    "options": [
+      "MROM",
+      "PROM",
+      "EPROM",
+      "Flash ROM"
+    ],
+    "answer": 3,
+    "explanation": "Flash ROM is the most commonly used ROM today (smartphones, SSDs, pen drives, memory cards).",
+    "tags": [
+      "Primary Memory",
+      "Flash ROM"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "Which type of ROM is used for BIOS storage and embedded systems?",
+    "options": [
+      "EEPROM",
+      "MROM",
+      "PROM",
+      "EPROM"
+    ],
+    "answer": 0,
+    "explanation": "Uses of EEPROM: BIOS storage and embedded systems.",
+    "tags": [
+      "Primary Memory",
+      "Types of ROM"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "Which statement about RAM and ROM is correct?",
+    "options": [
+      "ROM is faster than RAM",
+      "RAM is faster than ROM",
+      "ROM is volatile",
+      "RAM stores data permanently"
+    ],
+    "answer": 1,
+    "explanation": "As per the RAM vs ROM table, RAM is faster; ROM is slower and non-volatile.",
+    "tags": [
+      "Primary Memory",
+      "RAM vs ROM"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ROM is mainly used for:",
+    "options": [
+      "Booting and firmware",
+      "Running programs",
+      "Temporary storage of unsaved data",
+      "Storing intermediate results of CPU"
+    ],
+    "answer": 0,
+    "explanation": "ROM is used for booting and firmware, while RAM is used for running programs.",
+    "tags": [
+      "Primary Memory",
+      "RAM vs ROM"
+    ]
+  }
+]

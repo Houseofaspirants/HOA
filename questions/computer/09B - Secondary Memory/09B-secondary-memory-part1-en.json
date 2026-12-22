@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Secondary Memory is also known as:",
+    "options": [
+      "Auxiliary Memory",
+      "Main Memory",
+      "Cache Memory",
+      "Register Memory"
+    ],
+    "answer": 0,
+    "explanation": "Secondary Memory is also known as Auxiliary Memory, External Memory and Backup Storage.",
+    "tags": [
+      "Secondary Memory",
+      "Secondary Memory"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "The CPU cannot directly access secondary memory. Data must first be transferred to:",
+    "options": [
+      "ROM",
+      "BIOS",
+      "Magnetic Tape",
+      "RAM"
+    ],
+    "answer": 3,
+    "explanation": "Data from secondary memory must first be transferred to RAM and then processed by the CPU.",
+    "tags": [
+      "Secondary Memory",
+      "Secondary Memory"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Unlike RAM, secondary memory retains data even when power is switched off. Hence it is:",
+    "options": [
+      "Volatile",
+      "Temporary",
+      "Read-Only",
+      "Non-Volatile"
+    ],
+    "answer": 3,
+    "explanation": "Secondary memory is non-volatile; it retains data even when the power is switched off.",
+    "tags": [
+      "Secondary Memory",
+      "Secondary Memory"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Hard Disk, Floppy Disk, Magnetic Tape and ZIP Disk come under:",
+    "options": [
+      "Magnetic Storage",
+      "Optical Storage",
+      "Solid State Storage",
+      "Semiconductor Primary Memory"
+    ],
+    "answer": 0,
+    "explanation": "Hard Disk, Floppy Disk, Magnetic Tape and ZIP Disk are classified as Magnetic Storage.",
+    "tags": [
+      "Secondary Memory",
+      "Classification"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Which of the following is a Solid State Storage device?",
+    "options": [
+      "Floppy Disk",
+      "CD",
+      "Pen Drive",
+      "ZIP Disk"
+    ],
+    "answer": 2,
+    "explanation": "Solid State Storage includes SSD, Pen Drive and Memory Card.",
+    "tags": [
+      "Secondary Memory",
+      "Classification"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Hard Disk Drive (HDD) is also called:",
+    "options": [
+      "Floppy Disk",
+      "Winchester Disk",
+      "Compact Disk",
+      "ZIP Disk"
+    ],
+    "answer": 1,
+    "explanation": "HDD is also called Hard Disk or Winchester Disk.",
+    "tags": [
+      "Secondary Memory",
+      "Hard Disk Drive"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "The circular magnetic plates inside a hard disk are called:",
+    "options": [
+      "Sectors",
+      "Spindles",
+      "Platters",
+      "Frames"
+    ],
+    "answer": 2,
+    "explanation": "A hard disk consists of several circular magnetic plates called Platters.",
+    "tags": [
+      "Secondary Memory",
+      "Structure of Hard Disk"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "The speed of a hard disk is measured in:",
+    "options": [
+      "Revolutions per minute",
+      "Bytes per inch",
+      "Frames per second",
+      "Dots per inch"
+    ],
+    "answer": 0,
+    "explanation": "Speed of a hard disk is measured in revolutions per minute (RPM).",
+    "tags": [
+      "Secondary Memory",
+      "Structure of Hard Disk"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Circular paths on the disk surface where data is stored are called:",
+    "options": [
+      "Sectors",
+      "Tracks",
+      "Cylinders",
+      "Blocks"
+    ],
+    "answer": 1,
+    "explanation": "Tracks are circular paths on the disk surface where data is stored.",
+    "tags": [
+      "Secondary Memory",
+      "Data Organization"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "A small subdivision of a track is called a:",
+    "options": [
+      "Platter",
+      "Cylinder",
+      "Sector",
+      "Frame"
+    ],
+    "answer": 2,
+    "explanation": "A Sector is a small subdivision of a track.",
+    "tags": [
+      "Secondary Memory",
+      "Data Organization"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Traditionally, one sector of a hard disk stores:",
+    "options": [
+      "256 Bytes",
+      "512 Bytes",
+      "1024 Bytes",
+      "128 Bytes"
+    ],
+    "answer": 1,
+    "explanation": "Traditionally, 1 Sector = 512 Bytes = 2^9 Bytes.",
+    "tags": [
+      "Secondary Memory",
+      "Data Organization"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "Modern hard drives may use sectors of size:",
+    "options": [
+      "512 KB",
+      "1 MB",
+      "4 KB",
+      "64 Bytes"
+    ],
+    "answer": 2,
+    "explanation": "Traditional sectors are 512 bytes, but modern drives may use 4 KB sectors.",
+    "tags": [
+      "Secondary Memory",
+      "Data Organization"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Tracks having the same radius on all platters together form a:",
+    "options": [
+      "Cylinder",
+      "Sector",
+      "Cluster",
+      "Block"
+    ],
+    "answer": 0,
+    "explanation": "Tracks of the same radius on all platters together form a Cylinder.",
+    "tags": [
+      "Secondary Memory",
+      "Cylinder"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "The process of dividing a disk into tracks and sectors is called:",
+    "options": [
+      "Booting",
+      "Blocking",
+      "Formatting",
+      "Refreshing"
+    ],
+    "answer": 2,
+    "explanation": "Formatting divides a disk into tracks and sectors so the OS can locate and manage files efficiently.",
+    "tags": [
+      "Secondary Memory",
+      "Formatting"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "The time taken by the read/write head to reach the required track is called:",
+    "options": [
+      "Rotational Latency",
+      "Data Transfer Time",
+      "Access Gap",
+      "Seek Time"
+    ],
+    "answer": 3,
+    "explanation": "Seek Time is the time taken by the read/write head to reach the required track; lower seek time = faster disk.",
+    "tags": [
+      "Secondary Memory",
+      "Hard Disk Performance"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "The time taken by the disk to rotate the required sector under the read/write head is called:",
+    "options": [
+      "Rotational Latency",
+      "Seek Time",
+      "Data Transfer Time",
+      "Access Gap"
+    ],
+    "answer": 0,
+    "explanation": "Rotational Latency is the time taken to rotate the required sector under the read/write head.",
+    "tags": [
+      "Secondary Memory",
+      "Hard Disk Performance"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "SATA stands for:",
+    "options": [
+      "Serial Advanced Transfer Attachment",
+      "Serial Advanced Technology Attachment",
+      "Standard Advanced Technology Attachment",
+      "Serial Automatic Technology Adapter"
+    ],
+    "answer": 1,
+    "explanation": "SATA = Serial Advanced Technology Attachment, the most commonly used interface.",
+    "tags": [
+      "Secondary Memory",
+      "Hard Disk Interfaces"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Which hard disk interface is used in servers and high-performance systems?",
+    "options": [
+      "PATA",
+      "SATA",
+      "SCSI",
+      "USB"
+    ],
+    "answer": 2,
+    "explanation": "SCSI (Small Computer System Interface) is used in servers and high-performance systems.",
+    "tags": [
+      "Secondary Memory",
+      "Hard Disk Interfaces"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "PATA, an older hard disk interface technology, stands for:",
+    "options": [
+      "Portable Advanced Technology Attachment",
+      "Parallel Automatic Transfer Adapter",
+      "Parallel Advanced Technology Attachment",
+      "Primary Advanced Technology Attachment"
+    ],
+    "answer": 2,
+    "explanation": "PATA = Parallel Advanced Technology Attachment, an older technology.",
+    "tags": [
+      "Secondary Memory",
+      "Hard Disk Interfaces"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "In hard disk addressing, CHS stands for:",
+    "options": [
+      "Cluster Head Sector",
+      "Cylinder Hard Sector",
+      "Cache Head System",
+      "Cylinder Head Sector"
+    ],
+    "answer": 3,
+    "explanation": "CHS = Cylinder – Head – Sector addressing.",
+    "tags": [
+      "Secondary Memory",
+      "Hard Disk Addressing"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "CHS addressing is also known as:",
+    "options": [
+      "Logical Block Addressing",
+      "Disk Formatting",
+      "Disk Blocking",
+      "Disk Geometry"
+    ],
+    "answer": 3,
+    "explanation": "CHS (Cylinder–Head–Sector) addressing is also known as Disk Geometry.",
+    "tags": [
+      "Secondary Memory",
+      "Hard Disk Addressing"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Which modern addressing method used by operating systems has largely replaced CHS addressing?",
+    "options": [
+      "LBA (Logical Block Addressing)",
+      "SCSI",
+      "SATA",
+      "IRG"
+    ],
+    "answer": 0,
+    "explanation": "LBA (Logical Block Addressing) is the modern method and has largely replaced CHS.",
+    "tags": [
+      "Secondary Memory",
+      "Hard Disk Addressing"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "An SSD (Solid State Drive) stores data using:",
+    "options": [
+      "Magnetic Platters",
+      "Optical Laser",
+      "Magnetic Tape",
+      "Flash Memory"
+    ],
+    "answer": 3,
+    "explanation": "SSD is a non-volatile storage device that uses Flash Memory instead of magnetic platters.",
+    "tags": [
+      "Secondary Memory",
+      "SSD"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "SSD is significantly faster than HDD because:",
+    "options": [
+      "It uses magnetic platters",
+      "It has no moving mechanical parts",
+      "It uses a blue laser",
+      "It stores data on tracks and cylinders"
+    ],
+    "answer": 1,
+    "explanation": "SSD is significantly faster than HDD because it has no moving mechanical parts.",
+    "tags": [
+      "Secondary Memory",
+      "SSD"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Between HDD and SSD, which one is cheaper?",
+    "options": [
+      "SSD",
+      "HDD",
+      "Both cost the same",
+      "Cost cannot be compared"
+    ],
+    "answer": 1,
+    "explanation": "As per the HDD vs SSD table, HDD is cheaper and SSD is costlier.",
+    "tags": [
+      "Secondary Memory",
+      "HDD vs SSD"
+    ]
+  }
+]

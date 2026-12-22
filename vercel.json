@@ -6931,6 +6931,26 @@
       "statusCode": 301
     },
     {
+      "source": "/pa/quiz-computer-09A-primary-memory-part1",
+      "destination": "/pa/quiz-computer-09a-primary-memory-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/quiz-computer-09A-primary-memory-part2",
+      "destination": "/pa/quiz-computer-09a-primary-memory-part2",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/quiz-computer-09B-secondary-memory-part1",
+      "destination": "/pa/quiz-computer-09b-secondary-memory-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/quiz-computer-09B-secondary-memory-part2",
+      "destination": "/pa/quiz-computer-09b-secondary-memory-part2",
+      "statusCode": 301
+    },
+    {
       "source": "/pa/quiz-quant-01 - Number System - MCQ - EN - Part 1",
       "destination": "/pa/quiz-quant-01-number-system-part-1",
       "statusCode": 301
@@ -7718,6 +7738,26 @@
     {
       "source": "/pa/quiz-reasoning-08%20-%20Sequencing%20-%20MCQ%20-%20EN%20-%20Part%204",
       "destination": "/pa/quiz-reasoning-08-sequencing-part-4",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-computer-09A-primary-memory-part1",
+      "destination": "/pa/topic-computer-09a-primary-memory-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-computer-09A-primary-memory-part2",
+      "destination": "/pa/topic-computer-09a-primary-memory-part2",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-computer-09B-secondary-memory-part1",
+      "destination": "/pa/topic-computer-09b-secondary-memory-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-computer-09B-secondary-memory-part2",
+      "destination": "/pa/topic-computer-09b-secondary-memory-part2",
       "statusCode": 301
     },
     {
@@ -8511,6 +8551,26 @@
       "statusCode": 301
     },
     {
+      "source": "/quiz-computer-09A-primary-memory-part1",
+      "destination": "/quiz-computer-09a-primary-memory-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-computer-09A-primary-memory-part2",
+      "destination": "/quiz-computer-09a-primary-memory-part2",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-computer-09B-secondary-memory-part1",
+      "destination": "/quiz-computer-09b-secondary-memory-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-computer-09B-secondary-memory-part2",
+      "destination": "/quiz-computer-09b-secondary-memory-part2",
+      "statusCode": 301
+    },
+    {
       "source": "/quiz-quant-01 - Number System - MCQ - EN - Part 1",
       "destination": "/quiz-quant-01-number-system-part-1",
       "statusCode": 301
@@ -9298,6 +9358,26 @@
     {
       "source": "/quiz-reasoning-08%20-%20Sequencing%20-%20MCQ%20-%20EN%20-%20Part%204",
       "destination": "/quiz-reasoning-08-sequencing-part-4",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-computer-09A-primary-memory-part1",
+      "destination": "/topic-computer-09a-primary-memory-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-computer-09A-primary-memory-part2",
+      "destination": "/topic-computer-09a-primary-memory-part2",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-computer-09B-secondary-memory-part1",
+      "destination": "/topic-computer-09b-secondary-memory-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-computer-09B-secondary-memory-part2",
+      "destination": "/topic-computer-09b-secondary-memory-part2",
       "statusCode": 301
     },
     {

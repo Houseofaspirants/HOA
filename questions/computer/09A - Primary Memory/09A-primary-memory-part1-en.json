@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Primary Memory is also known as:",
+    "options": [
+      "Auxiliary Memory",
+      "Backup Storage",
+      "External Memory",
+      "Main Memory"
+    ],
+    "answer": 3,
+    "explanation": "Primary Memory is also known as Main Memory, Internal Memory and Semiconductor Memory.",
+    "tags": [
+      "Primary Memory",
+      "Primary Memory"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Besides Main Memory and Internal Memory, Primary Memory is also called ________ Memory.",
+    "options": [
+      "Magnetic",
+      "Optical",
+      "Semiconductor",
+      "Holographic"
+    ],
+    "answer": 2,
+    "explanation": "Primary Memory is also known as Semiconductor Memory.",
+    "tags": [
+      "Primary Memory",
+      "Primary Memory"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "RAM stands for:",
+    "options": [
+      "Random Access Memory",
+      "Read Access Memory",
+      "Rapid Access Memory",
+      "Random Allocation Memory"
+    ],
+    "answer": 0,
+    "explanation": "RAM = Random Access Memory.",
+    "tags": [
+      "Primary Memory",
+      "RAM"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Why is RAM called Random Access Memory?",
+    "options": [
+      "Data is stored at random locations by the user",
+      "Data is erased randomly when power is off",
+      "Memory locations can be accessed only in a fixed sequence",
+      "Any memory location can be accessed directly without following a sequence"
+    ],
+    "answer": 3,
+    "explanation": "RAM is called random access because any location can be accessed directly without following a sequence.",
+    "tags": [
+      "Primary Memory",
+      "RAM"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "RAM is usually installed on the:",
+    "options": [
+      "Hard Disk",
+      "Power Supply Unit",
+      "Motherboard",
+      "Monitor"
+    ],
+    "answer": 2,
+    "explanation": "RAM is usually installed on the motherboard and is directly accessed by the CPU.",
+    "tags": [
+      "Primary Memory",
+      "RAM"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "RAM is a ________ memory.",
+    "options": [
+      "Non-Volatile",
+      "Permanent",
+      "Sequential",
+      "Volatile"
+    ],
+    "answer": 3,
+    "explanation": "RAM is volatile memory; it loses its contents when power is switched off.",
+    "tags": [
+      "Primary Memory",
+      "RAM"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "If electricity goes off while typing a document before saving, the unsaved data is lost because it was stored in:",
+    "options": [
+      "RAM",
+      "ROM",
+      "Hard Disk",
+      "BIOS"
+    ],
+    "answer": 0,
+    "explanation": "Unsaved data is stored in RAM, which is volatile and loses data when power goes off.",
+    "tags": [
+      "Primary Memory",
+      "Volatile Memory"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "When a computer is switched on, the Operating System is loaded from storage (HDD/SSD) into:",
+    "options": [
+      "ROM",
+      "RAM",
+      "Cache Memory",
+      "Register"
+    ],
+    "answer": 1,
+    "explanation": "On switching on, the OS is loaded from HDD/SSD into RAM, and the CPU processes data directly from RAM.",
+    "tags": [
+      "Primary Memory",
+      "Working of RAM"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "The performance of a computer largely depends upon its:",
+    "options": [
+      "Monitor size",
+      "Keyboard type",
+      "RAM capacity",
+      "Cabinet size"
+    ],
+    "answer": 2,
+    "explanation": "The performance of a computer largely depends upon RAM capacity.",
+    "tags": [
+      "Primary Memory",
+      "Importance of RAM"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "SRAM stands for:",
+    "options": [
+      "Static Random Access Memory",
+      "Synchronous Random Access Memory",
+      "Serial Random Access Memory",
+      "Secondary Random Access Memory"
+    ],
+    "answer": 0,
+    "explanation": "SRAM = Static Random Access Memory.",
+    "tags": [
+      "Primary Memory",
+      "SRAM"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "SRAM stores data using:",
+    "options": [
+      "Flip-flops",
+      "Capacitors",
+      "Magnetic platters",
+      "Ultraviolet cells"
+    ],
+    "answer": 0,
+    "explanation": "SRAM stores data using flip-flops and does not require continuous refreshing.",
+    "tags": [
+      "Primary Memory",
+      "SRAM"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "DRAM stores data using:",
+    "options": [
+      "Flip-flops",
+      "Capacitors",
+      "Registers",
+      "Laser pits"
+    ],
+    "answer": 1,
+    "explanation": "DRAM (Dynamic RAM) stores data using capacitors.",
+    "tags": [
+      "Primary Memory",
+      "DRAM"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "Why must DRAM be refreshed continuously?",
+    "options": [
+      "Its flip-flops overheat quickly",
+      "Its capacitors gradually lose charge",
+      "The CPU clock resets its contents",
+      "Its magnetic field weakens with time"
+    ],
+    "answer": 1,
+    "explanation": "Since capacitors gradually lose charge, DRAM must be refreshed continuously.",
+    "tags": [
+      "Primary Memory",
+      "DRAM"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Cache Memory is generally made of:",
+    "options": [
+      "DRAM",
+      "EPROM",
+      "PROM",
+      "SRAM"
+    ],
+    "answer": 3,
+    "explanation": "Cache Memory is generally made of SRAM.",
+    "tags": [
+      "Primary Memory",
+      "SRAM"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Main Memory (RAM modules) is generally made of:",
+    "options": [
+      "SRAM",
+      "DRAM",
+      "MROM",
+      "EEPROM"
+    ],
+    "answer": 1,
+    "explanation": "Main Memory is generally made of DRAM.",
+    "tags": [
+      "Primary Memory",
+      "DRAM"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Compared to DRAM, SRAM is:",
+    "options": [
+      "Slower",
+      "Higher in storage capacity",
+      "Dependent on periodic refreshing",
+      "More expensive"
+    ],
+    "answer": 3,
+    "explanation": "SRAM is faster and more expensive than DRAM, with lower capacity and no refreshing.",
+    "tags": [
+      "Primary Memory",
+      "SRAM vs DRAM"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Compared to SRAM, DRAM has:",
+    "options": [
+      "Higher storage capacity",
+      "Faster speed",
+      "Higher cost",
+      "No need of refreshing"
+    ],
+    "answer": 0,
+    "explanation": "DRAM is slower and cheaper than SRAM but has higher storage capacity.",
+    "tags": [
+      "Primary Memory",
+      "SRAM vs DRAM"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "As per the SRAM vs DRAM comparison, which one has higher power consumption?",
+    "options": [
+      "SRAM",
+      "Both consume equal power",
+      "DRAM",
+      "Neither consumes power"
+    ],
+    "answer": 2,
+    "explanation": "SRAM consumes less power, while DRAM has higher power consumption.",
+    "tags": [
+      "Primary Memory",
+      "SRAM vs DRAM"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "Which older type of DRAM does NOT synchronize with the CPU clock?",
+    "options": [
+      "Asynchronous DRAM (ADRAM)",
+      "Synchronous DRAM (SDRAM)",
+      "DDR SDRAM",
+      "DDR5"
+    ],
+    "answer": 0,
+    "explanation": "Asynchronous DRAM is an older type that does not synchronize with the CPU clock.",
+    "tags": [
+      "Primary Memory",
+      "Types of DRAM"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "In SDRAM, the letter 'S' stands for:",
+    "options": [
+      "Synchronous",
+      "Static",
+      "Serial",
+      "Secondary"
+    ],
+    "answer": 0,
+    "explanation": "SDRAM = Synchronous DRAM, which is synchronized with the CPU clock.",
+    "tags": [
+      "Primary Memory",
+      "Types of DRAM"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "In DDR SDRAM, DDR stands for:",
+    "options": [
+      "Dual Data Read",
+      "Double Dynamic RAM",
+      "Double Data Rate",
+      "Direct Data Rate"
+    ],
+    "answer": 2,
+    "explanation": "DDR = Double Data Rate.",
+    "tags": [
+      "Primary Memory",
+      "DDR SDRAM"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "DDR SDRAM transfers data on:",
+    "options": [
+      "Only the rising edge of the clock signal",
+      "Only the falling edge of the clock signal",
+      "Both rising and falling edges of the clock signal",
+      "Every alternate clock cycle"
+    ],
+    "answer": 2,
+    "explanation": "DDR SDRAM transfers data on both rising and falling edges of the clock signal.",
+    "tags": [
+      "Primary Memory",
+      "DDR SDRAM"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Which of the following is the fastest?",
+    "options": [
+      "DDR4",
+      "DDR5",
+      "DDR3",
+      "DDR2"
+    ],
+    "answer": 1,
+    "explanation": "Speed order: DDR5 > DDR4 > DDR3 > DDR2 > DDR.",
+    "tags": [
+      "Primary Memory",
+      "DDR SDRAM"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Which memory is located between the CPU and RAM?",
+    "options": [
+      "Register",
+      "Cache",
+      "ROM",
+      "Hard Disk"
+    ],
+    "answer": 1,
+    "explanation": "As per the comparison table, Cache is located between the CPU and RAM.",
+    "tags": [
+      "Primary Memory",
+      "Register vs Cache vs RAM"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "In terms of operations, RAM is a:",
+    "options": [
+      "Read Only memory",
+      "Write Only memory",
+      "Sequential Access memory",
+      "Read and Write memory"
+    ],
+    "answer": 3,
+    "explanation": "RAM is a Read and Write memory.",
+    "tags": [
+      "Primary Memory",
+      "RAM"
+    ]
+  }
+]

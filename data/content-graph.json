@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1279,
-  "edges": 11208,
+  "nodes": 1291,
+  "edges": 11322,
   "silos": 35,
-  "clusters": 302,
+  "clusters": 310,
   "pillars": 34
  },
  "nodes": [
@@ -8197,6 +8197,54 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-computer-memory-notes-english",
+   "url": "/material-computer-memory-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-computer-memory-notes-english.html",
+   "url": "/material-computer-memory-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 9: Computer Memory (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
+   "id": "material-computer-memory-notes-punjabi",
+   "url": "/material-computer-memory-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-computer-memory-notes-punjabi.html",
+   "url": "/material-computer-memory-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 9: ਕੰਪਿਊਟਰ ਮੈਮੋਰੀ (Computer Memory)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-computer-output-devices-notes-english",
    "url": "/material-computer-output-devices-notes-english",
    "type": "document",
@@ -8238,6 +8286,102 @@
    "type": "study-material",
    "template": "",
    "title": "ਅਧਿਆਇ 5: ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ (Output Devices)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
+   "id": "material-computer-primary-memory-notes-english",
+   "url": "/material-computer-primary-memory-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-computer-primary-memory-notes-english.html",
+   "url": "/material-computer-primary-memory-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 9A: Primary Memory (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
+   "id": "material-computer-primary-memory-notes-punjabi",
+   "url": "/material-computer-primary-memory-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-computer-primary-memory-notes-punjabi.html",
+   "url": "/material-computer-primary-memory-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 9A: ਮੁੱਖ ਮੈਮੋਰੀ (Primary Memory)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
+   "id": "material-computer-secondary-memory-notes-english",
+   "url": "/material-computer-secondary-memory-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-computer-secondary-memory-notes-english.html",
+   "url": "/material-computer-secondary-memory-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 9B: Secondary Memory (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
+   "id": "material-computer-secondary-memory-notes-punjabi",
+   "url": "/material-computer-secondary-memory-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-computer-secondary-memory-notes-punjabi.html",
+   "url": "/material-computer-secondary-memory-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 9B: ਸੈਕੰਡਰੀ ਮੈਮੋਰੀ (Secondary Memory)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -16229,18 +16373,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-computer-07-computer-system-part2.html",
-   "url": "/quiz-computer-07-computer-system-part2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-computer-08-software-part1",
    "url": "/quiz-computer-08-software-part1",
    "type": "quiz",
@@ -16279,6 +16411,66 @@
   {
    "id": "quiz-computer-08-software-part2.html",
    "url": "/quiz-computer-08-software-part2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-computer-09-computer-memory-part1.html",
+   "url": "/quiz-computer-09-computer-memory-part1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-computer-09a-primary-memory-part1.html",
+   "url": "/quiz-computer-09a-primary-memory-part1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-computer-09a-primary-memory-part2.html",
+   "url": "/quiz-computer-09a-primary-memory-part2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-computer-09b-secondary-memory-part1.html",
+   "url": "/quiz-computer-09b-secondary-memory-part1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-computer-09b-secondary-memory-part2.html",
+   "url": "/quiz-computer-09b-secondary-memory-part2.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -17309,54 +17501,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-quant-07-problems-on-ages-part-2.html",
-   "url": "/quiz-quant-07-problems-on-ages-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-quant-07-problems-on-ages-part-3.html",
-   "url": "/quiz-quant-07-problems-on-ages-part-3.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-quant-07-problems-on-ages-part-4.html",
-   "url": "/quiz-quant-07-problems-on-ages-part-4.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-quant-07-problems-on-ages-part-5.html",
-   "url": "/quiz-quant-07-problems-on-ages-part-5.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-reasoning-01-number-series-part-1.html",
    "url": "/quiz-reasoning-01-number-series-part-1.html",
    "type": "quiz",
@@ -18071,6 +18215,18 @@
   },
   {
    "from": "archive-category-computer.html",
+   "to": "material-computer-memory-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-computer.html",
+   "to": "material-computer-memory-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-computer.html",
    "to": "material-computer-output-devices-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -18078,6 +18234,30 @@
   {
    "from": "archive-category-computer.html",
    "to": "material-computer-output-devices-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-computer.html",
+   "to": "material-computer-primary-memory-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-computer.html",
+   "to": "material-computer-primary-memory-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-computer.html",
+   "to": "material-computer-secondary-memory-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-computer.html",
+   "to": "material-computer-secondary-memory-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30485,6 +30665,18 @@
   },
   {
    "from": "archives.html",
+   "to": "material-computer-memory-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-computer-memory-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "material-computer-output-devices-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -30492,6 +30684,30 @@
   {
    "from": "archives.html",
    "to": "material-computer-output-devices-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-computer-primary-memory-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-computer-primary-memory-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-computer-secondary-memory-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-computer-secondary-memory-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41195,7 +41411,7 @@
   },
   {
    "from": "exams/psssb-clerk-it.html",
-   "to": "quiz-computer-07-computer-system-part2.html",
+   "to": "quiz-computer-09-computer-memory-part1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -46025,7 +46241,7 @@
   },
   {
    "from": "exams/psssb-senior-assistant-it.html",
-   "to": "quiz-computer-07-computer-system-part2.html",
+   "to": "quiz-computer-09-computer-memory-part1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -50249,6 +50465,36 @@
   },
   {
    "from": "expected-mcqs.html",
+   "to": "quiz-computer-09-computer-memory-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-computer-09a-primary-memory-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-computer-09a-primary-memory-part2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-computer-09b-secondary-memory-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-computer-09b-secondary-memory-part2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
    "to": "quiz-english-08-verbs-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -50322,36 +50568,6 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-quant-07-problems-on-ages-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-quant-07-problems-on-ages-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-quant-07-problems-on-ages-part-3.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-quant-07-problems-on-ages-part-4.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-quant-07-problems-on-ages-part-5.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-reasoning-07-directions-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -52499,19 +52715,19 @@
   },
   {
    "from": "material-computer-fundamentals-notes-english.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-fundamentals-notes-english.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-fundamentals-notes-english.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -52559,7 +52775,7 @@
   },
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "quiz-computer-07-computer-system-part1.html",
+   "to": "quiz-computer-09-computer-memory-part1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -52607,19 +52823,19 @@
   },
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -52715,19 +52931,19 @@
   },
   {
    "from": "material-computer-input-devices-notes-english.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-input-devices-notes-english.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-input-devices-notes-english.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -52823,19 +53039,211 @@
   },
   {
    "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "material-computer-memory-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "quiz-computer-09-computer-memory-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "study-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "material-computer-fundamentals-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "material-generations-of-computer-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "material-computer-memory-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "material-computer-primary-memory-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "pa/study-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "quiz-computer-09-computer-memory-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "material-computer-fundamentals-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "material-generations-of-computer-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "material-computer-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "material-computer-primary-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "material-computer-primary-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -52931,19 +53339,19 @@
   },
   {
    "from": "material-computer-output-devices-notes-english.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-output-devices-notes-english.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-output-devices-notes-english.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53039,19 +53447,403 @@
   },
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "quiz-computer-09a-primary-memory-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "study-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-fundamentals-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "material-generations-of-computer-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-memory-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-primary-memory-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-computer-primary-memory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "pa/study-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "quiz-computer-09a-primary-memory-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-computer-fundamentals-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-generations-of-computer-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-computer-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-computer-primary-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "material-computer-secondary-memory-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "quiz-computer-09b-secondary-memory-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "study-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "material-computer-fundamentals-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "material-generations-of-computer-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "material-computer-memory-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "material-computer-secondary-memory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "pa/study-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "quiz-computer-09b-secondary-memory-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "material-computer-fundamentals-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "material-generations-of-computer-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "material-computer-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53153,19 +53945,19 @@
   },
   {
    "from": "material-computer-software-notes-english.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-software-notes-english.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-software-notes-english.html",
-   "to": "material-computer-system-notes-punjabi.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53267,19 +54059,19 @@
   },
   {
    "from": "material-computer-software-notes-punjabi.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-software-notes-punjabi.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-software-notes-punjabi.html",
-   "to": "material-computer-system-notes-punjabi.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53375,19 +54167,19 @@
   },
   {
    "from": "material-computer-system-notes-english.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-system-notes-english.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-system-notes-english.html",
-   "to": "material-computer-system-notes-punjabi.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53483,19 +54275,19 @@
   },
   {
    "from": "material-computer-system-notes-punjabi.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-system-notes-punjabi.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-computer-system-notes-punjabi.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53591,19 +54383,19 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-english.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-cpu-central-processing-unit-notes-english.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-cpu-central-processing-unit-notes-english.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -53699,19 +54491,19 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -55367,19 +56159,19 @@
   },
   {
    "from": "material-evolution-of-computers-notes-english.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-evolution-of-computers-notes-english.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-evolution-of-computers-notes-english.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -55475,19 +56267,19 @@
   },
   {
    "from": "material-evolution-of-computers-notes-punjabi.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-evolution-of-computers-notes-punjabi.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-evolution-of-computers-notes-punjabi.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -55811,19 +56603,19 @@
   },
   {
    "from": "material-generations-of-computer-notes-english.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-generations-of-computer-notes-english.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-generations-of-computer-notes-english.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -55919,19 +56711,19 @@
   },
   {
    "from": "material-generations-of-computer-notes-punjabi.html",
-   "to": "material-computer-software-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-generations-of-computer-notes-punjabi.html",
-   "to": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-generations-of-computer-notes-punjabi.html",
-   "to": "material-computer-system-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -59867,13 +60659,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-english-grammar-verbs-notes.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -59957,13 +60749,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-english-grammar-verbs-notes.html",
+   "to": "material-computer-memory-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -71399,7 +72191,7 @@
   },
   {
    "from": "pa/exams/psssb-clerk-it.html",
-   "to": "quiz-computer-07-computer-system-part2.html",
+   "to": "quiz-computer-09-computer-memory-part1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -76313,7 +77105,7 @@
   },
   {
    "from": "pa/exams/psssb-senior-assistant-it.html",
-   "to": "quiz-computer-07-computer-system-part2.html",
+   "to": "quiz-computer-09-computer-memory-part1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -84617,6 +85409,18 @@
   },
   {
    "from": "study-material.html",
+   "to": "material-computer-memory-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-computer-memory-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
    "to": "material-computer-output-devices-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -84624,6 +85428,30 @@
   {
    "from": "study-material.html",
    "to": "material-computer-output-devices-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-computer-primary-memory-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-computer-primary-memory-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-computer-secondary-memory-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-computer-secondary-memory-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85575,6 +86403,9 @@
     "category-computer-06-central-processing-unit.html",
     "category-computer-07-computer-system.html",
     "category-computer-08-software.html",
+    "category-computer-09-computer-memory.html",
+    "category-computer-09a-primary-memory.html",
+    "category-computer-09b-secondary-memory.html",
     "topic-computer-01-fundamentals-of-computers-part1.html",
     "topic-computer-01-fundamentals-of-computers-part2.html",
     "topic-computer-02-evolution-of-computers-part1.html",
@@ -85588,7 +86419,12 @@
     "topic-computer-07-computer-system-part1.html",
     "topic-computer-07-computer-system-part2.html",
     "topic-computer-08-software-part1.html",
-    "topic-computer-08-software-part2.html"
+    "topic-computer-08-software-part2.html",
+    "topic-computer-09-computer-memory-part1.html",
+    "topic-computer-09a-primary-memory-part1.html",
+    "topic-computer-09a-primary-memory-part2.html",
+    "topic-computer-09b-secondary-memory-part1.html",
+    "topic-computer-09b-secondary-memory-part2.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",

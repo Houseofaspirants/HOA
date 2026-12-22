@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "Magnetic Tape is primarily used for:",
+    "options": [
+      "Data backup and archival storage",
+      "Running application programs",
+      "Storing boot instructions",
+      "Acting as cache memory"
+    ],
+    "answer": 0,
+    "explanation": "Magnetic Tape is primarily used for data backup, archival storage and large data sets.",
+    "tags": [
+      "Secondary Memory",
+      "Magnetic Tape"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "The concept of Magnetic Tape was developed in 1951 in Germany by:",
+    "options": [
+      "Fritz Pfleumer",
+      "John Backus",
+      "Dennis Ritchie",
+      "Bjarne Stroustrup"
+    ],
+    "answer": 0,
+    "explanation": "The magnetic tape concept was developed by Fritz Pfleumer in 1951 in Germany.",
+    "tags": [
+      "Secondary Memory",
+      "Magnetic Tape"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "The surface of magnetic tape is coated with:",
+    "options": [
+      "Silver or gold",
+      "Aluminium or copper",
+      "Silicon or germanium",
+      "Iron oxide or chromium dioxide"
+    ],
+    "answer": 3,
+    "explanation": "The surface of the tape is coated with iron oxide or chromium dioxide.",
+    "tags": [
+      "Secondary Memory",
+      "Magnetic Tape"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "Magnetic Tape uses which access method?",
+    "options": [
+      "Random Access",
+      "Direct Access",
+      "Associative Access",
+      "Sequential Access"
+    ],
+    "answer": 3,
+    "explanation": "Magnetic Tape uses Sequential Access only.",
+    "tags": [
+      "Secondary Memory",
+      "Magnetic Tape"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "Modern magnetic tape has nine tracks and uses which code format?",
+    "options": [
+      "7-bit ASCII",
+      "8-bit EBCDIC",
+      "4-bit BCD",
+      "16-bit Unicode"
+    ],
+    "answer": 1,
+    "explanation": "Modern magnetic tape has nine tracks and uses an 8-bit EBCDIC code format.",
+    "tags": [
+      "Secondary Memory",
+      "Structure of Magnetic Tape"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "On magnetic tape, the gap between two data blocks is called:",
+    "options": [
+      "Inter-Record Gap (IRG)",
+      "Frame",
+      "Inter-Block Gap (IBG)",
+      "Parity Track"
+    ],
+    "answer": 2,
+    "explanation": "Data on tape is stored in data blocks, and the gap between blocks is called an Inter-Block Gap (IBG).",
+    "tags": [
+      "Secondary Memory",
+      "Structure of Magnetic Tape"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "What is the length of each Inter-Record Gap (IRG) on magnetic tape?",
+    "options": [
+      "1 inch",
+      "0.5 inch",
+      "0.25 inch",
+      "2 inches"
+    ],
+    "answer": 1,
+    "explanation": "Each record on tape is separated by an inter-record gap (IRG) of 0.5 inches.",
+    "tags": [
+      "Secondary Memory",
+      "Structure of Magnetic Tape"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "The device used to read or write data on magnetic tape is called a:",
+    "options": [
+      "Tape Streamer",
+      "Tape Spindle",
+      "Tape Actuator",
+      "Tape Platter"
+    ],
+    "answer": 0,
+    "explanation": "The device used to read or write on the tape is called a tape streamer.",
+    "tags": [
+      "Secondary Memory",
+      "Structure of Magnetic Tape"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "In magnetic tape, the number of records grouped in each block is called the:",
+    "options": [
+      "Data Recorded Density",
+      "Blocking Factor",
+      "Parity Factor",
+      "Frame Rate"
+    ],
+    "answer": 1,
+    "explanation": "Blocking groups two or more records into a block; the number of records per block is the blocking factor.",
+    "tags": [
+      "Secondary Memory",
+      "Structure of Magnetic Tape"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "A Pen Drive is also known as:",
+    "options": [
+      "Floppy Drive",
+      "Winchester Drive",
+      "ZIP Drive",
+      "Thumb Drive"
+    ],
+    "answer": 3,
+    "explanation": "Pen Drive is also called USB Flash Drive, Thumb Drive or Jump Drive.",
+    "tags": [
+      "Secondary Memory",
+      "Pen Drive"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "In SD Card, SD stands for:",
+    "options": [
+      "Standard Disk",
+      "Static Data",
+      "Serial Digital",
+      "Secure Digital"
+    ],
+    "answer": 3,
+    "explanation": "SD stands for Secure Digital.",
+    "tags": [
+      "Secondary Memory",
+      "Memory Card"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "The Compact Disc (CD) was developed by Philips and Sony in the year:",
+    "options": [
+      "1995",
+      "1951",
+      "1982",
+      "1972"
+    ],
+    "answer": 2,
+    "explanation": "CD was developed by Philips and Sony in 1982.",
+    "tags": [
+      "Secondary Memory",
+      "Compact Disc"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "What is the approximate storage capacity of a CD?",
+    "options": [
+      "25 GB",
+      "700 MB",
+      "50 GB",
+      "3.9 TB"
+    ],
+    "answer": 1,
+    "explanation": "A CD has a capacity of approximately 700 MB.",
+    "tags": [
+      "Secondary Memory",
+      "Compact Disc"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "In CD-WORM, WORM stands for:",
+    "options": [
+      "Write Once Read Many",
+      "Write Only Read Memory",
+      "Write Once Read Memory",
+      "Write Optical Read Many"
+    ],
+    "answer": 0,
+    "explanation": "CD-WORM = Write Once Read Many.",
+    "tags": [
+      "Secondary Memory",
+      "Types of CD"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "DVD stands for:",
+    "options": [
+      "Digital Video Drive",
+      "Dynamic Versatile Disc",
+      "Digital Visual Disk",
+      "Digital Versatile Disc"
+    ],
+    "answer": 3,
+    "explanation": "DVD = Digital Versatile Disc; it stores much more data than a CD.",
+    "tags": [
+      "Secondary Memory",
+      "DVD"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "DVD was co-developed by Sony, Panasonic, Philips and Toshiba in the year:",
+    "options": [
+      "1982",
+      "1990",
+      "1995",
+      "2000"
+    ],
+    "answer": 2,
+    "explanation": "DVD was co-developed by Sony, Panasonic, Philips and Toshiba in 1995.",
+    "tags": [
+      "Secondary Memory",
+      "DVD"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "Blu-ray Disc uses which technology?",
+    "options": [
+      "Red Laser",
+      "Blue Laser",
+      "Ultraviolet Light",
+      "Magnetic Coating"
+    ],
+    "answer": 1,
+    "explanation": "Blu-ray Disc uses Blue Laser technology.",
+    "tags": [
+      "Secondary Memory",
+      "Blu-ray Disc"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "What is the capacity of a dual-layer Blu-ray Disc?",
+    "options": [
+      "50 GB",
+      "25 GB",
+      "2.5 GB",
+      "700 MB"
+    ],
+    "answer": 0,
+    "explanation": "Blu-ray capacity: 25 GB (single layer) and 50 GB (dual layer).",
+    "tags": [
+      "Secondary Memory",
+      "Blu-ray Disc"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "HVD (Holographic Versatile Disc) has an approximate capacity of:",
+    "options": [
+      "50 GB",
+      "700 MB",
+      "25 GB",
+      "3.9 TB"
+    ],
+    "answer": 3,
+    "explanation": "HVD (Holographic Versatile Disc) has a capacity of approximately 3.9 TB.",
+    "tags": [
+      "Secondary Memory",
+      "HVD"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "Virtual Memory is a technique that uses part of the ________ as temporary RAM.",
+    "options": [
+      "Cache memory",
+      "Hard disk/SSD",
+      "ROM",
+      "CPU registers"
+    ],
+    "answer": 1,
+    "explanation": "Virtual Memory uses part of the hard disk/SSD as temporary RAM; it is slower than RAM.",
+    "tags": [
+      "Secondary Memory",
+      "Virtual Memory"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "In which access method is data accessed by content rather than address, as in Cache Memory?",
+    "options": [
+      "Associative Access",
+      "Sequential Access",
+      "Random Access",
+      "Direct Access"
+    ],
+    "answer": 0,
+    "explanation": "In Associative Access, data is accessed by content rather than address; example: Cache Memory.",
+    "tags": [
+      "Secondary Memory",
+      "Memory Access Methods"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "Direct Access, used in hard disks and optical disks, is a combination of:",
+    "options": [
+      "Random and associative access",
+      "Sequential and associative access",
+      "Sequential and random access",
+      "Read and write access"
+    ],
+    "answer": 2,
+    "explanation": "Direct Access is a combination of sequential and random access (e.g. hard disk, optical disk, flash drive).",
+    "tags": [
+      "Secondary Memory",
+      "Memory Access Methods"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "1 Terabyte (TB) is equal to:",
+    "options": [
+      "1000 GB",
+      "1024 MB",
+      "1024 GB",
+      "1024 PB"
+    ],
+    "answer": 2,
+    "explanation": "1 TB = 1024 GB.",
+    "tags": [
+      "Secondary Memory",
+      "Memory Units"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "1 Zettabyte (ZB) is equal to:",
+    "options": [
+      "1024 PB",
+      "1024 TB",
+      "1000 EB",
+      "1024 EB"
+    ],
+    "answer": 3,
+    "explanation": "1 ZB = 1024 EB (Exabytes).",
+    "tags": [
+      "Secondary Memory",
+      "Memory Units"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "Which is the correct speed order of memory types from fastest to slowest?",
+    "options": [
+      "Cache → Register → RAM → HDD → SSD → Tape",
+      "Register → RAM → Cache → SSD → Tape → HDD",
+      "Register → Cache → RAM → SSD → HDD → Tape",
+      "Register → Cache → RAM → HDD → SSD → Tape"
+    ],
+    "answer": 2,
+    "explanation": "Speed order (fastest → slowest): Register → Cache → RAM → SSD → HDD → Tape.",
+    "tags": [
+      "Secondary Memory",
+      "Memory Speed Order"
+    ]
+  }
+]

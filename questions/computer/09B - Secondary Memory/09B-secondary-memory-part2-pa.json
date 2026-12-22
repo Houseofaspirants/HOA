@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ਮੈਗਨੈਟਿਕ ਟੇਪ ਮੁੱਖ ਤੌਰ 'ਤੇ ਕਿਸ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+      "ਡਾਟਾ ਬੈਕਅੱਪ ਅਤੇ ਆਰਕਾਈਵਲ ਸਟੋਰੇਜ ਲਈ",
+      "ਐਪਲੀਕੇਸ਼ਨ ਪ੍ਰੋਗਰਾਮ ਚਲਾਉਣ ਲਈ",
+      "ਬੂਟ ਹਦਾਇਤਾਂ ਸਟੋਰ ਕਰਨ ਲਈ",
+      "ਕੈਸ਼ ਮੈਮਰੀ ਵਜੋਂ ਕੰਮ ਕਰਨ ਲਈ"
+    ],
+    "answer": 0,
+    "explanation": "ਮੈਗਨੈਟਿਕ ਟੇਪ ਮੁੱਖ ਤੌਰ 'ਤੇ ਡਾਟਾ ਬੈਕਅੱਪ, ਆਰਕਾਈਵਲ ਸਟੋਰੇਜ ਅਤੇ ਵੱਡੇ ਡਾਟਾ ਸੈੱਟਾਂ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਗਨੈਟਿਕ ਟੇਪ"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ਮੈਗਨੈਟਿਕ ਟੇਪ ਦਾ ਸੰਕਲਪ 1951 ਵਿੱਚ ਜਰਮਨੀ ਵਿੱਚ ਕਿਸ ਨੇ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ?",
+    "options": [
+      "ਫ੍ਰਿਟਜ਼ ਫਲਿਊਮਰ (Fritz Pfleumer)",
+      "ਜਾਨ ਬੈਕਸ (John Backus)",
+      "ਡੈਨਿਸ ਰਿਚੀ (Dennis Ritchie)",
+      "ਬਿਆਰਨੇ ਸਟ੍ਰਾਊਸਟ੍ਰਪ (Bjarne Stroustrup)"
+    ],
+    "answer": 0,
+    "explanation": "ਮੈਗਨੈਟਿਕ ਟੇਪ ਦਾ ਸੰਕਲਪ ਫ੍ਰਿਟਜ਼ ਫਲਿਊਮਰ ਨੇ 1951 ਵਿੱਚ ਜਰਮਨੀ ਵਿੱਚ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਗਨੈਟਿਕ ਟੇਪ"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ਮੈਗਨੈਟਿਕ ਟੇਪ ਦੀ ਸਤ੍ਹਾ ਉੱਤੇ ਕਿਸ ਦੀ ਪਰਤ ਚੜ੍ਹੀ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+      "ਚਾਂਦੀ ਜਾਂ ਸੋਨਾ",
+      "ਐਲੂਮੀਨੀਅਮ ਜਾਂ ਤਾਂਬਾ",
+      "ਸਿਲੀਕਾਨ ਜਾਂ ਜਰਮੇਨੀਅਮ",
+      "ਆਇਰਨ ਆਕਸਾਈਡ ਜਾਂ ਕ੍ਰੋਮੀਅਮ ਡਾਈਆਕਸਾਈਡ"
+    ],
+    "answer": 3,
+    "explanation": "ਟੇਪ ਦੀ ਸਤ੍ਹਾ ਉੱਤੇ ਆਇਰਨ ਆਕਸਾਈਡ ਜਾਂ ਕ੍ਰੋਮੀਅਮ ਡਾਈਆਕਸਾਈਡ ਦੀ ਪਰਤ ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਗਨੈਟਿਕ ਟੇਪ"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ਮੈਗਨੈਟਿਕ ਟੇਪ ਕਿਹੜੀ ਐਕਸੈੱਸ ਵਿਧੀ ਵਰਤਦੀ ਹੈ?",
+    "options": [
+      "ਰੈਂਡਮ ਐਕਸੈੱਸ",
+      "ਡਾਇਰੈਕਟ ਐਕਸੈੱਸ",
+      "ਐਸੋਸੀਏਟਿਵ ਐਕਸੈੱਸ",
+      "ਸੀਕੁਐਂਸ਼ੀਅਲ (ਕ੍ਰਮਵਾਰ) ਐਕਸੈੱਸ"
+    ],
+    "answer": 3,
+    "explanation": "ਮੈਗਨੈਟਿਕ ਟੇਪ ਸਿਰਫ਼ ਸੀਕੁਐਂਸ਼ੀਅਲ (ਕ੍ਰਮਵਾਰ) ਐਕਸੈੱਸ ਵਰਤਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਗਨੈਟਿਕ ਟੇਪ"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ਆਧੁਨਿਕ ਮੈਗਨੈਟਿਕ ਟੇਪ ਵਿੱਚ ਨੌਂ ਟ੍ਰੈਕ ਹੁੰਦੇ ਹਨ ਅਤੇ ਇਹ ਕਿਹੜਾ ਕੋਡ ਫਾਰਮੈਟ ਵਰਤਦੀ ਹੈ?",
+    "options": [
+      "7-ਬਿੱਟ ASCII",
+      "8-ਬਿੱਟ EBCDIC",
+      "4-ਬਿੱਟ BCD",
+      "16-ਬਿੱਟ Unicode"
+    ],
+    "answer": 1,
+    "explanation": "ਆਧੁਨਿਕ ਮੈਗਨੈਟਿਕ ਟੇਪ ਵਿੱਚ ਨੌਂ ਟ੍ਰੈਕ ਹੁੰਦੇ ਹਨ ਅਤੇ ਇਹ 8-ਬਿੱਟ EBCDIC ਕੋਡ ਫਾਰਮੈਟ ਵਰਤਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਗਨੈਟਿਕ ਟੇਪ ਦੀ ਬਣਤਰ"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ਮੈਗਨੈਟਿਕ ਟੇਪ ਉੱਤੇ ਦੋ ਡਾਟਾ ਬਲਾਕਾਂ ਵਿਚਕਾਰਲੇ ਖਾਲੀ ਥਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+      "ਇੰਟਰ-ਰਿਕਾਰਡ ਗੈਪ (IRG)",
+      "ਫ੍ਰੇਮ",
+      "ਇੰਟਰ-ਬਲਾਕ ਗੈਪ (IBG)",
+      "ਪੈਰਿਟੀ ਟ੍ਰੈਕ"
+    ],
+    "answer": 2,
+    "explanation": "ਟੇਪ ਉੱਤੇ ਡਾਟਾ ਬਲਾਕਾਂ ਵਿੱਚ ਸਟੋਰ ਹੁੰਦਾ ਹੈ ਅਤੇ ਬਲਾਕਾਂ ਵਿਚਕਾਰਲੇ ਖਾਲੀ ਥਾਂ ਨੂੰ ਇੰਟਰ-ਬਲਾਕ ਗੈਪ (IBG) ਕਹਿੰਦੇ ਹਨ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਗਨੈਟਿਕ ਟੇਪ ਦੀ ਬਣਤਰ"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "ਮੈਗਨੈਟਿਕ ਟੇਪ ਉੱਤੇ ਹਰੇਕ ਇੰਟਰ-ਰਿਕਾਰਡ ਗੈਪ (IRG) ਦੀ ਲੰਬਾਈ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+      "1 ਇੰਚ",
+      "0.5 ਇੰਚ",
+      "0.25 ਇੰਚ",
+      "2 ਇੰਚ"
+    ],
+    "answer": 1,
+    "explanation": "ਟੇਪ ਉੱਤੇ ਹਰੇਕ ਰਿਕਾਰਡ 0.5 ਇੰਚ ਲੰਬੇ ਇੰਟਰ-ਰਿਕਾਰਡ ਗੈਪ (IRG) ਨਾਲ ਵੱਖ ਹੁੰਦਾ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਗਨੈਟਿਕ ਟੇਪ ਦੀ ਬਣਤਰ"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ਮੈਗਨੈਟਿਕ ਟੇਪ ਉੱਤੇ ਡਾਟਾ ਪੜ੍ਹਨ ਜਾਂ ਲਿਖਣ ਲਈ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਡਿਵਾਈਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+      "ਟੇਪ ਸਟ੍ਰੀਮਰ",
+      "ਟੇਪ ਸਪਿੰਡਲ",
+      "ਟੇਪ ਐਕਚੂਏਟਰ",
+      "ਟੇਪ ਪਲੈਟਰ"
+    ],
+    "answer": 0,
+    "explanation": "ਟੇਪ ਉੱਤੇ ਡਾਟਾ ਪੜ੍ਹਨ ਜਾਂ ਲਿਖਣ ਵਾਲੇ ਡਿਵਾਈਸ ਨੂੰ ਟੇਪ ਸਟ੍ਰੀਮਰ ਕਹਿੰਦੇ ਹਨ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਗਨੈਟਿਕ ਟੇਪ ਦੀ ਬਣਤਰ"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "ਮੈਗਨੈਟਿਕ ਟੇਪ ਵਿੱਚ ਹਰੇਕ ਬਲਾਕ ਵਿੱਚ ਇਕੱਠੇ ਕੀਤੇ ਰਿਕਾਰਡਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+      "ਡਾਟਾ ਰਿਕਾਰਡਿਡ ਡੈਂਸਿਟੀ",
+      "ਬਲਾਕਿੰਗ ਫੈਕਟਰ",
+      "ਪੈਰਿਟੀ ਫੈਕਟਰ",
+      "ਫ੍ਰੇਮ ਰੇਟ"
+    ],
+    "answer": 1,
+    "explanation": "ਬਲਾਕਿੰਗ ਵਿੱਚ ਦੋ ਜਾਂ ਵੱਧ ਰਿਕਾਰਡਾਂ ਨੂੰ ਇੱਕ ਬਲਾਕ ਵਿੱਚ ਇਕੱਠਾ ਕੀਤਾ ਜਾਂਦਾ ਹੈ; ਪ੍ਰਤੀ ਬਲਾਕ ਰਿਕਾਰਡਾਂ ਦੀ ਗਿਣਤੀ ਬਲਾਕਿੰਗ ਫੈਕਟਰ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਗਨੈਟਿਕ ਟੇਪ ਦੀ ਬਣਤਰ"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ਪੈੱਨ ਡਰਾਈਵ ਨੂੰ ਹੋਰ ਕਿਸ ਨਾਮ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਫਲਾਪੀ ਡਰਾਈਵ",
+      "ਵਿੰਚੈਸਟਰ ਡਰਾਈਵ",
+      "ZIP ਡਰਾਈਵ",
+      "ਥੰਬ ਡਰਾਈਵ"
+    ],
+    "answer": 3,
+    "explanation": "ਪੈੱਨ ਡਰਾਈਵ ਨੂੰ USB ਫਲੈਸ਼ ਡਰਾਈਵ, ਥੰਬ ਡਰਾਈਵ ਜਾਂ ਜੰਪ ਡਰਾਈਵ ਵੀ ਕਹਿੰਦੇ ਹਨ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਪੈੱਨ ਡਰਾਈਵ"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "SD ਕਾਰਡ ਵਿੱਚ SD ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Standard Disk",
+      "Static Data",
+      "Serial Digital",
+      "Secure Digital"
+    ],
+    "answer": 3,
+    "explanation": "SD ਦਾ ਪੂਰਾ ਨਾਮ Secure Digital ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਮਰੀ ਕਾਰਡ"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ਕੰਪੈਕਟ ਡਿਸਕ (CD) ਨੂੰ ਫਿਲਿਪਸ ਅਤੇ ਸੋਨੀ ਨੇ ਕਿਸ ਸਾਲ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ?",
+    "options": [
+      "1995",
+      "1951",
+      "1982",
+      "1972"
+    ],
+    "answer": 2,
+    "explanation": "CD ਨੂੰ ਫਿਲਿਪਸ ਅਤੇ ਸੋਨੀ ਨੇ 1982 ਵਿੱਚ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਕੰਪੈਕਟ ਡਿਸਕ (CD)"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ਇੱਕ CD ਦੀ ਲਗਭਗ ਸਟੋਰੇਜ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+      "25 GB",
+      "700 MB",
+      "50 GB",
+      "3.9 TB"
+    ],
+    "answer": 1,
+    "explanation": "CD ਦੀ ਸਮਰੱਥਾ ਲਗਭਗ 700 MB ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਕੰਪੈਕਟ ਡਿਸਕ (CD)"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "CD-WORM ਵਿੱਚ WORM ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Write Once Read Many",
+      "Write Only Read Memory",
+      "Write Once Read Memory",
+      "Write Optical Read Many"
+    ],
+    "answer": 0,
+    "explanation": "CD-WORM = Write Once Read Many.",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "CD ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "DVD ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Digital Video Drive",
+      "Dynamic Versatile Disc",
+      "Digital Visual Disk",
+      "Digital Versatile Disc"
+    ],
+    "answer": 3,
+    "explanation": "DVD = Digital Versatile Disc; ਇਹ CD ਨਾਲੋਂ ਕਿਤੇ ਵੱਧ ਡਾਟਾ ਸਟੋਰ ਕਰਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "DVD"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "DVD ਨੂੰ ਸੋਨੀ, ਪੈਨਾਸੋਨਿਕ, ਫਿਲਿਪਸ ਅਤੇ ਤੋਸ਼ੀਬਾ ਨੇ ਮਿਲ ਕੇ ਕਿਸ ਸਾਲ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ?",
+    "options": [
+      "1982",
+      "1990",
+      "1995",
+      "2000"
+    ],
+    "answer": 2,
+    "explanation": "DVD ਨੂੰ ਸੋਨੀ, ਪੈਨਾਸੋਨਿਕ, ਫਿਲਿਪਸ ਅਤੇ ਤੋਸ਼ੀਬਾ ਨੇ ਮਿਲ ਕੇ 1995 ਵਿੱਚ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "DVD"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ਬਲੂ-ਰੇ ਡਿਸਕ ਕਿਹੜੀ ਤਕਨੀਕ ਵਰਤਦੀ ਹੈ?",
+    "options": [
+      "ਲਾਲ ਲੇਜ਼ਰ (Red Laser)",
+      "ਨੀਲੀ ਲੇਜ਼ਰ (Blue Laser)",
+      "ਅਲਟ੍ਰਾਵਾਇਲਟ ਰੋਸ਼ਨੀ",
+      "ਚੁੰਬਕੀ ਪਰਤ"
+    ],
+    "answer": 1,
+    "explanation": "ਬਲੂ-ਰੇ ਡਿਸਕ ਨੀਲੀ ਲੇਜ਼ਰ ਤਕਨੀਕ ਵਰਤਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਬਲੂ-ਰੇ ਡਿਸਕ"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "ਡੂਅਲ-ਲੇਅਰ ਬਲੂ-ਰੇ ਡਿਸਕ ਦੀ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+      "50 GB",
+      "25 GB",
+      "2.5 GB",
+      "700 MB"
+    ],
+    "answer": 0,
+    "explanation": "ਬਲੂ-ਰੇ ਸਮਰੱਥਾ: 25 GB (ਸਿੰਗਲ ਲੇਅਰ) ਅਤੇ 50 GB (ਡੂਅਲ ਲੇਅਰ)।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਬਲੂ-ਰੇ ਡਿਸਕ"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "HVD (ਹੋਲੋਗ੍ਰਾਫਿਕ ਵਰਸਟਾਈਲ ਡਿਸਕ) ਦੀ ਲਗਭਗ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+      "50 GB",
+      "700 MB",
+      "25 GB",
+      "3.9 TB"
+    ],
+    "answer": 3,
+    "explanation": "HVD (ਹੋਲੋਗ੍ਰਾਫਿਕ ਵਰਸਟਾਈਲ ਡਿਸਕ) ਦੀ ਸਮਰੱਥਾ ਲਗਭਗ 3.9 TB ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "HVD"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ਵਰਚੁਅਲ ਮੈਮਰੀ ਇੱਕ ਤਕਨੀਕ ਹੈ ਜੋ ________ ਦੇ ਹਿੱਸੇ ਨੂੰ ਅਸਥਾਈ RAM ਵਜੋਂ ਵਰਤਦੀ ਹੈ।",
+    "options": [
+      "ਕੈਸ਼ ਮੈਮਰੀ",
+      "ਹਾਰਡ ਡਿਸਕ/SSD",
+      "ROM",
+      "CPU ਰਜਿਸਟਰਾਂ"
+    ],
+    "answer": 1,
+    "explanation": "ਵਰਚੁਅਲ ਮੈਮਰੀ ਹਾਰਡ ਡਿਸਕ/SSD ਦੇ ਹਿੱਸੇ ਨੂੰ ਅਸਥਾਈ RAM ਵਜੋਂ ਵਰਤਦੀ ਹੈ; ਇਹ RAM ਨਾਲੋਂ ਹੌਲੀ ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਵਰਚੁਅਲ ਮੈਮਰੀ"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ਕਿਹੜੀ ਐਕਸੈੱਸ ਵਿਧੀ ਵਿੱਚ ਡਾਟਾ ਨੂੰ ਐਡਰੈੱਸ ਦੀ ਥਾਂ ਸਮੱਗਰੀ (content) ਦੁਆਰਾ ਐਕਸੈੱਸ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਜਿਵੇਂ ਕੈਸ਼ ਮੈਮਰੀ ਵਿੱਚ?",
+    "options": [
+      "ਐਸੋਸੀਏਟਿਵ ਐਕਸੈੱਸ",
+      "ਸੀਕੁਐਂਸ਼ੀਅਲ ਐਕਸੈੱਸ",
+      "ਰੈਂਡਮ ਐਕਸੈੱਸ",
+      "ਡਾਇਰੈਕਟ ਐਕਸੈੱਸ"
+    ],
+    "answer": 0,
+    "explanation": "ਐਸੋਸੀਏਟਿਵ ਐਕਸੈੱਸ ਵਿੱਚ ਡਾਟਾ ਐਡਰੈੱਸ ਦੀ ਥਾਂ ਸਮੱਗਰੀ ਦੁਆਰਾ ਐਕਸੈੱਸ ਹੁੰਦਾ ਹੈ; ਉਦਾਹਰਨ: ਕੈਸ਼ ਮੈਮਰੀ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਮਰੀ ਐਕਸੈੱਸ ਵਿਧੀਆਂ"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ਹਾਰਡ ਡਿਸਕ ਅਤੇ ਆਪਟੀਕਲ ਡਿਸਕ ਵਿੱਚ ਵਰਤੀ ਜਾਂਦੀ ਡਾਇਰੈਕਟ ਐਕਸੈੱਸ ਕਿਨ੍ਹਾਂ ਦਾ ਸੁਮੇਲ ਹੈ?",
+    "options": [
+      "ਰੈਂਡਮ ਅਤੇ ਐਸੋਸੀਏਟਿਵ ਐਕਸੈੱਸ",
+      "ਸੀਕੁਐਂਸ਼ੀਅਲ ਅਤੇ ਐਸੋਸੀਏਟਿਵ ਐਕਸੈੱਸ",
+      "ਸੀਕੁਐਂਸ਼ੀਅਲ ਅਤੇ ਰੈਂਡਮ ਐਕਸੈੱਸ",
+      "ਰੀਡ ਅਤੇ ਰਾਈਟ ਐਕਸੈੱਸ"
+    ],
+    "answer": 2,
+    "explanation": "ਡਾਇਰੈਕਟ ਐਕਸੈੱਸ ਸੀਕੁਐਂਸ਼ੀਅਲ ਅਤੇ ਰੈਂਡਮ ਐਕਸੈੱਸ ਦਾ ਸੁਮੇਲ ਹੈ (ਜਿਵੇਂ ਹਾਰਡ ਡਿਸਕ, ਆਪਟੀਕਲ ਡਿਸਕ, ਫਲੈਸ਼ ਡਰਾਈਵ)।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਮਰੀ ਐਕਸੈੱਸ ਵਿਧੀਆਂ"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "1 ਟੈਰਾਬਾਈਟ (TB) ਕਿੰਨੇ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ?",
+    "options": [
+      "1000 GB",
+      "1024 MB",
+      "1024 GB",
+      "1024 PB"
+    ],
+    "answer": 2,
+    "explanation": "1 TB = 1024 GB।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਮਰੀ ਇਕਾਈਆਂ"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "1 ਜ਼ੈਟਾਬਾਈਟ (ZB) ਕਿੰਨੇ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ?",
+    "options": [
+      "1024 PB",
+      "1024 TB",
+      "1000 EB",
+      "1024 EB"
+    ],
+    "answer": 3,
+    "explanation": "1 ZB = 1024 EB (ਐਕਸਾਬਾਈਟ)।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਮਰੀ ਇਕਾਈਆਂ"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Secondary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "ਮੈਮਰੀ ਕਿਸਮਾਂ ਦਾ ਸਭ ਤੋਂ ਤੇਜ਼ ਤੋਂ ਸਭ ਤੋਂ ਹੌਲੀ ਤੱਕ ਸਹੀ ਸਪੀਡ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+      "ਕੈਸ਼ → ਰਜਿਸਟਰ → RAM → HDD → SSD → ਟੇਪ",
+      "ਰਜਿਸਟਰ → RAM → ਕੈਸ਼ → SSD → ਟੇਪ → HDD",
+      "ਰਜਿਸਟਰ → ਕੈਸ਼ → RAM → SSD → HDD → ਟੇਪ",
+      "ਰਜਿਸਟਰ → ਕੈਸ਼ → RAM → HDD → SSD → ਟੇਪ"
+    ],
+    "answer": 2,
+    "explanation": "ਸਪੀਡ ਕ੍ਰਮ (ਸਭ ਤੋਂ ਤੇਜ਼ → ਸਭ ਤੋਂ ਹੌਲੀ): ਰਜਿਸਟਰ → ਕੈਸ਼ → RAM → SSD → HDD → ਟੇਪ।",
+    "tags": [
+      "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+      "ਮੈਮਰੀ ਸਪੀਡ ਕ੍ਰਮ"
+    ]
+  }
+]

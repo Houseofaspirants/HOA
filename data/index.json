@@ -3,10 +3,10 @@
   "generatedAt": "2026-12-21T18:48:18.687Z",
   "stats": {
     "subjects": 7,
-    "categories": 71,
-    "topics": 220,
-    "quizzes": 220,
-    "questions": 5235,
+    "categories": 74,
+    "topics": 225,
+    "quizzes": 225,
+    "questions": 5360,
     "studentsPracticed": 12500
   },
   "site": {
@@ -11593,6 +11593,36 @@
           "landing": "/quiz-computer-06-central-processing-unit-part1"
         },
         {
+          "id": "09-computer-memory-part1",
+          "name": "Computer Memory - Part 1",
+          "description": "",
+          "file": "questions/computer/09 - Computer Memory/09-computer-memory-part1-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797961040337,
+          "category": "09-computer-memory",
+          "language": "en",
+          "variants": {
+            "en": "questions/computer/09 - Computer Memory/09-computer-memory-part1-en.json",
+            "pa": "questions/computer/09 - Computer Memory/09-computer-memory-part1-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Computer Memory - Part 1",
+            "pa": "Computer Memory - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-computer-09-computer-memory-part1"
+        },
+        {
           "id": "07-computer-system-part1",
           "name": "Computer System - Part 1",
           "description": "",
@@ -11921,6 +11951,126 @@
             "pa": 25
           },
           "landing": "/quiz-computer-05-output-devices-part2"
+        },
+        {
+          "id": "09A-primary-memory-part1",
+          "name": "Primary Memory - Part 1",
+          "description": "",
+          "file": "questions/computer/09A - Primary Memory/09A-primary-memory-part1-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797961168340,
+          "category": "09a-primary-memory",
+          "language": "en",
+          "variants": {
+            "en": "questions/computer/09A - Primary Memory/09A-primary-memory-part1-en.json",
+            "pa": "questions/computer/09A - Primary Memory/09A-primary-memory-part1-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Primary Memory - Part 1",
+            "pa": "Primary Memory - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-computer-09a-primary-memory-part1"
+        },
+        {
+          "id": "09A-primary-memory-part2",
+          "name": "Primary Memory - Part 2",
+          "description": "",
+          "file": "questions/computer/09A - Primary Memory/09A-primary-memory-part2-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797961168340,
+          "category": "09a-primary-memory",
+          "language": "en",
+          "variants": {
+            "en": "questions/computer/09A - Primary Memory/09A-primary-memory-part2-en.json",
+            "pa": "questions/computer/09A - Primary Memory/09A-primary-memory-part2-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Primary Memory - Part 2",
+            "pa": "Primary Memory - Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-computer-09a-primary-memory-part2"
+        },
+        {
+          "id": "09B-secondary-memory-part1",
+          "name": "Secondary Memory - Part 1",
+          "description": "",
+          "file": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part1-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797961168340,
+          "category": "09b-secondary-memory",
+          "language": "en",
+          "variants": {
+            "en": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part1-en.json",
+            "pa": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part1-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Secondary Memory - Part 1",
+            "pa": "Secondary Memory - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-computer-09b-secondary-memory-part1"
+        },
+        {
+          "id": "09B-secondary-memory-part2",
+          "name": "Secondary Memory - Part 2",
+          "description": "",
+          "file": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part2-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797961168340,
+          "category": "09b-secondary-memory",
+          "language": "en",
+          "variants": {
+            "en": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part2-en.json",
+            "pa": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part2-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Secondary Memory - Part 2",
+            "pa": "Secondary Memory - Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-computer-09b-secondary-memory-part2"
         },
         {
           "id": "08-software-part1",
@@ -12475,6 +12625,183 @@
             }
           ],
           "landing": "/category-computer-08-software"
+        },
+        {
+          "id": "09-computer-memory",
+          "name": "09   Computer Memory",
+          "folder": "09 - Computer Memory",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "09-computer-memory-part1",
+              "name": "Computer Memory - Part 1",
+              "description": "",
+              "file": "questions/computer/09 - Computer Memory/09-computer-memory-part1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797961040337,
+              "category": "09-computer-memory",
+              "language": "en",
+              "variants": {
+                "en": "questions/computer/09 - Computer Memory/09-computer-memory-part1-en.json",
+                "pa": "questions/computer/09 - Computer Memory/09-computer-memory-part1-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Computer Memory - Part 1",
+                "pa": "Computer Memory - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-computer-09-computer-memory-part1"
+            }
+          ],
+          "landing": "/category-computer-09-computer-memory"
+        },
+        {
+          "id": "09a-primary-memory",
+          "name": "09A   Primary Memory",
+          "folder": "09A - Primary Memory",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "09A-primary-memory-part1",
+              "name": "Primary Memory - Part 1",
+              "description": "",
+              "file": "questions/computer/09A - Primary Memory/09A-primary-memory-part1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797961168340,
+              "category": "09a-primary-memory",
+              "language": "en",
+              "variants": {
+                "en": "questions/computer/09A - Primary Memory/09A-primary-memory-part1-en.json",
+                "pa": "questions/computer/09A - Primary Memory/09A-primary-memory-part1-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Primary Memory - Part 1",
+                "pa": "Primary Memory - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-computer-09a-primary-memory-part1"
+            },
+            {
+              "id": "09A-primary-memory-part2",
+              "name": "Primary Memory - Part 2",
+              "description": "",
+              "file": "questions/computer/09A - Primary Memory/09A-primary-memory-part2-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797961168340,
+              "category": "09a-primary-memory",
+              "language": "en",
+              "variants": {
+                "en": "questions/computer/09A - Primary Memory/09A-primary-memory-part2-en.json",
+                "pa": "questions/computer/09A - Primary Memory/09A-primary-memory-part2-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Primary Memory - Part 2",
+                "pa": "Primary Memory - Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-computer-09a-primary-memory-part2"
+            }
+          ],
+          "landing": "/category-computer-09a-primary-memory"
+        },
+        {
+          "id": "09b-secondary-memory",
+          "name": "09B   Secondary Memory",
+          "folder": "09B - Secondary Memory",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "09B-secondary-memory-part1",
+              "name": "Secondary Memory - Part 1",
+              "description": "",
+              "file": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797961168340,
+              "category": "09b-secondary-memory",
+              "language": "en",
+              "variants": {
+                "en": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part1-en.json",
+                "pa": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part1-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Secondary Memory - Part 1",
+                "pa": "Secondary Memory - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-computer-09b-secondary-memory-part1"
+            },
+            {
+              "id": "09B-secondary-memory-part2",
+              "name": "Secondary Memory - Part 2",
+              "description": "",
+              "file": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part2-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797961168340,
+              "category": "09b-secondary-memory",
+              "language": "en",
+              "variants": {
+                "en": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part2-en.json",
+                "pa": "questions/computer/09B - Secondary Memory/09B-secondary-memory-part2-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Secondary Memory - Part 2",
+                "pa": "Secondary Memory - Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-computer-09b-secondary-memory-part2"
+            }
+          ],
+          "landing": "/category-computer-09b-secondary-memory"
         }
       ],
       "landing": "/subject-computer"
@@ -13795,6 +14122,26 @@
     "questions/computer/08 - Software/08-software-part2-en.json": [
       "03fe481988a78341",
       1797009016278
+    ],
+    "questions/computer/09 - Computer Memory/09-computer-memory-part1-en.json": [
+      "e20ae570cf101d4e",
+      1797961040337
+    ],
+    "questions/computer/09A - Primary Memory/09A-primary-memory-part1-en.json": [
+      "4239b4b215374ecc",
+      1797961168340
+    ],
+    "questions/computer/09A - Primary Memory/09A-primary-memory-part2-en.json": [
+      "c321da6d1576a598",
+      1797961168340
+    ],
+    "questions/computer/09B - Secondary Memory/09B-secondary-memory-part1-en.json": [
+      "b2c7d95491529675",
+      1797961168340
+    ],
+    "questions/computer/09B - Secondary Memory/09B-secondary-memory-part2-en.json": [
+      "af2ef21f97ef164a",
+      1797961168340
     ],
     "questions/current-affairs/august/current-affairs-august-2026-part1-punjab-national-states-en.json": [
       "cae96f986328f5c4",

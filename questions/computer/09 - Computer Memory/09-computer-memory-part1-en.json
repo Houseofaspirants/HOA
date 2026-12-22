@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "A computer is also known as a ________ because it converts raw data into useful information.",
+    "options": [
+      "Data Storage System",
+      "Data Transmission System",
+      "Data Processing System",
+      "Information Retrieval System"
+    ],
+    "answer": 2,
+    "explanation": "A computer is called a Data Processing System as it converts raw data into useful information.",
+    "tags": [
+      "Computer Memory",
+      "Basics"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Computer memory is divided into many small storage locations called:",
+    "options": [
+      "Memory Cells",
+      "Memory Blocks",
+      "Memory Pages",
+      "Memory Frames"
+    ],
+    "answer": 0,
+    "explanation": "Memory is divided into many small storage locations called Memory Cells.",
+    "tags": [
+      "Computer Memory",
+      "Memory Cells"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "A unique number assigned to each memory location is called:",
+    "options": [
+      "Word Length",
+      "Memory Address",
+      "Opcode",
+      "Parity Bit"
+    ],
+    "answer": 1,
+    "explanation": "A memory address is a unique number assigned to each memory location.",
+    "tags": [
+      "Computer Memory",
+      "Memory Address"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "Memory addresses usually start from 0 and continue up to:",
+    "options": [
+      "Memory size",
+      "Memory size plus one",
+      "Memory size minus one",
+      "Twice the memory size"
+    ],
+    "answer": 2,
+    "explanation": "Addresses usually start from 0 and continue up to the memory size minus one.",
+    "tags": [
+      "Computer Memory",
+      "Memory Address"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Which is the fastest memory in a computer?",
+    "options": [
+      "Cache",
+      "RAM",
+      "Secondary Storage",
+      "Register"
+    ],
+    "answer": 3,
+    "explanation": "In the memory hierarchy, Register is the fastest memory.",
+    "tags": [
+      "Computer Memory",
+      "Memory Hierarchy"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Which is the second fastest memory in a computer?",
+    "options": [
+      "Register",
+      "RAM",
+      "Hard Disk",
+      "Cache"
+    ],
+    "answer": 3,
+    "explanation": "Order of speed: Register → Cache → RAM → Storage, so Cache is the second fastest.",
+    "tags": [
+      "Computer Memory",
+      "Memory Hierarchy"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "In binary language, the digit 1 represents the:",
+    "options": [
+      "OFF state",
+      "ON state",
+      "Idle state",
+      "Error state"
+    ],
+    "answer": 1,
+    "explanation": "In binary, 0 = OFF state and 1 = ON state.",
+    "tags": [
+      "Computer Memory",
+      "Data Representation"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "The process of retrieving data from memory, such as opening a saved file, is called:",
+    "options": [
+      "Writing",
+      "Formatting",
+      "Booting",
+      "Reading"
+    ],
+    "answer": 3,
+    "explanation": "Retrieving data from memory is called Reading, e.g. opening a saved file.",
+    "tags": [
+      "Computer Memory",
+      "Read and Write Operation"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "The fixed number of bits that each memory location can store is called:",
+    "options": [
+      "Bit Rate",
+      "Clock Speed",
+      "Byte Order",
+      "Word Length"
+    ],
+    "answer": 3,
+    "explanation": "Each memory location stores a fixed number of bits called Word Length (e.g. 8, 16, 32, 64-bit).",
+    "tags": [
+      "Computer Memory",
+      "Word Length"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Bit stands for:",
+    "options": [
+      "Binary Data",
+      "Binary Digit",
+      "Basic Digit",
+      "Byte Digit"
+    ],
+    "answer": 1,
+    "explanation": "Bit stands for Binary Digit and is the smallest unit of memory.",
+    "tags": [
+      "Computer Memory",
+      "Memory Units"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "1 Nibble is equal to:",
+    "options": [
+      "4 Bits",
+      "2 Bits",
+      "8 Bits",
+      "16 Bits"
+    ],
+    "answer": 0,
+    "explanation": "1 Nibble = 4 Bits (e.g. 1010).",
+    "tags": [
+      "Computer Memory",
+      "Memory Units"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "How many different combinations can one byte represent?",
+    "options": [
+      "128",
+      "512",
+      "256",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "1 Byte = 8 Bits and can represent 256 different combinations.",
+    "tags": [
+      "Computer Memory",
+      "Memory Units"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "ASCII stands for:",
+    "options": [
+      "American Standard Code for Internal Information",
+      "American Standard Code for Information Interchange",
+      "Advanced Standard Code for Information Interchange",
+      "American Symbolic Code for Information Interchange"
+    ],
+    "answer": 1,
+    "explanation": "ASCII = American Standard Code for Information Interchange.",
+    "tags": [
+      "Computer Memory",
+      "Character Coding"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "EBCDIC coding scheme was developed by:",
+    "options": [
+      "Microsoft",
+      "Intel",
+      "IBM",
+      "Apple"
+    ],
+    "answer": 2,
+    "explanation": "EBCDIC was developed by IBM and is mainly used in mainframe computers.",
+    "tags": [
+      "Computer Memory",
+      "Character Coding"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "Which statement about character coding systems is correct?",
+    "options": [
+      "ASCII uses 8 bits and EBCDIC uses 7 bits",
+      "Both ASCII and EBCDIC use 8 bits",
+      "Both ASCII and EBCDIC use 7 bits",
+      "ASCII uses 7 bits and EBCDIC uses 8 bits"
+    ],
+    "answer": 3,
+    "explanation": "ASCII uses 7 bits, while EBCDIC uses 8 bits.",
+    "tags": [
+      "Computer Memory",
+      "Character Coding"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Register memory is located:",
+    "options": [
+      "Inside the CPU",
+      "On the hard disk",
+      "Inside the ROM chip",
+      "Inside the monitor"
+    ],
+    "answer": 0,
+    "explanation": "Register memory is located inside the CPU and is not part of main memory.",
+    "tags": [
+      "Computer Memory",
+      "Register Memory"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Registers are made up of electronic circuits called:",
+    "options": [
+      "Capacitors",
+      "Flip-Flops",
+      "Resistors",
+      "Diodes"
+    ],
+    "answer": 1,
+    "explanation": "Registers are made of electronic circuits called Flip-Flops.",
+    "tags": [
+      "Computer Memory",
+      "Flip-Flop"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "How many flip-flops are required to store 1 byte of data?",
+    "options": [
+      "8",
+      "4",
+      "1",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "1 Flip-Flop stores 1 bit, so 8 Flip-Flops = 8 Bits = 1 Byte.",
+    "tags": [
+      "Computer Memory",
+      "Flip-Flop"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Which register stores the address of the next instruction to be executed?",
+    "options": [
+      "Program Counter (PC)",
+      "Instruction Register (IR)",
+      "Accumulator (AC)",
+      "Data Register (DR)"
+    ],
+    "answer": 0,
+    "explanation": "The Program Counter stores the address of the next instruction to be executed.",
+    "tags": [
+      "Computer Memory",
+      "Types of Registers"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "In the operation 10 + 20 = 30, the result 30 is temporarily stored in the:",
+    "options": [
+      "Program Counter",
+      "Address Register",
+      "Accumulator",
+      "I/O Address Register"
+    ],
+    "answer": 2,
+    "explanation": "The Accumulator stores intermediate and final results generated by the CPU.",
+    "tags": [
+      "Computer Memory",
+      "Types of Registers"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Which 16-bit register stores the instruction currently being executed?",
+    "options": [
+      "Program Counter (PC)",
+      "Accumulator (AC)",
+      "Instruction Register (IR)",
+      "I/O Buffer Register"
+    ],
+    "answer": 2,
+    "explanation": "The Instruction Register (16-bit) stores the instruction currently being executed and sends it to the Control Unit.",
+    "tags": [
+      "Computer Memory",
+      "Types of Registers"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Read, Write and Interrupt signals are transferred through the:",
+    "options": [
+      "Address Bus",
+      "Data Bus",
+      "Memory Bus",
+      "Control Bus"
+    ],
+    "answer": 3,
+    "explanation": "The Control Bus transfers control signals such as Read, Write and Interrupt signals.",
+    "tags": [
+      "Computer Memory",
+      "Computer Buses"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Hard",
+    "question": "The Address Bus is generally:",
+    "options": [
+      "Bidirectional",
+      "Unidirectional",
+      "Multidirectional",
+      "Non-directional"
+    ],
+    "answer": 1,
+    "explanation": "Address Bus is generally unidirectional (CPU → Memory), while Data Bus is bidirectional.",
+    "tags": [
+      "Computer Memory",
+      "Computer Buses"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Easy",
+    "question": "Cache memory acts as a buffer between:",
+    "options": [
+      "CPU and RAM",
+      "RAM and Hard Disk",
+      "CPU and Keyboard",
+      "ROM and Hard Disk"
+    ],
+    "answer": 0,
+    "explanation": "Cache is a high-speed memory that acts as a buffer between the CPU and RAM.",
+    "tags": [
+      "Computer Memory",
+      "Cache Memory"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Computer Memory - Part 1",
+    "difficulty": "Medium",
+    "question": "Which cache level is the largest and is shared among processor cores?",
+    "options": [
+      "L1 Cache",
+      "L2 Cache",
+      "L3 Cache",
+      "L0 Cache"
+    ],
+    "answer": 2,
+    "explanation": "L3 Cache is the largest cache, shared among processor cores, and slower than L1 and L2.",
+    "tags": [
+      "Computer Memory",
+      "Types of Cache"
+    ]
+  }
+]

@@ -2089,16 +2089,16 @@
       "color": "#8b5cf6",
       "description": "MS Office, Internet, Networking, OS, AI Basics and Cyber Security.",
       "order": 6,
-      "count": 16,
-      "newest": "2026-12-11",
-      "totalSize": 54889356,
+      "count": 22,
+      "newest": "2026-12-22",
+      "totalSize": 74955899,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 8,
+          "count": 11,
           "chapters": [
             {
               "id": "01 - ਫੰਡਾਮੈਂਟਲਜ਼ ਆਫ ਕੰਪਿਊਟਰਸ (Computer Basics)",
@@ -2187,6 +2187,39 @@
                 }
               ],
               "pages": 13
+            },
+            {
+              "id": "09 - ਕੰਪਿਊਟਰ ਮੈਮੋਰੀ (Computer Memory)",
+              "name": "ਅਧਿਆਇ 9: ਕੰਪਿਊਟਰ ਮੈਮੋਰੀ (Computer Memory)",
+              "parts": [
+                {
+                  "file": "material-computer-memory-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
+            },
+            {
+              "id": "09A - ਮੁੱਖ ਮੈਮੋਰੀ (Primary Memory)",
+              "name": "ਅਧਿਆਇ 9A: ਮੁੱਖ ਮੈਮੋਰੀ (Primary Memory)",
+              "parts": [
+                {
+                  "file": "material-computer-primary-memory-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
+            },
+            {
+              "id": "09B - ਸੈਕੰਡਰੀ ਮੈਮੋਰੀ (Secondary Memory)",
+              "name": "ਅਧਿਆਇ 9B: ਸੈਕੰਡਰੀ ਮੈਮੋਰੀ (Secondary Memory)",
+              "parts": [
+                {
+                  "file": "material-computer-secondary-memory-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 17
             }
           ]
         },
@@ -2195,7 +2228,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 8,
+          "count": 11,
           "chapters": [
             {
               "id": "01 - Fundamentals of Computers",
@@ -2284,14 +2317,47 @@
                 }
               ],
               "pages": 12
+            },
+            {
+              "id": "09 - Computer Memory",
+              "name": "Chapter 9: Computer Memory",
+              "parts": [
+                {
+                  "file": "material-computer-memory-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 9
+            },
+            {
+              "id": "09A - Primary Memory",
+              "name": "Chapter 9A: Primary Memory",
+              "parts": [
+                {
+                  "file": "material-computer-primary-memory-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
+            },
+            {
+              "id": "09B - Secondary Memory",
+              "name": "Chapter 9B: Secondary Memory",
+              "parts": [
+                {
+                  "file": "material-computer-secondary-memory-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 14
             }
           ]
         }
       ],
-      "chapters": 16,
+      "chapters": 22,
       "counts": {
-        "en": 8,
-        "pa": 8
+        "en": 11,
+        "pa": 11
       },
       "pages": {
         "en": "study-computer.html",
@@ -3462,6 +3528,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 128,
+  "total": 134,
   "generatedBy": "scripts/study_material.py"
 }

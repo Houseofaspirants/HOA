@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ROM ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Read Only Memory",
+      "Random Only Memory",
+      "Read Output Memory",
+      "Rewritable Only Memory"
+    ],
+    "answer": 0,
+    "explanation": "ROM = Read Only Memory.",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ROM"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ROM ਨੂੰ ਰੀਡ ਓਨਲੀ ਮੈਮਰੀ ਕਿਉਂ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਇਸਨੂੰ ਸਿਰਫ਼ ਬੂਟਿੰਗ ਸਮੇਂ CPU ਹੀ ਪੜ੍ਹ ਸਕਦਾ ਹੈ",
+      "ਪੜ੍ਹਦੇ ਹੀ ਇਸਦਾ ਡਾਟਾ ਮਿਟ ਜਾਂਦਾ ਹੈ",
+      "ਇਹ ਸਿਰਫ਼ ਸਕ੍ਰੀਨ ਉੱਤੇ ਪੜ੍ਹਿਆ ਜਾਣ ਵਾਲਾ ਟੈਕਸਟ ਸਟੋਰ ਕਰਦੀ ਹੈ",
+      "ਰਵਾਇਤੀ ਤੌਰ 'ਤੇ ਇਸਦਾ ਡਾਟਾ ਸਿਰਫ਼ ਪੜ੍ਹਿਆ ਜਾ ਸਕਦਾ ਸੀ, ਯੂਜ਼ਰ ਇਸਨੂੰ ਬਦਲ ਨਹੀਂ ਸਕਦੇ ਸਨ"
+    ],
+    "answer": 3,
+    "explanation": "ਰਵਾਇਤੀ ਤੌਰ 'ਤੇ ROM ਦਾ ਡਾਟਾ ਸਿਰਫ਼ ਪੜ੍ਹਿਆ ਜਾ ਸਕਦਾ ਸੀ, ਯੂਜ਼ਰ ਬਦਲ ਨਹੀਂ ਸਕਦੇ ਸਨ; ਆਧੁਨਿਕ ROM ਸੀਮਤ ਰੀਰਾਈਟਿੰਗ ਦੀ ਆਗਿਆ ਦਿੰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ROM"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ਜਿਹੜੀ ਮੈਮਰੀ ਪਾਵਰ ਬੰਦ ਹੋਣ ਤੋਂ ਬਾਅਦ ਵੀ ਡਾਟਾ ਸੰਭਾਲ ਕੇ ਰੱਖਦੀ ਹੈ, ਉਸਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+      "ਵੋਲੇਟਾਈਲ ਮੈਮਰੀ",
+      "ਨਾਨ-ਵੋਲੇਟਾਈਲ ਮੈਮਰੀ",
+      "ਵਰਚੁਅਲ ਮੈਮਰੀ",
+      "ਬਫਰ ਮੈਮਰੀ"
+    ],
+    "answer": 1,
+    "explanation": "ਨਾਨ-ਵੋਲੇਟਾਈਲ ਮੈਮਰੀ ਪਾਵਰ ਬੰਦ ਹੋਣ ਤੋਂ ਬਾਅਦ ਵੀ ਡਾਟਾ ਸੰਭਾਲਦੀ ਹੈ, ਜਿਵੇਂ ਫ਼ੋਨ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਸੇਵ ਰਹਿੰਦੀਆਂ ਹਨ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਨਾਨ-ਵੋਲੇਟਾਈਲ ਮੈਮਰੀ"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "BIOS ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Binary Input Output System",
+      "Basic Integrated Operating System",
+      "Basic Input Output System",
+      "Basic Internal Output Setup"
+    ],
+    "answer": 2,
+    "explanation": "BIOS = Basic Input Output System.",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "BIOS"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "BIOS ਕਿਸ ਵਿੱਚ ਸਟੋਰ ਹੁੰਦਾ ਹੈ?",
+    "options": [
+      "RAM",
+      "ROM",
+      "ਕੈਸ਼ ਮੈਮਰੀ",
+      "ਰਜਿਸਟਰ"
+    ],
+    "answer": 1,
+    "explanation": "BIOS ਇੱਕ ਫਰਮਵੇਅਰ ਪ੍ਰੋਗਰਾਮ ਹੈ ਜੋ ROM ਵਿੱਚ ਸਟੋਰ ਹੁੰਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "BIOS"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "BIOS ਇੱਕ ________ ਪ੍ਰੋਗਰਾਮ ਹੈ।",
+    "options": [
+      "ਐਪਲੀਕੇਸ਼ਨ",
+      "ਫਰਮਵੇਅਰ",
+      "ਐਂਟੀਵਾਇਰਸ",
+      "ਕੰਪਾਈਲਰ"
+    ],
+    "answer": 1,
+    "explanation": "BIOS ਇੱਕ ਫਰਮਵੇਅਰ ਪ੍ਰੋਗਰਾਮ ਹੈ ਜੋ ROM ਵਿੱਚ ਸਟੋਰ ਹੁੰਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "BIOS"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ਕੰਪਿਊਟਰ ਚਾਲੂ ਕਰਨ 'ਤੇ ਕਿਹੜੀ ਮੈਮਰੀ ਸ਼ੁਰੂਆਤੀ (startup) ਹਦਾਇਤਾਂ ਦਿੰਦੀ ਹੈ?",
+    "options": [
+      "RAM",
+      "ਕੈਸ਼ ਮੈਮਰੀ",
+      "ROM",
+      "ਵਰਚੁਅਲ ਮੈਮਰੀ"
+    ],
+    "answer": 2,
+    "explanation": "ਕੰਪਿਊਟਰ ਚਾਲੂ ਹੋਣ 'ਤੇ ROM ਸ਼ੁਰੂਆਤੀ ਹਦਾਇਤਾਂ ਦਿੰਦੀ ਹੈ; ਇਸ ਵਿੱਚ ਬੂਟਿੰਗ ਲਈ ਲੋੜੀਂਦੀਆਂ ਹਦਾਇਤਾਂ ਹੁੰਦੀਆਂ ਹਨ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਬੂਟਿੰਗ ਪ੍ਰਕਿਰਿਆ"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "ਬੂਟਿੰਗ ਪ੍ਰਕਿਰਿਆ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+      "ਹਾਰਡਵੇਅਰ ਜਾਂਚ → OS ਦਾ RAM ਵਿੱਚ ਲੋਡ ਹੋਣਾ → BIOS ਚੱਲਦਾ ਹੈ → ਕੰਪਿਊਟਰ ਤਿਆਰ",
+      "OS ਦਾ RAM ਵਿੱਚ ਲੋਡ ਹੋਣਾ → BIOS ਚੱਲਦਾ ਹੈ → ਹਾਰਡਵੇਅਰ ਜਾਂਚ → ਕੰਪਿਊਟਰ ਤਿਆਰ",
+      "BIOS ਚੱਲਦਾ ਹੈ → ਹਾਰਡਵੇਅਰ ਜਾਂਚ → OS ਦਾ RAM ਵਿੱਚ ਲੋਡ ਹੋਣਾ → ਕੰਪਿਊਟਰ ਤਿਆਰ",
+      "BIOS ਚੱਲਦਾ ਹੈ → OS ਦਾ RAM ਵਿੱਚ ਲੋਡ ਹੋਣਾ → ਹਾਰਡਵੇਅਰ ਜਾਂਚ → ਕੰਪਿਊਟਰ ਤਿਆਰ"
+    ],
+    "answer": 2,
+    "explanation": "ਬੂਟਿੰਗ ਦੌਰਾਨ: BIOS ਚੱਲਦਾ ਹੈ, ਹਾਰਡਵੇਅਰ ਦੀ ਜਾਂਚ ਹੁੰਦੀ ਹੈ, OS RAM ਵਿੱਚ ਲੋਡ ਹੁੰਦਾ ਹੈ ਅਤੇ ਕੰਪਿਊਟਰ ਵਰਤੋਂ ਲਈ ਤਿਆਰ ਹੋ ਜਾਂਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਬੂਟਿੰਗ ਪ੍ਰਕਿਰਿਆ"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ BIOS ਦਾ ਕੰਮ ਹੈ?",
+    "options": [
+      "ਪ੍ਰੋਗਰਾਮਾਂ ਨੂੰ ਕੰਪਾਈਲ ਕਰਨਾ",
+      "DRAM ਦੇ ਕੈਪੇਸਿਟਰਾਂ ਨੂੰ ਰਿਫ੍ਰੈਸ਼ ਕਰਨਾ",
+      "UV ਰੋਸ਼ਨੀ ਨਾਲ EPROM ਮਿਟਾਉਣਾ",
+      "ਹਾਰਡਵੇਅਰ ਕੰਪੋਨੈਂਟਾਂ ਦੀ ਜਾਂਚ ਕਰਨਾ"
+    ],
+    "answer": 3,
+    "explanation": "BIOS ਦੇ ਕੰਮ: ਕੰਪਿਊਟਰ ਚਾਲੂ ਕਰਨਾ, ਹਾਰਡਵੇਅਰ ਜਾਂਚਣਾ, OS ਲੋਡ ਕਰਨਾ ਅਤੇ ਮੁੱਢਲੀਆਂ ਇਨਪੁੱਟ/ਆਊਟਪੁੱਟ ਕਿਰਿਆਵਾਂ ਕੰਟਰੋਲ ਕਰਨਾ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "BIOS"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ਫਰਮਵੇਅਰ ਕੀ ਹੈ?",
+    "options": [
+      "ਹਾਰਡਵੇਅਰ ਵਿੱਚ ਸਥਾਈ ਤੌਰ 'ਤੇ ਸ਼ਾਮਲ ਸਾਫਟਵੇਅਰ",
+      "ਸਾਫਟਵੇਅਰ ਵਿੱਚ ਅਸਥਾਈ ਤੌਰ 'ਤੇ ਸਟੋਰ ਹਾਰਡਵੇਅਰ",
+      "RAM ਵਿੱਚ ਸਟੋਰ ਅਸਥਾਈ ਡਾਟਾ",
+      "ਇੱਕ ਕਿਸਮ ਦਾ ਇਨਪੁੱਟ ਡਿਵਾਈਸ"
+    ],
+    "answer": 0,
+    "explanation": "ਫਰਮਵੇਅਰ ਉਹ ਸਾਫਟਵੇਅਰ ਹੈ ਜੋ ਹਾਰਡਵੇਅਰ ਵਿੱਚ ਸਥਾਈ ਤੌਰ 'ਤੇ ਸ਼ਾਮਲ (embedded) ਹੁੰਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਫਰਮਵੇਅਰ"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ਫਰਮਵੇਅਰ ਹਾਰਡਵੇਅਰ ਨੂੰ ਕਿਸ ਨਾਲ ਸੰਚਾਰ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ?",
+    "options": [
+      "ਸਿਰਫ਼ ਪਾਵਰ ਸਪਲਾਈ ਨਾਲ",
+      "ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਅਤੇ ਹੋਰ ਡਿਵਾਈਸਾਂ ਨਾਲ",
+      "ਸਿਰਫ਼ ਯੂਜ਼ਰ ਨਾਲ",
+      "ਸਿਰਫ਼ ਇੰਟਰਨੈੱਟ ਨਾਲ"
+    ],
+    "answer": 1,
+    "explanation": "ਫਰਮਵੇਅਰ ਹਾਰਡਵੇਅਰ ਨੂੰ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਅਤੇ ਹੋਰ ਡਿਵਾਈਸਾਂ ਨਾਲ ਸੰਚਾਰ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਫਰਮਵੇਅਰ"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "ਕਿਹੜੀ ਸਭ ਤੋਂ ਪੁਰਾਣੀ ROM ਤਕਨੀਕ ਹੈ ਜੋ ਨਿਰਮਾਣ ਸਮੇਂ ਪ੍ਰੋਗਰਾਮ ਕੀਤੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਬਦਲੀ ਨਹੀਂ ਜਾ ਸਕਦੀ?",
+    "options": [
+      "MROM (ਮਾਸਕਡ ROM)",
+      "PROM",
+      "EPROM",
+      "ਫਲੈਸ਼ ROM"
+    ],
+    "answer": 0,
+    "explanation": "MROM ਸਭ ਤੋਂ ਪੁਰਾਣੀ ROM ਤਕਨੀਕ ਹੈ, ਜੋ ਨਿਰਮਾਣ ਸਮੇਂ ਪ੍ਰੋਗਰਾਮ ਹੁੰਦੀ ਹੈ ਅਤੇ ਬਦਲੀ ਨਹੀਂ ਜਾ ਸਕਦੀ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ROM ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "PROM ਨੂੰ ਹੋਰ ਕਿਸ ਨਾਮ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਅਲਟ੍ਰਾਵਾਇਲਟ ਇਰੇਜ਼ੇਬਲ ਮੈਮਰੀ",
+      "ਇਲੈਕਟ੍ਰੀਕਲੀ ਰੀਰਾਈਟੇਬਲ ਮੈਮਰੀ",
+      "ਵਨ-ਟਾਈਮ ਪ੍ਰੋਗਰਾਮੇਬਲ (OTP) ਮੈਮਰੀ",
+      "ਬਲਾਕ ਇਰੇਜ਼ੇਬਲ ਮੈਮਰੀ"
+    ],
+    "answer": 2,
+    "explanation": "PROM ਖਾਲੀ ਬਣਦੀ ਹੈ, ਯੂਜ਼ਰ ਇਸਨੂੰ ਇੱਕ ਵਾਰ ਪ੍ਰੋਗਰਾਮ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਇਸਨੂੰ ਵਨ-ਟਾਈਮ ਪ੍ਰੋਗਰਾਮੇਬਲ (OTP) ਮੈਮਰੀ ਵੀ ਕਹਿੰਦੇ ਹਨ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ROM ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "PROM ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Programmable Read Only Memory",
+      "Permanent Read Only Memory",
+      "Primary Read Only Memory",
+      "Protected Read Only Memory"
+    ],
+    "answer": 0,
+    "explanation": "PROM = Programmable Read Only Memory.",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ROM ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "RFID ਟੈਗ, ਮੈਡੀਕਲ ਉਪਕਰਣ ਅਤੇ ਗੇਮਿੰਗ ਕੰਸੋਲ ਕਿਸ ਕਿਸਮ ਦੀ ROM ਦੀਆਂ ਵਰਤੋਂ ਵਜੋਂ ਦਰਸਾਏ ਗਏ ਹਨ?",
+    "options": [
+      "EPROM",
+      "MROM",
+      "EEPROM",
+      "PROM"
+    ],
+    "answer": 3,
+    "explanation": "PROM ਦੀ ਵਰਤੋਂ ਮੋਬਾਈਲ ਫ਼ੋਨਾਂ, ਮੈਡੀਕਲ ਉਪਕਰਣਾਂ, RFID ਟੈਗਾਂ ਅਤੇ ਗੇਮਿੰਗ ਕੰਸੋਲਾਂ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ROM ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "EPROM ਨੂੰ ਕਿਸ ਦੀ ਮਦਦ ਨਾਲ ਮਿਟਾਇਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਬਿਜਲੀ",
+      "ਚੁੰਬਕੀ ਖੇਤਰ",
+      "ਅਲਟ੍ਰਾਵਾਇਲਟ (UV) ਰੋਸ਼ਨੀ",
+      "ਇਨਫ੍ਰਾਰੈੱਡ ਰੋਸ਼ਨੀ"
+    ],
+    "answer": 2,
+    "explanation": "EPROM ਨੂੰ ਅਲਟ੍ਰਾਵਾਇਲਟ (UV) ਰੋਸ਼ਨੀ ਨਾਲ ਮਿਟਾ ਕੇ ਦੁਬਾਰਾ ਪ੍ਰੋਗਰਾਮ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ROM ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "EPROM ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Electrically Programmable Read Only Memory",
+      "Extended Programmable Read Only Memory",
+      "Erasable Permanent Read Only Memory",
+      "Erasable Programmable Read Only Memory"
+    ],
+    "answer": 3,
+    "explanation": "EPROM = Erasable Programmable Read Only Memory.",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ROM ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "EEPROM ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "Extended Erasable Programmable Read Only Memory",
+      "Electrically Encoded Programmable Read Only Memory",
+      "Electrically Erasable Programmable Read Only Memory",
+      "Easily Erasable Programmable Read Only Memory"
+    ],
+    "answer": 2,
+    "explanation": "EEPROM = Electrically Erasable Programmable Read Only Memory.",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ROM ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "ਕਿਹੜੀ ROM ਬਿਜਲੀ ਨਾਲ ਮਿਟਾਈ ਜਾ ਸਕਦੀ ਹੈ, ਇਸਨੂੰ UV ਰੋਸ਼ਨੀ ਦੀ ਲੋੜ ਨਹੀਂ ਅਤੇ ਹਜ਼ਾਰਾਂ ਵਾਰ ਦੁਬਾਰਾ ਲਿਖੀ ਜਾ ਸਕਦੀ ਹੈ?",
+    "options": [
+      "EPROM",
+      "EEPROM",
+      "PROM",
+      "MROM"
+    ],
+    "answer": 1,
+    "explanation": "EEPROM ਬਿਜਲੀ ਨਾਲ ਮਿਟਾਈ ਜਾ ਸਕਦੀ ਹੈ, UV ਰੋਸ਼ਨੀ ਦੀ ਲੋੜ ਨਹੀਂ ਅਤੇ ਇਹ ਹਜ਼ਾਰਾਂ ਵਾਰ ਦੁਬਾਰਾ ਲਿਖੀ ਜਾ ਸਕਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ROM ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ਫਲੈਸ਼ ROM ਕਿਸ ਦਾ ਉੱਨਤ ਰੂਪ ਹੈ?",
+    "options": [
+      "PROM",
+      "EEPROM",
+      "MROM",
+      "SRAM"
+    ],
+    "answer": 1,
+    "explanation": "ਫਲੈਸ਼ ROM, EEPROM ਦਾ ਉੱਨਤ ਰੂਪ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਫਲੈਸ਼ ROM"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Hard",
+    "question": "ਫਲੈਸ਼ ROM, EEPROM ਨਾਲੋਂ ਬਹੁਤ ਤੇਜ਼ ਕਿਉਂ ਹੈ?",
+    "options": [
+      "ਫਲੈਸ਼ ROM ਨੂੰ UV ਰੋਸ਼ਨੀ ਨਾਲ ਮਿਟਾਇਆ ਜਾਂਦਾ ਹੈ, ਜਦਕਿ EEPROM ਬਿਜਲੀ ਵਰਤਦੀ ਹੈ",
+      "ਫਲੈਸ਼ ROM ਨੂੰ ਕਦੇ ਮਿਟਾਉਣ ਦੀ ਲੋੜ ਨਹੀਂ ਪੈਂਦੀ",
+      "ਫਲੈਸ਼ ROM ਕੈਪੇਸਿਟਰਾਂ ਦੀ ਵਰਤੋਂ ਨਾਲ ਡਾਟਾ ਸਟੋਰ ਕਰਦੀ ਹੈ",
+      "ਫਲੈਸ਼ ROM ਇੱਕ ਵਾਰ ਵਿੱਚ ਡਾਟਾ ਦਾ ਪੂਰਾ ਬਲਾਕ ਮਿਟਾਉਂਦੀ ਹੈ, ਜਦਕਿ EEPROM ਇੱਕ ਵਾਰ ਵਿੱਚ 1 ਬਾਈਟ"
+    ],
+    "answer": 3,
+    "explanation": "EEPROM ਇੱਕ ਵਾਰ ਵਿੱਚ 1 ਬਾਈਟ ਮਿਟਾਉਂਦੀ ਹੈ ਜਦਕਿ ਫਲੈਸ਼ ROM ਪੂਰਾ ਬਲਾਕ, ਇਸ ਲਈ ਫਲੈਸ਼ ROM ਬਹੁਤ ਤੇਜ਼ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਫਲੈਸ਼ ROM"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ਅੱਜ ਸਭ ਤੋਂ ਵੱਧ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ROM ਕਿਹੜੀ ਹੈ?",
+    "options": [
+      "MROM",
+      "PROM",
+      "EPROM",
+      "ਫਲੈਸ਼ ROM"
+    ],
+    "answer": 3,
+    "explanation": "ਫਲੈਸ਼ ROM ਅੱਜ ਸਭ ਤੋਂ ਵੱਧ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ROM ਹੈ (ਸਮਾਰਟਫ਼ੋਨ, SSD, ਪੈੱਨ ਡਰਾਈਵ, ਮੈਮਰੀ ਕਾਰਡ)।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ਫਲੈਸ਼ ROM"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "BIOS ਸਟੋਰੇਜ ਅਤੇ ਐਮਬੈੱਡਡ ਸਿਸਟਮਾਂ ਲਈ ਕਿਹੜੀ ਕਿਸਮ ਦੀ ROM ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+      "EEPROM",
+      "MROM",
+      "PROM",
+      "EPROM"
+    ],
+    "answer": 0,
+    "explanation": "EEPROM ਦੀ ਵਰਤੋਂ: BIOS ਸਟੋਰੇਜ ਅਤੇ ਐਮਬੈੱਡਡ ਸਿਸਟਮ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "ROM ਦੀਆਂ ਕਿਸਮਾਂ"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Medium",
+    "question": "RAM ਅਤੇ ROM ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+    "options": [
+      "ROM, RAM ਨਾਲੋਂ ਤੇਜ਼ ਹੈ",
+      "RAM, ROM ਨਾਲੋਂ ਤੇਜ਼ ਹੈ",
+      "ROM ਵੋਲੇਟਾਈਲ ਹੈ",
+      "RAM ਡਾਟਾ ਸਥਾਈ ਤੌਰ 'ਤੇ ਸਟੋਰ ਕਰਦੀ ਹੈ"
+    ],
+    "answer": 1,
+    "explanation": "RAM ਬਨਾਮ ROM ਸਾਰਣੀ ਅਨੁਸਾਰ RAM ਤੇਜ਼ ਹੈ; ROM ਹੌਲੀ ਅਤੇ ਨਾਨ-ਵੋਲੇਟਾਈਲ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "RAM ਬਨਾਮ ROM"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Primary Memory - Part 2",
+    "difficulty": "Easy",
+    "question": "ROM ਮੁੱਖ ਤੌਰ 'ਤੇ ਕਿਸ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+      "ਬੂਟਿੰਗ ਅਤੇ ਫਰਮਵੇਅਰ ਲਈ",
+      "ਪ੍ਰੋਗਰਾਮ ਚਲਾਉਣ ਲਈ",
+      "ਅਣ-ਸੇਵ ਡਾਟਾ ਦੀ ਅਸਥਾਈ ਸਟੋਰੇਜ ਲਈ",
+      "CPU ਦੇ ਵਿਚਕਾਰਲੇ ਨਤੀਜੇ ਸਟੋਰ ਕਰਨ ਲਈ"
+    ],
+    "answer": 0,
+    "explanation": "ROM ਬੂਟਿੰਗ ਅਤੇ ਫਰਮਵੇਅਰ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ, ਜਦਕਿ RAM ਪ੍ਰੋਗਰਾਮ ਚਲਾਉਣ ਲਈ।",
+    "tags": [
+      "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+      "RAM ਬਨਾਮ ROM"
+    ]
+  }
+]
