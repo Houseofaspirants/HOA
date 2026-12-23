@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1320,
-  "edges": 11705,
+  "nodes": 1329,
+  "edges": 11800,
   "silos": 35,
   "clusters": 310,
   "pillars": 34
@@ -446,6 +446,20 @@
    "exams": [],
    "tags": [
     "b-ed"
+   ],
+   "hub": "archives.html"
+  },
+  {
+   "id": "archive-tag-beginner-guide.html",
+   "url": "/archive-tag-beginner-guide.html",
+   "type": "archive",
+   "template": "",
+   "title": "beginner guide",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "beginner-guide"
    ],
    "hub": "archives.html"
   },
@@ -1202,6 +1216,20 @@
    "exams": [],
    "tags": [
     "functional-manager"
+   ],
+   "hub": "archives.html"
+  },
+  {
+   "id": "archive-tag-government-exams.html",
+   "url": "/archive-tag-government-exams.html",
+   "type": "archive",
+   "template": "",
+   "title": "government exams",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "government-exams"
    ],
    "hub": "archives.html"
   },
@@ -2214,6 +2242,20 @@
    "hub": "archives.html"
   },
   {
+   "id": "archive-tag-punjab-government-jobs.html",
+   "url": "/archive-tag-punjab-government-jobs.html",
+   "type": "archive",
+   "template": "",
+   "title": "punjab government jobs",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "punjab-government-jobs"
+   ],
+   "hub": "archives.html"
+  },
+  {
    "id": "archive-tag-punjab-history.html",
    "url": "/archive-tag-punjab-history.html",
    "type": "archive",
@@ -2588,6 +2630,20 @@
    "exams": [],
    "tags": [
     "sevadar"
+   ],
+   "hub": "archives.html"
+  },
+  {
+   "id": "archive-tag-sitting-time.html",
+   "url": "/archive-tag-sitting-time.html",
+   "type": "archive",
+   "template": "",
+   "title": "sitting time",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "sitting-time"
    ],
    "hub": "archives.html"
   },
@@ -3889,6 +3945,38 @@
     "exam motivation",
     "study routine",
     "government job"
+   ],
+   "hub": "blogs.html"
+  },
+  {
+   "id": "blog-start-government-exam-preparation-from-zero",
+   "url": "/blog-start-government-exam-preparation-from-zero",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "blog-start-government-exam-preparation-from-zero.html",
+   "url": "/blog-start-government-exam-preparation-from-zero.html",
+   "type": "blogs",
+   "template": "exam-analysis",
+   "title": "How to Start Government Exam Preparation From Zero",
+   "lang": "en",
+   "subjects": [],
+   "exams": [
+    "Punjab Police Sub Inspector"
+   ],
+   "tags": [
+    "beginner guide",
+    "syllabus",
+    "sitting time",
+    "government exams",
+    "punjab government jobs"
    ],
    "hub": "blogs.html"
   },
@@ -5494,6 +5582,18 @@
    "id": "exam-upsc.html",
    "url": "/exam-upsc.html",
    "type": "exam-hub",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "exams",
+   "url": "/exams",
+   "type": "page",
    "template": "",
    "title": "",
    "lang": "en",
@@ -11933,6 +12033,38 @@
     "exam motivation",
     "study routine",
     "government job"
+   ],
+   "hub": "blogs.html"
+  },
+  {
+   "id": "pa/blog-start-government-exam-preparation-from-zero",
+   "url": "/pa/blog-start-government-exam-preparation-from-zero",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "url": "/pa/blog-start-government-exam-preparation-from-zero.html",
+   "type": "blogs",
+   "template": "exam-analysis",
+   "title": "ਸਰਕਾਰੀ ਪੇਪਰ ਦੀ ਤਿਆਰੀ ਜ਼ੀਰੋ ਤੋਂ ਕਿਵੇਂ ਸ਼ੁਰੂ ਕਰੀਏ",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [
+    "Punjab Police Sub Inspector"
+   ],
+   "tags": [
+    "beginner guide",
+    "syllabus",
+    "sitting time",
+    "government exams",
+    "punjab government jobs"
    ],
    "hub": "blogs.html"
   },
@@ -20149,6 +20281,12 @@
   },
   {
    "from": "archive-category-study-plans.html",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-study-plans.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -20743,6 +20881,48 @@
   },
   {
    "from": "archive-tag-b-ed.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-beginner-guide.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-beginner-guide.html",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-beginner-guide.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-beginner-guide.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-beginner-guide.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-beginner-guide.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-beginner-guide.html",
    "to": "study-material.html",
    "rel": "contextual",
    "weight": 1
@@ -23461,6 +23641,48 @@
   },
   {
    "from": "archive-tag-functional-manager.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-government-exams.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-government-exams.html",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-government-exams.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-government-exams.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-government-exams.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-government-exams.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-government-exams.html",
    "to": "study-material.html",
    "rel": "contextual",
    "weight": 1
@@ -26820,6 +27042,48 @@
    "weight": 1
   },
   {
+   "from": "archive-tag-punjab-government-jobs.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-government-jobs.html",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-government-jobs.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-government-jobs.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-government-jobs.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-government-jobs.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-punjab-government-jobs.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
    "from": "archive-tag-punjab-history.html",
    "to": "archives.html",
    "rel": "contextual",
@@ -27967,6 +28231,48 @@
   },
   {
    "from": "archive-tag-sevadar.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-sitting-time.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-sitting-time.html",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-sitting-time.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-sitting-time.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-sitting-time.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-sitting-time.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-sitting-time.html",
    "to": "study-material.html",
    "rel": "contextual",
    "weight": 1
@@ -28622,6 +28928,12 @@
   {
    "from": "archive-tag-syllabus.html",
    "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-syllabus.html",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -29551,6 +29863,12 @@
   },
   {
    "from": "archives.html",
+   "to": "archive-tag-beginner-guide.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "archive-tag-bijli-saz.html",
    "rel": "contextual",
    "weight": 1
@@ -29870,6 +30188,12 @@
   {
    "from": "archives.html",
    "to": "archive-tag-functional-manager.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "archive-tag-government-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30307,6 +30631,12 @@
   },
   {
    "from": "archives.html",
+   "to": "archive-tag-punjab-government-jobs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "archive-tag-punjab-history.html",
    "rel": "contextual",
    "weight": 1
@@ -30464,6 +30794,12 @@
   {
    "from": "archives.html",
    "to": "archive-tag-sevadar.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "archive-tag-sitting-time.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30794,6 +31130,12 @@
   {
    "from": "archives.html",
    "to": "blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -32198,6 +32540,12 @@
   {
    "from": "archives.html",
    "to": "pa/blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "pa/blog-start-government-exam-preparation-from-zero.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -34663,13 +35011,13 @@
   },
   {
    "from": "blog-how-to-stop-forgetting-in-exams.html",
-   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-read-in-your-mother-tongue.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-how-to-stop-forgetting-in-exams.html",
-   "to": "blog-read-in-your-mother-tongue.html",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -36157,7 +36505,7 @@
   },
   {
    "from": "blog-punjab-police-asi-2027-preparation-roadmap.html",
-   "to": "blog-social-media-during-exam-preparation.html",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -37345,13 +37693,13 @@
   },
   {
    "from": "blog-social-media-during-exam-preparation.html",
-   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "to": "blog-social-media-during-exam-preparation",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-social-media-during-exam-preparation.html",
-   "to": "blog-social-media-during-exam-preparation",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -37461,6 +37809,174 @@
    "from": "blog-social-media-during-exam-preparation.html",
    "to": "live-sessions.html",
    "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "archive-tag-beginner-guide.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "archive-tag-government-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "archive-tag-sitting-time.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "archive-tag-syllabus.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "author-gurpreet-singh.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "blog-punjab-police-asi-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "blog-start-government-exam-preparation-from-zero",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "blogs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "exams",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "pyq",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "study-material",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "blog-how-to-stop-forgetting-in-exams.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "blog-which-stream-after-10th-for-government-jobs.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "exams/psssb-labour-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-start-government-exam-preparation-from-zero.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "related-strategy",
    "weight": 1
   },
   {
@@ -38089,6 +38605,12 @@
   },
   {
    "from": "blogs.html",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blogs.html",
    "to": "blog-study-with-a-job.html",
    "rel": "contextual",
    "weight": 1
@@ -38270,6 +38792,12 @@
   {
    "from": "blogs.html",
    "to": "pa/blog-social-media-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blogs.html",
+   "to": "pa/blog-start-government-exam-preparation-from-zero.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68713,6 +69241,12 @@
   },
   {
    "from": "pa/blog-how-to-stop-forgetting-in-exams.html",
+   "to": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-how-to-stop-forgetting-in-exams.html",
    "to": "blog-plan-b-for-government-job-aspirants.html",
    "rel": "related-pdf",
    "weight": 1
@@ -70465,6 +70999,12 @@
   },
   {
    "from": "pa/blog-punjab-police-constable-2027-preparation-roadmap.html",
+   "to": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-constable-2027-preparation-roadmap.html",
    "to": "pa/exams/punjab-police-constable",
    "rel": "contextual",
    "weight": 1
@@ -71595,6 +72135,168 @@
    "from": "pa/blog-social-media-during-exam-preparation.html",
    "to": "live-sessions.html",
    "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "archive-tag-beginner-guide.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "archive-tag-government-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "archive-tag-sitting-time.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "archive-tag-syllabus.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "author-gurpreet-singh.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "blog-start-government-exam-preparation-from-zero.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "blogs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "exams",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/blog-punjab-police-constable-2027-preparation-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/blog-start-government-exam-preparation-from-zero",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pyq",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "study-material",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/blog-how-to-stop-forgetting-in-exams.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/exams/psssb-labour-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-start-government-exam-preparation-from-zero.html",
+   "to": "pa/exams/upsc-cse.html",
+   "rel": "related-strategy",
    "weight": 1
   },
   {

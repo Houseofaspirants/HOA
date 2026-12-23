@@ -48,7 +48,7 @@
       "url": "https://houseofaspirants.in/blogs",
       "title": "Topper's Diary - Punjab Police SI Tips | House of Aspirants",
       "description": "Topper's Diary by Punjab Police SI Rank 2 (713/800): timetable, revision, current affairs, mock tests, fitness and mindset that took me from 613 to 713.",
-      "count": 60
+      "count": 62
     },
     {
       "collection": "expected-mcqs",
@@ -293,6 +293,13 @@
       "url": "https://houseofaspirants.in/archive-tag-b-ed",
       "title": "b.ed | House of Aspirants",
       "description": "Every document tagged b.ed on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab competitive exams,",
+      "noindex": true
+    },
+    {
+      "file": "archive-tag-beginner-guide.html",
+      "url": "https://houseofaspirants.in/archive-tag-beginner-guide",
+      "title": "beginner guide | House of Aspirants",
+      "description": "Every document tagged beginner guide on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab Read",
       "noindex": true
     },
     {
@@ -666,6 +673,13 @@
       "url": "https://houseofaspirants.in/archive-tag-functional-manager",
       "title": "functional manager | House of Aspirants",
       "description": "Every document tagged functional manager on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab Read",
+      "noindex": true
+    },
+    {
+      "file": "archive-tag-government-exams.html",
+      "url": "https://houseofaspirants.in/archive-tag-government-exams",
+      "title": "government exams | House of Aspirants",
+      "description": "Every document tagged government exams on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab Read",
       "noindex": true
     },
     {
@@ -1163,6 +1177,13 @@
       "noindex": true
     },
     {
+      "file": "archive-tag-punjab-government-jobs.html",
+      "url": "https://houseofaspirants.in/archive-tag-punjab-government-jobs",
+      "title": "punjab government jobs | House of Aspirants",
+      "description": "Every document tagged punjab government jobs on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab",
+      "noindex": true
+    },
+    {
       "file": "archive-tag-punjab-history.html",
       "url": "https://houseofaspirants.in/archive-tag-punjab-history",
       "title": "punjab history | House of Aspirants",
@@ -1345,6 +1366,13 @@
       "url": "https://houseofaspirants.in/archive-tag-sevadar",
       "title": "sevadar | House of Aspirants",
       "description": "Every document tagged sevadar on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab competitive Read",
+      "noindex": true
+    },
+    {
+      "file": "archive-tag-sitting-time.html",
+      "url": "https://houseofaspirants.in/archive-tag-sitting-time",
+      "title": "sitting time | House of Aspirants",
+      "description": "Every document tagged sitting time on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab competitive",
       "noindex": true
     },
     {
@@ -3267,6 +3295,38 @@
         "lang": "pa",
         "file": "pa/blog-social-media-during-exam-preparation.html",
         "url": "https://houseofaspirants.in/pa/blog-social-media-during-exam-preparation"
+      }
+    },
+    {
+      "collection": "blogs",
+      "file": "blog-start-government-exam-preparation-from-zero.html",
+      "url": "https://houseofaspirants.in/blog-start-government-exam-preparation-from-zero",
+      "title": "How to Start Government Exam Preparation From Zero",
+      "description": "New to Punjab or central government exams? Choose one exam, put its syllabus on your wall, clear the basics, grow your sitting time and plan 30 days.",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "subjects": [],
+      "tags": [
+        "beginner guide",
+        "syllabus",
+        "sitting time",
+        "government exams",
+        "punjab government jobs"
+      ],
+      "exams": [
+        "Punjab Police Sub Inspector"
+      ],
+      "readingMinutes": 5,
+      "lang": "en",
+      "featured": false,
+      "path": "content/blogs/start-government-exam-preparation-from-zero.md",
+      "category": "study-plans",
+      "author": "Gurpreet Singh",
+      "difficulty": "Beginner",
+      "alt": {
+        "lang": "pa",
+        "file": "pa/blog-start-government-exam-preparation-from-zero.html",
+        "url": "https://houseofaspirants.in/pa/blog-start-government-exam-preparation-from-zero"
       }
     },
     {
@@ -11716,6 +11776,38 @@
         "lang": "en",
         "file": "blog-social-media-during-exam-preparation.html",
         "url": "https://houseofaspirants.in/blog-social-media-during-exam-preparation"
+      }
+    },
+    {
+      "collection": "blogs",
+      "file": "pa/blog-start-government-exam-preparation-from-zero.html",
+      "url": "https://houseofaspirants.in/pa/blog-start-government-exam-preparation-from-zero",
+      "title": "ਸਰਕਾਰੀ ਪੇਪਰ ਦੀ ਤਿਆਰੀ ਜ਼ੀਰੋ ਤੋਂ ਕਿਵੇਂ ਸ਼ੁਰੂ ਕਰੀਏ",
+      "description": "ਪੰਜਾਬ ਜਾਂ ਕੇਂਦਰ ਦੇ ਸਰਕਾਰੀ ਪੇਪਰ ਦੀ ਤਿਆਰੀ ਪਹਿਲੀ ਵਾਰ ਸ਼ੁਰੂ ਕਰ ਰਹੇ ਹੋ? ਪੇਪਰ ਚੁਣਨਾ, ਸਿਲੇਬਸ ਕੰਧ 'ਤੇ ਲਾਉਣਾ, ਬੇਸਿਕਸ, ਬੈਠਣ ਦਾ ਸਮਾਂ ਵਧਾਉਣਾ ਅਤੇ ਪਹਿਲੇ 30 ਦਿਨ।",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "subjects": [],
+      "tags": [
+        "beginner guide",
+        "syllabus",
+        "sitting time",
+        "government exams",
+        "punjab government jobs"
+      ],
+      "exams": [
+        "Punjab Police Sub Inspector"
+      ],
+      "readingMinutes": 5,
+      "lang": "pa",
+      "featured": false,
+      "path": "content/blogs/start-government-exam-preparation-from-zero.pa.md",
+      "category": "study-plans",
+      "author": "Gurpreet Singh",
+      "difficulty": "Beginner",
+      "alt": {
+        "lang": "en",
+        "file": "blog-start-government-exam-preparation-from-zero.html",
+        "url": "https://houseofaspirants.in/blog-start-government-exam-preparation-from-zero"
       }
     },
     {
@@ -21538,7 +21630,7 @@
     "strategy": 118,
     "sessions": 2,
     "recruitment": 18,
-    "blogs": 60,
+    "blogs": 62,
     "news": 0,
     "announcements": 0,
     "expected-mcqs": 0,

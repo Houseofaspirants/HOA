@@ -45,6 +45,7 @@
 /archive-tag-assistant-sub-inspector
 /archive-tag-aviation
 /archive-tag-b-ed
+/archive-tag-beginner-guide
 /archive-tag-bijli-saz
 /archive-tag-blood-relations
 /archive-tag-boats-and-streams
@@ -114,6 +115,7 @@
 /archive-tag-forester
 /archive-tag-functional-manager
 /archive-tag-fundamental-rights
+/archive-tag-government-exams
 /archive-tag-government-job
 /archive-tag-gram-sewak
 /archive-tag-grammar
@@ -208,6 +210,7 @@
 /archive-tag-punjab-and-haryana-high-court
 /archive-tag-punjab-civil-services
 /archive-tag-punjab-gk
+/archive-tag-punjab-government-jobs
 /archive-tag-punjab-history
 /archive-tag-punjab-patwari
 /archive-tag-punjab-pcs
@@ -244,6 +247,7 @@
 /archive-tag-sikh-empire
 /archive-tag-sikh-misls
 /archive-tag-sikh-takhts
+/archive-tag-sitting-time
 /archive-tag-sleep
 /archive-tag-social-media
 /archive-tag-social-security-women-and-child
@@ -319,6 +323,7 @@
 /blog-should-you-apply-for-every-government-exam
 /blog-sleep-during-exam-preparation
 /blog-social-media-during-exam-preparation
+/blog-start-government-exam-preparation-from-zero
 /blog-study-in-90-minute-shifts
 /blog-study-with-a-job
 /blog-weak-student-to-rank-2
@@ -1374,6 +1379,7 @@
 /pa/blog-should-you-apply-for-every-government-exam
 /pa/blog-sleep-during-exam-preparation
 /pa/blog-social-media-during-exam-preparation
+/pa/blog-start-government-exam-preparation-from-zero
 /pa/blog-study-in-90-minute-shifts
 /pa/blog-study-with-a-job
 /pa/blog-weak-student-to-rank-2
