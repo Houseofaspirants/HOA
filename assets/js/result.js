@@ -375,7 +375,7 @@
     x.font = `700 30px ${FONT}`; x.textBaseline = "alphabetic";
     x.fillText("HOUSE OF ASPIRANTS", 150, 118);
     // logo tile
-    const logo = await loadImg("assets/img/logo-mark.png");
+    const logo = await loadImg("assets/img/icon-512.png");
     if (logo) {
       x.save();
       const lx = S - 80 - 170, ly = 64, ls = 170, rr = 26;

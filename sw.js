@@ -13,7 +13,7 @@
  * skipWaiting() and activate clients.claim(), so the new worker takes over
  * that same visit; nothing reloads the page, so there is no reload loop.
  * ========================================================================== */
-const VERSION = "hoa-v138";
+const VERSION = "hoa-v139";
 const SHELL = `${VERSION}-shell`;
 const DATA = `${VERSION}-data`;
 
@@ -103,6 +103,7 @@ const SHELL_FILES = [
   "./data/study-manifest.json",
   "./assets/img/logo-mark.png",
   "./assets/img/logo-sm.png",
+  "./assets/img/logo-sm-dark.png",
   "./assets/img/favicon-32.png",
   "./assets/img/icon-180.png",
   "./assets/img/icon-192.png",

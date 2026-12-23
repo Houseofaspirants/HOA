@@ -16,15 +16,16 @@
   <rect width="1200" height="630" fill="#04050a"/>
   <rect width="1200" height="630" fill="url(#glow)"/>
 
-  <!-- The logo: emblem only -->
-  <image href="logo-mark.png" xlink:href="logo-mark.png"
-         x="700" y="70" width="470" height="470" preserveAspectRatio="xMidYMid meet"/>
+  <!-- The logo: the app-icon tile (icon-512.png) -->
+  <clipPath id="tile"><rect x="755" y="145" width="340" height="340" rx="74"/></clipPath>
+  <image href="icon-512.png" xlink:href="icon-512.png" clip-path="url(#tile)"
+         x="755" y="145" width="340" height="340" preserveAspectRatio="xMidYMid meet"/>
 
   <!-- Brand name + tagline -->
   <g font-family="Helvetica, Arial, sans-serif">
     <rect x="80" y="132" width="70" height="3" fill="url(#gold)"/>
     <text x="166" y="140" font-size="19" font-weight="700" letter-spacing="5"
-          fill="#f0c14b">LEARNING PLATFORM</text>
+          fill="#f0c14b">FREE LEARNING PLATFORM</text>
 
     <text x="80" y="238" font-size="56" font-weight="800" letter-spacing="1"
           fill="#ffffff">HOUSE OF</text>

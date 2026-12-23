@@ -39,7 +39,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = ROOT / "assets" / "img" / "og"
 FONTS = ROOT / "scripts" / "fonts"
-VERSION = "og-1"                      # bump to redraw every card
+VERSION = "og-2"                      # bump to redraw every card
 W, H = 1200, 630
 
 NAVY = (11, 15, 25)
@@ -155,7 +155,7 @@ LOGO = None
 def logo():
     global LOGO
     if LOGO is None:
-        src = Image.open(ROOT / "assets" / "img" / "logo-mark.png").convert("RGBA")
+        src = Image.open(ROOT / "assets" / "img" / "icon-512.png").convert("RGBA")
         src = src.resize((300, 300), Image.LANCZOS)
         # an app-icon tile: rounded corners and a thin light edge, so the
         # flat indigo tile reads as a deliberate frame on the glow

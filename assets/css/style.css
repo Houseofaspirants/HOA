@@ -512,12 +512,11 @@ a.ilink:hover { text-decoration-thickness: 3px; }
 /* max-width:none keeps the mark square on narrow desktop windows: without it
    the brand row squeezes the image (38x38 -> 36x38) and the aspect ratio no
    longer matches. The word beside it is what gives way, not the logo. */
-/* BURST HOUSE: a solid house in eight orange rays, drawn on a transparent
-   ground (assets/img/logo.svg -> logo-sm.png). Dark mode turns the house
-   white: invert flips the ink, and the half-turn of hue puts the orange rays
-   back where they were. */
+/* The mark: an indigo "A" that is also a house, with an amber sun in its door,
+   on a transparent ground (assets/img/logo.svg -> logo-sm.png). Dark mode
+   swaps in the lighter indigo drawing, logo-sm-dark.png. */
 .brand-logo { width: 40px; height: 40px; flex: none; max-width: none; }
-html[data-theme="dark"] .brand-logo { filter: invert(1) hue-rotate(180deg); }
+html[data-theme="dark"] .brand-logo { content: url("../img/logo-sm-dark.png"); }
 /* Stacked wordmark: a small, wide-tracked HOUSE OF over a bold Aspirants. */
 .brand .brand-name { display: inline-flex; flex-direction: column; gap: 2px; line-height: 1; }
 .brand-top {
@@ -895,7 +894,7 @@ html[data-theme="dark"] .lang-btn.is-on { color: #fff; }
 }
 .mm-title { font-weight: 800; display: inline-flex; align-items: center; gap: 8px; }
 .mm-logo { width: 26px; height: 26px; }
-html[data-theme="dark"] .mm-logo { filter: invert(1) hue-rotate(180deg); }
+html[data-theme="dark"] .mm-logo { content: url("../img/logo-sm-dark.png"); }
 .mm-group { font-size: 0.79rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 18px 0 6px; }
 .mm-link {
   display: flex; align-items: center; gap: 12px;
