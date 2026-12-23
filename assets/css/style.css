@@ -1637,7 +1637,7 @@ a.quiz-card:hover .qc-go { transform: translateX(4px); }
 /* Print */
 @media print {
   .site-header, .site-footer, .to-top, .toast-wrap, .ad-slot,
-  .tg-float, .tg-exit-overlay, .banner-telegram, .ann-bar,
+  .tg-exit-overlay, .banner-telegram, .ann-bar,
   .live-ribbon, .live-card, .dl-nudge { display: none !important; }
 }
 
@@ -1986,34 +1986,9 @@ html[data-theme="dark"] {
 }
 .footer-tg .btn { flex: none; }
 
-/* --------------------------------------------------- floating TG button ---- */
-.tg-float {
-  position: fixed; left: 16px;
-  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
-  z-index: 80;
-  display: inline-flex; align-items: center; gap: 9px;
-  padding: 11px 17px; border-radius: 999px;
-  background: var(--tg-blue); color: #fff;
-  box-shadow: 0 14px 32px -12px rgba(26, 123, 166, 0.85);
-  font-size: 0.88rem; font-weight: 800;
-  transition: transform 0.2s var(--ease), background 0.2s, box-shadow 0.2s;
-}
-.tg-float:hover, .tg-float:focus-visible {
-  background: var(--tg-blue-hover); color: #fff;
-  transform: translateY(-3px);
-  box-shadow: 0 18px 36px -12px rgba(26, 123, 166, 0.95);
-}
-.tg-float .tgf-ico { font-size: 1.05rem; line-height: 1; }
-@media (max-width: 899px) {
-  /* Phones already carry a Telegram slot in the bottom nav — a second
-     floating pill would just cover content. */
-  .tg-float { display: none; }
-}
-
 /* ------------------------------------------------- live guidance ribbon ----
-   The one appointment the platform keeps, kept in view. Centred on desktop so
-   it lands in the empty middle between the Telegram pill (bottom-left) and the
-   back-to-top button (bottom-right); on phones it sits directly above the
+   The one appointment the platform keeps, kept in view. Centred on desktop,
+   clear of the back-to-top button (bottom-right); on phones it sits directly above the
    thumb bar and both of those move clear of it. */
 .live-ribbon {
   position: fixed;

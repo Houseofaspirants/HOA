@@ -1310,10 +1310,6 @@ const HOA = (() => {
   </footer>
 
   <button class="icon-btn to-top" id="toTop" aria-label="Back to top">⬆</button>
-  <a class="tg-float" href="https://t.me/HouseOfAspirant" target="_blank" rel="noopener"
-     title="Study material on Telegram" aria-label="Study material — join the House of Aspirants Telegram community">
-    <span class="tgf-ico" aria-hidden="true">📲</span> Study Material
-  </a>
 
   <!-- THUMB-HEIGHT NAVIGATION — the five actions students actually take.
        Rendered only below 900px (.mobile-nav); the desktop nav takes over. -->

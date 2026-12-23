@@ -2614,7 +2614,7 @@ if not 1 <= _tg <= 2:
 core_js = read_audit_source(ROOT / "assets/js" / "core.js", encoding="utf-8")
 for marker in (
     "TG_BANNERS", "initTgRotators", "initExitIntent", "hoa_exit_intent",
-    "tg-float", "data-tg-rotator", "Join thousands of aspirants",
+    "data-tg-rotator", "Join thousands of aspirants",
     'page === "quiz" || page === "result"',
 ):
     if marker not in core_js:
