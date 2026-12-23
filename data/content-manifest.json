@@ -40,7 +40,7 @@
       "url": "https://houseofaspirants.in/recruitment",
       "title": "Govt Recruitment 2026-27: Punjab & Central Jobs",
       "description": "Open Punjab and central government recruitments, each explained from its official notification: vacancies, fee, age checker, last date and the PDF.",
-      "count": 16
+      "count": 18
     },
     {
       "collection": "blogs",
@@ -14105,6 +14105,32 @@
     },
     {
       "collection": "recruitment",
+      "file": "pa/recruit-crpf-paramedical-staff-2027.html",
+      "url": "https://houseofaspirants.in/pa/recruit-crpf-paramedical-staff-2027",
+      "title": "CRPF ਪੈਰਾਮੈਡੀਕਲ ਸਟਾਫ਼ ਭਰਤੀ 2027: 502 ਪੋਸਟਾਂ",
+      "description": "CRPF ਪੈਰਾਮੈਡੀਕਲ ਸਟਾਫ਼ ਭਰਤੀ 2027: ਕਾਂਸਟੇਬਲ ਤੋਂ ਇੰਸਪੈਕਟਰ ਤੱਕ 502 ਪੋਸਟਾਂ। ਹਰ ਪੋਸਟ ਦੀ ਯੋਗਤਾ, ਉਮਰ, ਕੱਦ, ਦੌੜ, ਫੀਸ, ਪੇਪਰ ਪੈਟਰਨ ਅਤੇ ਅਪਲਾਈ ਕਰਨ ਦਾ ਤਰੀਕਾ।",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 7,
+      "lang": "pa",
+      "featured": false,
+      "path": "content/recruitment/crpf-paramedical-staff-2027.pa.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "CRPF Paramedical Staff (Inspector, Sub-Inspector, ASI, Head Constable and Constable)",
+      "official_url": "https://rect.crpf.gov.in/",
+      "pdf": "assets/pdfs/recruitment/crpf-paramedical-staff-2027-notification.pdf",
+      "alt": {
+        "lang": "en",
+        "file": "recruit-crpf-paramedical-staff-2027.html",
+        "url": "https://houseofaspirants.in/recruit-crpf-paramedical-staff-2027"
+      }
+    },
+    {
+      "collection": "recruitment",
       "file": "pa/recruit-cupb-non-teaching-2026-27.html",
       "url": "https://houseofaspirants.in/pa/recruit-cupb-non-teaching-2026-27",
       "title": "ਪੰਜਾਬ ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀ LDC, UDC ਅਤੇ ਕੁੱਕ ਭਰਤੀ 2026-27",
@@ -14397,6 +14423,32 @@
         "lang": "pa",
         "file": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
         "url": "https://houseofaspirants.in/pa/recruit-bank-of-maharashtra-generalist-officer-2026-27"
+      }
+    },
+    {
+      "collection": "recruitment",
+      "file": "recruit-crpf-paramedical-staff-2027.html",
+      "url": "https://houseofaspirants.in/recruit-crpf-paramedical-staff-2027",
+      "title": "CRPF Paramedical Staff 2027: 502 Posts, Age, Apply Dates",
+      "description": "CRPF paramedical staff recruitment 2027 - 502 posts from Constable to Inspector. Post-wise qualification, age, height, running, fee and exam pattern explained.",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 7,
+      "lang": "en",
+      "featured": false,
+      "path": "content/recruitment/crpf-paramedical-staff-2027.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "CRPF Paramedical Staff (Inspector, Sub-Inspector, ASI, Head Constable and Constable)",
+      "official_url": "https://rect.crpf.gov.in/",
+      "pdf": "assets/pdfs/recruitment/crpf-paramedical-staff-2027-notification.pdf",
+      "alt": {
+        "lang": "pa",
+        "file": "pa/recruit-crpf-paramedical-staff-2027.html",
+        "url": "https://houseofaspirants.in/pa/recruit-crpf-paramedical-staff-2027"
       }
     },
     {
@@ -21485,7 +21537,7 @@
     "magazine": 0,
     "strategy": 118,
     "sessions": 2,
-    "recruitment": 16,
+    "recruitment": 18,
     "blogs": 60,
     "news": 0,
     "announcements": 0,

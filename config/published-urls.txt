@@ -2255,6 +2255,7 @@
 /pa/quiz-reasoning-08-sequencing-part-3
 /pa/quiz-reasoning-08-sequencing-part-4
 /pa/recruit-bank-of-maharashtra-generalist-officer-2026-27
+/pa/recruit-crpf-paramedical-staff-2027
 /pa/recruit-cupb-non-teaching-2026-27
 /pa/recruit-gndu-clerk-security-guard-faculty-2026-27
 /pa/recruit-pspcl-clerk-2026
@@ -3395,6 +3396,7 @@
 /rank-2-blueprint
 /reasoning-quant-preparation
 /recruit-bank-of-maharashtra-generalist-officer-2026-27
+/recruit-crpf-paramedical-staff-2027
 /recruit-cupb-non-teaching-2026-27
 /recruit-gndu-clerk-security-guard-faculty-2026-27
 /recruit-pspcl-clerk-2026

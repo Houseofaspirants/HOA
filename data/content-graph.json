@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1316,
-  "edges": 11660,
+  "nodes": 1320,
+  "edges": 11705,
   "silos": 35,
   "clusters": 310,
   "pillars": 34
@@ -14332,6 +14332,30 @@
    "hub": "recruitment.html"
   },
   {
+   "id": "pa/recruit-crpf-paramedical-staff-2027",
+   "url": "/pa/recruit-crpf-paramedical-staff-2027",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "url": "/pa/recruit-crpf-paramedical-staff-2027.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "CRPF ਪੈਰਾਮੈਡੀਕਲ ਸਟਾਫ਼ ਭਰਤੀ 2027: 502 ਪੋਸਟਾਂ",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
    "id": "pa/recruit-cupb-non-teaching-2026-27",
    "url": "/pa/recruit-cupb-non-teaching-2026-27",
    "type": "page",
@@ -17964,6 +17988,30 @@
    "type": "recruitment",
    "template": "recruitment-notification",
    "title": "Bank of Maharashtra Generalist Officer Scale II 2026-27",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruit-crpf-paramedical-staff-2027",
+   "url": "/recruit-crpf-paramedical-staff-2027",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-crpf-paramedical-staff-2027.html",
+   "url": "/recruit-crpf-paramedical-staff-2027.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "CRPF Paramedical Staff 2027: 502 Posts, Age, Apply Dates",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -32533,6 +32581,12 @@
   },
   {
    "from": "archives.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "pa/recruit-cupb-non-teaching-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -32600,6 +32654,12 @@
   {
    "from": "archives.html",
    "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83365,13 +83425,13 @@
   },
   {
    "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -83383,6 +83443,120 @@
   },
   {
    "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "exam-capf.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "subject-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
    "to": "study-material.html",
    "rel": "section-study-material",
    "weight": 1
@@ -83473,13 +83647,13 @@
   },
   {
    "from": "pa/recruit-cupb-non-teaching-2026-27.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "pa/recruit-cupb-non-teaching-2026-27.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -83533,6 +83707,12 @@
   },
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27",
    "rel": "contextual",
    "weight": 1
@@ -83551,13 +83731,13 @@
   },
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83587,13 +83767,13 @@
   },
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -83707,13 +83887,13 @@
   },
   {
    "from": "pa/recruit-pspcl-clerk-2026.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "pa/recruit-pspcl-clerk-2026.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -83815,13 +83995,13 @@
   },
   {
    "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -83917,13 +84097,13 @@
   },
   {
    "from": "pa/recruit-pstcl-apprentice-2026-27.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "pa/recruit-pstcl-apprentice-2026-27.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -83971,7 +84151,7 @@
   },
   {
    "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84025,13 +84205,13 @@
   },
   {
    "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -84133,13 +84313,13 @@
   },
   {
    "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86359,7 +86539,13 @@
   },
   {
    "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86371,18 +86557,120 @@
   },
   {
    "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
    "to": "live-sessions.html",
    "rel": "section-sessions",
    "weight": 1
   },
   {
    "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "exam-capf.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "recruit-crpf-paramedical-staff-2027",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "subject-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
    "to": "study-material.html",
    "rel": "section-study-material",
    "weight": 1
@@ -86461,7 +86749,7 @@
   },
   {
    "from": "recruit-cupb-non-teaching-2026-27.html",
-   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86473,7 +86761,7 @@
   },
   {
    "from": "recruit-cupb-non-teaching-2026-27.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86527,6 +86815,12 @@
   },
   {
    "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
@@ -86540,12 +86834,6 @@
   {
    "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "to": "recruit-pspcl-clerk-2026.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "recruit-sainik-school-kapurthala-2026-27.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86569,13 +86857,13 @@
   },
   {
    "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86641,6 +86929,12 @@
   },
   {
    "from": "recruit-pspcl-clerk-2026.html",
+   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
    "to": "recruit-pspcl-clerk-2026",
    "rel": "contextual",
    "weight": 1
@@ -86683,13 +86977,13 @@
   },
   {
    "from": "recruit-pspcl-clerk-2026.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "recruit-pspcl-clerk-2026.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86785,13 +87079,13 @@
   },
   {
    "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86875,13 +87169,13 @@
   },
   {
    "from": "recruit-pstcl-apprentice-2026-27.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "recruit-pstcl-apprentice-2026-27.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86971,13 +87265,13 @@
   },
   {
    "from": "recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -87073,13 +87367,13 @@
   },
   {
    "from": "recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -87277,6 +87571,12 @@
   },
   {
    "from": "recruitment.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
    "to": "pa/recruit-cupb-non-teaching-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -87326,6 +87626,12 @@
   {
    "from": "recruitment.html",
    "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -87397,6 +87703,12 @@
   },
   {
    "from": "recruitment/central/index.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
    "to": "pa/recruit-cupb-non-teaching-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -87410,6 +87722,12 @@
   {
    "from": "recruitment/central/index.html",
    "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
    "rel": "contextual",
    "weight": 1
   },
