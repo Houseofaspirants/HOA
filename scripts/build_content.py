@@ -146,6 +146,9 @@ OFFICIAL_HOSTS = {
     # Samarth, the Ministry of Education platform; CUPB advt. CUPB/26-27/017
     # names this portal as its only way to apply.
     "cupnt.samarth.edu.in",
+    # Guru Nanak Dev University, Amritsar; advt. 15/2026 names digital.gndu.ac.in
+    # and its careers page links eservices.gndu.ac.in/recruitment to apply.
+    "gndu.ac.in",
 }
 
 errors, warnings, notes = [], [], []

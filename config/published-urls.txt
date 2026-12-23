@@ -2256,6 +2256,7 @@
 /pa/quiz-reasoning-08-sequencing-part-4
 /pa/recruit-bank-of-maharashtra-generalist-officer-2026-27
 /pa/recruit-cupb-non-teaching-2026-27
+/pa/recruit-gndu-clerk-security-guard-faculty-2026-27
 /pa/recruit-pspcl-lineman-apprentice-2026-27
 /pa/recruit-pstcl-apprentice-2026-27
 /pa/recruit-sainik-school-kapurthala-2026-27
@@ -3394,6 +3395,7 @@
 /reasoning-quant-preparation
 /recruit-bank-of-maharashtra-generalist-officer-2026-27
 /recruit-cupb-non-teaching-2026-27
+/recruit-gndu-clerk-security-guard-faculty-2026-27
 /recruit-pspcl-lineman-apprentice-2026-27
 /recruit-pstcl-apprentice-2026-27
 /recruit-sainik-school-kapurthala-2026-27
