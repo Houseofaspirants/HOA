@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1312,
-  "edges": 11614,
+  "nodes": 1316,
+  "edges": 11660,
   "silos": 35,
   "clusters": 310,
   "pillars": 34
@@ -14380,6 +14380,30 @@
    "hub": "recruitment.html"
   },
   {
+   "id": "pa/recruit-pspcl-clerk-2026",
+   "url": "/pa/recruit-pspcl-clerk-2026",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-pspcl-clerk-2026.html",
+   "url": "/pa/recruit-pspcl-clerk-2026.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "PSPCL ਕਲਰਕ ਭਰਤੀ 2026: 450 ਅਸਾਮੀਆਂ, ਆਨਲਾਈਨ ਅਪਲਾਈ",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
    "id": "pa/recruit-pspcl-lineman-apprentice-2026-27",
    "url": "/pa/recruit-pspcl-lineman-apprentice-2026-27",
    "type": "page",
@@ -17988,6 +18012,30 @@
    "type": "recruitment",
    "template": "recruitment-notification",
    "title": "GNDU Recruitment 2026-27: 66 Clerk, Guard, Faculty Posts",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruit-pspcl-clerk-2026",
+   "url": "/recruit-pspcl-clerk-2026",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-pspcl-clerk-2026.html",
+   "url": "/recruit-pspcl-clerk-2026.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "PSPCL Clerk Recruitment 2026: 450 Posts, Apply Online",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -32497,6 +32545,12 @@
   },
   {
    "from": "archives.html",
+   "to": "pa/recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -32558,6 +32612,12 @@
   {
    "from": "archives.html",
    "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "recruit-pspcl-clerk-2026.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83485,6 +83545,12 @@
   },
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "pa/recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -83539,6 +83605,126 @@
   },
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "exam-pspcl-jobs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "pa/recruit-pspcl-clerk-2026",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "pa/recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "pyq/psssb-punjabi-qualifying-paper/",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "subject-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "subject-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "subject-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
    "to": "study-material.html",
    "rel": "section-study-material",
    "weight": 1
@@ -86353,6 +86539,12 @@
   },
   {
    "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "to": "recruit-sainik-school-kapurthala-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -86401,6 +86593,114 @@
   },
   {
    "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "exam-pspcl-jobs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "pa/recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "pyq/psssb-punjabi-qualifying-paper/",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "recruit-pspcl-clerk-2026",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "subject-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "subject-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "subject-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
    "to": "study-material.html",
    "rel": "section-study-material",
    "weight": 1
@@ -86989,6 +87289,12 @@
   },
   {
    "from": "recruitment.html",
+   "to": "pa/recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
    "to": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -87032,6 +87338,12 @@
   {
    "from": "recruitment.html",
    "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruit-pspcl-clerk-2026.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -87139,6 +87451,12 @@
   },
   {
    "from": "recruitment/punjab/index.html",
+   "to": "pa/recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
    "to": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -87164,6 +87482,12 @@
   {
    "from": "recruitment/punjab/index.html",
    "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "recruit-pspcl-clerk-2026.html",
    "rel": "contextual",
    "weight": 1
   },

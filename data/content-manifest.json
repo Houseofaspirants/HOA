@@ -40,7 +40,7 @@
       "url": "https://houseofaspirants.in/recruitment",
       "title": "Govt Recruitment 2026-27: Punjab & Central Jobs",
       "description": "Open Punjab and central government recruitments, each explained from its official notification: vacancies, fee, age checker, last date and the PDF.",
-      "count": 14
+      "count": 16
     },
     {
       "collection": "blogs",
@@ -14157,6 +14157,32 @@
     },
     {
       "collection": "recruitment",
+      "file": "pa/recruit-pspcl-clerk-2026.html",
+      "url": "https://houseofaspirants.in/pa/recruit-pspcl-clerk-2026",
+      "title": "PSPCL ਕਲਰਕ ਭਰਤੀ 2026: 450 ਅਸਾਮੀਆਂ, ਆਨਲਾਈਨ ਅਪਲਾਈ",
+      "description": "PSPCL ਕਲਰਕ ਭਰਤੀ 2026 (CRA 319/2026): ਗ੍ਰੈਜੂਏਟਾਂ ਲਈ 450 ਅਸਾਮੀਆਂ। ਕੰਪਿਊਟਰ ਕੋਰਸ ਦੀ ਸ਼ਰਤ, ਉਮਰ, ਫੀਸ, ਪੇਪਰ ਦਾ ਪੈਟਰਨ, ਪਾਸ ਅੰਕ ਅਤੇ ਆਖਰੀ ਤਾਰੀਖ ਇੱਥੇ ਪੜ੍ਹੋ।",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 5,
+      "lang": "pa",
+      "featured": false,
+      "path": "content/recruitment/pspcl-clerk-2026.pa.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Clerk",
+      "official_url": "https://www.pspcl.in/otherlinks/CRA-319-2026.aspx",
+      "pdf": "assets/pdfs/recruitment/pspcl-clerk-2026-notification.pdf",
+      "alt": {
+        "lang": "en",
+        "file": "recruit-pspcl-clerk-2026.html",
+        "url": "https://houseofaspirants.in/recruit-pspcl-clerk-2026"
+      }
+    },
+    {
+      "collection": "recruitment",
       "file": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
       "url": "https://houseofaspirants.in/pa/recruit-pspcl-lineman-apprentice-2026-27",
       "title": "PSPCL ਲਾਈਨਮੈਨ ਅਪ੍ਰੈਂਟਿਸ 2026-27: 2,500 ਸੀਟਾਂ",
@@ -14423,6 +14449,32 @@
         "lang": "pa",
         "file": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
         "url": "https://houseofaspirants.in/pa/recruit-gndu-clerk-security-guard-faculty-2026-27"
+      }
+    },
+    {
+      "collection": "recruitment",
+      "file": "recruit-pspcl-clerk-2026.html",
+      "url": "https://houseofaspirants.in/recruit-pspcl-clerk-2026",
+      "title": "PSPCL Clerk Recruitment 2026: 450 Posts, Apply Online",
+      "description": "PSPCL Clerk recruitment 2026 (CRA 319/2026) - 450 posts for graduates. Computer course rule, age limit, fee, exam pattern, pass marks and last date.",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 5,
+      "lang": "en",
+      "featured": false,
+      "path": "content/recruitment/pspcl-clerk-2026.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Clerk",
+      "official_url": "https://www.pspcl.in/otherlinks/CRA-319-2026.aspx",
+      "pdf": "assets/pdfs/recruitment/pspcl-clerk-2026-notification.pdf",
+      "alt": {
+        "lang": "pa",
+        "file": "pa/recruit-pspcl-clerk-2026.html",
+        "url": "https://houseofaspirants.in/pa/recruit-pspcl-clerk-2026"
       }
     },
     {
@@ -21433,7 +21485,7 @@
     "magazine": 0,
     "strategy": 118,
     "sessions": 2,
-    "recruitment": 14,
+    "recruitment": 16,
     "blogs": 60,
     "news": 0,
     "announcements": 0,
