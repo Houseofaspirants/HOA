@@ -944,7 +944,8 @@ def _chips(name, values, labels, all_label):
 
 STATUS_CHIPS = ('<div class="rec-chips" role="group" aria-label="status">'
                 '<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="status" data-value="">All</button>'
-                '<button type="button" class="filter-chip" aria-pressed="true" data-rec-filter="status" data-value="open">Open now</button>'
+                '<button type="button" class="filter-chip" aria-pressed="true" data-rec-filter="status" data-value="current">Open &amp; upcoming</button>'
+                '<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="status" data-value="open">Open now</button>'
                 '<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="status" data-value="upcoming">Opens soon</button>'
                 '<button type="button" class="filter-chip" aria-pressed="false" data-rec-filter="status" data-value="closed">Closed</button>'
                 '</div>')

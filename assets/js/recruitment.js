@@ -141,15 +141,22 @@
   }
 
   /** @type {Record<string,string>} */
-  const active = { status: "open", level: "", sector: "", qual: "" };
-  // Nothing open at all: start on "All" rather than an empty list.
-  if (!cards.some((c) => info.get(c).state === "open")) active.status = "";
+  const active = { status: "current", level: "", sector: "", qual: "" };
+  /**
+   * "current" = open now or opening soon. It is the default, so a new notice
+   * shows from the day its page goes up, not only once its form opens.
+   * @param {string} state
+   */
+  const inStatus = (state) => !active.status || state === active.status
+    || (active.status === "current" && (state === "open" || state === "upcoming"));
+  // Nothing open or upcoming: start on "All" rather than an empty list.
+  if (!cards.some((c) => inStatus(info.get(c).state))) active.status = "";
   const empty = /** @type {HTMLElement|null} */ (document.querySelector("[data-rec-empty]"));
 
   function apply() {
     let shown = 0;
     cards.forEach((c) => {
-      const ok = (!active.status || info.get(c).state === active.status)
+      const ok = inStatus(info.get(c).state)
         && (!active.level || c.dataset.level === active.level)
         && (!active.sector || c.dataset.sector === active.sector)
         && (!active.qual || (" " + (c.dataset.qual || "") + " ").includes(" " + active.qual + " "));
