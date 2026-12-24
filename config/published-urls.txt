@@ -2266,6 +2266,7 @@
 /pa/recruit-crpf-paramedical-staff-2027
 /pa/recruit-cupb-non-teaching-2026-27
 /pa/recruit-gndu-clerk-security-guard-faculty-2026-27
+/pa/recruit-indian-navy-ssc-officer-jan-2028
 /pa/recruit-pspcl-clerk-2026
 /pa/recruit-pspcl-lineman-apprentice-2026-27
 /pa/recruit-pstcl-apprentice-2026-27
@@ -3410,6 +3411,7 @@
 /recruit-crpf-paramedical-staff-2027
 /recruit-cupb-non-teaching-2026-27
 /recruit-gndu-clerk-security-guard-faculty-2026-27
+/recruit-indian-navy-ssc-officer-jan-2028
 /recruit-pspcl-clerk-2026
 /recruit-pspcl-lineman-apprentice-2026-27
 /recruit-pstcl-apprentice-2026-27
