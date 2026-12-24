@@ -40,7 +40,7 @@
       "url": "https://houseofaspirants.in/recruitment",
       "title": "Govt Recruitment 2026-27: Punjab & Central Jobs",
       "description": "Open Punjab and central government recruitments, each explained from its official notification: vacancies, fee, age checker, last date and the PDF.",
-      "count": 20
+      "count": 22
     },
     {
       "collection": "blogs",
@@ -14310,6 +14310,31 @@
     },
     {
       "collection": "recruitment",
+      "file": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+      "url": "https://houseofaspirants.in/pa/recruit-indian-navy-ssc-officer-jan-2028",
+      "title": "ਭਾਰਤੀ ਜਲ ਸੈਨਾ SSC ਅਫ਼ਸਰ ਜਨਵਰੀ 2028: 270 ਪੋਸਟਾਂ",
+      "description": "ਭਾਰਤੀ ਜਲ ਸੈਨਾ SSC ਅਫ਼ਸਰ ਜਨਵਰੀ 2028 ਕੋਰਸ ਦੀਆਂ 270 ਪੋਸਟਾਂ। 1 ਜਨਵਰੀ ਤੋਂ 4 ਫਰਵਰੀ 2027 ਤੱਕ ਅਪਲਾਈ ਕਰੋ। ਡਿਗਰੀ, ਜਨਮ ਤਾਰੀਖ ਦੀ ਹੱਦ, SSB ਚੋਣ ਅਤੇ ਤਨਖਾਹ ਇੱਥੇ ਦੇਖੋ।",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 5,
+      "lang": "pa",
+      "featured": false,
+      "path": "content/recruitment/indian-navy-ssc-officer-jan-2028.pa.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Short Service Commission Officer (Sub Lieutenant)",
+      "official_url": "https://www.joinindiannavy.gov.in/",
+      "alt": {
+        "lang": "en",
+        "file": "recruit-indian-navy-ssc-officer-jan-2028.html",
+        "url": "https://houseofaspirants.in/recruit-indian-navy-ssc-officer-jan-2028"
+      }
+    },
+    {
+      "collection": "recruitment",
       "file": "pa/recruit-pspcl-clerk-2026.html",
       "url": "https://houseofaspirants.in/pa/recruit-pspcl-clerk-2026",
       "title": "PSPCL ਕਲਰਕ ਭਰਤੀ 2026: 450 ਅਸਾਮੀਆਂ, ਆਨਲਾਈਨ ਅਪਲਾਈ",
@@ -14654,6 +14679,31 @@
         "lang": "pa",
         "file": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
         "url": "https://houseofaspirants.in/pa/recruit-gndu-clerk-security-guard-faculty-2026-27"
+      }
+    },
+    {
+      "collection": "recruitment",
+      "file": "recruit-indian-navy-ssc-officer-jan-2028.html",
+      "url": "https://houseofaspirants.in/recruit-indian-navy-ssc-officer-jan-2028",
+      "title": "Indian Navy SSC Officer Jan 2028: 270 Posts, Apply Online",
+      "description": "Indian Navy SSC Officer Jan 2028: 270 posts in 12 entries. Apply 1 January to 4 February 2027. See degree, birth date limits, SSB selection and pay.",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 5,
+      "lang": "en",
+      "featured": false,
+      "path": "content/recruitment/indian-navy-ssc-officer-jan-2028.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Short Service Commission Officer (Sub Lieutenant)",
+      "official_url": "https://www.joinindiannavy.gov.in/",
+      "alt": {
+        "lang": "pa",
+        "file": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+        "url": "https://houseofaspirants.in/pa/recruit-indian-navy-ssc-officer-jan-2028"
       }
     },
     {
@@ -21735,7 +21785,7 @@
     "magazine": 0,
     "strategy": 118,
     "sessions": 2,
-    "recruitment": 20,
+    "recruitment": 22,
     "blogs": 62,
     "news": 0,
     "announcements": 0,

@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1336,
-  "edges": 11860,
+  "nodes": 1340,
+  "edges": 11901,
   "silos": 35,
   "clusters": 313,
   "pillars": 34
@@ -14560,6 +14560,30 @@
    "hub": "recruitment.html"
   },
   {
+   "id": "pa/recruit-indian-navy-ssc-officer-jan-2028",
+   "url": "/pa/recruit-indian-navy-ssc-officer-jan-2028",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "url": "/pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "ਭਾਰਤੀ ਜਲ ਸੈਨਾ SSC ਅਫ਼ਸਰ ਜਨਵਰੀ 2028: 270 ਪੋਸਟਾਂ",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
    "id": "pa/recruit-pspcl-clerk-2026",
    "url": "/pa/recruit-pspcl-clerk-2026",
    "type": "page",
@@ -18252,6 +18276,30 @@
    "type": "recruitment",
    "template": "recruitment-notification",
    "title": "GNDU Recruitment 2026-27: 66 Clerk, Guard, Faculty Posts",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruit-indian-navy-ssc-officer-jan-2028",
+   "url": "/recruit-indian-navy-ssc-officer-jan-2028",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "url": "/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "Indian Navy SSC Officer Jan 2028: 270 Posts, Apply Online",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -33043,6 +33091,12 @@
   },
   {
    "from": "archives.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "pa/recruit-pspcl-clerk-2026.html",
    "rel": "contextual",
    "weight": 1
@@ -33122,6 +33176,12 @@
   {
    "from": "archives.html",
    "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84696,6 +84756,108 @@
    "weight": 1
   },
   {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "subject-current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
    "from": "pa/recruit-pspcl-clerk-2026.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -85262,6 +85424,12 @@
   {
    "from": "pa/recruit-sebi-grade-a-officer-2026.html",
    "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -87900,6 +88068,108 @@
    "weight": 1
   },
   {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-indian-navy-ssc-officer-jan-2028",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "subject-current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
    "from": "recruit-pspcl-clerk-2026.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -87949,13 +88219,13 @@
   },
   {
    "from": "recruit-pspcl-clerk-2026.html",
-   "to": "recruit-pspcl-clerk-2026",
+   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "recruit-pspcl-clerk-2026.html",
-   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-pspcl-clerk-2026",
    "rel": "contextual",
    "weight": 1
   },
@@ -88441,7 +88711,7 @@
   },
   {
    "from": "recruit-sebi-grade-a-officer-2026.html",
-   "to": "recruit-pspcl-clerk-2026.html",
+   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -88705,6 +88975,12 @@
   },
   {
    "from": "recruitment.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
    "to": "pa/recruit-pspcl-clerk-2026.html",
    "rel": "contextual",
    "weight": 1
@@ -88766,6 +89042,12 @@
   {
    "from": "recruitment.html",
    "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -88843,6 +89125,12 @@
   },
   {
    "from": "recruitment/central/index.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
    "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -88868,6 +89156,12 @@
   {
    "from": "recruitment/central/index.html",
    "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "contextual",
    "weight": 1
   },
