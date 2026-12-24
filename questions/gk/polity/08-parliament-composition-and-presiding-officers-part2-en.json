@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Easy",
+    "question": "What is the minimum age to become a member of the Lok Sabha?",
+    "options": [
+      "25 years",
+      "35 years",
+      "21 years",
+      "30 years"
+    ],
+    "answer": 0,
+    "explanation": "Minimum age: 25 years for Lok Sabha; 30 years for Rajya Sabha.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Membership of Parliament"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Easy",
+    "question": "What is the minimum age to become a member of the Rajya Sabha?",
+    "options": [
+      "21 years",
+      "35 years",
+      "30 years",
+      "25 years"
+    ],
+    "answer": 2,
+    "explanation": "A person must be at least 30 years old for the Rajya Sabha.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Membership of Parliament"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Medium",
+    "question": "Which of the following is NOT a ground for disqualification of a Member of Parliament?",
+    "options": [
+      "Being a member of a political party",
+      "Acquiring citizenship of a foreign state",
+      "Being an undischarged insolvent",
+      "Holding an office of profit under the government"
+    ],
+    "answer": 0,
+    "explanation": "Party membership is not a disqualification; office of profit, insolvency, unsound mind, foreign citizenship are.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Membership of Parliament"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Hard",
+    "question": "On questions of disqualification of a member (other than defection), whose decision is final?",
+    "options": [
+      "The Prime Minister",
+      "The President, acting on the opinion of the Election Commission",
+      "The Speaker",
+      "The Supreme Court"
+    ],
+    "answer": 1,
+    "explanation": "The President's decision is final, but he must obtain the opinion of the Election Commission and act accordingly.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Membership of Parliament"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Medium",
+    "question": "Before taking his seat, every Member of Parliament makes an oath before:",
+    "options": [
+      "The President or a person appointed by him",
+      "The Chief Justice of India",
+      "The Prime Minister",
+      "The Election Commissioner"
+    ],
+    "answer": 0,
+    "explanation": "Every member makes an oath or affirmation before the President or a person appointed by him.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Membership of Parliament"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Hard",
+    "question": "If a person is elected to both Houses of Parliament and does not choose within 10 days:",
+    "options": [
+      "Both seats become vacant",
+      "He retains both seats",
+      "His seat in the Rajya Sabha becomes vacant",
+      "His seat in the Lok Sabha becomes vacant"
+    ],
+    "answer": 2,
+    "explanation": "If elected to both Houses, he must choose within 10 days; otherwise his Rajya Sabha seat becomes vacant.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Membership of Parliament"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Hard",
+    "question": "If a person elected to two seats in one House does not choose one:",
+    "options": [
+      "The second seat is retained",
+      "The Speaker decides",
+      "Both seats become vacant",
+      "The first seat is retained"
+    ],
+    "answer": 2,
+    "explanation": "If elected to two seats in one House, he must choose one; otherwise both seats become vacant.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Membership of Parliament"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Hard",
+    "question": "A person elected to both Parliament and a state legislature loses his seat in Parliament unless he resigns from the state legislature within:",
+    "options": [
+      "14 days",
+      "60 days",
+      "30 days",
+      "10 days"
+    ],
+    "answer": 0,
+    "explanation": "His seat in Parliament becomes vacant unless he resigns from the state legislature within 14 days.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Membership of Parliament"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Medium",
+    "question": "A House can declare a member's seat vacant if he is absent from all its meetings without permission for:",
+    "options": [
+      "6 months",
+      "60 days",
+      "30 days",
+      "90 days"
+    ],
+    "answer": 1,
+    "explanation": "A seat can be declared vacant if the member is absent from all meetings for 60 days without permission.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Membership of Parliament"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Medium",
+    "question": "Provisions regarding double membership are laid down in:",
+    "options": [
+      "Government of India Act, 1935",
+      "Representation of the People Act, 1951",
+      "Article 368",
+      "Tenth Schedule"
+    ],
+    "answer": 1,
+    "explanation": "Double membership rules are under the Representation of the People Act, 1951.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Membership of Parliament"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Easy",
+    "question": "The presiding officer of the Lok Sabha is called the:",
+    "options": [
+      "Leader of the House",
+      "President",
+      "Speaker",
+      "Chairman"
+    ],
+    "answer": 2,
+    "explanation": "In the Lok Sabha the presiding officer is the Speaker; in the Rajya Sabha, the Chairman.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Medium",
+    "question": "The date of election of the Speaker of the Lok Sabha is fixed by:",
+    "options": [
+      "The outgoing Speaker",
+      "The President",
+      "The Election Commission",
+      "The Prime Minister"
+    ],
+    "answer": 1,
+    "explanation": "The Speaker is elected by the Lok Sabha; the date of election is fixed by the President.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Easy",
+    "question": "To whom does the Speaker of the Lok Sabha address his resignation?",
+    "options": [
+      "The Deputy Speaker",
+      "The President",
+      "The Prime Minister",
+      "The Chairman of Rajya Sabha"
+    ],
+    "answer": 0,
+    "explanation": "The Speaker resigns by writing to the Deputy Speaker.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Medium",
+    "question": "When the Lok Sabha is dissolved, the Speaker:",
+    "options": [
+      "Continues in office until the newly-elected Lok Sabha meets",
+      "Vacates office immediately",
+      "Hands over charge to the President",
+      "Hands over charge to the Deputy Speaker"
+    ],
+    "answer": 0,
+    "explanation": "On dissolution, the Speaker does not vacate office; he continues until the new Lok Sabha meets.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Hard",
+    "question": "When a resolution for the removal of the Speaker is under consideration, he:",
+    "options": [
+      "Can exercise only a casting vote",
+      "Can preside and vote",
+      "Cannot attend the House",
+      "Cannot preside but can speak and vote in the first instance"
+    ],
+    "answer": 3,
+    "explanation": "He cannot preside but can speak, take part and vote in the first instance (not in case of a tie).",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Medium",
+    "question": "The Speaker of the Lok Sabha exercises a casting vote:",
+    "options": [
+      "On every bill",
+      "Only on money bills",
+      "Only in joint sittings",
+      "In case of a tie"
+    ],
+    "answer": 3,
+    "explanation": "The Speaker does not vote in the first instance but exercises a casting vote in case of a tie.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Easy",
+    "question": "Who presides over a joint sitting of both Houses of Parliament?",
+    "options": [
+      "The Prime Minister",
+      "The Speaker of the Lok Sabha",
+      "The Chairman of the Rajya Sabha",
+      "The President"
+    ],
+    "answer": 1,
+    "explanation": "The Speaker presides over a joint sitting of both Houses.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Easy",
+    "question": "Who decides whether a bill is a money bill?",
+    "options": [
+      "The President",
+      "The Speaker of the Lok Sabha",
+      "The Chairman of the Rajya Sabha",
+      "The Finance Minister"
+    ],
+    "answer": 1,
+    "explanation": "The Speaker decides whether a bill is a money bill, and his decision is final.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Medium",
+    "question": "The quorum to constitute a meeting of the Lok Sabha is:",
+    "options": [
+      "Half of the total strength",
+      "One-fourth of members present",
+      "One-tenth of the total strength",
+      "One-third of the total strength"
+    ],
+    "answer": 2,
+    "explanation": "The Speaker adjourns the meeting in the absence of a quorum, which is one-tenth of the total strength.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Medium",
+    "question": "Who decides questions of disqualification of a Lok Sabha member on the ground of defection?",
+    "options": [
+      "The Speaker",
+      "The Election Commission",
+      "The President",
+      "The Supreme Court"
+    ],
+    "answer": 0,
+    "explanation": "The Speaker decides questions of disqualification on the ground of defection.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Hard",
+    "question": "The Speaker is the ex-officio chairman of:",
+    "options": [
+      "NITI Aayog",
+      "The Inter-State Council",
+      "The Public Accounts Committee",
+      "The Indian Parliamentary Group"
+    ],
+    "answer": 3,
+    "explanation": "The Speaker is the ex-officio chairman of the Indian Parliamentary Group.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Hard",
+    "question": "Of which of the following committees is the Speaker himself the chairman?",
+    "options": [
+      "Public Accounts Committee and Estimates Committee",
+      "Committee on Petitions only",
+      "Committee on Public Undertakings",
+      "Business Advisory Committee, Rules Committee and General Purposes Committee"
+    ],
+    "answer": 3,
+    "explanation": "The Speaker is chairman of the Business Advisory Committee, the Rules Committee and the General Purposes Committee.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Medium",
+    "question": "A motion for the removal of the Speaker can be considered only if supported by at least:",
+    "options": [
+      "25 members",
+      "One-fourth of members",
+      "50 members",
+      "100 members"
+    ],
+    "answer": 2,
+    "explanation": "The removal motion can be considered only if supported by at least 50 members.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Hard",
+    "question": "The Speaker derives his powers from which of the following sources?",
+    "options": [
+      "Only Acts of Parliament",
+      "Supreme Court judgements",
+      "Only the Constitution",
+      "The Constitution, the Rules of Procedure of Lok Sabha and Parliamentary Conventions"
+    ],
+    "answer": 3,
+    "explanation": "His powers come from the Constitution, the Rules of Procedure and Conduct of Business of Lok Sabha, and Parliamentary Conventions.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 2",
+    "difficulty": "Medium",
+    "question": "To whom does the Deputy Speaker submit his resignation?",
+    "options": [
+      "The Chairman of Rajya Sabha",
+      "The Prime Minister",
+      "The President",
+      "The Speaker"
+    ],
+    "answer": 3,
+    "explanation": "The Deputy Speaker resigns by writing to the Speaker.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  }
+]

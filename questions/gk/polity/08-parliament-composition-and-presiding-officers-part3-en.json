@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "The date of election of the Deputy Speaker is fixed by:",
+    "options": [
+      "The Prime Minister",
+      "The President",
+      "The Speaker",
+      "The Leader of the House"
+    ],
+    "answer": 2,
+    "explanation": "The date of election of the Deputy Speaker is fixed by the Speaker.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Hard",
+    "question": "Which special privilege does the Deputy Speaker enjoy?",
+    "options": [
+      "He decides money bills",
+      "He can dissolve the Lok Sabha",
+      "He presides over joint sittings",
+      "He automatically becomes chairman of any parliamentary committee to which he is appointed"
+    ],
+    "answer": 3,
+    "explanation": "Whenever the Deputy Speaker is appointed to a parliamentary committee, he automatically becomes its chairman.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Hard",
+    "question": "The institutions of Speaker and Deputy Speaker originated in 1921 under:",
+    "options": [
+      "Government of India Act, 1935",
+      "Indian Councils Act, 1909",
+      "Indian Independence Act, 1947",
+      "Government of India Act, 1919"
+    ],
+    "answer": 3,
+    "explanation": "The institutions of Speaker and Deputy Speaker originated in 1921 under the Government of India Act, 1919.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "Who was the first Indian and first elected Speaker of the Central Legislative Assembly (1925)?",
+    "options": [
+      "G.V. Mavalankar",
+      "Vithalbhai J. Patel",
+      "Sachchidananda Sinha",
+      "Motilal Nehru"
+    ],
+    "answer": 1,
+    "explanation": "In 1925, Vithalbhai J. Patel became the first Indian and first elected Speaker of the Central Legislative Assembly.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Hard",
+    "question": "Consider the following statements:\n1. The Speaker and Deputy Speaker take a separate oath on assuming office.\n2. Their salaries are charged on the Consolidated Fund of India.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "answer": 1,
+    "explanation": "They do not take any separate oath on assuming office. Their salaries are fixed by Parliament and charged on the Consolidated Fund of India.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "Since the 11th Lok Sabha, by convention, the Deputy Speaker comes from:",
+    "options": [
+      "The main opposition party",
+      "Independent members",
+      "The largest regional party",
+      "The ruling party"
+    ],
+    "answer": 0,
+    "explanation": "By convention, the Speaker comes from the ruling party/alliance and the Deputy Speaker from the main opposition party.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Speaker and Deputy Speaker"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "The Speaker nominates a panel of not more than how many chairpersons?",
+    "options": [
+      "Five",
+      "Twelve",
+      "Six",
+      "Ten"
+    ],
+    "answer": 3,
+    "explanation": "The Speaker nominates a panel of not more than ten chairpersons from among the members.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Panel of Chairpersons and Pro Tem Speaker"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Hard",
+    "question": "When the offices of both Speaker and Deputy Speaker are vacant, the Speaker's duties are performed by:",
+    "options": [
+      "A member of the panel of chairpersons",
+      "The Chairman of the Rajya Sabha",
+      "A member appointed by the President",
+      "The senior-most member automatically"
+    ],
+    "answer": 2,
+    "explanation": "A panel member cannot preside when the offices are vacant; then a member appointed by the President performs the duties.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Panel of Chairpersons and Pro Tem Speaker"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "Who appoints the Speaker Pro Tem?",
+    "options": [
+      "The outgoing Speaker",
+      "The President",
+      "The Prime Minister",
+      "The Chief Justice of India"
+    ],
+    "answer": 1,
+    "explanation": "The President appoints a member (usually the senior-most) as Speaker Pro Tem.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Panel of Chairpersons and Pro Tem Speaker"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "Who administers the oath to the Speaker Pro Tem?",
+    "options": [
+      "The Secretary-General of Lok Sabha",
+      "The outgoing Speaker",
+      "The President",
+      "The Chief Justice of India"
+    ],
+    "answer": 2,
+    "explanation": "The President himself administers the oath to the Speaker Pro Tem.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Panel of Chairpersons and Pro Tem Speaker"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Hard",
+    "question": "Which of the following is NOT a function of the Speaker Pro Tem?",
+    "options": [
+      "Enabling the House to elect the new Speaker",
+      "Presiding over the first sitting of the new Lok Sabha",
+      "Deciding whether a bill is a money bill",
+      "Administering oath to new members"
+    ],
+    "answer": 2,
+    "explanation": "Speaker Pro Tem presides over the first sitting, administers oath to new members and enables election of the new Speaker. It is a temporary office.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Panel of Chairpersons and Pro Tem Speaker"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Easy",
+    "question": "Who is the ex-officio Chairman of the Rajya Sabha?",
+    "options": [
+      "The Vice-President of India",
+      "The senior-most member",
+      "The Speaker of Lok Sabha",
+      "The President of India"
+    ],
+    "answer": 0,
+    "explanation": "The Vice-President of India is the ex-officio Chairman of the Rajya Sabha.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Chairman and Deputy Chairman of Rajya Sabha"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Hard",
+    "question": "Which two special powers does the Speaker have that the Chairman of the Rajya Sabha does NOT have?",
+    "options": [
+      "Appointing committee chairmen and allowing secret sittings",
+      "Deciding money bills and presiding over joint sittings",
+      "Adjourning the House and quorum",
+      "Casting vote and maintaining order"
+    ],
+    "answer": 1,
+    "explanation": "Speaker's special powers: deciding whether a bill is a money bill and presiding over a joint sitting.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Chairman and Deputy Chairman of Rajya Sabha"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "Unlike the Speaker, the Chairman of the Rajya Sabha:",
+    "options": [
+      "Cannot be removed",
+      "Is elected by the people",
+      "Is not a member of the House",
+      "Has no casting vote"
+    ],
+    "answer": 2,
+    "explanation": "Unlike the Speaker, the Chairman is not a member of the House.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Chairman and Deputy Chairman of Rajya Sabha"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "When the Vice-President acts as President, the duties of the Chairman of the Rajya Sabha are performed by:",
+    "options": [
+      "The Speaker of Lok Sabha",
+      "The Deputy Chairman",
+      "The Prime Minister",
+      "The senior-most member of Rajya Sabha"
+    ],
+    "answer": 1,
+    "explanation": "When the VP acts as President, he does not perform the Chairman's duties; the Deputy Chairman does.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Chairman and Deputy Chairman of Rajya Sabha"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "To whom does the Deputy Chairman of the Rajya Sabha submit his resignation?",
+    "options": [
+      "The Chairman",
+      "The President",
+      "The Speaker",
+      "The Vice-President as President"
+    ],
+    "answer": 0,
+    "explanation": "The Deputy Chairman resigns by writing to the Chairman.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Chairman and Deputy Chairman of Rajya Sabha"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Hard",
+    "question": "The Chairman of the Rajya Sabha can be removed from that office only when:",
+    "options": [
+      "The Rajya Sabha passes a no-confidence motion",
+      "The President dismisses him",
+      "He is removed as Vice-President",
+      "The Lok Sabha passes a resolution"
+    ],
+    "answer": 2,
+    "explanation": "He can be removed as Chairman only if he is removed as Vice-President.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Chairman and Deputy Chairman of Rajya Sabha"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Hard",
+    "question": "Consider the following statements about the Deputy Chairman of the Rajya Sabha:\n1. When the Chairman presides, the Deputy Chairman is like any ordinary member.\n2. His salary is charged on the Consolidated Fund of India.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "answer": 2,
+    "explanation": "Both are correct.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Chairman and Deputy Chairman of Rajya Sabha"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "Who is the Leader of the House in the Lok Sabha?",
+    "options": [
+      "The Leader of the Opposition",
+      "The Speaker",
+      "The senior-most member",
+      "The Prime Minister, if a member of the Lok Sabha"
+    ],
+    "answer": 3,
+    "explanation": "In the Lok Sabha, the PM (if a member) or a minister nominated by him is the Leader of the House.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Leaders in Parliament"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "To be recognised as Leader of the Opposition, the largest opposition party must have at least:",
+    "options": [
+      "One-fourth of the total strength",
+      "50 members",
+      "One-third of the total strength",
+      "One-tenth of the total strength of the House"
+    ],
+    "answer": 3,
+    "explanation": "The Leader of the Opposition is the leader of the largest opposition party having at least one-tenth of the total strength.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Leaders in Parliament"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "The Leader of the Opposition was given statutory recognition in:",
+    "options": [
+      "1977",
+      "1985",
+      "1950",
+      "1969"
+    ],
+    "answer": 0,
+    "explanation": "The Leader of the Opposition was given statutory recognition in 1977.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Leaders in Parliament"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "The Leader of the Opposition is entitled to salary, allowances and facilities equal to:",
+    "options": [
+      "The Speaker",
+      "A Cabinet Minister",
+      "A Minister of State",
+      "A Member of Parliament"
+    ],
+    "answer": 1,
+    "explanation": "The Leader of the Opposition is entitled to salary, allowances and facilities equal to a Cabinet Minister.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Leaders in Parliament"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Hard",
+    "question": "Consider the following statements:\n1. The offices of Leader of the House and Leader of the Opposition are mentioned in the Constitution.\n2. The office of whip is mentioned in the Constitution.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "answer": 3,
+    "explanation": "Neither is in the Constitution: Leader of the House and LoP are mentioned in the Rules of the House and a Parliamentary Statute respectively; whip is also not mentioned.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Leaders in Parliament"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Medium",
+    "question": "The whip of a political party in Parliament is:",
+    "options": [
+      "An assistant floor leader appointed by the party",
+      "A constitutional post",
+      "A member nominated by the President",
+      "An officer appointed by the Speaker"
+    ],
+    "answer": 0,
+    "explanation": "Every party has its own whip, appointed by the party as an assistant floor leader, to ensure attendance and support of members.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Leaders in Parliament"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 3",
+    "difficulty": "Hard",
+    "question": "Match the following:\nA. Rajya Sabha maximum strength – 1. 550\nB. Lok Sabha maximum strength – 2. 250\nC. Term of Rajya Sabha member – 3. 5 years\nD. Term of Lok Sabha – 4. 6 years",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-1, C-3, D-4",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "answer": 0,
+    "explanation": "Rajya Sabha 250; Lok Sabha 550; RS member term 6 years; Lok Sabha term 5 years.",
+    "tags": [
+      "Parliament I - Composition and Presiding Officers",
+      "Rajya Sabha"
+    ]
+  }
+]

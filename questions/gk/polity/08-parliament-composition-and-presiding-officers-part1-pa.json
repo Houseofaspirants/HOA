@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Easy",
+    "question": "ਭਾਰਤ ਦੀ ਸੰਸਦ ਵਿੱਚ ਕੌਣ ਸ਼ਾਮਲ ਹਨ?",
+    "options": [
+      "ਪ੍ਰਧਾਨ ਮੰਤਰੀ, ਲੋਕ ਸਭਾ ਅਤੇ ਰਾਜ ਸਭਾ",
+      "ਰਾਸ਼ਟਰਪਤੀ, ਰਾਜ ਸਭਾ ਅਤੇ ਲੋਕ ਸਭਾ",
+      "ਰਾਸ਼ਟਰਪਤੀ, ਉਪ-ਰਾਸ਼ਟਰਪਤੀ ਅਤੇ ਲੋਕ ਸਭਾ",
+      "ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਅਤੇ ਰਾਜ ਸਭਾ"
+    ],
+    "answer": 1,
+    "explanation": "ਸੰਸਦ = ਰਾਸ਼ਟਰਪਤੀ + ਰਾਜਾਂ ਦੀ ਕੌਂਸਲ (ਰਾਜ ਸਭਾ) + ਲੋਕਾਂ ਦਾ ਸਦਨ (ਲੋਕ ਸਭਾ)।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਸੰਸਦ ਦਾ ਸੰਗਠਨ"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Easy",
+    "question": "ਰਾਜ ਸਭਾ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?",
+    "options": [
+      "250",
+      "245",
+      "238",
+      "552"
+    ],
+    "answer": 0,
+    "explanation": "ਰਾਜ ਸਭਾ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਗਿਣਤੀ: 250 — ਰਾਜਾਂ/UT ਦੇ 238 ਪ੍ਰਤੀਨਿਧੀ ਅਤੇ 12 ਨਾਮਜ਼ਦ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Easy",
+    "question": "ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਸਭਾ ਵਿੱਚ ਕਿੰਨੇ ਮੈਂਬਰ ਨਾਮਜ਼ਦ ਕਰਦਾ ਹੈ?",
+    "options": [
+      "10",
+      "14",
+      "2",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਸਭਾ ਵਿੱਚ 12 ਮੈਂਬਰ ਨਾਮਜ਼ਦ ਕਰਦਾ ਹੈ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਰਾਜ ਸਭਾ ਵਿੱਚ ਰਾਜਾਂ ਦੇ ਪ੍ਰਤੀਨਿਧੀ ਕੌਣ ਚੁਣਦਾ ਹੈ?",
+    "options": [
+      "ਰਾਜ ਦਾ ਰਾਜਪਾਲ",
+      "ਰਾਜ ਵਿਧਾਨ ਸਭਾਵਾਂ ਦੇ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ",
+      "ਲੋਕ ਸਭਾ ਦੇ ਮੈਂਬਰ",
+      "ਰਾਜ ਦੇ ਲੋਕ ਸਿੱਧੇ"
+    ],
+    "answer": 1,
+    "explanation": "ਰਾਜਾਂ ਦੇ ਪ੍ਰਤੀਨਿਧੀ ਰਾਜ ਵਿਧਾਨ ਸਭਾਵਾਂ ਦੇ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ ਚੁਣਦੇ ਹਨ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਪੰਜਾਬ ਦੀਆਂ ਰਾਜ ਸਭਾ ਵਿੱਚ ਕਿੰਨੀਆਂ ਸੀਟਾਂ ਹਨ?",
+    "options": [
+      "13",
+      "7",
+      "11",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "ਪੰਜਾਬ ਦੀਆਂ ਰਾਜ ਸਭਾ ਵਿੱਚ 7 ਸੀਟਾਂ (ਅਤੇ ਲੋਕ ਸਭਾ ਵਿੱਚ 13) ਹਨ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਦੀਆਂ ਰਾਜ ਸਭਾ ਵਿੱਚ ਕਿੰਨੀਆਂ ਸੀਟਾਂ ਹਨ?",
+    "options": [
+      "25",
+      "80",
+      "19",
+      "31"
+    ],
+    "answer": 3,
+    "explanation": "ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਦੀਆਂ ਰਾਜ ਸਭਾ ਵਿੱਚ 31 ਸੀਟਾਂ ਹਨ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Hard",
+    "question": "ਕਿਹੜੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦੀਆਂ ਰਾਜ ਸਭਾ ਵਿੱਚ ਸੀਟਾਂ ਹਨ?",
+    "options": [
+      "ਦਿੱਲੀ, ਚੰਡੀਗੜ੍ਹ ਅਤੇ ਪੁੱਡੂਚੇਰੀ",
+      "ਦਿੱਲੀ, ਪੁੱਡੂਚੇਰੀ ਅਤੇ ਜੰਮੂ-ਕਸ਼ਮੀਰ",
+      "ਦਿੱਲੀ ਅਤੇ ਲੱਦਾਖ",
+      "ਸਾਰੇ 8 ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼"
+    ],
+    "answer": 1,
+    "explanation": "8 ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਦਿੱਲੀ, ਪੁੱਡੂਚੇਰੀ ਅਤੇ ਜੰਮੂ-ਕਸ਼ਮੀਰ ਦੀਆਂ ਰਾਜ ਸਭਾ ਵਿੱਚ ਸੀਟਾਂ ਹਨ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Easy",
+    "question": "ਕਿਹੜੀ ਅਨੁਸੂਚੀ ਰਾਜਾਂ ਅਤੇ UT ਨੂੰ ਰਾਜ ਸਭਾ ਸੀਟਾਂ ਦੀ ਵੰਡ ਨਾਲ ਸਬੰਧਤ ਹੈ?",
+    "options": [
+      "ਤੀਜੀ ਅਨੁਸੂਚੀ",
+      "ਚੌਥੀ ਅਨੁਸੂਚੀ",
+      "ਦਸਵੀਂ ਅਨੁਸੂਚੀ",
+      "ਪਹਿਲੀ ਅਨੁਸੂਚੀ"
+    ],
+    "answer": 1,
+    "explanation": "ਚੌਥੀ ਅਨੁਸੂਚੀ ਰਾਜ ਸਭਾ ਸੀਟਾਂ ਦੀ ਵੰਡ ਨਾਲ ਸਬੰਧਤ ਹੈ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Easy",
+    "question": "ਰਾਜ ਸਭਾ ਕਿਹੋ ਜਿਹੀ ਸੰਸਥਾ ਹੈ?",
+    "options": [
+      "ਅਸਥਾਈ ਸੰਸਥਾ ਜੋ ਹਰ ਪੰਜ ਸਾਲ ਬਾਅਦ ਭੰਗ ਹੁੰਦੀ ਹੈ",
+      "ਸਥਾਈ ਸੰਸਥਾ ਜੋ ਭੰਗ ਨਹੀਂ ਹੁੰਦੀ",
+      "ਹਰ ਛੇ ਸਾਲ ਬਾਅਦ ਭੰਗ ਹੋਣ ਵਾਲੀ ਸੰਸਥਾ",
+      "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਵੱਲੋਂ ਭੰਗ ਕੀਤੀ ਜਾ ਸਕਣ ਵਾਲੀ ਸੰਸਥਾ"
+    ],
+    "answer": 1,
+    "explanation": "ਰਾਜ ਸਭਾ ਇੱਕ ਸਥਾਈ ਸੰਸਥਾ ਹੈ ਅਤੇ ਭੰਗ ਨਹੀਂ ਹੁੰਦੀ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਰਾਜ ਸਭਾ ਦੇ ਕਿੰਨੇ ਮੈਂਬਰ ਹਰ ਦੂਜੇ ਸਾਲ ਸੇਵਾਮੁਕਤ ਹੁੰਦੇ ਹਨ?",
+    "options": [
+      "ਇੱਕ-ਤਿਹਾਈ",
+      "ਦੋ-ਤਿਹਾਈ",
+      "ਇੱਕ-ਚੌਥਾਈ",
+      "ਅੱਧੇ"
+    ],
+    "answer": 0,
+    "explanation": "ਰਾਜ ਸਭਾ ਦੇ ਇੱਕ-ਤਿਹਾਈ ਮੈਂਬਰ ਹਰ ਦੂਜੇ ਸਾਲ ਸੇਵਾਮੁਕਤ ਹੁੰਦੇ ਹਨ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Easy",
+    "question": "ਰਾਜ ਸਭਾ ਦੇ ਮੈਂਬਰ ਦਾ ਕਾਰਜਕਾਲ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+    "options": [
+      "ਪੰਜ ਸਾਲ",
+      "ਚਾਰ ਸਾਲ",
+      "ਛੇ ਸਾਲ",
+      "ਸਥਾਈ"
+    ],
+    "answer": 2,
+    "explanation": "ਰਾਜ ਸਭਾ ਮੈਂਬਰ ਦਾ ਕਾਰਜਕਾਲ ਛੇ ਸਾਲ ਹੁੰਦਾ ਹੈ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਰਾਜ ਸਭਾ ਵਿੱਚ ਰਾਜਾਂ ਨੂੰ ਸੀਟਾਂ ਕਿਸ ਆਧਾਰ 'ਤੇ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+    "options": [
+      "ਖੇਤਰਫਲ",
+      "ਮਾਲੀਏ ਦਾ ਯੋਗਦਾਨ",
+      "ਆਬਾਦੀ",
+      "ਸਾਰੇ ਰਾਜਾਂ ਨੂੰ ਬਰਾਬਰ ਪ੍ਰਤੀਨਿਧਤਾ"
+    ],
+    "answer": 2,
+    "explanation": "ਰਾਜ ਸਭਾ ਸੀਟਾਂ ਆਬਾਦੀ ਦੇ ਆਧਾਰ 'ਤੇ ਵੰਡੀਆਂ ਜਾਂਦੀਆਂ ਹਨ — ਜਿਵੇਂ ਪੰਜਾਬ 7, ਯੂਪੀ 31।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Hard",
+    "question": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ 'ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਜ ਸਭਾ ਦੇ ਸੇਵਾਮੁਕਤ ਮੈਂਬਰ ਕਿੰਨੀ ਵਾਰ ਵੀ ਦੁਬਾਰਾ ਚੋਣ ਲਈ ਯੋਗ ਹਨ।\n2. ਰਾਜ ਸਭਾ ਦੇ ਮੈਂਬਰ ਲੋਕਾਂ ਵੱਲੋਂ ਸਿੱਧੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+      "ਸਿਰਫ਼ 1",
+      "ਸਿਰਫ਼ 2",
+      "1 ਅਤੇ 2 ਦੋਵੇਂ",
+      "ਨਾ 1 ਨਾ 2"
+    ],
+    "answer": 0,
+    "explanation": "ਸੇਵਾਮੁਕਤ ਮੈਂਬਰ ਕਿੰਨੀ ਵਾਰ ਵੀ ਦੁਬਾਰਾ ਚੁਣੇ ਜਾ ਸਕਦੇ ਹਨ। ਰਾਜ ਸਭਾ ਮੈਂਬਰ ਅਸਿੱਧੇ ਤੌਰ 'ਤੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਰਾਜ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Easy",
+    "question": "ਸੰਵਿਧਾਨ ਅਨੁਸਾਰ ਲੋਕ ਸਭਾ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?",
+    "options": [
+      "552",
+      "543",
+      "545",
+      "550"
+    ],
+    "answer": 3,
+    "explanation": "ਲੋਕ ਸਭਾ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਗਿਣਤੀ: 550 — ਰਾਜਾਂ ਤੋਂ 530 ਅਤੇ UT ਤੋਂ 20।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Easy",
+    "question": "ਇਸ ਵੇਲੇ ਲੋਕ ਸਭਾ ਵਿੱਚ ਕਿੰਨੀਆਂ ਚੁਣੀਆਂ ਹੋਈਆਂ ਸੀਟਾਂ ਹਨ?",
+    "options": [
+      "545",
+      "530",
+      "550",
+      "543"
+    ],
+    "answer": 3,
+    "explanation": "ਇਸ ਵੇਲੇ ਲੋਕ ਸਭਾ ਵਿੱਚ 543 ਚੁਣੀਆਂ ਹੋਈਆਂ ਸੀਟਾਂ ਹਨ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਲੋਕ ਸਭਾ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਗਿਣਤੀ ਵਿੱਚੋਂ ਕਿੰਨੇ ਮੈਂਬਰ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦੀ ਪ੍ਰਤੀਨਿਧਤਾ ਕਰ ਸਕਦੇ ਹਨ?",
+    "options": [
+      "30",
+      "13",
+      "20",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "550 = ਰਾਜਾਂ ਦੇ 530 + ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦੇ 20।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਵੋਟ ਪਾਉਣ ਦੀ ਉਮਰ 21 ਤੋਂ ਘਟਾ ਕੇ 18 ਸਾਲ ਕਿਸ ਰਾਹੀਂ ਕੀਤੀ ਗਈ?",
+    "options": [
+      "42ਵਾਂ ਸੋਧ ਐਕਟ, 1976",
+      "52ਵਾਂ ਸੋਧ ਐਕਟ, 1985",
+      "61ਵਾਂ ਸੋਧ ਐਕਟ, 1988",
+      "73ਵਾਂ ਸੋਧ ਐਕਟ, 1992"
+    ],
+    "answer": 2,
+    "explanation": "61ਵੇਂ ਸੋਧ ਐਕਟ, 1988 ਨੇ ਵੋਟ ਦੀ ਉਮਰ 21 ਤੋਂ ਘਟਾ ਕੇ 18 ਕੀਤੀ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਲੋਕ ਸਭਾ ਵਿੱਚ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦੇ ਪ੍ਰਤੀਨਿਧੀ ਕਿਸ ਐਕਟ ਅਧੀਨ ਸਿੱਧੀ ਚੋਣ ਰਾਹੀਂ ਚੁਣੇ ਜਾਂਦੇ ਹਨ?",
+    "options": [
+      "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ, 1956",
+      "ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਸਰਕਾਰ ਐਕਟ, 1963",
+      "ਲੋਕ ਪ੍ਰਤੀਨਿਧਤਾ ਐਕਟ, 1951",
+      "ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ (ਲੋਕ ਸਭਾ ਲਈ ਸਿੱਧੀ ਚੋਣ) ਐਕਟ, 1965"
+    ],
+    "answer": 3,
+    "explanation": "UT ਪ੍ਰਤੀਨਿਧੀ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ (ਲੋਕ ਸਭਾ ਲਈ ਸਿੱਧੀ ਚੋਣ) ਐਕਟ, 1965 ਅਧੀਨ ਚੁਣੇ ਜਾਂਦੇ ਹਨ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਪੰਜਾਬ ਦੀਆਂ ਲੋਕ ਸਭਾ ਵਿੱਚ ਕਿੰਨੀਆਂ ਸੀਟਾਂ ਹਨ?",
+    "options": [
+      "15",
+      "10",
+      "13",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "ਪੰਜਾਬ ਦੀਆਂ ਲੋਕ ਸਭਾ ਵਿੱਚ 13 ਸੀਟਾਂ ਹਨ; ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਦੀਆਂ 80।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Easy",
+    "question": "ਕਿਸ ਰਾਜ ਦੀਆਂ ਲੋਕ ਸਭਾ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ (80) ਸੀਟਾਂ ਹਨ?",
+    "options": [
+      "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+      "ਮਹਾਰਾਸ਼ਟਰ",
+      "ਪੱਛਮੀ ਬੰਗਾਲ",
+      "ਬਿਹਾਰ"
+    ],
+    "answer": 0,
+    "explanation": "ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਦੀਆਂ ਲੋਕ ਸਭਾ ਵਿੱਚ 80 ਸੀਟਾਂ ਹਨ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਲੋਕ ਸਭਾ ਲਈ ਕਿਹੜੀ ਪ੍ਰਤੀਨਿਧਤਾ ਪ੍ਰਣਾਲੀ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+      "ਕਾਰਜਸ਼ੀਲ ਪ੍ਰਤੀਨਿਧਤਾ",
+      "ਨਾਮਜ਼ਦਗੀ",
+      "ਖੇਤਰੀ ਪ੍ਰਤੀਨਿਧਤਾ",
+      "ਅਨੁਪਾਤਕ ਪ੍ਰਤੀਨਿਧਤਾ"
+    ],
+    "answer": 2,
+    "explanation": "ਰਾਜ ਸਭਾ ਅਨੁਪਾਤਕ ਪ੍ਰਤੀਨਿਧਤਾ ਅਤੇ ਲੋਕ ਸਭਾ ਖੇਤਰੀ ਪ੍ਰਤੀਨਿਧਤਾ ਵਰਤਦੀ ਹੈ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਲੋਕ ਸਭਾ ਦਾ ਆਮ ਕਾਰਜਕਾਲ ਕਿਸ ਮਿਤੀ ਤੋਂ ਪੰਜ ਸਾਲ ਹੁੰਦਾ ਹੈ?",
+    "options": [
+      "ਆਮ ਚੋਣਾਂ ਤੋਂ ਬਾਅਦ ਇਸ ਦੀ ਪਹਿਲੀ ਬੈਠਕ ਦੀ ਮਿਤੀ ਤੋਂ",
+      "ਨਤੀਜਿਆਂ ਦੇ ਐਲਾਨ ਦੀ ਮਿਤੀ ਤੋਂ",
+      "ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਭਾਸ਼ਣ ਦੀ ਮਿਤੀ ਤੋਂ",
+      "ਸਪੀਕਰ ਦੀ ਚੋਣ ਦੀ ਮਿਤੀ ਤੋਂ"
+    ],
+    "answer": 0,
+    "explanation": "ਆਮ ਕਾਰਜਕਾਲ: ਆਮ ਚੋਣਾਂ ਤੋਂ ਬਾਅਦ ਪਹਿਲੀ ਬੈਠਕ ਦੀ ਮਿਤੀ ਤੋਂ ਪੰਜ ਸਾਲ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Hard",
+    "question": "ਰਾਸ਼ਟਰੀ ਐਮਰਜੈਂਸੀ ਦੌਰਾਨ ਸੰਸਦ ਦੇ ਕਾਨੂੰਨ ਰਾਹੀਂ ਲੋਕ ਸਭਾ ਦਾ ਕਾਰਜਕਾਲ ਕਿੰਨਾ ਵਧਾਇਆ ਜਾ ਸਕਦਾ ਹੈ?",
+    "options": [
+      "ਇੱਕ ਵਾਰ ਵਿੱਚ ਛੇ ਮਹੀਨੇ",
+      "ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਇੱਕ ਸਾਲ",
+      "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਸਾਲ",
+      "ਇੱਕ ਵਾਰ ਵਿੱਚ ਦੋ ਸਾਲ"
+    ],
+    "answer": 2,
+    "explanation": "ਰਾਸ਼ਟਰੀ ਐਮਰਜੈਂਸੀ ਦੌਰਾਨ ਕਾਨੂੰਨ ਰਾਹੀਂ ਇਸ ਦਾ ਕਾਰਜਕਾਲ ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਸਾਲ ਲਈ ਵਧਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਪੰਜ ਸਾਲ ਪੂਰੇ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਲੋਕ ਸਭਾ ਨੂੰ ਕੌਣ ਭੰਗ ਕਰ ਸਕਦਾ ਹੈ?",
+    "options": [
+      "ਰਾਸ਼ਟਰਪਤੀ",
+      "ਸੁਪਰੀਮ ਕੋਰਟ",
+      "ਸਪੀਕਰ",
+      "ਖ਼ੁਦ ਪ੍ਰਧਾਨ ਮੰਤਰੀ"
+    ],
+    "answer": 0,
+    "explanation": "ਰਾਸ਼ਟਰਪਤੀ ਪੰਜ ਸਾਲ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸੇ ਵੀ ਸਮੇਂ ਲੋਕ ਸਭਾ ਭੰਗ ਕਰ ਸਕਦਾ ਹੈ; ਇਸ ਨੂੰ ਅਦਾਲਤ ਵਿੱਚ ਚੁਣੌਤੀ ਨਹੀਂ ਦਿੱਤੀ ਜਾ ਸਕਦੀ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Indian Polity",
+    "topic": "Parliament I - Composition and Presiding Officers - Part 1",
+    "difficulty": "Medium",
+    "question": "ਲੋਕ ਸਭਾ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਅਤੇ ਕਬੀਲਿਆਂ ਲਈ ਸੀਟਾਂ ਕਿਸ ਆਧਾਰ 'ਤੇ ਰਾਖਵੀਆਂ ਹਨ?",
+    "options": [
+      "ਸਾਖਰਤਾ ਦਰ",
+      "ਖੇਤਰਫਲ",
+      "ਆਮਦਨ",
+      "ਆਬਾਦੀ"
+    ],
+    "answer": 3,
+    "explanation": "ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਅਤੇ ਕਬੀਲਿਆਂ ਲਈ ਸੀਟਾਂ ਆਬਾਦੀ ਦੇ ਆਧਾਰ 'ਤੇ ਰਾਖਵੀਆਂ ਹਨ।",
+    "tags": [
+      "ਸੰਸਦ I - ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+      "ਲੋਕ ਸਭਾ"
+    ]
+  }
+]

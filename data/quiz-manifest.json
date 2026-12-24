@@ -1146,6 +1146,72 @@
       }
     },
     {
+      "id": "08-parliament-composition-and-presiding-officers-part1",
+      "subject": "gk",
+      "category": "polity",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Parliament I - Composition and Presiding Officers - Part 1",
+        "pa": "Parliament I - Composition and Presiding Officers - Part 1"
+      },
+      "variants": {
+        "en": "questions/gk/polity/08-parliament-composition-and-presiding-officers-part1-en.json",
+        "pa": "questions/gk/polity/08-parliament-composition-and-presiding-officers-part1-pa.json"
+      }
+    },
+    {
+      "id": "08-parliament-composition-and-presiding-officers-part2",
+      "subject": "gk",
+      "category": "polity",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Parliament I - Composition and Presiding Officers - Part 2",
+        "pa": "Parliament I - Composition and Presiding Officers - Part 2"
+      },
+      "variants": {
+        "en": "questions/gk/polity/08-parliament-composition-and-presiding-officers-part2-en.json",
+        "pa": "questions/gk/polity/08-parliament-composition-and-presiding-officers-part2-pa.json"
+      }
+    },
+    {
+      "id": "08-parliament-composition-and-presiding-officers-part3",
+      "subject": "gk",
+      "category": "polity",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Parliament I - Composition and Presiding Officers - Part 3",
+        "pa": "Parliament I - Composition and Presiding Officers - Part 3"
+      },
+      "variants": {
+        "en": "questions/gk/polity/08-parliament-composition-and-presiding-officers-part3-en.json",
+        "pa": "questions/gk/polity/08-parliament-composition-and-presiding-officers-part3-pa.json"
+      }
+    },
+    {
       "id": "physical-features-and-rivers-of-punjab-part-1",
       "subject": "gk",
       "category": "geography-of-punjab",

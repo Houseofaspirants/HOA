@@ -23,21 +23,21 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 1,
-      "count": 68,
-      "newest": "2026-12-20",
-      "totalSize": 133834689,
-      "chapters": 62,
+      "count": 70,
+      "newest": "2026-12-24",
+      "totalSize": 137426939,
+      "chapters": 64,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 68,
-          "chapters": 62,
-          "pages": 423,
-          "totalSize": 133834689,
-          "newest": "2026-12-20",
+          "files": 70,
+          "chapters": 64,
+          "pages": 444,
+          "totalSize": 137426939,
+          "newest": "2026-12-24",
           "categories": 10,
           "regions": 2
         },
@@ -47,11 +47,11 @@
             "name": "India GK",
             "description": "The national paper: history, polity, geography, science and the economy of India.",
             "stats": {
-              "files": 40,
-              "chapters": 34,
-              "pages": 291,
-              "totalSize": 84343096,
-              "newest": "2026-12-20",
+              "files": 42,
+              "chapters": 36,
+              "pages": 312,
+              "totalSize": 87935346,
+              "newest": "2026-12-24",
               "categories": 5
             },
             "categories": [
@@ -474,11 +474,11 @@
                   "polity"
                 ],
                 "stats": {
-                  "files": 14,
-                  "chapters": 14,
-                  "pages": 120,
-                  "totalSize": 26754636,
-                  "newest": "2026-12-14"
+                  "files": 16,
+                  "chapters": 16,
+                  "pages": 141,
+                  "totalSize": 30346886,
+                  "newest": "2026-12-24"
                 },
                 "languages": [
                   {
@@ -486,7 +486,7 @@
                     "name": "Punjabi",
                     "native": "ਪੰਜਾਬੀ",
                     "flag": "🇵🇺",
-                    "count": 7,
+                    "count": 8,
                     "chapters": [
                       {
                         "id": "ਅਧਿਆਇ 01 - ਭਾਰਤੀ ਸੰਵਿਧਾਨ ਦਾ ਨਿਰਮਾਣ",
@@ -564,6 +564,17 @@
                           }
                         ],
                         "pages": 13
+                      },
+                      {
+                        "id": "ਅਧਿਆਇ 08 - ਸੰਸਦ I – ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+                        "name": "ਅਧਿਆਇ 08 ਸੰਸਦ I ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+                        "parts": [
+                          {
+                            "file": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 11
                       }
                     ]
                   },
@@ -572,7 +583,7 @@
                     "name": "English",
                     "native": "English",
                     "flag": "🇬🇧",
-                    "count": 7,
+                    "count": 8,
                     "chapters": [
                       {
                         "id": "Chapter 01 - Making of the Indian Constitution",
@@ -650,6 +661,17 @@
                           }
                         ],
                         "pages": 12
+                      },
+                      {
+                        "id": "Chapter 08 - Parliament I – Composition and Presiding Officers",
+                        "name": "Chapter 08: Parliament I Composition and Presiding Officers",
+                        "parts": [
+                          {
+                            "file": "material-parliament-composition-and-presiding-officers-notes-english.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 10
                       }
                     ]
                   }
@@ -1429,8 +1451,8 @@
         ]
       },
       "counts": {
-        "en": 34,
-        "pa": 34
+        "en": 35,
+        "pa": 35
       },
       "pages": {
         "en": "study-gk.html",
@@ -2557,16 +2579,16 @@
       "color": "#6366f1",
       "description": "The Constitution, Parliament, judiciary and panchayati raj.",
       "order": 9,
-      "count": 14,
-      "newest": "2026-12-14",
-      "totalSize": 26754636,
+      "count": 16,
+      "newest": "2026-12-24",
+      "totalSize": 30346886,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 7,
+          "count": 8,
           "chapters": [
             {
               "id": "ਅਧਿਆਇ 01 - ਭਾਰਤੀ ਸੰਵਿਧਾਨ ਦਾ ਨਿਰਮਾਣ",
@@ -2644,6 +2666,17 @@
                 }
               ],
               "pages": 13
+            },
+            {
+              "id": "ਅਧਿਆਇ 08 - ਸੰਸਦ I – ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+              "name": "ਅਧਿਆਇ 08 ਸੰਸਦ I ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+              "parts": [
+                {
+                  "file": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
             }
           ]
         },
@@ -2652,7 +2685,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 7,
+          "count": 8,
           "chapters": [
             {
               "id": "Chapter 01 - Making of the Indian Constitution",
@@ -2730,15 +2763,26 @@
                 }
               ],
               "pages": 12
+            },
+            {
+              "id": "Chapter 08 - Parliament I – Composition and Presiding Officers",
+              "name": "Chapter 08: Parliament I Composition and Presiding Officers",
+              "parts": [
+                {
+                  "file": "material-parliament-composition-and-presiding-officers-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
             }
           ]
         }
       ],
-      "chapters": 14,
+      "chapters": 16,
       "hidden": true,
       "counts": {
-        "en": 7,
-        "pa": 7
+        "en": 8,
+        "pa": 8
       },
       "pages": {
         "en": "study-polity.html",
@@ -3539,6 +3583,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 135,
+  "total": 137,
   "generatedBy": "scripts/study_material.py"
 }

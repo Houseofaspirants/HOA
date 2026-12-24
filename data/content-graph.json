@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1340,
-  "edges": 11901,
+  "nodes": 1345,
+  "edges": 11939,
   "silos": 35,
-  "clusters": 313,
+  "clusters": 316,
   "pillars": 34
  },
  "nodes": [
@@ -9988,6 +9988,54 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-parliament-composition-and-presiding-officers-notes-english",
+   "url": "/material-parliament-composition-and-presiding-officers-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "url": "/material-parliament-composition-and-presiding-officers-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Parliament I Composition and Presiding Officers (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
+   "id": "material-parliament-composition-and-presiding-officers-notes-punjabi",
+   "url": "/material-parliament-composition-and-presiding-officers-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "url": "/material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 08 ਸੰਸਦ I ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-physical-features-and-rivers-of-punjab-notes-english",
    "url": "/material-physical-features-and-rivers-of-punjab-notes-english",
    "type": "document",
@@ -17527,8 +17575,8 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-07-union-executive-part3.html",
-   "url": "/quiz-gk-07-union-executive-part3.html",
+   "id": "quiz-gk-08-parliament-composition-and-presiding-officers-part1.html",
+   "url": "/quiz-gk-08-parliament-composition-and-presiding-officers-part1.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -17539,8 +17587,20 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-07-union-executive-part4.html",
-   "url": "/quiz-gk-07-union-executive-part4.html",
+   "id": "quiz-gk-08-parliament-composition-and-presiding-officers-part2.html",
+   "url": "/quiz-gk-08-parliament-composition-and-presiding-officers-part2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-08-parliament-composition-and-presiding-officers-part3.html",
+   "url": "/quiz-gk-08-parliament-composition-and-presiding-officers-part3.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -19610,6 +19670,18 @@
   {
    "from": "archive-category-polity.html",
    "to": "material-making-of-indian-constitution-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-polity.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-polity.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -32228,6 +32300,18 @@
   {
    "from": "archives.html",
    "to": "material-national-income-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -52501,12 +52585,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-computer-08-software-part1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-computer-09-computer-memory-part1.html",
    "rel": "contextual",
    "weight": 1
@@ -52579,13 +52657,19 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-07-union-executive-part3.html",
+   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part1.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-07-union-executive-part4.html",
+   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part3.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -53641,19 +53725,19 @@
   },
   {
    "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -54655,19 +54739,19 @@
   },
   {
    "from": "material-chapter-05-dpsp-and-fundamental-duties.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-chapter-05-dpsp-and-fundamental-duties.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-chapter-05-dpsp-and-fundamental-duties.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-chapter-05-dpsp-and-fundamental-duties.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58525,19 +58609,19 @@
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-fundamental-rights-and-writs-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-english.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-fundamental-rights-and-writs-notes-english.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58639,19 +58723,19 @@
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -60751,19 +60835,19 @@
   },
   {
    "from": "material-making-of-indian-constitution-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-making-of-indian-constitution-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-making-of-indian-constitution-notes-english.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-making-of-indian-constitution-notes-english.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -60859,19 +60943,19 @@
   },
   {
    "from": "material-making-of-indian-constitution-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-making-of-indian-constitution-notes-punjabi.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-making-of-indian-constitution-notes-punjabi.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-making-of-indian-constitution-notes-punjabi.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62124,6 +62208,198 @@
    "weight": 1
   },
   {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "study-polity.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "material-making-of-indian-constitution-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "material-preamble-and-parts-of-the-constitution-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "material-union-and-its-territory-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "material-union-executive-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "material-union-executive-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "pa/study-polity.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "material-making-of-indian-constitution-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "material-union-and-its-territory-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "material-union-executive-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "material-union-executive-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
    "from": "material-physical-features-and-rivers-of-punjab-notes-english.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -62593,19 +62869,19 @@
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-preamble-and-parts-of-the-constitution-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-english.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-preamble-and-parts-of-the-constitution-notes-english.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62707,19 +62983,19 @@
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62803,13 +63079,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-computer-memory-notes-english.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-english-grammar-adjectives-notes.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62893,13 +63169,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-computer-memory-notes-english.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-english-grammar-adjectives-notes.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -66889,19 +67165,19 @@
   },
   {
    "from": "material-system-of-government-in-india-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-system-of-government-in-india-notes-english.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-system-of-government-in-india-notes-english.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -67003,19 +67279,19 @@
   },
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-system-of-government-in-india-notes-punjabi.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -67309,19 +67585,19 @@
   },
   {
    "from": "material-union-and-its-territory-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-union-and-its-territory-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-union-and-its-territory-notes-english.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-union-and-its-territory-notes-english.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -67423,19 +67699,19 @@
   },
   {
    "from": "material-union-and-its-territory-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-union-and-its-territory-notes-punjabi.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-union-and-its-territory-notes-punjabi.html",
    "to": "material-union-executive-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-union-and-its-territory-notes-punjabi.html",
-   "to": "material-union-executive-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -67519,13 +67795,13 @@
   },
   {
    "from": "material-union-executive-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-union-executive-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -67615,13 +67891,13 @@
   },
   {
    "from": "material-union-executive-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-union-executive-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -89935,6 +90211,18 @@
   },
   {
    "from": "study-material.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
    "to": "material-physical-features-and-rivers-of-punjab-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -90784,6 +91072,9 @@
     "topic-gk-07-union-executive-part2.html",
     "topic-gk-07-union-executive-part3.html",
     "topic-gk-07-union-executive-part4.html",
+    "topic-gk-08-parliament-composition-and-presiding-officers-part1.html",
+    "topic-gk-08-parliament-composition-and-presiding-officers-part2.html",
+    "topic-gk-08-parliament-composition-and-presiding-officers-part3.html",
     "topic-gk-1857-revolt-part-1.html",
     "topic-gk-1857-revolt-part-2.html",
     "topic-gk-arrival-of-european-in-india-part-1.html",
