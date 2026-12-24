@@ -3978,6 +3978,42 @@
       }
     },
     {
+      "id": "09-adjectives-part-1",
+      "subject": "english",
+      "category": "09-adjectives",
+      "availableLanguages": [
+        "en"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25
+      },
+      "titles": {
+        "en": "09 Adjectives Part 1"
+      },
+      "variants": {
+        "en": "questions/english/09 - Adjectives/09-adjectives-part-1-en.json"
+      }
+    },
+    {
+      "id": "09-adjectives-part-2",
+      "subject": "english",
+      "category": "09-adjectives",
+      "availableLanguages": [
+        "en"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25
+      },
+      "titles": {
+        "en": "09 Adjectives Part 2"
+      },
+      "variants": {
+        "en": "questions/english/09 - Adjectives/09-adjectives-part-2-en.json"
+      }
+    },
+    {
       "id": "06-central-processing-unit-part1",
       "subject": "computer",
       "category": "06-central-processing-unit",

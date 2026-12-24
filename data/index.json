@@ -3,10 +3,10 @@
   "generatedAt": "2026-12-23T16:53:26.804Z",
   "stats": {
     "subjects": 7,
-    "categories": 74,
-    "topics": 225,
-    "quizzes": 225,
-    "questions": 5360,
+    "categories": 75,
+    "topics": 227,
+    "quizzes": 227,
+    "questions": 5410,
     "studentsPracticed": 12500
   },
   "site": {
@@ -11146,6 +11146,58 @@
             "en": 25
           },
           "landing": "/quiz-english-08-verbs-part-3"
+        },
+        {
+          "id": "09-adjectives-part-1",
+          "name": "09 Adjectives Part 1",
+          "description": "",
+          "file": "questions/english/09 - Adjectives/09-adjectives-part-1-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798088411912,
+          "category": "09-adjectives",
+          "language": "en",
+          "variants": {
+            "en": "questions/english/09 - Adjectives/09-adjectives-part-1-en.json"
+          },
+          "availableLanguages": [
+            "en"
+          ],
+          "titles": {
+            "en": "09 Adjectives Part 1"
+          },
+          "counts": {
+            "en": 25
+          },
+          "landing": "/quiz-english-09-adjectives-part-1"
+        },
+        {
+          "id": "09-adjectives-part-2",
+          "name": "09 Adjectives Part 2",
+          "description": "",
+          "file": "questions/english/09 - Adjectives/09-adjectives-part-2-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798088411912,
+          "category": "09-adjectives",
+          "language": "en",
+          "variants": {
+            "en": "questions/english/09 - Adjectives/09-adjectives-part-2-en.json"
+          },
+          "availableLanguages": [
+            "en"
+          ],
+          "titles": {
+            "en": "09 Adjectives Part 2"
+          },
+          "counts": {
+            "en": 25
+          },
+          "landing": "/quiz-english-09-adjectives-part-2"
         }
       ],
       "categories": [
@@ -11549,6 +11601,67 @@
             }
           ],
           "landing": "/category-english-08-verbs"
+        },
+        {
+          "id": "09-adjectives",
+          "name": "09   Adjectives",
+          "folder": "09 - Adjectives",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "09-adjectives-part-1",
+              "name": "09 Adjectives Part 1",
+              "description": "",
+              "file": "questions/english/09 - Adjectives/09-adjectives-part-1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798088411912,
+              "category": "09-adjectives",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/09 - Adjectives/09-adjectives-part-1-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "09 Adjectives Part 1"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-09-adjectives-part-1"
+            },
+            {
+              "id": "09-adjectives-part-2",
+              "name": "09 Adjectives Part 2",
+              "description": "",
+              "file": "questions/english/09 - Adjectives/09-adjectives-part-2-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798088411912,
+              "category": "09-adjectives",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/09 - Adjectives/09-adjectives-part-2-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "09 Adjectives Part 2"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-09-adjectives-part-2"
+            }
+          ],
+          "landing": "/category-english-09-adjectives"
         }
       ],
       "landing": "/subject-english"
@@ -14274,6 +14387,14 @@
     "questions/english/08 - Verbs/08-verbs-part-3-en.json": [
       "ea7693064ce54869",
       1797875620706
+    ],
+    "questions/english/09 - Adjectives/09-adjectives-part-1-en.json": [
+      "ba93989b68ebc332",
+      1798088411912
+    ],
+    "questions/english/09 - Adjectives/09-adjectives-part-2-en.json": [
+      "501765a235527f8c",
+      1798088411912
     ],
     "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json": [
       "7aeedccb67a660fa",

@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1331,
+  "nodes": 1332,
   "edges": 11819,
   "silos": 35,
-  "clusters": 310,
+  "clusters": 313,
   "pillars": 34
  },
  "nodes": [
@@ -16891,18 +16891,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-computer-08-software-part2.html",
-   "url": "/quiz-computer-08-software-part2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-computer-09-computer-memory-part1.html",
    "url": "/quiz-computer-09-computer-memory-part1.html",
    "type": "quiz",
@@ -17301,6 +17289,30 @@
   {
    "id": "quiz-english-08-verbs-part-3.html",
    "url": "/quiz-english-08-verbs-part-3.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-09-adjectives-part-1.html",
+   "url": "/quiz-english-09-adjectives-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-09-adjectives-part-2.html",
+   "url": "/quiz-english-09-adjectives-part-2.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -52375,12 +52387,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-computer-08-software-part2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-computer-09-computer-memory-part1.html",
    "rel": "contextual",
    "weight": 1
@@ -52424,6 +52430,18 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-english-08-verbs-part-3.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-english-09-adjectives-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-english-09-adjectives-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -52478,12 +52496,6 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-gk-types-of-banks-in-india-part-4.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-quant-07-problems-on-ages-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -57097,6 +57109,12 @@
   },
   {
    "from": "material-english-grammar-adjectives-notes.html",
+   "to": "quiz-english-09-adjectives-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
    "to": "study-english.html",
    "rel": "contextual",
    "weight": 1
@@ -57104,12 +57122,6 @@
   {
    "from": "material-english-grammar-adjectives-notes.html",
    "to": "study-material.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-english-grammar-adjectives-notes.html",
-   "to": "subject-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -90071,6 +90083,7 @@
     "category-english-06-subject-verb-agreement.html",
     "category-english-07-parts-of-speech-nouns-and-pronouns.html",
     "category-english-08-verbs.html",
+    "category-english-09-adjectives.html",
     "topic-english-01-subject-and-predicate-part-1.html",
     "topic-english-02-clauses-and-phrases-part-1.html",
     "topic-english-03-types-of-sentences-part-1.html",
@@ -90083,7 +90096,9 @@
     "topic-english-07-parts-of-speech-nouns-and-pronouns-part-3.html",
     "topic-english-08-verbs-part-1.html",
     "topic-english-08-verbs-part-2.html",
-    "topic-english-08-verbs-part-3.html"
+    "topic-english-08-verbs-part-3.html",
+    "topic-english-09-adjectives-part-1.html",
+    "topic-english-09-adjectives-part-2.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",
