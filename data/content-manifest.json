@@ -8,7 +8,7 @@
       "url": "https://houseofaspirants.in/study-material",
       "title": "Study Material for Punjab Competitive Exams",
       "description": "Study material for Punjab Police, PSSSB and PPSC exams - PDFs, notes and downloads for every subject, discovered from the files themselves with no sign-up.",
-      "count": 134
+      "count": 135
     },
     {
       "collection": "current-affairs",
@@ -7491,6 +7491,41 @@
         "en": "https://houseofaspirants.in/material-economic-planning-and-five-year-plans-notes-english",
         "pa": "https://houseofaspirants.in/material-economic-planning-and-five-year-plans-notes-punjabi"
       }
+    },
+    {
+      "collection": "study-material",
+      "file": "material-english-grammar-adjectives-notes.html",
+      "url": "https://houseofaspirants.in/material-english-grammar-adjectives-notes",
+      "title": "Chapter 9: Adjectives (English)",
+      "description": "Chapter 9: Adjectives (English) - study material from House of Aspirants. English material, filed under its subject, language and chapter. Read online or",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 13,
+      "lang": "en",
+      "featured": false,
+      "path": "content/study-material/english/english/09 - Adjectives/english-grammar-adjectives-notes.pdf",
+      "category": "English",
+      "language": "en",
+      "subjectName": "English",
+      "studySubject": "english",
+      "studySubcategory": "",
+      "studyLanguage": "en",
+      "studyLanguageName": "English",
+      "studyChapter": "09 - Adjectives",
+      "studyChapterName": "Chapter 9: Adjectives",
+      "studyPart": 1,
+      "studyParts": 1,
+      "size": 2658652,
+      "sizeLabel": "2.5 MB",
+      "type": "pdf",
+      "source": "https://houseofaspirants.in/content/study-material/english/english/09%20-%20Adjectives/english-grammar-adjectives-notes.pdf",
+      "badges": [],
+      "search": "chapter 9: adjectives (english) chapter 9: adjectives (english) - study material from house of aspirants. english material, filed under its subject, language and chapter. read online or english-grammar-adjectives-notes.pdf english english english chapter 9: adjectives part 1 chapter 9: adjectives (english) english study material english-grammar-adjectives-notes ਅਧਿਆਇ 21: ਸ਼ਬਦ ਬਦਲ (one word substitution) ਅਧਿਆਇ 21: ਸ਼ਬਦ ਬਦਲ (one word substitution) - house of aspirants ਵੱਲੋਂ ਪੜ੍ਹਾਈ ਸਮੱਗਰੀ। ਵਿਸ਼ਾ: ਪੰਜਾਬੀ, ਭਾਸ਼ਾ ਅਤੇ ਅਧਿਆਇ ਅਨੁਸਾਰ ਤਰਤੀਬਵਾਰ। ਹਰ ਉਮੀਦਵਾਰ ਲਈ।",
+      "pdf": "content/study-material/english/english/09 - Adjectives/english-grammar-adjectives-notes.pdf",
+      "pageLang": "en"
     },
     {
       "collection": "study-material",
@@ -20064,6 +20099,25 @@
       "thumbH": 600
     },
     {
+      "path": "content/study-material/english/english/09 - Adjectives/english-grammar-adjectives-notes.pdf",
+      "filename": "english-grammar-adjectives-notes.pdf",
+      "folder": "study-material",
+      "category": "09 - Adjectives",
+      "title": "English Grammar Adjectives Notes",
+      "slug": "english-grammar-adjectives-notes",
+      "language": "en",
+      "scripts": "latin",
+      "size": 2658652,
+      "sizeLabel": "2.5 MB",
+      "published": "2026-12-24",
+      "modified": "2026-12-24",
+      "pages": 13,
+      "summary": "CHAPTER 10 Adjectivesj5j? ਵਿਸ਼ੇਸ਼ਣ In this chapter · ਇਸ ਅ'? ਧਿਆਇ ਵਿੱਚ Adjectivesj5j? ਵਿਸ਼ੇਸ਼ਣ An adjective describes a noun or pronoun. It can tell us what kind, how many, or which one. Adjective ਕਿਸੇ Noun ਜਾਂ Pronoun ਬਾਰੇ ਹੋਰ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ। ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਚੀਜ਼ ਕਿਹੋ ਜਿਹੀ ਹੈ, ਕਿੰਨੀਆਂ ਹਨ ਜਾਂ ਕਿਹੜੀ ਹੈ।",
+      "thumbnail": "assets/img/pdf/98a1c685fc25.webp",
+      "thumbW": 450,
+      "thumbH": 600
+    },
+    {
       "path": "content/study-material/geography-of-punjab/english/01 - Regions, Administration and Location of Punjab/regions-administration-and-location-of-punjab-notes-english.pdf",
       "filename": "regions-administration-and-location-of-punjab-notes-english.pdf",
       "folder": "study-material",
@@ -21623,7 +21677,7 @@
     }
   ],
   "counts": {
-    "study-material": 134,
+    "study-material": 135,
     "notes": 0,
     "current-affairs": 10,
     "magazine": 0,
