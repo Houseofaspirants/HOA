@@ -87,7 +87,8 @@ posts:                                    # one row per post; any category colum
 fees:
   - category: General / BC
     amount: Rs 1,416
-dates:                                    # exactly one row has key: last
+dates:                                    # exactly one row has key: last (an advance notice
+                                          # may have only a future key: open)
   - event: Online form opens
     date: 2026-12-01
     key: open

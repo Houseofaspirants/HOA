@@ -2271,6 +2271,7 @@
 /pa/recruit-pstcl-apprentice-2026-27
 /pa/recruit-sainik-school-kapurthala-2026-27
 /pa/recruit-sbs-nagar-court-stenographer-2026
+/pa/recruit-sebi-grade-a-officer-2026
 /pa/result
 /pa/session-sunday-live-doubt-session-2026-10-04
 /pa/strategy-chandigarh-police-constable-2027-exam-pattern-eligibility
@@ -3414,6 +3415,7 @@
 /recruit-pstcl-apprentice-2026-27
 /recruit-sainik-school-kapurthala-2026-27
 /recruit-sbs-nagar-court-stenographer-2026
+/recruit-sebi-grade-a-officer-2026
 /recruitment
 /recruitment/central
 /recruitment/punjab

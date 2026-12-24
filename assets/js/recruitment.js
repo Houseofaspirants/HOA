@@ -38,8 +38,8 @@
   function statusOf(open, last) {
     const t = todayIST();
     const o = day(open), l = day(last);
-    if (isNaN(l)) return { state: "", left: 0 };
     if (!isNaN(o) && t < o) return { state: "upcoming", left: Math.round((o - t) / DAY) };
+    if (isNaN(l)) return { state: "", left: 0 };
     if (t <= l) return { state: "open", left: Math.round((l - t) / DAY) };
     return { state: "closed", left: 0 };
   }

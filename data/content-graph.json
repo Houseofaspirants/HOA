@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1332,
-  "edges": 11819,
+  "nodes": 1336,
+  "edges": 11860,
   "silos": 35,
   "clusters": 313,
   "pillars": 34
@@ -14680,6 +14680,30 @@
    "hub": "recruitment.html"
   },
   {
+   "id": "pa/recruit-sebi-grade-a-officer-2026",
+   "url": "/pa/recruit-sebi-grade-a-officer-2026",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "url": "/pa/recruit-sebi-grade-a-officer-2026.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "SEBI ਗ੍ਰੇਡ A 2026: 184 ਅਫ਼ਸਰ ਅਸਾਮੀਆਂ, ਯੋਗਤਾ ਤੇ ਤਾਰੀਖ",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
    "id": "pa/session-sunday-live-doubt-session-2026-10-04",
    "url": "/pa/session-sunday-live-doubt-session-2026-10-04",
    "type": "page",
@@ -18348,6 +18372,30 @@
    "type": "recruitment",
    "template": "recruitment-notification",
    "title": "SBS Nagar Court Stenographer Grade III 2026: 6 Posts",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruit-sebi-grade-a-officer-2026",
+   "url": "/recruit-sebi-grade-a-officer-2026",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-sebi-grade-a-officer-2026.html",
+   "url": "/recruit-sebi-grade-a-officer-2026.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "SEBI Grade A 2026: 184 Officer Posts, Eligibility, Date",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -33025,6 +33073,12 @@
   },
   {
    "from": "archives.html",
+   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "pa/session-sunday-live-doubt-session-2026-10-04.html",
    "rel": "contextual",
    "weight": 1
@@ -33098,6 +33152,12 @@
   {
    "from": "archives.html",
    "to": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "recruit-sebi-grade-a-officer-2026.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84679,6 +84739,12 @@
   },
   {
    "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
@@ -85177,6 +85243,108 @@
   },
   {
    "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-sebi-grade-a-officer-2026",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
    "to": "study-material.html",
    "rel": "section-study-material",
    "weight": 1
@@ -87787,6 +87955,12 @@
   },
   {
    "from": "recruit-pspcl-clerk-2026.html",
+   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
    "to": "recruitment.html",
    "rel": "contextual",
    "weight": 1
@@ -88236,6 +88410,102 @@
    "weight": 1
   },
   {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-sebi-grade-a-officer-2026",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "live-sessions.html",
+   "rel": "section-sessions",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "study-material.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
    "from": "recruitment.html",
    "to": "exam-banking.html",
    "rel": "contextual",
@@ -88465,6 +88735,12 @@
   },
   {
    "from": "recruitment.html",
+   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
    "to": "punjab-exams.html",
    "rel": "contextual",
    "weight": 1
@@ -88525,6 +88801,12 @@
   },
   {
    "from": "recruitment.html",
+   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
    "to": "recruitment/central/index.html",
    "rel": "contextual",
    "weight": 1
@@ -88567,6 +88849,12 @@
   },
   {
    "from": "recruitment/central/index.html",
+   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
    "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -88586,6 +88874,12 @@
   {
    "from": "recruitment/central/index.html",
    "to": "recruit-sainik-school-kapurthala-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "recruit-sebi-grade-a-officer-2026.html",
    "rel": "contextual",
    "weight": 1
   },

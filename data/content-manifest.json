@@ -40,7 +40,7 @@
       "url": "https://houseofaspirants.in/recruitment",
       "title": "Govt Recruitment 2026-27: Punjab & Central Jobs",
       "description": "Open Punjab and central government recruitments, each explained from its official notification: vacancies, fee, age checker, last date and the PDF.",
-      "count": 18
+      "count": 20
     },
     {
       "collection": "blogs",
@@ -14439,6 +14439,32 @@
       }
     },
     {
+      "collection": "recruitment",
+      "file": "pa/recruit-sebi-grade-a-officer-2026.html",
+      "url": "https://houseofaspirants.in/pa/recruit-sebi-grade-a-officer-2026",
+      "title": "SEBI ਗ੍ਰੇਡ A 2026: 184 ਅਫ਼ਸਰ ਅਸਾਮੀਆਂ, ਯੋਗਤਾ ਤੇ ਤਾਰੀਖ",
+      "description": "SEBI ਗ੍ਰੇਡ A 2026 ਦੀ ਅਗਾਊਂ ਸੂਚਨਾ: 7 ਸਟ੍ਰੀਮਾਂ ਵਿੱਚ 184 ਅਸਿਸਟੈਂਟ ਮੈਨੇਜਰ ਅਸਾਮੀਆਂ, ਉਮਰ ਹੱਦ 30, ਯੋਗਤਾ, ਫੀਸ, ਤਨਖਾਹ ਅਤੇ 29 ਜਨਵਰੀ 2027 ਵਾਲਾ ਇਸ਼ਤਿਹਾਰ।",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 3,
+      "lang": "pa",
+      "featured": false,
+      "path": "content/recruitment/sebi-grade-a-officer-2026.pa.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Officer Grade A (Assistant Manager)",
+      "official_url": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
+      "pdf": "assets/pdfs/recruitment/sebi-grade-a-officer-2026-notification.pdf",
+      "alt": {
+        "lang": "en",
+        "file": "recruit-sebi-grade-a-officer-2026.html",
+        "url": "https://houseofaspirants.in/recruit-sebi-grade-a-officer-2026"
+      }
+    },
+    {
       "collection": "sessions",
       "file": "pa/session-sunday-live-doubt-session-2026-10-04.html",
       "url": "https://houseofaspirants.in/pa/session-sunday-live-doubt-session-2026-10-04",
@@ -14758,6 +14784,32 @@
         "lang": "pa",
         "file": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
         "url": "https://houseofaspirants.in/pa/recruit-sbs-nagar-court-stenographer-2026"
+      }
+    },
+    {
+      "collection": "recruitment",
+      "file": "recruit-sebi-grade-a-officer-2026.html",
+      "url": "https://houseofaspirants.in/recruit-sebi-grade-a-officer-2026",
+      "title": "SEBI Grade A 2026: 184 Officer Posts, Eligibility, Date",
+      "description": "SEBI Grade A 2026 advance notice: 184 Assistant Manager posts in 7 streams, age limit 30, qualification, fee, pay, and the 29 January 2027 advertisement.",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 3,
+      "lang": "en",
+      "featured": false,
+      "path": "content/recruitment/sebi-grade-a-officer-2026.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Officer Grade A (Assistant Manager)",
+      "official_url": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
+      "pdf": "assets/pdfs/recruitment/sebi-grade-a-officer-2026-notification.pdf",
+      "alt": {
+        "lang": "pa",
+        "file": "pa/recruit-sebi-grade-a-officer-2026.html",
+        "url": "https://houseofaspirants.in/pa/recruit-sebi-grade-a-officer-2026"
       }
     },
     {
@@ -21683,7 +21735,7 @@
     "magazine": 0,
     "strategy": 118,
     "sessions": 2,
-    "recruitment": 18,
+    "recruitment": 20,
     "blogs": 62,
     "news": 0,
     "announcements": 0,

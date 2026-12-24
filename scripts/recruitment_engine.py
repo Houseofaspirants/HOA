@@ -366,7 +366,11 @@ def validate(meta, where, err):
             if r["key"] != "other" and r["key"] in seen_keys:
                 err(f"{where}: date key {r['key']!r} used twice")
             seen_keys.add(r["key"])
-    if meta.get("dates") and meta.get("level") and not key_date(meta, "last"):
+    # An advance intimation has no last date yet: allowed only while the form
+    # is still to open (`key: open` later than the page's own date).
+    seen_on = str(meta.get("updated") or meta.get("published") or "")
+    if meta.get("dates") and meta.get("level") and not key_date(meta, "last") \
+            and not key_date(meta, "open") > seen_on:
         err(f"{where}: one date row needs `key: last` (the last date to apply)")
     if meta.get("age_on") and not ISO.match(str(meta["age_on"])):
         err(f"{where}: age_on must be YYYY-MM-DD")
@@ -470,7 +474,7 @@ def tr(meta, key, lang):
 def status_pill(meta, lang):
     """Filled in by assets/js/recruitment.js from the two dates."""
     op, last = key_date(meta, "open"), key_date(meta, "last")
-    if not last:
+    if not (op or last):
         return ""
     u = UI[lang]
     return (f'<span class="rec-status" data-rec-status data-open="{esc(op)}" '
