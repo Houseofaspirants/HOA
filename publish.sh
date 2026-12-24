@@ -14,6 +14,25 @@ step() { printf '\n\033[1m· %s\033[0m\n' "$1"; }
 # which line, with which exit status. `set -e` stops the run either way.
 trap 's=$?; printf "\n\033[1;31mFAIL\033[0m (exit %s): %s\n" "$s" "$BASH_COMMAND" >&2; exit "$s"' ERR
 
+# Pages can also be published from a phone (cloud session -> GitHub main). This
+# run deploys straight from the Mac, so it must have those commits first, or it
+# would put an older site live. Behind: fast-forward and start again. Cannot
+# check, or the two histories differ: stop before anything is built or deployed.
+step "sync with GitHub (origin/main)"
+if ! GIT_TERMINAL_PROMPT=0 git fetch --quiet origin main; then
+  echo "✗ Could not reach GitHub, so nothing was published. Check the internet and run again." >&2
+  exit 1
+fi
+if ! git merge-base --is-ancestor origin/main HEAD; then
+  if git merge --ff-only --quiet origin/main; then
+    echo "Got new changes from GitHub - starting again."
+    exec bash ./publish.sh "$@"
+  fi
+  echo "✗ GitHub has changes this Mac cannot take in by itself, so nothing was published." >&2
+  echo "  Open GitHub Desktop, Pull origin, resolve anything it asks, then run again." >&2
+  exit 1
+fi
+
 # Every study chapter and current-affairs PDF is read on the site as text,
 # never in a PDF preview: write a `<stem>.page.md` beside each new PDF before
 # anything scans the content. Existing pages are never overwritten. Without

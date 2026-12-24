@@ -1,0 +1,43 @@
+name: r2-sync
+
+# PDFs are served from Cloudflare R2 (files.houseofaspirants.in), not by the
+# Worker. publish.sh uploads them from the Mac; this does the same for a PDF
+# that reaches main from anywhere else (a phone / cloud session, the GitHub
+# website). Only new or changed files are uploaded; nothing is deleted.
+#
+# One-time setup (GitHub repo -> Settings -> Secrets and variables -> Actions
+# -> Secrets), same values as the Mac's .r2.env:
+#   R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**/*.[pP][dD][fF]"
+      - "assets/pdfs/**/*.[pP][dD][fF]"
+      - "assets/proof/**/*.[pP][dD][fF]"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: r2-sync
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Upload new or changed PDFs to R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: node scripts/r2_sync.mjs
