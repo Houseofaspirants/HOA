@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1329,
-  "edges": 11800,
+  "nodes": 1331,
+  "edges": 11819,
   "silos": 35,
   "clusters": 310,
   "pillars": 34
@@ -8925,6 +8925,30 @@
    "type": "study-material",
    "template": "",
    "title": "ਅਧਿਆਇ 02 ਆਰਥਿਕ ਯੋਜਨਾਬੰਦੀ ਅਤੇ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
+   "id": "material-english-grammar-adjectives-notes",
+   "url": "/material-english-grammar-adjectives-notes",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-english-grammar-adjectives-notes.html",
+   "url": "/material-english-grammar-adjectives-notes.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 9: Adjectives (English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -19064,6 +19088,12 @@
   {
    "from": "archive-category-english.html",
    "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-english.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -31826,6 +31856,12 @@
   {
    "from": "archives.html",
    "to": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -57036,6 +57072,102 @@
    "weight": 1
   },
   {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "material-english-grammar-adjectives-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "study-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "material-english-grammar-clauses-and-phrases-notes.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "material-english-grammar-subject-and-predicate-notes.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "material-english-grammar-types-of-sentences-notes.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "material-english-grammar-subject-verb-agreement-notes.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "material-english-grammar-verbs-notes.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
    "from": "material-english-grammar-clauses-and-phrases-notes.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -57139,13 +57271,13 @@
   },
   {
    "from": "material-english-grammar-clauses-and-phrases-notes.html",
-   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-clauses-and-phrases-notes.html",
-   "to": "material-english-grammar-subject-verb-agreement-notes.html",
+   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57253,7 +57385,7 @@
   },
   {
    "from": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
-   "to": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57373,13 +57505,13 @@
   },
   {
    "from": "material-english-grammar-simple-compound-complex-sentences-notes.html",
-   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-simple-compound-complex-sentences-notes.html",
-   "to": "material-english-grammar-subject-verb-agreement-notes.html",
+   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57487,13 +57619,13 @@
   },
   {
    "from": "material-english-grammar-subject-and-predicate-notes.html",
-   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-subject-and-predicate-notes.html",
-   "to": "material-english-grammar-subject-verb-agreement-notes.html",
+   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57607,13 +57739,13 @@
   },
   {
    "from": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
-   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
-   "to": "material-english-grammar-subject-verb-agreement-notes.html",
+   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57721,13 +57853,13 @@
   },
   {
    "from": "material-english-grammar-subject-verb-agreement-notes.html",
-   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-subject-verb-agreement-notes.html",
-   "to": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
+   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57835,13 +57967,13 @@
   },
   {
    "from": "material-english-grammar-types-of-sentences-notes.html",
-   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-types-of-sentences-notes.html",
-   "to": "material-english-grammar-subject-verb-agreement-notes.html",
+   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57931,13 +58063,13 @@
   },
   {
    "from": "material-english-grammar-verbs-notes.html",
-   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-english-grammar-verbs-notes.html",
-   "to": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
+   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62545,7 +62677,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-computer-memory-notes-punjabi.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -62635,7 +62767,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-computer-memory-notes-punjabi.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -88934,6 +89066,12 @@
   {
    "from": "study-material.html",
    "to": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-english-grammar-adjectives-notes.html",
    "rel": "contextual",
    "weight": 1
   },

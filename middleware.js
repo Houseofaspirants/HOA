@@ -78,6 +78,7 @@ const MAP = {
   "subject=english&language=en&chapter=06 - Subject Verb Agreement": "/material-english-grammar-subject-verb-agreement-notes",
   "subject=english&language=en&chapter=07 - Parts of Speech (Nouns and Pronouns)": "/material-english-grammar-parts-of-speech-nouns-and-pronouns-notes",
   "subject=english&language=en&chapter=08 - Verbs": "/material-english-grammar-verbs-notes",
+  "subject=english&language=en&chapter=09 - Adjectives": "/material-english-grammar-adjectives-notes",
   "subject=english&language=pa": "/study-english",
   "subject=geography": "/study-geography",
   "subject=geography&language=en": "/study-geography",
