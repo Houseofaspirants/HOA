@@ -1146,6 +1146,7 @@ def load_copy(folder):
 
 
 CATEGORY_COPY = load_copy("category-copy")
+CATEGORY_COPY_PA = load_copy("category-copy-pa")
 SUBJECT_COPY = load_copy("subject-copy")
 
 
@@ -2002,6 +2003,9 @@ def build_category_pa(s, c):
     name = CATEGORY_PA.get(cid, c["name"])
     subj_pa = SUBJECT_PA.get(sid, s["name"])
     q_total = sum(int(t.get("count") or 0) for t in sets)
+    own = CATEGORY_COPY_PA.get((sid, cid))
+    en_own = CATEGORY_COPY.get((sid, cid))
+    evidence = paper_evidence(en_own["papers"]) if own and en_own else None
 
     title = fit_title(f"{name} MCQ ਪੰਜਾਬੀ ਵਿੱਚ | {en_name} MCQ in Punjabi",
                       f"{en_name} MCQ in Punjabi | {name}")
@@ -2014,7 +2018,9 @@ def build_category_pa(s, c):
                   f"{subj_pa} MCQ ਪੰਜਾਬੀ")
     h1 = f"{name} MCQ ਪੰਜਾਬੀ ਵਿੱਚ"
     lead = f"{en_name} MCQ in Punjabi - {len(sets)} ਸੈੱਟ ਅਤੇ {q_total} ਸਵਾਲ, ਇੱਕੋ ਥਾਂ।"
-    answer = (f"{name} ਦੇ ਸਾਰੇ ਪੰਜਾਬੀ ਸੈੱਟ ਹੇਠਾਂ ਹਨ। ਹਰ ਸੈੱਟ ਵਿੱਚ ਚਾਰ ਵਿਕਲਪ, ਸਹੀ ਉੱਤਰ "
+    if own:
+        lead = own["lead"]
+    answer = own["answer"] if own else (f"{name} ਦੇ ਸਾਰੇ ਪੰਜਾਬੀ ਸੈੱਟ ਹੇਠਾਂ ਹਨ। ਹਰ ਸੈੱਟ ਵਿੱਚ ਚਾਰ ਵਿਕਲਪ, ਸਹੀ ਉੱਤਰ "
               f"ਅਤੇ ਵਿਆਖਿਆ ਹੈ, ਅਤੇ ਹਰ ਸੈੱਟ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਮੌਜੂਦ ਹੈ।")
     set_names = [pa_set_name(sid, t) for t in sets]
     intro = [
@@ -2025,12 +2031,24 @@ def build_category_pa(s, c):
         "ਦੋ ਵਾਰ ਗਲਤ ਹੋਵੇ, ਉਹ ਦੁਹਰਾਈ ਦੀ ਸੂਚੀ ਵਿੱਚ ਲਿਖ ਲਓ।",
     ]
     intro_html = (f'        <div class="landing-intro" data-landing="intro" lang="pa">\n'
-                  f'{join_paras(intro)}\n        </div>')
+                  f'{copy_body_html(own["body"]) if own else join_paras(intro)}\n        </div>')
+    if own:
+        intro_html = f'        <div class="prose">\n{intro_html}\n        </div>'
     facts = facts_grid([("ਸੈੱਟ", str(len(sets))), ("ਸਵਾਲ", str(q_total)),
                         ("ਭਾਸ਼ਾ", "ਪੰਜਾਬੀ + English"), ("ਵਿਸ਼ਾ", subj_pa)])
 
-    body = [section_wrap(section_head("ਜਾਣ-ਪਛਾਣ", f"{name} ਬਾਰੇ",
-                                      "ਸੈੱਟ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।") + "\n" + intro_html)]
+    body = [section_wrap(("" if own else section_head(
+        "ਜਾਣ-ਪਛਾਣ", f"{name} ਬਾਰੇ", "ਸੈੱਟ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।") + "\n") + intro_html)]
+    if evidence:
+        total, n_papers, top, chapters_ = evidence
+        body.append(section_wrap(section_head(
+            "ਅਸਲੀ ਪੇਪਰ", f"{name}: ਪਿਛਲੇ ਪੇਪਰਾਂ ਵਿੱਚ",
+            f"ਸਾਡੇ ਗਿਣੇ ਹੋਏ {len(PAPER_COUNTS)} ਪੇਪਰਾਂ ਵਿੱਚੋਂ {n_papers} ਵਿੱਚ {total} ਸਵਾਲ ਆਏ। "
+            f"ਇਹ ਗਿਣਤੀ ਪੇਪਰ ਦੇ ਇਸ ਪੂਰੇ ਹਿੱਸੇ ਦੀ ਹੈ: {', '.join(chapters_)}।")
+            + '\n        <div class="fact-table-wrap"><table class="fact-table"><thead><tr>'
+              "<th>ਸਵਾਲ</th><th>ਪੇਪਰ</th></tr></thead><tbody>"
+            + "".join(f'<tr><td>{k}</td><td><a class="ilink" href="{esc(h)}">{esc(n)}</a></td></tr>' for n, h, k in top)
+            + "</tbody></table></div>"))
     ch_cards = cat_chapter_cards(s, c, "pa", filename)
     if ch_cards:
         body.insert(0, section_wrap(section_head(
@@ -2081,7 +2099,7 @@ def build_category_pa(s, c):
          ("ਰੋਜ਼ਾਨਾ ਟੈਸਟ", "quiz.html?mode=daily")]), pad_top=False))
     link_record(filename, "category-pa", category_file(sid, cid), "category", c["name"])
 
-    faqs = [
+    faqs = (list(own["faq"]) if own else []) + [
         (f"{name} ਵਿੱਚ ਕਿੰਨੇ ਪੰਜਾਬੀ ਸਵਾਲ ਹਨ?",
          f"ਇਸ ਵੇਲੇ {len(sets)} ਸੈੱਟ ਅਤੇ ਕੁੱਲ {q_total} ਸਵਾਲ ਪੰਜਾਬੀ ਵਿੱਚ ਹਨ। ਨਵਾਂ ਸੈੱਟ "
          f"ਛਪਦੇ ਹੀ ਇਸ ਪੰਨੇ ਉੱਤੇ ਜੁੜ ਜਾਂਦਾ ਹੈ।"),
@@ -2091,6 +2109,8 @@ def build_category_pa(s, c):
          "ਹਾਂ। ਹਰ ਪੰਜਾਬੀ ਸੈੱਟ ਦਾ ਅੰਗਰੇਜ਼ੀ ਰੂਪ ਹੈ - ਉਹੀ ਸਵਾਲ, ਉਹੀ ਕ੍ਰਮ। \"English "
          "version\" ਬਟਨ ਨਾਲ ਖੋਲ੍ਹੋ।"),
     ]
+    if own:
+        del faqs[4:]       # the login and English lines are for a page with no writing
     crumbs = pa_trail(s) + [(name, None, None)]
     page_ld = webpage_ld(url, h1, description, f"{url}#breadcrumb",
                          has_part=[{"@id": f"{url}#faq"}])

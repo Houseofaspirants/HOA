@@ -995,25 +995,25 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 971 | `/pa/category-reasoning-06-blood-relations` | category-pa | Blood Relations MCQ in Punjabi | ਖ਼ੂਨ ਦੇ ਰਿਸ਼ਤੇ (47) | 149 | ਖ਼ੂਨ ਦੇ ਰਿਸ਼ਤੇ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
 | 972 | `/pa/category-reasoning-07-directions` | category-pa | ਦਿਸ਼ਾ ਗਿਆਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Direction Sense MCQ in Punjabi (59) | 158 | ਦਿਸ਼ਾ ਗਿਆਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
 | 973 | `/pa/category-reasoning-08-sequencing` | category-pa | ਕ੍ਰਮਬੱਧਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Sequencing MCQ in Punjabi (53) | 156 | ਕ੍ਰਮਬੱਧਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
-| 974 | `/pa/category-punjabi-01-punjabi-bhasha-language` | category-pa | Punjabi Bhasha (Language) MCQ in Punjabi | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ (59) | 152 | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
-| 975 | `/pa/category-punjabi-02-gurmukhi-lipi-bodh` | category-pa | Gurmukhi Lipi (Script) MCQ in Punjabi | ਲਿਪੀ ਬੋਧ (48) | 149 | ਲਿਪੀ ਬੋਧ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
-| 976 | `/pa/category-punjabi-03-shabad-bodh` | category-pa | Shabad Bodh (Word Knowledge) MCQ in Punjabi | ਸ਼ਬਦ ਬੋਧ (54) | 141 | ਸ਼ਬਦ ਬੋਧ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
-| 977 | `/pa/category-punjabi-04-naanv-noun` | category-pa | ਨਾਂਵ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Punjabi Noun (Naanv) MCQ in Punjabi (58) | 160 | ਨਾਂਵ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 22 | BreadcrumbList, FAQPage, WebPage |
-| 978 | `/pa/category-punjabi-05-ling-gender` | category-pa | ਲਿੰਗ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Punjabi Gender (Ling) MCQ in Punjabi (59) | 157 | ਲਿੰਗ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 22 | BreadcrumbList, FAQPage, WebPage |
-| 979 | `/pa/category-punjabi-06-vachan-number` | category-pa | ਵਚਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Punjabi Number (Vachan) MCQ in Punjabi (60) | 158 | ਵਚਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 22 | BreadcrumbList, FAQPage, WebPage |
-| 980 | `/pa/category-punjabi-07-case` | category-pa | ਕਾਰਕ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Punjabi Case (Karak) MCQ in Punjabi (58) | 160 | ਕਾਰਕ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 22 | BreadcrumbList, FAQPage, WebPage |
-| 981 | `/pa/category-punjabi-08-pronoun` | category-pa | Punjabi Pronoun (Parnaanv) MCQ in Punjabi | ਪੜਨਾਂਵ (50) | 151 | ਪੜਨਾਂਵ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 22 | BreadcrumbList, FAQPage, WebPage |
-| 982 | `/pa/category-computer-01-fundamentals-of-computers` | category-pa | Computer Fundamentals MCQ in Punjabi | ਕੰਪਿਊਟਰ ਦੀ ਮੁੱਢਲੀ (56) | 151 | ਕੰਪਿਊਟਰ ਦੀ ਮੁੱਢਲੀ ਜਾਣਕਾਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 20 | BreadcrumbList, FAQPage, WebPage |
-| 983 | `/pa/category-computer-02-evolution-of-computers` | category-pa | Evolution of Computers MCQ in Punjabi | ਕੰਪਿਊਟਰ ਦਾ ਵਿਕਾਸ (56) | 143 | ਕੰਪਿਊਟਰ ਦਾ ਵਿਕਾਸ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 18 | BreadcrumbList, FAQPage, WebPage |
-| 984 | `/pa/category-computer-03-generations-of-computers` | category-pa | Generations of Computers MCQ in Punjabi | ਕੰਪਿਊਟਰ ਦੀਆਂ (54) | 150 | ਕੰਪਿਊਟਰ ਦੀਆਂ ਪੀੜ੍ਹੀਆਂ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 20 | BreadcrumbList, FAQPage, WebPage |
-| 985 | `/pa/category-computer-04-input-devices` | category-pa | Computer Input Devices MCQ in Punjabi | ਇਨਪੁੱਟ ਡਿਵਾਈਸਾਂ (55) | 142 | ਇਨਪੁੱਟ ਡਿਵਾਈਸਾਂ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 20 | BreadcrumbList, FAQPage, WebPage |
-| 986 | `/pa/category-computer-05-output-devices` | category-pa | Computer Output Devices MCQ in Punjabi | ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ (57) | 144 | ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 20 | BreadcrumbList, FAQPage, WebPage |
-| 987 | `/pa/category-computer-06-central-processing-unit` | category-pa | CPU (Central Processing Unit) MCQ in Punjabi | ਸੈਂਟਰਲ (53) | 160 | ਸੈਂਟਰਲ ਪ੍ਰੋਸੈਸਿੰਗ ਯੂਨਿਟ (CPU) MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 20 | BreadcrumbList, FAQPage, WebPage |
-| 988 | `/pa/category-computer-07-computer-system` | category-pa | Computer System MCQ in Punjabi | ਕੰਪਿਊਟਰ ਸਿਸਟਮ (46) | 160 | ਕੰਪਿਊਟਰ ਸਿਸਟਮ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 20 | BreadcrumbList, FAQPage, WebPage |
-| 989 | `/pa/category-computer-08-software` | category-pa | ਸਾਫਟਵੇਅਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Computer Software MCQ in Punjabi (59) | 157 | ਸਾਫਟਵੇਅਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 20 | BreadcrumbList, FAQPage, WebPage |
-| 990 | `/pa/category-computer-09-computer-memory` | category-pa | Computer Memory MCQ in Punjabi | ਕੰਪਿਊਟਰ ਮੈਮਰੀ (46) | 160 | ਕੰਪਿਊਟਰ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 20 | BreadcrumbList, FAQPage, WebPage |
-| 991 | `/pa/category-computer-09a-primary-memory` | category-pa | Primary Memory MCQ in Punjabi | ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ (46) | 160 | ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
-| 992 | `/pa/category-computer-09b-secondary-memory` | category-pa | Secondary Memory MCQ in Punjabi | ਸੈਕੰਡਰੀ ਮੈਮਰੀ (47) | 148 | ਸੈਕੰਡਰੀ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
+| 974 | `/pa/category-punjabi-01-punjabi-bhasha-language` | category-pa | Punjabi Bhasha (Language) MCQ in Punjabi | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ (59) | 152 | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 134 | BreadcrumbList, FAQPage, WebPage |
+| 975 | `/pa/category-punjabi-02-gurmukhi-lipi-bodh` | category-pa | Gurmukhi Lipi (Script) MCQ in Punjabi | ਲਿਪੀ ਬੋਧ (48) | 149 | ਲਿਪੀ ਬੋਧ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 105 | BreadcrumbList, FAQPage, WebPage |
+| 976 | `/pa/category-punjabi-03-shabad-bodh` | category-pa | Shabad Bodh (Word Knowledge) MCQ in Punjabi | ਸ਼ਬਦ ਬੋਧ (54) | 141 | ਸ਼ਬਦ ਬੋਧ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 174 | BreadcrumbList, FAQPage, WebPage |
+| 977 | `/pa/category-punjabi-04-naanv-noun` | category-pa | ਨਾਂਵ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Punjabi Noun (Naanv) MCQ in Punjabi (58) | 160 | ਨਾਂਵ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 184 | BreadcrumbList, FAQPage, WebPage |
+| 978 | `/pa/category-punjabi-05-ling-gender` | category-pa | ਲਿੰਗ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Punjabi Gender (Ling) MCQ in Punjabi (59) | 157 | ਲਿੰਗ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 110 | BreadcrumbList, FAQPage, WebPage |
+| 979 | `/pa/category-punjabi-06-vachan-number` | category-pa | ਵਚਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Punjabi Number (Vachan) MCQ in Punjabi (60) | 158 | ਵਚਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 129 | BreadcrumbList, FAQPage, WebPage |
+| 980 | `/pa/category-punjabi-07-case` | category-pa | ਕਾਰਕ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Punjabi Case (Karak) MCQ in Punjabi (58) | 160 | ਕਾਰਕ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 168 | BreadcrumbList, FAQPage, WebPage |
+| 981 | `/pa/category-punjabi-08-pronoun` | category-pa | Punjabi Pronoun (Parnaanv) MCQ in Punjabi | ਪੜਨਾਂਵ (50) | 151 | ਪੜਨਾਂਵ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 148 | BreadcrumbList, FAQPage, WebPage |
+| 982 | `/pa/category-computer-01-fundamentals-of-computers` | category-pa | Computer Fundamentals MCQ in Punjabi | ਕੰਪਿਊਟਰ ਦੀ ਮੁੱਢਲੀ (56) | 151 | ਕੰਪਿਊਟਰ ਦੀ ਮੁੱਢਲੀ ਜਾਣਕਾਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 108 | BreadcrumbList, FAQPage, WebPage |
+| 983 | `/pa/category-computer-02-evolution-of-computers` | category-pa | Evolution of Computers MCQ in Punjabi | ਕੰਪਿਊਟਰ ਦਾ ਵਿਕਾਸ (56) | 143 | ਕੰਪਿਊਟਰ ਦਾ ਵਿਕਾਸ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 183 | BreadcrumbList, FAQPage, WebPage |
+| 984 | `/pa/category-computer-03-generations-of-computers` | category-pa | Generations of Computers MCQ in Punjabi | ਕੰਪਿਊਟਰ ਦੀਆਂ (54) | 150 | ਕੰਪਿਊਟਰ ਦੀਆਂ ਪੀੜ੍ਹੀਆਂ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 173 | BreadcrumbList, FAQPage, WebPage |
+| 985 | `/pa/category-computer-04-input-devices` | category-pa | Computer Input Devices MCQ in Punjabi | ਇਨਪੁੱਟ ਡਿਵਾਈਸਾਂ (55) | 142 | ਇਨਪੁੱਟ ਡਿਵਾਈਸਾਂ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 139 | BreadcrumbList, FAQPage, WebPage |
+| 986 | `/pa/category-computer-05-output-devices` | category-pa | Computer Output Devices MCQ in Punjabi | ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ (57) | 144 | ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 107 | BreadcrumbList, FAQPage, WebPage |
+| 987 | `/pa/category-computer-06-central-processing-unit` | category-pa | CPU (Central Processing Unit) MCQ in Punjabi | ਸੈਂਟਰਲ (53) | 160 | ਸੈਂਟਰਲ ਪ੍ਰੋਸੈਸਿੰਗ ਯੂਨਿਟ (CPU) MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 133 | BreadcrumbList, FAQPage, WebPage |
+| 988 | `/pa/category-computer-07-computer-system` | category-pa | Computer System MCQ in Punjabi | ਕੰਪਿਊਟਰ ਸਿਸਟਮ (46) | 160 | ਕੰਪਿਊਟਰ ਸਿਸਟਮ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 160 | BreadcrumbList, FAQPage, WebPage |
+| 989 | `/pa/category-computer-08-software` | category-pa | ਸਾਫਟਵੇਅਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Computer Software MCQ in Punjabi (59) | 157 | ਸਾਫਟਵੇਅਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 152 | BreadcrumbList, FAQPage, WebPage |
+| 990 | `/pa/category-computer-09-computer-memory` | category-pa | Computer Memory MCQ in Punjabi | ਕੰਪਿਊਟਰ ਮੈਮਰੀ (46) | 160 | ਕੰਪਿਊਟਰ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 174 | BreadcrumbList, FAQPage, WebPage |
+| 991 | `/pa/category-computer-09a-primary-memory` | category-pa | Primary Memory MCQ in Punjabi | ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ (46) | 160 | ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 151 | BreadcrumbList, FAQPage, WebPage |
+| 992 | `/pa/category-computer-09b-secondary-memory` | category-pa | Secondary Memory MCQ in Punjabi | ਸੈਕੰਡਰੀ ਮੈਮਰੀ (47) | 148 | ਸੈਕੰਡਰੀ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 171 | BreadcrumbList, FAQPage, WebPage |
 | 993 | `/pa/category-current-affairs-november` | category-pa | Current Affairs November MCQ in Punjabi | ਨਵੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ (60) | 148 | ਨਵੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
 | 994 | `/pa/category-current-affairs-october` | category-pa | Current Affairs October MCQ in Punjabi | ਅਕਤੂਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ (60) | 148 | ਅਕਤੂਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
 | 995 | `/pa/category-current-affairs-september` | category-pa | Current Affairs September MCQ in Punjabi | ਸਤੰਬਰ ਕਰੰਟ (53) | 149 | ਸਤੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
@@ -1123,7 +1123,7 @@ All landing metadata is **static HTML** - it is present before JavaScript runs, 
 ## 3. Internal links created (19538)
 
 - Links between generated entities: **19538**
-- Every internal anchor on the 1073 generated pages: **37725** (includes links to site guides, `/faq`, `/mock` and the app views)
+- Every internal anchor on the 1073 generated pages: **37791** (includes links to site guides, `/faq`, `/mock` and the app views)
 - Counts are re-read from the shipped HTML, not from the generator's log, so this table cannot drift from the pages themselves.
 - Every link is a plain `<a href>` in static HTML (no JS-dependent navigation).
 
