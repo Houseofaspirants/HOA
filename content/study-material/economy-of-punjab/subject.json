@@ -16,22 +16,22 @@
     ],
     "weightage": [
       [
-        "[Patwari](exam-patwari), [Revenue Officer](exam-revenue-officer)",
+        "[Patwari](exams/punjab-patwari), Revenue Officer",
         "High",
         "Crops, irrigation, the mandi system and land-related facts."
       ],
       [
-        "[Excise Inspector](exam-excise-inspector), [Food Supply Inspector](exam-food-supply-inspector)",
+        "[Excise Inspector](exams/psssb-excise-inspector), Food Supply Inspector",
         "High",
         "Budget, taxes, procurement, MSP and the public distribution system."
       ],
       [
-        "[Punjab Police](exam-punjab-police), [other PSSSB posts](exam-psssb)",
+        "Punjab Police, other PSSSB posts",
         "Medium",
         "Town–industry pairs, the Green Revolution and the latest budget news."
       ],
       [
-        "[Naib Tehsildar](exam-naib-tehsildar), [Punjab Civil Services](exam-punjab-pcs)",
+        "[Naib Tehsildar](exams/punjab-naib-tehsildar), [Punjab Civil Services](exams/punjab-pcs)",
         "High, in depth",
         "Analysis of the farm crisis, water, debt, diversification and fiscal reform."
       ]
@@ -52,22 +52,22 @@
     ],
     "weightage": [
       [
-        "[ਪਟਵਾਰੀ](exam-patwari), [ਰੈਵੇਨਿਊ ਅਫ਼ਸਰ](exam-revenue-officer)",
+        "[ਪਟਵਾਰੀ](exams/punjab-patwari), ਰੈਵੇਨਿਊ ਅਫ਼ਸਰ",
         "ਜ਼ਿਆਦਾ",
         "ਫ਼ਸਲਾਂ, ਸਿੰਚਾਈ, ਮੰਡੀ ਪ੍ਰਬੰਧ ਅਤੇ ਜ਼ਮੀਨ ਨਾਲ ਜੁੜੇ ਤੱਥ।"
       ],
       [
-        "[ਐਕਸਾਈਜ਼ ਇੰਸਪੈਕਟਰ](exam-excise-inspector), [ਫ਼ੂਡ ਸਪਲਾਈ ਇੰਸਪੈਕਟਰ](exam-food-supply-inspector)",
+        "[ਐਕਸਾਈਜ਼ ਇੰਸਪੈਕਟਰ](exams/psssb-excise-inspector), ਫ਼ੂਡ ਸਪਲਾਈ ਇੰਸਪੈਕਟਰ",
         "ਜ਼ਿਆਦਾ",
         "ਬਜਟ, ਟੈਕਸ, ਖ਼ਰੀਦ, MSP ਅਤੇ ਜਨਤਕ ਵੰਡ ਪ੍ਰਣਾਲੀ।"
       ],
       [
-        "[ਪੰਜਾਬ ਪੁਲਿਸ](exam-punjab-police), [PSSSB ਦੀਆਂ ਹੋਰ ਅਸਾਮੀਆਂ](exam-psssb)",
+        "ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਦੀਆਂ ਹੋਰ ਅਸਾਮੀਆਂ",
         "ਦਰਮਿਆਨੀ",
         "ਸ਼ਹਿਰ-ਸਨਅਤ ਜੋੜੇ, ਹਰੀ ਕ੍ਰਾਂਤੀ ਅਤੇ ਬਜਟ ਦੀਆਂ ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ।"
       ],
       [
-        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exam-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exam-punjab-pcs)",
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exams/punjab-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exams/punjab-pcs)",
         "ਜ਼ਿਆਦਾ, ਡੂੰਘਾਈ ਨਾਲ",
         "ਖੇਤੀ ਸੰਕਟ, ਪਾਣੀ, ਕਰਜ਼ਾ, ਵਿਭਿੰਨਤਾ ਅਤੇ ਵਿੱਤੀ ਸੁਧਾਰਾਂ ਉੱਤੇ ਵਿਸ਼ਲੇਸ਼ਣ।"
       ]

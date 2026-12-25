@@ -82,7 +82,7 @@ This is my estimate from how recruitments move in an election year. If the notif
 ## If you are starting from zero after +2
 
 - **Begin with Punjabi and English.** Paper II is a qualifying Punjabi paper where you need 50%, and failing it ends your selection. Daily practice of both languages also lifts your Paper I score.
-- **Read chapter by chapter from our study material.** The whole syllabus is covered subject-wise and chapter-wise in our [study material section](study-material). These are my own notes.
+- **Read chapter by chapter from our study material.** The whole syllabus is covered subject-wise and chapter-wise in our [study material section](study). These are my own notes.
 - **Finish each chapter with its MCQs.** Then a subject test when the subject is done.
 - **Move to previous papers by April.** The real constable papers are on our [previous papers page](pyq/punjab-police-constable). Solve them timed.
 

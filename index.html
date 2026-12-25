@@ -37,7 +37,7 @@
   <link rel="manifest" href="manifest.webmanifest">
 
   <!-- Styles -->
-  <link rel="preload" href="assets/css/style.css?v=140" as="style">
+  <link rel="preload" href="assets/css/style.css?v=141" as="style">
   <!-- Resource hints: the header logo is injected by deferred JS, so the
        browser otherwise discovers it late. -->
   <link rel="preconnect" href="https://t.me">
@@ -46,7 +46,7 @@
   <link rel="dns-prefetch" href="//youtube.com">
   <link rel="preload" href="assets/img/logo-sm.png" as="image" type="image/png">
   <link rel="preload" href="assets/founder/gurpreet-singh.webp" as="image" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="assets/css/style.css?v=140">
+  <link rel="stylesheet" href="assets/css/style.css?v=141">
 
   <!-- Schema.org -->
   <script type="application/ld+json">
@@ -183,7 +183,7 @@
       <nav class="main-nav" aria-label="Primary"><ul class="nav-list">
         <li><a class="nav-link" href="./">Home</a></li>
         <li><a class="nav-link" href="subject-gk">GK</a></li>
-        <li><a class="nav-link" href="category-gk-punjab-gk">Punjab GK</a></li>
+        <li><a class="nav-link" href="subject-gk">Punjab GK</a></li>
         <li><a class="nav-link" href="subject-quant">Quant</a></li>
         <li><a class="nav-link" href="subject-reasoning">Reasoning</a></li>
         <li><a class="nav-link" href="subject-punjabi">Punjabi</a></li>
@@ -273,7 +273,7 @@
     <aside class="live-ribbon" aria-label="Live guidance every Sunday">
       <span class="lr-ico" aria-hidden="true">🎥</span>
       <span class="lr-text">Live guidance <b>every Sunday 8 PM</b></span>
-      <a class="btn btn-sm btn-primary" href="live-sessions">Join Now</a>
+      <a class="btn btn-sm btn-primary" href="https://t.me/HouseOfAspirant" target="_blank" rel="noopener">Join Now</a>
     </aside>
 
     <!-- ==================================================== MY EXAM
@@ -337,9 +337,9 @@
         </div>
 
         <p class="muted mt-3 reveal">
-          Open now: <a href="study-material">Study material</a> · <a href="expected-mcqs">Expected MCQs</a> ·
+          Open now: <a href="study">Study notes</a> · <a href="practice">Expected MCQs</a> ·
           <a href="mock">Mock tests</a> · <a href="current-affairs">Current affairs</a> ·
-          <a href="previous-year-questions">Previous papers</a> ·
+          <a href="pyq">Previous papers</a> ·
           <a href="exams">Exams: syllabus &amp; eligibility</a>
         </p>
       </div>
@@ -371,10 +371,10 @@
             <span class="ac-go" data-i18n="Play today's →">Play today's →</span>
           </a>
 
-          <a class="action-card" href="articles">
+          <a class="action-card" href="study">
             <span class="ac-ico" aria-hidden="true">📚</span>
             <h3 data-i18n="Study Notes">Study Notes</h3>
-            <p data-i18n="Guides, study plans and revision strategy.">Guides, study plans and revision strategy.</p>
+            <p data-i18n="Chapter-wise notes in Punjabi and English.">Chapter-wise notes in Punjabi and English.</p>
             <span class="ac-go" data-i18n="Read notes →">Read notes →</span>
           </a>
 
@@ -511,17 +511,17 @@
         <div class="section-head reveal">
           <div>
             <span class="eyebrow">Study Notes</span>
-            <h2 data-i18n="Prepare smarter with guides">Prepare smarter with guides</h2>
-            <p>Evergreen strategy reads — every guide links straight into practice.</p>
+            <h2 data-i18n="Chapter notes by subject">Chapter notes by subject</h2>
+            <p>Read a chapter in Punjabi or English, then practise its MCQs.</p>
           </div>
-          <a class="btn btn-soft" href="articles">📚 All study guides</a>
+          <a class="btn btn-soft" href="study">📚 All study notes</a>
         </div>
         <!-- HOA-FEED:notes --><!-- /HOA-FEED:notes -->
         <div class="btn-row reveal">
-          <a class="btn btn-sm btn-soft" href="punjab-police-exam-preparation">Punjab Police Strategy</a>
-          <a class="btn btn-sm btn-soft" href="punjab-gk-study-guide">Punjab GK Study Plan</a>
-          <a class="btn btn-sm btn-soft" href="current-affairs-preparation">Current Affairs Habit</a>
-          <a class="btn btn-sm btn-soft" href="reasoning-quant-preparation">Reasoning &amp; Quant Speed</a>
+          <a class="btn btn-sm btn-soft" href="study-gk">Punjab GK</a>
+          <a class="btn btn-sm btn-soft" href="pa/study-punjabi">Punjabi Grammar</a>
+          <a class="btn btn-sm btn-soft" href="study-reasoning">Reasoning</a>
+          <a class="btn btn-sm btn-soft" href="study-quant">Maths</a>
         </div>
       </div>
     </section>
@@ -545,20 +545,6 @@
     </section>
 <!-- /HOA-FEED:current-affairs -->
     <!-- HOA-FEED:magazine --><!-- /HOA-FEED:magazine -->
-    <!-- HOA-FEED:sessions -->
-    <section class="section" style="padding-top:0">
-      <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">Weekly Live Session</span>
-            <h2>Sunday Live - Doubts &amp; Rank 2 Strategy</h2>
-            <p>Every Sunday · 8:00 PM (IST) · Telegram (live in the channel)<span data-next-sunday></span></p>
-          </div>
-          <a class="btn btn-soft" href="live-sessions">All sessions</a>
-        </div>
-      </div>
-    </section>
-<!-- /HOA-FEED:sessions -->
     <!-- HOA-FEED:recruitment -->
     <section class="section" style="padding-top:0">
       <div class="container">
@@ -590,7 +576,7 @@
             <h2>Popular now, and next for you</h2>
             <p>What aspirants are reading most, plus study material matched to the subjects you practise.</p>
           </div>
-          <a class="btn btn-soft" href="archives">🗂 Everything published</a>
+          <a class="btn btn-soft" href="search">🔍 Search everything</a>
         </div>
         <div class="grid grid-3" id="engineGrid">
           <!-- HOA-HOME:popular --><!-- /HOA-HOME:popular -->
@@ -834,9 +820,9 @@
   <!-- Shared footer rendered by core.js -->
   <div data-site-footer></div>
 
-  <script src="assets/js/core.js?v=140" defer></script>
-  <script src="assets/js/auth.js?v=140" defer></script>
-  <script src="assets/js/proof.js?v=140" defer></script>
-  <script src="assets/js/home.js?v=140" defer></script>
+  <script src="assets/js/core.js?v=141" defer></script>
+  <script src="assets/js/auth.js?v=141" defer></script>
+  <script src="assets/js/proof.js?v=141" defer></script>
+  <script src="assets/js/home.js?v=141" defer></script>
 </body>
 </html>

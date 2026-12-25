@@ -19,7 +19,7 @@ PSSSB ਸਕੂਲ ਲਾਇਬ੍ਰੇਰੀਅਨ ਦੇ ਸਾਡੇ ਕੋ�
 
 - 120 ਵਿੱਚੋਂ 90 ਸਵਾਲ ਲਾਇਬ੍ਰੇਰੀ ਅਤੇ ਇਨਫਰਮੇਸ਼ਨ ਸਾਇੰਸ ਦੇ ਹਨ। ਵਰਗੀਕਰਣ (classification), ਕੈਟਾਲਾਗਿੰਗ, ਰੈਫਰੈਂਸ ਸਰੋਤ, ਲਾਇਬ੍ਰੇਰੀ ਪ੍ਰਬੰਧ ਅਤੇ ਆਟੋਮੇਸ਼ਨ ਨਤੀਜਾ ਤੈਅ ਕਰਦੇ ਹਨ।
 - ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਕੰਪਿਊਟਰ ਵਾਲੇ ਪਾਸੇ ਨੂੰ ਨਾ ਛੱਡੋ: ਸਾਫਟਵੇਅਰ, RFID ਅਤੇ ਨੈੱਟਵਰਕ ਦੇ ਕਈ ਸਵਾਲ ਆਏ।
-- ਆਮ ਹਿੱਸਾ ਛੋਟਾ ਹੈ, ਇਸ ਲਈ ਹਫ਼ਤੇ ਵਿੱਚ ਕੁਝ ਘੰਟੇ ਸਾਡੇ [ਰੀਜ਼ਨਿੰਗ](/category-reasoning-01-number-series), [ਅੰਗਰੇਜ਼ੀ](/category-english-06-subject-verb-agreement) ਅਤੇ [ਪੰਜਾਬੀ](/category-punjabi-16-shudh-ashudh-spelling) quizzes ਕਾਫ਼ੀ ਹਨ।
+- ਆਮ ਹਿੱਸਾ ਛੋਟਾ ਹੈ, ਇਸ ਲਈ ਹਫ਼ਤੇ ਵਿੱਚ ਕੁਝ ਘੰਟੇ ਸਾਡੇ [ਰੀਜ਼ਨਿੰਗ](/category-reasoning-01-number-series), [ਅੰਗਰੇਜ਼ੀ](/category-english-06-subject-verb-agreement) ਅਤੇ [ਪੰਜਾਬੀ](/material-punjabi-grammar-shudh-ashudh-correct-usage-notes) quizzes ਕਾਫ਼ੀ ਹਨ।
 
 ## ਇਹਨਾਂ ਪੇਪਰਾਂ ਨਾਲ ਤਿਆਰੀ ਕਿਵੇਂ ਕਰੀਏ
 

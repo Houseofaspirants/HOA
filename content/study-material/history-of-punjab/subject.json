@@ -16,27 +16,27 @@
     ],
     "weightage": [
       [
-        "[Punjab Police Constable](exam-punjab-police-constable), [Head Constable](exam-punjab-police-head-constable)",
+        "[Punjab Police Constable](exams/punjab-police-constable), [Head Constable](exams/punjab-police-head-constable)",
         "Very high",
         "The biggest block of Punjab GK. Direct questions on the Gurus' years and towns, the Khalsa, Ranjit Singh, Jallianwala Bagh and Bhagat Singh."
       ],
       [
-        "[Punjab Police SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "[Punjab Police SI](exams/punjab-police-sub-inspector), [ASI](exams/punjab-police-sub-inspector)",
         "Very high",
         "Facts plus order: arranging events by year, match-the-pairs, treaties, battles and the leaders of each movement."
       ],
       [
-        "[Patwari](exam-patwari), [Revenue Officer](exam-revenue-officer), [other PSSSB posts](exam-psssb)",
+        "[Patwari](exams/punjab-patwari), Revenue Officer, other PSSSB posts",
         "High",
         "A few questions in every paper from the history and culture of Punjab, mostly the Gurus and the freedom struggle."
       ],
       [
-        "[Naib Tehsildar](exam-naib-tehsildar), [Punjab Civil Services](exam-punjab-pcs)",
+        "[Naib Tehsildar](exams/punjab-naib-tehsildar), [Punjab Civil Services](exams/punjab-pcs)",
         "High, in depth",
         "Causes and results as well as years: how the misls were run, Ranjit Singh's policies, why the Sikh kingdom fell, what the Gurdwara reform movement changed."
       ],
       [
-        "[SSC](exam-ssc), [Railways](exam-railways), [UPSC](exam-upsc) (central)",
+        "SSC, Railways, [UPSC](exams/upsc-cse) (central)",
         "Low",
         "Not a section of its own, only inside Indian history: the Gurus, Ranjit Singh, the Anglo-Sikh wars, the Ghadar movement, Jallianwala Bagh."
       ]
@@ -57,27 +57,27 @@
     ],
     "weightage": [
       [
-        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [ਹੈੱਡ ਕਾਂਸਟੇਬਲ](exam-punjab-police-head-constable)",
+        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exams/punjab-police-constable), [ਹੈੱਡ ਕਾਂਸਟੇਬਲ](exams/punjab-police-head-constable)",
         "ਬਹੁਤ ਜ਼ਿਆਦਾ",
         "ਪੰਜਾਬ GK ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ। ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਸਾਲ ਅਤੇ ਨਗਰ, ਖ਼ਾਲਸਾ, ਰਣਜੀਤ ਸਿੰਘ, ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ ਅਤੇ ਭਗਤ ਸਿੰਘ ਵਾਲੇ ਸਿੱਧੇ ਸਵਾਲ।"
       ],
       [
-        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exams/punjab-police-sub-inspector), [ASI](exams/punjab-police-sub-inspector)",
         "ਬਹੁਤ ਜ਼ਿਆਦਾ",
         "ਤੱਥਾਂ ਦੇ ਨਾਲ ਤਰਤੀਬ ਵੀ: ਘਟਨਾਵਾਂ ਨੂੰ ਸਾਲ ਅਨੁਸਾਰ ਲਗਾਉਣਾ, ਜੋੜੇ ਮਿਲਾਉਣਾ, ਸੰਧੀਆਂ, ਲੜਾਈਆਂ ਅਤੇ ਲਹਿਰਾਂ ਦੇ ਆਗੂ।"
       ],
       [
-        "[ਪਟਵਾਰੀ](exam-patwari), [ਰੈਵੇਨਿਊ ਅਫ਼ਸਰ](exam-revenue-officer), [PSSSB ਦੀਆਂ ਹੋਰ ਅਸਾਮੀਆਂ](exam-psssb)",
+        "[ਪਟਵਾਰੀ](exams/punjab-patwari), ਰੈਵੇਨਿਊ ਅਫ਼ਸਰ, PSSSB ਦੀਆਂ ਹੋਰ ਅਸਾਮੀਆਂ",
         "ਜ਼ਿਆਦਾ",
         "ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਅਤੇ ਸੱਭਿਆਚਾਰ ਵਾਲੇ ਹਿੱਸੇ ਵਿੱਚ ਹਰ ਪੇਪਰ ਵਿੱਚ ਕੁਝ ਸਵਾਲ, ਜ਼ਿਆਦਾਤਰ ਗੁਰੂ ਕਾਲ ਅਤੇ ਆਜ਼ਾਦੀ ਸੰਘਰਸ਼ ਤੋਂ।"
       ],
       [
-        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exam-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exam-punjab-pcs)",
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exams/punjab-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exams/punjab-pcs)",
         "ਜ਼ਿਆਦਾ, ਡੂੰਘਾਈ ਨਾਲ",
         "ਸਿਰਫ਼ ਸਾਲ ਨਹੀਂ, ਕਾਰਨ ਅਤੇ ਨਤੀਜੇ ਵੀ: ਮਿਸਲਾਂ ਦਾ ਪ੍ਰਬੰਧ, ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਨੀਤੀ, ਸਿੱਖ ਰਾਜ ਦੇ ਪਤਨ ਦੇ ਕਾਰਨ, ਗੁਰਦੁਆਰਾ ਸੁਧਾਰ ਲਹਿਰ ਦਾ ਅਸਰ।"
       ],
       [
-        "[SSC](exam-ssc), [ਰੇਲਵੇ](exam-railways), [UPSC](exam-upsc) (ਕੇਂਦਰੀ)",
+        "SSC, ਰੇਲਵੇ, [UPSC](exams/upsc-cse) (ਕੇਂਦਰੀ)",
         "ਘੱਟ",
         "ਵੱਖਰਾ ਹਿੱਸਾ ਨਹੀਂ, ਭਾਰਤੀ ਇਤਿਹਾਸ ਦੇ ਅੰਦਰ ਹੀ: ਗੁਰੂ ਸਾਹਿਬਾਨ, ਰਣਜੀਤ ਸਿੰਘ, ਐਂਗਲੋ-ਸਿੱਖ ਯੁੱਧ, ਗ਼ਦਰ ਲਹਿਰ, ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼।"
       ]

@@ -87,7 +87,7 @@ Both give the same eligibility for the exams. Decide by your family situation an
 ### Year 2 (BA second year) — depth
 
 - **One standard book** per subject (just one, read again and again — not five books once).
-- **Punjab GK:** Punjab history (from the Sikh Gurus to Maharaja Ranjit Singh and the freedom struggle), geography and culture — state exams ask a lot of it. ([Punjab GK practice](category-gk-punjab-gk.html))
+- **Punjab GK:** Punjab history (from the Sikh Gurus to Maharaja Ranjit Singh and the freedom struggle), geography and culture — state exams ask a lot of it. ([Punjab GK practice](subject-gk))
 - **Previous year questions (PYQ):** look at the last 5 years of papers for the exam you are preparing for — you learn what they ask. ([All previous papers](pyq.html))
 - **MCQs daily:** solve a chapter's MCQs on the same day you read it.
 - **Goal:** the whole syllabus done once + your own short notes ready.

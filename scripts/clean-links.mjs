@@ -27,6 +27,12 @@ const SKIP = new Set(["node_modules", ".git", "content", "scripts", "templates",
 const SW_VERSION = (fs.readFileSync(path.join(ROOT, "sw.js"), "utf8")
   .match(/const VERSION = "hoa-v(\d+)"/) || [])[1];
 if (!SW_VERSION) throw new Error("clean-links: sw.js VERSION (hoa-vNN) not found");
+/* A link to a page the owner removed (config/site-pages.json -> retired) is
+   written as a link to its replacement, so an old link typed into a new note
+   never sends a reader through a redirect. */
+const RETIRED = Object.assign({}, ...JSON.parse(fs.readFileSync(
+  path.join(ROOT, "config", "site-pages.json"), "utf8")).retired.map((g) => g.redirects));
+const RETIRED_RE = /(\bhref=)(["'])(\/|\.\/)?((?:pa\/)?[a-z0-9-]+)(?:\.html)?(?=[?#"'])/g;
 const ASSET_RE = /(\b(?:src|href)=")((?:\.{0,2}\/)*assets\/(?:js|css)\/[A-Za-z0-9_.-]+\.(?:js|css))(?:\?v=[A-Za-z0-9_.-]*)?"/g;
 const RE = /(\bhref=|data-subject-base=)(["'`])((?:\.\/|\/)?(?:[A-Za-z0-9_-]+\/)*)([A-Za-z0-9_.-]+)\.html(?=[?#"'`])/g;
 
@@ -53,6 +59,12 @@ export function cleanLinks({ quiet = false } = {}) {
       else if (!out.includes("adsbygoogle.js")) out = out.replace("</head>", `  ${ADSENSE}\n</head>`);
     }
     if (f.endsWith(".html")) out = out.replace(ASSET_RE, `$1$2?v=${SW_VERSION}"`);
+    out = out.replace(RETIRED_RE, (m, attr, q, lead, page) => {
+      const to = RETIRED[`/${page}`];
+      if (!to || fs.existsSync(path.join(ROOT, `${page}.html`))) return m;
+      changedLinks++;
+      return `${attr}${q}${lead || ""}${to.slice(1)}`;
+    });
     out = out.replace(RE, (m, attr, q, prefix, name) => {
       // Resolve against the site root (Punjabi pages use <base href="/">).
       const target = path.join(ROOT, prefix.replace(/^\.?\//, ""), `${name}.html`);

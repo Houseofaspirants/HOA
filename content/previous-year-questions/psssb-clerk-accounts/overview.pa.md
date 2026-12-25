@@ -30,7 +30,7 @@ PSSSB ਕਲਰਕ ਅਕਾਊਂਟਸ ਦੇ ਸਾਡੇ ਕੋਲ ਮੌਜ
 ## ਤਿਆਰੀ ਲਈ ਇਸਦਾ ਮਤਲਬ
 
 - ਅਕਾਊਂਟਿੰਗ, ਆਡਿਟਿੰਗ ਅਤੇ ਬੈਂਕਿੰਗ ਮਿਲ ਕੇ ਨਤੀਜਾ ਤੈਅ ਕਰਦੇ ਹਨ। ਸਭ ਤੋਂ ਵੱਧ ਸਮਾਂ ਇਹਨਾਂ ਨੂੰ ਦਿਓ।
-- ਆਮ ਹਿੱਸਾ ਸਿਰਫ਼ 30 ਸਵਾਲਾਂ ਦਾ ਹੈ, ਪਰ ਮੈਰਿਟ ਵਿੱਚ ਹਰ ਨੰਬਰ ਗਿਣਦਾ ਹੈ। ਸਾਡੇ [ਰੀਜ਼ਨਿੰਗ](/category-reasoning-01-number-series), [ਪੰਜਾਬੀ ਵਿਆਕਰਣ](/category-punjabi-16-shudh-ashudh-spelling) ਅਤੇ [ਅੰਗਰੇਜ਼ੀ](/category-english-06-subject-verb-agreement) quizzes ਨਾਲ ਅਭਿਆਸ ਜਾਰੀ ਰੱਖੋ।
+- ਆਮ ਹਿੱਸਾ ਸਿਰਫ਼ 30 ਸਵਾਲਾਂ ਦਾ ਹੈ, ਪਰ ਮੈਰਿਟ ਵਿੱਚ ਹਰ ਨੰਬਰ ਗਿਣਦਾ ਹੈ। ਸਾਡੇ [ਰੀਜ਼ਨਿੰਗ](/category-reasoning-01-number-series), [ਪੰਜਾਬੀ ਵਿਆਕਰਣ](/material-punjabi-grammar-shudh-ashudh-correct-usage-notes) ਅਤੇ [ਅੰਗਰੇਜ਼ੀ](/category-english-06-subject-verb-agreement) quizzes ਨਾਲ ਅਭਿਆਸ ਜਾਰੀ ਰੱਖੋ।
 
 ## ਇਹਨਾਂ ਪੇਪਰਾਂ ਨਾਲ ਤਿਆਰੀ ਕਿਵੇਂ ਕਰੀਏ
 

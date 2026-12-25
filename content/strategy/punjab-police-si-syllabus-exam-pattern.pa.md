@@ -15,7 +15,7 @@ seoTitle: ਪੰਜਾਬ ਪੁਲਿਸ SI ਅਤੇ ASI 2027 ਸਿਲੇਬ�
 keywords: [ਪੰਜਾਬ ਪੁਲਿਸ SI ਭਰਤੀ 2027, punjab police si recruitment 2027, ਪੰਜਾਬ ਪੁਲਿਸ ASI ਭਰਤੀ 2027, punjab police asi recruitment, ਪੰਜਾਬ ਪੁਲਿਸ SI ਸਿਲੇਬਸ, ਪੰਜਾਬ ਪੁਲਿਸ ਸਬ ਇੰਸਪੈਕਟਰ ਭਰਤੀ, ਪੰਜਾਬ ਪੁਲਿਸ SI ਪੇਪਰ ਪੈਟਰਨ, punjab police si syllabus, punjab police sub inspector syllabus, punjab police si exam pattern, punjab police si bharti]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exam-punjab-police-sub-inspector.html, exams/punjab-police-constable.html, current-affairs.html]
+relatedContent: [exams/punjab-police-constable.html, current-affairs.html]
 faq:
   - q: ਪੰਜਾਬ ਪੁਲਿਸ SI ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕਿੰਨੇ ਪੇਪਰ ਹੁੰਦੇ ਹਨ?
     a: ਤਿੰਨ ਕੰਪਿਊਟਰ ਅਧਾਰਿਤ ਪੇਪਰ। ਪੇਪਰ-1 ਅਤੇ ਪੇਪਰ-2 ਵਿੱਚ 100-100 ਸਵਾਲ, ਹਰ ਸਵਾਲ 4 ਅੰਕ, 400-400 ਅੰਕ ਅਤੇ 2-2 ਘੰਟੇ। ਪੇਪਰ-3 ਪੰਜਾਬੀ ਦਾ 50 ਅੰਕਾਂ ਦਾ qualifying ਪੇਪਰ ਹੈ।
@@ -172,13 +172,13 @@ references:
 
 **ਆਮ ਗਿਆਨ**
 - [DPSP ਅਤੇ ਮੌਲਿਕ ਕਰਤੱਵ](material-chapter-05-dpsp-and-fundamental-duties.html)
-- [ਪੰਜਾਬ ਜੀਕੇ ਅਭਿਆਸ](category-gk-punjab-gk.html)
+- [ਪੰਜਾਬ ਜੀਕੇ ਅਭਿਆਸ](subject-gk)
 - [ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ](quiz-gk-basic-concepts-of-economy-part-1.html)
 
 **ਕੰਪਿਊਟਰ**
 - [ਕੰਪਿਊਟਰ ਦੀਆਂ ਬੁਨਿਆਦੀ ਗੱਲਾਂ](topic-computer-01-fundamentals-of-computers-part1.html)
-- [MS Word ਭਾਗ 1](subject.html?subject=computer)
-- [ਮੋਬਾਈਲ ਫ਼ੋਨ](subject.html?subject=computer)
+- [MS Word ਭਾਗ 1](subject-computer)
+- [ਮੋਬਾਈਲ ਫ਼ੋਨ](subject-computer)
 
 **ਕਰੰਟ ਅਫੇਅਰਜ਼**
 - [ਜੁਲਾਈ 2026 ਭਾਗ 1](quiz-current-affairs-current-affairs-july-2026-part1-punjab-national-states.html)

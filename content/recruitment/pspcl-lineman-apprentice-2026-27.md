@@ -166,4 +166,4 @@ There is no negative marking, so answer every question. The pass mark is only 20
 
 ## Where to practise
 
-For the 30 marks outside the trade, practise [Punjabi grammar](subject-punjabi.html), [reasoning](subject-reasoning.html) and [arithmetic](subject-quant.html), and read the [PSPCL jobs guide](exam-pspcl-jobs.html) for the board's regular posts.
+For the 30 marks outside the trade, practise [Punjabi grammar](subject-punjabi.html), [reasoning](subject-reasoning.html) and [arithmetic](subject-quant.html).

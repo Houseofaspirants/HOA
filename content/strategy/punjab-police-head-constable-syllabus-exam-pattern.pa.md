@@ -16,7 +16,7 @@ seoTitle: ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ 
 keywords: [ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਭਰਤੀ 2027, ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਸਿਲੇਬਸ, ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਭਰਤੀ, ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਪੇਪਰ ਪੈਟਰਨ, punjab police head constable syllabus, punjab police head constable exam pattern, punjab police head constable bharti, punjab police investigation cadre, punjab police head constable physical test]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exam-punjab-police-head-constable.html, exams/punjab-police-sub-inspector.html, exams/punjab-police-constable.html]
+relatedContent: [exams/punjab-police-sub-inspector.html, exams/punjab-police-constable.html]
 faq:
   - q: ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕਿੰਨੇ ਪੇਪਰ ਹੁੰਦੇ ਹਨ?
     a: ਇੱਕੋ ਦਿਨ ਦੋ ਕੰਪਿਊਟਰ ਅਧਾਰਿਤ ਪੇਪਰ। ਹਰ ਪੇਪਰ ਵਿੱਚ 4-4 ਅੰਕਾਂ ਦੇ 100 ਸਵਾਲ, 400 ਅੰਕ ਅਤੇ 2 ਘੰਟੇ। ਮੈਰਿਟ normalization ਤੋਂ ਬਾਅਦ ਦੋਵਾਂ ਪੇਪਰਾਂ ਦੇ ਕੁੱਲ ਅੰਕਾਂ ਤੋਂ ਬਣਦੀ ਹੈ।
@@ -163,13 +163,13 @@ references:
 
 **ਜਨਰਲ ਜਾਗਰੂਕਤਾ**
 - [ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਕਰਤੱਵ](material-chapter-05-dpsp-and-fundamental-duties.html)
-- [ਪੰਜਾਬ ਜੀਕੇ ਅਭਿਆਸ](category-gk-punjab-gk.html)
+- [ਪੰਜਾਬ ਜੀਕੇ ਅਭਿਆਸ](subject-gk)
 - [ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ](quiz-gk-basic-concepts-of-economy-part-1.html)
 
 **ਡਿਜੀਟਲ ਸਾਖਰਤਾ**
 - [ਕੰਪਿਊਟਰ ਦੀਆਂ ਮੁੱਢਲੀਆਂ ਗੱਲਾਂ](topic-computer-01-fundamentals-of-computers-part1.html)
-- [MS Word ਭਾਗ 1](subject.html?subject=computer)
-- [ਮੋਬਾਈਲ ਫ਼ੋਨ](subject.html?subject=computer)
+- [MS Word ਭਾਗ 1](subject-computer)
+- [ਮੋਬਾਈਲ ਫ਼ੋਨ](subject-computer)
 
 **ਕਰੰਟ ਅਫੇਅਰਜ਼**
 - [ਜੁਲਾਈ 2026 ਭਾਗ 1](quiz-current-affairs-current-affairs-july-2026-part1-punjab-national-states.html)

@@ -69,7 +69,7 @@ Do not begin with mock tests or a book of hard questions. On a weak base every n
 | Punjabi | Grammar, spellings, idioms and proverbs | Your vowel signs are correct in writing |
 | GK | History, geography, polity, science at school level | You can explain the main points in your own words |
 
-School books from class 6 to 10 (PSEB or NCERT) are good for basics. Keep **one source** for each subject and read it again and again. Chapter-wise notes are also in our [study material](study-material).
+School books from class 6 to 10 (PSEB or NCERT) are good for basics. Keep **one source** for each subject and read it again and again. Chapter-wise notes are also in our [study material](study).
 
 ## Grow your sitting time slowly
 

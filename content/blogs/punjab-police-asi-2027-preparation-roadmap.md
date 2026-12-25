@@ -75,7 +75,7 @@ You already know the syllabus. What wins you a seat now is practice.
 You have enough time, if you start the right way.
 
 - **Start with Punjabi and English.** Language marks come with daily practice, and both decide your cut-off. Punjabi is also a qualifying paper: fail it and nothing else counts.
-- **Study chapter by chapter from our study material.** On House of Aspirants the whole syllabus is covered subject-wise and chapter-wise in the [study material section](study-material). These are my own notes, the ones I made and used, not copied from anywhere.
+- **Study chapter by chapter from our study material.** On House of Aspirants the whole syllabus is covered subject-wise and chapter-wise in the [study material section](study). These are my own notes, the ones I made and used, not copied from anywhere.
 - **Finish one subject, then test it.** After each chapter, do its MCQs. After each subject, one subject test.
 - **Join the experienced group by April.** By March–April you should be solving previous papers like everyone else.
 

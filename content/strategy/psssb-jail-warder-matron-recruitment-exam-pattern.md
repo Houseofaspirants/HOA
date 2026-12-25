@@ -16,7 +16,7 @@ seoTitle: PSSSB Jail Warder & Matron 2027 - Eligibility, PMT, PET
 keywords: [psssb jail warder 2027, psssb jail warder 2026, punjab jail warder recruitment, psssb warder matron, jail warder physical test, jail warder height, punjab jail warder age limit, psssb jail warder result 2026, jail warder exam pattern, punjab matron recruitment, jail warder salary punjab]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exam-punjab-police-jail-warder.html, exams/punjab-police-constable.html, current-affairs.html]
+relatedContent: [exams/punjab-police-constable.html, current-affairs.html]
 faq:
   - q: What is the qualification for PSSSB Jail Warder?
     a: 10+2 from a recognised board with Punjabi as a compulsory or elective subject (or an equivalent Punjabi examination). Matron posts are for women only; Warder posts are for men only.
@@ -169,7 +169,7 @@ Since October 2022 every PSSSB paper also carries a **qualifying matric-level Pu
 
 - [Jail Warder previous year papers](pyq/psssb-jail-warder/index.html)
 - [All PSSSB, PPSC and Punjab Police papers](pyq.html)
-- [Punjab GK practice](category-gk-punjab-gk.html)
+- [Punjab GK practice](subject-gk)
 - [Fundamentals of Computers](topic-computer-01-fundamentals-of-computers-part1.html)
 - [Current affairs](current-affairs.html)
 

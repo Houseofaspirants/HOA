@@ -1,4 +1,4 @@
 {
   "$note": "Pages that never carry the AdSense code, on top of every page whose robots meta says noindex. Google does not allow ads on screens without publisher content (error, navigation, account and tool screens). Read by scripts/ad_policy.mjs. Paths are relative to the site root; the pa/ twin of each page is covered too.",
-  "noAds": ["404.html", "result.html", "progress.html", "bookmarks.html", "search.html", "leaderboard.html", "quiz.html", "mock.html", "practice.html", "revision.html", "contact.html"]
+  "noAds": ["404.html", "result.html", "progress.html", "bookmarks.html", "search.html", "leaderboard.html", "quiz.html", "mock.html", "practice.html", "contact.html"]
 }

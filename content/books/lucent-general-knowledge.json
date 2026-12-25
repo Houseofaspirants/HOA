@@ -48,11 +48,11 @@
   "relatedQuizzes": [
     {
       "label": "General Knowledge study material",
-      "href": "subject.html?subject=gk"
+      "href": "subject-gk.html"
     },
     {
-      "label": "Punjab GK categories",
-      "href": "subject.html?subject=gk&category=punjab-gk"
+      "label": "Punjab GK notes",
+      "href": "study-gk.html"
     }
   ],
   "featured": true,

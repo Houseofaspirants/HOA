@@ -2500,24 +2500,21 @@
           "name": "History",
           "folder": "history",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-gk-history"
+          "topics": []
         },
         {
           "id": "ancient-history",
           "name": "Ancient History",
           "folder": "ancient-history",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-gk-ancient-history"
+          "topics": []
         },
         {
           "id": "medieval-history",
           "name": "Medieval History",
           "folder": "medieval-history",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-gk-medieval-history"
+          "topics": []
         },
         {
           "id": "modern-history",
@@ -3562,8 +3559,7 @@
           "name": "Geography & Environment",
           "folder": "geography-environment",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-gk-geography-environment"
+          "topics": []
         },
         {
           "id": "economy",
@@ -4119,8 +4115,7 @@
           "name": "Punjab GK",
           "folder": "punjab-gk",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-gk-punjab-gk"
+          "topics": []
         },
         {
           "id": "history-of-punjab",
@@ -5033,8 +5028,7 @@
           "name": "Others",
           "folder": "others",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-gk-others"
+          "topics": []
         }
       ],
       "landing": "/subject-gk"
@@ -10740,120 +10734,105 @@
           "name": "ਕਾਰਕ (Case)",
           "folder": "07-karak-case",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-07-karak-case"
+          "topics": []
         },
         {
           "id": "08-parnaanv-pronoun",
           "name": "ਪੜਨਾਂਵ (Pronoun)",
           "folder": "08-parnaanv-pronoun",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-08-parnaanv-pronoun"
+          "topics": []
         },
         {
           "id": "09-visheshan-adjective",
           "name": "ਵਿਸ਼ੇਸ਼ਣ (Adjective)",
           "folder": "09-visheshan-adjective",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-09-visheshan-adjective"
+          "topics": []
         },
         {
           "id": "10-kiriya-visheshan-adverb",
           "name": "ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ (Adverb)",
           "folder": "10-kiriya-visheshan-adverb",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-10-kiriya-visheshan-adverb"
+          "topics": []
         },
         {
           "id": "11-sambandhak-postposition",
           "name": "ਸੰਬੰਧਕ (Postposition)",
           "folder": "11-sambandhak-postposition",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-11-sambandhak-postposition"
+          "topics": []
         },
         {
           "id": "12-yojak-conjunction",
           "name": "ਯੋਜਕ (Conjunction)",
           "folder": "12-yojak-conjunction",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-12-yojak-conjunction"
+          "topics": []
         },
         {
           "id": "13-vismik-interjection",
           "name": "ਵਿਸਮਿਕ (Interjection)",
           "folder": "13-vismik-interjection",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-13-vismik-interjection"
+          "topics": []
         },
         {
           "id": "14-samas-compound-words",
           "name": "ਸਮਾਸ (Compound Words)",
           "folder": "14-samas-compound-words",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-14-samas-compound-words"
+          "topics": []
         },
         {
           "id": "15-vaak-bodh-sentence",
           "name": "ਵਾਕ ਬੋਧ (Sentence)",
           "folder": "15-vaak-bodh-sentence",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-15-vaak-bodh-sentence"
+          "topics": []
         },
         {
           "id": "16-shudh-ashudh-spelling",
           "name": "ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ ਸ਼ਬਦ (Correct Spelling)",
           "folder": "16-shudh-ashudh-spelling",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-16-shudh-ashudh-spelling"
+          "topics": []
         },
         {
           "id": "17-muhavare-idioms",
           "name": "ਮੁਹਾਵਰੇ (Idioms)",
           "folder": "17-muhavare-idioms",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-17-muhavare-idioms"
+          "topics": []
         },
         {
           "id": "18-samanarthak-virodhi-shabad",
           "name": "ਸਮਾਨਾਰਥਕ ਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ (Synonyms & Antonyms)",
           "folder": "18-samanarthak-virodhi-shabad",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-18-samanarthak-virodhi-shabad"
+          "topics": []
         },
         {
           "id": "19-akhaan-proverbs",
           "name": "ਅਖਾਣ (Proverbs)",
           "folder": "19-akhaan-proverbs",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-19-akhaan-proverbs"
+          "topics": []
         },
         {
           "id": "20-english-to-punjabi-translation",
           "name": "ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ (Translation)",
           "folder": "20-english-to-punjabi-translation",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-20-english-to-punjabi-translation"
+          "topics": []
         },
         {
           "id": "21-shabad-badal-one-word-substitution",
           "name": "ਸ਼ਬਦ-ਸਮੂਹ ਲਈ ਇੱਕ ਸ਼ਬਦ (One Word Substitution)",
           "folder": "21-shabad-badal-one-word-substitution",
           "icon": "📁",
-          "topics": [],
-          "landing": "/category-punjabi-21-shabad-badal-one-word-substitution"
+          "topics": []
         },
         {
           "id": "07-case",

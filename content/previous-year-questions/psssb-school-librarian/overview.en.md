@@ -19,7 +19,7 @@ We went through the Set C paper question by question. It has 120 questions, and 
 
 - Library and information science is 90 of the 120 questions. Classification, cataloguing, reference sources, library management and library automation decide the result.
 - Do not skip the computer side of library work: software, RFID and networks came up several times.
-- The general section is short, so a few hours a week on our [reasoning](/category-reasoning-01-number-series), [English](/category-english-06-subject-verb-agreement) and [Punjabi](/category-punjabi-16-shudh-ashudh-spelling) quizzes is enough to hold it.
+- The general section is short, so a few hours a week on our [reasoning](/category-reasoning-01-number-series), [English](/category-english-06-subject-verb-agreement) and [Punjabi](/material-punjabi-grammar-shudh-ashudh-correct-usage-notes) quizzes is enough to hold it.
 
 ## How to use these papers
 

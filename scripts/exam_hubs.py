@@ -580,9 +580,6 @@ def prepare(records, err, warn, info, landing_files=frozenset()):
             ex["pyqFile"] = f"pyq/{pid}/index.html"
         mid = _mock_ids().get(key, "")
         ex["mockFile"] = f"mock.html?exam={mid}" if mid else "mock.html"
-        pr = str(g.get("practice") or "")
-        if pr and f"exam-{pr}.html" in landing_files:
-            ex["practiceFile"] = f"exam-{pr}.html"
 
     slugs = {}
     for ex in exams.values():
@@ -647,7 +644,6 @@ def write_index(exams):
             "file": ex["file"].get("en", ""), "filePa": ex["file"].get("pa", ""),
             "parts": {k: v["file"] for k, v in sorted(ex["parts"].items())},
             **({"pyq": ex["pyqFile"]} if ex.get("pyqFile") else {}),
-            **({"practice": ex["practiceFile"]} if ex.get("practiceFile") else {}),
         })
     path = ROOT / "data" / "exam-hubs.json"
     text = json.dumps({"version": 1, "exams": rows}, ensure_ascii=False, indent=2) + "\n"

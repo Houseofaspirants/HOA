@@ -1015,9 +1015,7 @@ if (site.url) {
   // utility pages — the 404 page and runtime noindex modes stay out.)
   const urls = [
     { loc: `${base}/`, p: "1.0" },
-    { loc: `${base}/punjab-exams`, p: "0.9" },
     { loc: `${base}/faq`, p: "0.9" },
-    { loc: `${base}/articles`, p: "0.8" },
     { loc: `${base}/mock`, p: "0.9" },
     { loc: `${base}/leaderboard`, p: "0.7" },
     { loc: `${base}/result`, p: "0.6" },
@@ -1067,23 +1065,6 @@ if (site.url) {
   } catch (e) {
     warn(`books-manifest.json unreadable: ${e.message}`);
   }
-  // Study guides — config-driven from data/articles.json (same registry the
-  // /articles hub, Related Articles modules and Article schema read).
-  try {
-    const guidesPath = path.join(DATA_DIR, "articles.json");
-    if (fs.existsSync(guidesPath)) {
-      for (const a of JSON.parse(fs.readFileSync(guidesPath, "utf8")).articles || []) {
-        const page = String(a.url || "");
-        if (page.endsWith(".html") && fs.existsSync(path.join(ROOT, page))) {
-          urls.push({ loc: `${base}/${page.slice(0, -5)}`, p: "0.7" });
-        } else {
-          warn(`articles.json: page file missing for ${a.id || "?"} (${page})`);
-        }
-      }
-    }
-  } catch (e) {
-    warn(`articles.json unreadable: ${e.message}`);
-  }
   // Study notes, magazine, strategy, live sessions, recruitment and PDFs -
   // config-driven from data/content-manifest.json (scripts/build_content.py).
   try {
@@ -1109,7 +1090,7 @@ if (site.url) {
           warn(`content-manifest: page missing for ${f || item.title || "?"}`);
         }
       }
-      // Generated index pages (archives.html today) - same contract as hubs:
+      // Generated index pages (author profiles, search) - same contract as hubs:
       // the URL only ships when the file really exists on disk.
       for (const page of cm.pages || []) {
         const u = String(page.url || "");
@@ -1129,13 +1110,11 @@ if (site.url) {
     // Static landing page wins over the query-string variant; an entity the
     // generator has not built yet keeps the URL it has today.
     const sl = land("subject", s.id);
-    urls.push({ loc: sl ? `${base}${sl}` : `${base}/subject?subject=${s.id}`, p: "0.9" });
+    if (sl) urls.push({ loc: `${base}${sl}`, p: "0.9" });
     for (const c of s.categories) {
+      // an empty category has no page (config/site-pages.json)
       const cl = land("category", `${s.id}/${c.id}`);
-      urls.push({
-        loc: cl ? `${base}${cl}` : `${base}/subject?subject=${s.id}&category=${c.id}`,
-        p: "0.85",
-      });
+      if (cl) urls.push({ loc: `${base}${cl}`, p: "0.85" });
     }
     for (const t of s.topics.filter((x) => x.available)) {
       const tl = land("quiz", `${s.id}/${t.id}`);

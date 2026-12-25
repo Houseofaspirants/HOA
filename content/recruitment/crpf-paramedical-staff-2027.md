@@ -361,4 +361,4 @@ Keep caste and EWS certificates in the format printed in the notice, which is th
 
 ## Where to practise
 
-Part A is the same ground as other police exams: practise [reasoning](subject-reasoning.html), [arithmetic](subject-quant.html), [general knowledge](subject-gk.html) and [English](subject-english.html). The [CAPF guide](exam-capf.html) covers the general subjects for the central forces. For Part B, revise your own diploma or trade books; the notice sets that half at the level of the post's qualification.
+Part A is the same ground as other police exams: practise [reasoning](subject-reasoning.html), [arithmetic](subject-quant.html), [general knowledge](subject-gk.html) and [English](subject-english.html). For Part B, revise your own diploma or trade books; the notice sets that half at the level of the post's qualification.

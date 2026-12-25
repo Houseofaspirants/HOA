@@ -1113,9 +1113,7 @@ if site.get("url"):
     # utility pages — the 404 page and runtime noindex modes stay out.)
     urls = [
         {"loc": f"{base}/", "p": "1.0"},
-        {"loc": f"{base}/punjab-exams", "p": "0.9"},
         {"loc": f"{base}/faq", "p": "0.9"},
-        {"loc": f"{base}/articles", "p": "0.8"},
         {"loc": f"{base}/mock", "p": "0.9"},
         {"loc": f"{base}/leaderboard", "p": "0.7"},
         {"loc": f"{base}/result", "p": "0.6"},
@@ -1159,19 +1157,6 @@ if site.get("url"):
                     warn(f"books-manifest: file missing for {f or p.get('title', '?')}")
         except Exception as e:
             warn(f"books-manifest.json unreadable: {e}")
-    # Study guides — config-driven from data/articles.json (same registry the
-    # /articles hub, Related Articles modules and Article schema read).
-    guides_path = os.path.join(DATA_DIR, "articles.json")
-    if os.path.exists(guides_path):
-        try:
-            for a in read_json(guides_path).get("articles", []):
-                page = str(a.get("url", ""))
-                if page.endswith(".html") and os.path.exists(os.path.join(ROOT, page)):
-                    urls.append({"loc": f"{base}/{page[:-5]}", "p": "0.7"})
-                else:
-                    warn(f"articles.json: page file missing for {a.get('id', '?')} ({page})")
-        except Exception as e:
-            warn(f"articles.json unreadable: {e}")
     # Study notes, magazine, strategy, live sessions, recruitment and PDFs -
     # config-driven from data/content-manifest.json (written by
     # scripts/build_content.py, which runs before this builder).
@@ -1193,7 +1178,7 @@ if site.get("url"):
                     urls.append({"loc": u, "p": "0.6"})
                 else:
                     warn(f"content-manifest: page missing for {f or item.get('title', '?')}")
-            # Generated index pages (archives.html today) - same contract as
+            # Generated index pages (author profiles, search) - same contract as
             # hubs: the URL only ships when the file really exists on disk.
             for page in cm.get("pages", []):
                 u, f = str(page.get("url", "")), str(page.get("file", ""))
@@ -1209,13 +1194,13 @@ if site.get("url"):
         # Static landing page wins over the query-string variant; an entity the
         # generator has not built yet keeps the URL it has today.
         sl = _land("subject", s["id"])
-        urls.append({"loc": (base + sl) if sl else f"{base}/subject?subject={s['id']}",
-                     "p": "0.9"})
+        if sl:
+            urls.append({"loc": base + sl, "p": "0.9"})
         for c in s["categories"]:
+            # an empty category has no page (config/site-pages.json)
             cl = _land("category", f'{s["id"]}/{c["id"]}')
-            urls.append({"loc": (base + cl) if cl
-                         else f"{base}/subject?subject={s['id']}&category={c['id']}",
-                         "p": "0.85"})
+            if cl:
+                urls.append({"loc": base + cl, "p": "0.85"})
         for t in (x for x in s["topics"] if x["available"]):
             tl = _land("quiz", f'{s["id"]}/{t["id"]}')
             if tl:

@@ -51,7 +51,7 @@ seoTitle: Punjab Police Constable Syllabus 2026 & Exam Pattern
 keywords: [punjab police bharti 2027, punjab police constable 2027, punjab police constable syllabus 2026, punjab police constable exam pattern, punjab police constable 2026, punjab police bharti 2026, punjab police paper pattern, punjab police constable preparation]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exam-punjab-police-constable.html, previous-year-questions.html, current-affairs.html]
+relatedContent: [pyq/punjab-police-constable/index.html, current-affairs.html]
 faq:
   - q: How many questions are in the Punjab Police Constable exam?
     a: Paper I has 100 multiple-choice questions of 1 mark each in 2 hours. Paper II is a separate 50-question, 1-hour qualifying paper in Punjabi language of matriculation standard.
@@ -204,13 +204,13 @@ Start running now. Physical tests come soon after the result, and the 1,600 m in
 
 **General Awareness**
 - [DPSP & Fundamental Duties](material-chapter-05-dpsp-and-fundamental-duties.html)
-- [Punjab GK practice](category-gk-punjab-gk.html)
+- [Punjab GK practice](subject-gk)
 - [Basic Concepts of Economy](quiz-gk-basic-concepts-of-economy-part-1.html)
 
 **Digital Literacy**
 - [Fundamentals of Computers](topic-computer-01-fundamentals-of-computers-part1.html)
-- [MS Word Part 1](subject.html?subject=computer)
-- [Mobile Phones](subject.html?subject=computer)
+- [MS Word Part 1](subject-computer)
+- [Mobile Phones](subject-computer)
 
 **Current affairs**
 - [July 2026 Part 1](quiz-current-affairs-current-affairs-july-2026-part1-punjab-national-states.html)

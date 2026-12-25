@@ -16,7 +16,7 @@ seoTitle: Punjab PCS 2027 Syllabus, Exam Pattern & Eligibility
 keywords: [punjab pcs 2027, punjab pcs syllabus, punjab pcs exam pattern, ppsc pcs syllabus, punjab pcs 2026, punjab pcs eligibility, punjab pcs age limit, punjab pcs prelims syllabus, punjab pcs mains syllabus, punjab dsp physical test, ppsc civil services]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exam-punjab-pcs.html, exams/punjab-police-sub-inspector.html, current-affairs.html]
+relatedContent: [exams/punjab-police-sub-inspector.html, current-affairs.html]
 faq:
   - q: What is the Punjab PCS prelims exam pattern?
     a: Two objective papers of 200 marks and 2 hours each. Paper I General Studies has 100 questions of 2 marks; Paper II CSAT has 80 questions of 2.5 marks. There is no negative marking. CSAT is qualifying (40%), and only Paper I decides who goes to mains.
@@ -222,7 +222,7 @@ Apart from the compulsory race, you must clear **any two** of the other three ev
 - [All PSSSB, PPSC and Punjab Police papers](pyq.html)
 - [DPSP & Fundamental Duties](material-chapter-05-dpsp-and-fundamental-duties.html)
 - [Basic Concepts of Economy](quiz-gk-basic-concepts-of-economy-part-1.html)
-- [Punjab GK practice](category-gk-punjab-gk.html)
+- [Punjab GK practice](subject-gk)
 - [Current affairs](current-affairs.html)
 
 ## Download the official notification

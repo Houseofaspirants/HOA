@@ -13,14 +13,13 @@
  * skipWaiting() and activate clients.claim(), so the new worker takes over
  * that same visit; nothing reloads the page, so there is no reload loop.
  * ========================================================================== */
-const VERSION = "hoa-v140";
+const VERSION = "hoa-v141";
 const SHELL = `${VERSION}-shell`;
 const DATA = `${VERSION}-data`;
 
 const SHELL_FILES = [
   "./",
   "./index.html",
-  "./subject.html",
   "./quiz.html",
   "./result.html",
   "./mock.html",
@@ -32,42 +31,17 @@ const SHELL_FILES = [
   "./privacy.html",
   "./terms.html",
   "./editorial-policy.html",
-  "./articles.html",
   "./faq.html",
-  "./punjab-exams.html",
-  "./punjab-police-exam-preparation.html",
-  "./punjab-gk-study-guide.html",
-  "./current-affairs-preparation.html",
-  "./reasoning-quant-preparation.html",
   /* content hubs (Markdown-built, static) */
-  "./study-notes.html",
   "./current-affairs.html",
-  "./magazine.html",
   "./exams.html",
-  "./live-sessions.html",
   "./recruitment.html",
   "./blogs.html",
-  "./news.html",
-  "./announcements.html",
-  "./archives.html",
-  "./pdfs.html",
-  "./expected-mcqs.html",
-  "./previous-year-questions.html",
-  /* Phase 4 - the six new collections plus the generated search page */
-  "./personal-notes.html",
-  "./subject-guides.html",
-  "./topic-guides.html",
-  "./daily-practice.html",
-  "./success-stories.html",
-  "./book-recommendations.html",
   "./search.html",
-  /* Practice + shelf destinations (hand-written, config-driven content) */
-  "./books.html",
-  "./revision.html",
+  /* Practice + shelf destinations  */
   "./pyq.html",
   /* Learning-first module roots (Study, Practice, Rank 2 Blueprint) */
   "./study.html",
-  "./study-material.html",
   "./practice.html",
   "./rank-2-blueprint.html",
   "./assets/css/style.css",
@@ -81,8 +55,6 @@ const SHELL_FILES = [
   "./assets/js/gamification.js",
   "./assets/js/leaderboard-api.js",
   "./assets/js/home.js",
-  "./assets/js/subject.js",
-  "./assets/js/related.js",
   "./assets/js/di-chart.js",
   "./assets/js/quiz.js",
   "./assets/js/result.js",
@@ -91,8 +63,6 @@ const SHELL_FILES = [
   "./assets/js/leaderboard.js",
   "./assets/js/dashboard.js",
   "./assets/js/contact.js",
-  "./assets/js/books.js",
-  "./assets/js/revision.js",
   "./assets/js/pyq.js",
   "./assets/js/pyq-paper.js",
   "./assets/js/proof.js",

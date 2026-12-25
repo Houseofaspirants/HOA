@@ -98,4 +98,4 @@
 - ਕਿਉਂਕਿ → ਕਾਰਣ; ਇਸ ਲਈ → ਨਤੀਜਾ।
 - ਜੋੜੇ ਵਾਲੇ ਯੋਜਕ ਨਾਲ ਵਾਧੂ "ਪਰ" ਨਾ ਲਾਓ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਯੋਜਕ MCQ ਟੈਸਟ](/category-punjabi-12-yojak-conjunction) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਸੰਬੰਧਕ](/material-punjabi-grammar-sambandhak-preposition-notes)। ਅਗਲਾ: [ਵਿਸਮਿਕ](/material-punjabi-grammar-vismik-interjection-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਸੰਬੰਧਕ](/material-punjabi-grammar-sambandhak-preposition-notes)। ਅਗਲਾ: [ਵਿਸਮਿਕ](/material-punjabi-grammar-vismik-interjection-notes)।

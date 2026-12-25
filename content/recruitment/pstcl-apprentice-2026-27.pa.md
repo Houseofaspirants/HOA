@@ -69,4 +69,4 @@ PSTCL ਡਾਕੂਮੈਂਟ ਚੈਕਿੰਗ ਦੀ ਤਾਰੀਖ pstcl.o
 
 ## ਹੋਰ ਪੜ੍ਹੋ
 
-ਇਸੇ ਖੇਤਰ ਵਿੱਚ ITI ਵਾਲੇ ਰਾਹ ਲਈ [PSPCL ਲਾਈਨਮੈਨ ਅਪ੍ਰੈਂਟਿਸ 2026-27](recruit-pspcl-lineman-apprentice-2026-27.html) ਦੇਖੋ, ਅਤੇ ਪੰਜਾਬ ਦੀਆਂ ਬਿਜਲੀ ਕੰਪਨੀਆਂ ਦੀਆਂ ਪੱਕੀਆਂ ਅਸਾਮੀਆਂ ਲਈ [PSPCL ਨੌਕਰੀਆਂ ਦੀ ਗਾਈਡ](exam-pspcl-jobs.html) ਪੜ੍ਹੋ।
+ਇਸੇ ਖੇਤਰ ਵਿੱਚ ITI ਵਾਲੇ ਰਾਹ ਲਈ [PSPCL ਲਾਈਨਮੈਨ ਅਪ੍ਰੈਂਟਿਸ 2026-27](recruit-pspcl-lineman-apprentice-2026-27.html) ਦੇਖੋ।

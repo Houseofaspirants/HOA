@@ -117,4 +117,4 @@
 - ਦਿਨ/ਦੀਨ, ਸੇਰ/ਸ਼ੇਰ, ਪਤਾ/ਪੱਤਾ: ਇੱਕ ਮਾਤਰਾ ਨਾਲ ਅਰਥ ਬਦਲਦਾ ਹੈ।
 - "ਮੈਨੂੰ" ਸਹੀ, "ਮੇਰੇ ਨੂੰ" ਗ਼ਲਤ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ MCQ ਟੈਸਟ](/category-punjabi-16-shudh-ashudh-spelling) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਵਾਕ ਬੋਧ](/material-punjabi-grammar-vak-bodh-sentence-notes)। ਅਗਲਾ: [ਮੁਹਾਵਰੇ](/material-punjabi-grammar-muhavre-idioms-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਵਾਕ ਬੋਧ](/material-punjabi-grammar-vak-bodh-sentence-notes)। ਅਗਲਾ: [ਮੁਹਾਵਰੇ](/material-punjabi-grammar-muhavre-idioms-notes)।

@@ -202,4 +202,4 @@
 - ਚੋਰ ਦੀ ਦਾੜ੍ਹੀ ਵਿੱਚ ਤਿਣਕਾ = ਦੋਸ਼ੀ ਆਪ ਹੀ ਘਬਰਾ ਜਾਂਦਾ ਹੈ · ਹੱਥ ਕੰਗਣ ਨੂੰ ਆਰਸੀ ਕੀ = ਸਾਫ਼ ਗੱਲ ਲਈ ਸਬੂਤ ਨਹੀਂ ਚਾਹੀਦਾ।
 - ਭਾਵ ਅਨੁਸਾਰ ਸਮੂਹ ਬਣਾ ਕੇ ਯਾਦ ਕਰੋ: ਕਰਮ, ਲਾਲਚ, ਦਿਖਾਵਾ, ਏਕਤਾ, ਸੱਚ, ਸਿਆਣਪ, ਕਿਸਮਤ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਅਖਾਣ MCQ ਟੈਸਟ](/category-punjabi-19-akhaan-proverbs) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਸਮਾਨਾਰਥਕ ਅਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ](/material-punjabi-grammar-samanarthak-virodhi-shabad-notes)। ਅਗਲਾ: [ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ](/material-punjabi-grammar-english-to-punjabi-translation-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਸਮਾਨਾਰਥਕ ਅਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ](/material-punjabi-grammar-samanarthak-virodhi-shabad-notes)। ਅਗਲਾ: [ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ](/material-punjabi-grammar-english-to-punjabi-translation-notes)।

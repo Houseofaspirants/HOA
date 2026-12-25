@@ -46,11 +46,7 @@
   "relatedQuizzes": [
     {
       "label": "Polity study material",
-      "href": "subject.html?subject=gk&category=polity"
-    },
-    {
-      "label": "Fundamental Rights cluster",
-      "href": "cluster-fundamental-rights.html"
+      "href": "category-gk-polity.html"
     }
   ],
   "featured": true,

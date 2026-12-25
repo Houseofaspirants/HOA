@@ -190,4 +190,4 @@ The fee is paid online only and is not refunded. Selected officers serve six mon
 
 ## Where to practise
 
-For the 60 marks of English, aptitude and reasoning, use our [reasoning](subject-reasoning.html) and [quantitative aptitude](subject-quant.html) practice, and read the [banking exams guide](exam-banking.html) for how bank recruitments are set.
+For the 60 marks of English, aptitude and reasoning, use our [reasoning](subject-reasoning.html) and [quantitative aptitude](subject-quant.html) practice.

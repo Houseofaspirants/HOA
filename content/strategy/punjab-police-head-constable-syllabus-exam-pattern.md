@@ -16,7 +16,7 @@ seoTitle: Punjab Police Head Constable 2027 - Syllabus & Exam Pattern
 keywords: [punjab police head constable 2027, punjab police head constable syllabus, punjab police head constable exam pattern, punjab police head constable recruitment, punjab police head constable bharti, punjab police investigation cadre, punjab police head constable physical test, punjab police head constable negative marking, punjab police head constable preparation]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exam-punjab-police-head-constable.html, exams/punjab-police-sub-inspector.html, exams/punjab-police-constable.html]
+relatedContent: [exams/punjab-police-sub-inspector.html, exams/punjab-police-constable.html]
 faq:
   - q: How many papers are there in the Punjab Police Head Constable exam?
     a: Two computer based papers on the same day. Each has 100 questions of 4 marks, 400 marks and 2 hours. Merit is made from the total of both papers after normalization.
@@ -163,13 +163,13 @@ The pattern is very close to SI, so the [Punjab Police SI guide](exams/punjab-po
 
 **General Awareness**
 - [DPSP & Fundamental Duties](material-chapter-05-dpsp-and-fundamental-duties.html)
-- [Punjab GK practice](category-gk-punjab-gk.html)
+- [Punjab GK practice](subject-gk)
 - [Basic Concepts of Economy](quiz-gk-basic-concepts-of-economy-part-1.html)
 
 **Digital Literacy**
 - [Fundamentals of Computers](topic-computer-01-fundamentals-of-computers-part1.html)
-- [MS Word Part 1](subject.html?subject=computer)
-- [Mobile Phones](subject.html?subject=computer)
+- [MS Word Part 1](subject-computer)
+- [Mobile Phones](subject-computer)
 
 **Current affairs**
 - [July 2026 Part 1](quiz-current-affairs-current-affairs-july-2026-part1-punjab-national-states.html)

@@ -16,7 +16,7 @@ seoTitle: Punjab Patwari Bharti 2027 - Eligibility & Exam Pattern
 keywords: [punjab patwari bharti 2027, punjab patwari recruitment 2026, punjab patwari bharti 2026, punjab patwari eligibility, punjab patwari exam pattern, punjab patwari syllabus, psssb patwari notification, punjab patwari age limit, punjab patwari salary]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exam-patwari.html, exams/punjab-police-constable.html, current-affairs.html]
+relatedContent: [exams/punjab-police-constable.html, current-affairs.html]
 faq:
   - q: What is the qualification for Punjab Patwari?
     a: A bachelor's degree in any discipline, a 120-hour computer course (or an 'O' Level certificate from DOEACC), and matriculation with Punjabi as a subject.
@@ -144,10 +144,10 @@ The notification said the detailed syllabus and pattern would be put on the boar
 
 - [Punjab Patwari mock test](mock?exam=psssb-patwari)
 - [Punjab Patwari previous year papers](pyq/psssb-patwari/index.html)
-- [Punjab GK practice](category-gk-punjab-gk.html)
+- [Punjab GK practice](subject-gk)
 - [DPSP & Fundamental Duties](material-chapter-05-dpsp-and-fundamental-duties.html)
 - [Fundamentals of Computers](topic-computer-01-fundamentals-of-computers-part1.html)
-- [MS Word Part 1](subject.html?subject=computer)
+- [MS Word Part 1](subject-computer)
 - [All PSSSB, PPSC and Punjab Police papers](pyq.html)
 
 ## Download the official notification

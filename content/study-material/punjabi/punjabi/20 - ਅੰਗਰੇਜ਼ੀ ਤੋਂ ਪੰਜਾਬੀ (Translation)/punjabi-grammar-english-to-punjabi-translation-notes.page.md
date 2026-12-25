@@ -96,4 +96,4 @@
 - ਕਾਲ, ਨਾਂਹ, ਪ੍ਰਸ਼ਨ ਅਤੇ ਹੁਕਮ ਦਾ ਭਾਵ ਜਿਉਂ ਦਾ ਤਿਉਂ ਰੱਖੋ।
 - ਮੁਹਾਵਰਿਆਂ ਦਾ ਸ਼ਬਦੀ ਨਹੀਂ, ਭਾਵ ਅਨੁਸਾਰ ਅਨੁਵਾਦ ਕਰੋ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ MCQ ਟੈਸਟ](/category-punjabi-20-english-to-punjabi-translation) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਅਖਾਣ](/material-punjabi-grammar-akhan-proverbs-notes)। ਅਗਲਾ: [ਸ਼ਬਦ ਬਦਲ](/material-punjabi-grammar-shabad-badal-one-word-substitution-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਅਖਾਣ](/material-punjabi-grammar-akhan-proverbs-notes)। ਅਗਲਾ: [ਸ਼ਬਦ ਬਦਲ](/material-punjabi-grammar-shabad-badal-one-word-substitution-notes)।

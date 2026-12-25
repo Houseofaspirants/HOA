@@ -146,4 +146,4 @@
 - ਤੁਲਨਾ: ਲੰਮਾ → ਨਾਲੋਂ ਲੰਮਾ → ਸਭ ਤੋਂ ਲੰਮਾ।
 - ਚੰਗਾ/ਚੰਗੀ/ਚੰਗੇ/ਚੰਗੀਆਂ ਬਦਲਦੇ ਹਨ; ਲਾਲ, ਸਾਫ਼ ਨਹੀਂ ਬਦਲਦੇ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਵਿਸ਼ੇਸ਼ਣ MCQ ਟੈਸਟ](/category-punjabi-09-visheshan-adjective) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਪੜਨਾਂਵ](/material-punjabi-grammar-parnanv-pronoun-notes)। ਅਗਲਾ: [ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ](/material-punjabi-grammar-kiriya-visheshan-adverb-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਪੜਨਾਂਵ](/material-punjabi-grammar-parnanv-pronoun-notes)। ਅਗਲਾ: [ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ](/material-punjabi-grammar-kiriya-visheshan-adverb-notes)।

@@ -42,7 +42,6 @@
   Then:   python3 scripts/seo_check.py          (enforced gate)
  ============================================================================
 """
-import difflib
 import html as html_mod
 import json
 import os
@@ -52,6 +51,9 @@ import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from urllib.parse import quote
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import retired_pages  # noqa: E402 - config/site-pages.json: removed pages and their 301s
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://houseofaspirants.in"
@@ -491,7 +493,7 @@ HEAD_TMPL = """<!DOCTYPE html>
       <nav class="main-nav" aria-label="Primary"><ul class="nav-list">
         <li><a class="nav-link" href="index.html">Home</a></li>
         <li><a class="nav-link" href="index.html#subjects">Subjects</a></li>
-        <li><a class="nav-link" href="punjab-exams.html">Exams</a></li>
+        <li><a class="nav-link" href="exams.html">Exams</a></li>
         <li><a class="nav-link" href="faq.html">FAQ</a></li>
         <li><a class="nav-link" href="mock.html">Mock Tests</a></li>
       </ul></nav>
@@ -605,9 +607,7 @@ def q_seconds(sid):
 SITE_DAILY = int(site.get("dailyQuizSize") or 20)
 SITE_PASS = int(site.get("passPercent") or 40)
 
-articles = read_json(os.path.join(DATA, "articles.json")).get("articles", [])
 exams_cfg = read_json(os.path.join(DATA, "exams.json")).get("exams", [])
-clusters_cfg = read_json(os.path.join(DATA, "clusters.json")).get("clusters", [])
 copy_cfg = read_json(os.path.join(DATA, "seo_copy.json"))
 copy_subjects = copy_cfg.get("subjects", {})
 copy_categories = copy_cfg.get("categories", {})
@@ -648,12 +648,11 @@ def quiz_file(sid, tid):
     return f"quiz-{sid}-{set_slug(tid)}.html"
 
 
-def exam_file(eid):
-    return f"exam-{eid}.html"
-
-
-def cluster_file(cid):
-    return f"cluster-{cid}.html"
+def exam_file(eid, pa=False):
+    """The exam's guide page (exams/<slug>.html, scripts/exam_hubs.py): the
+    `guide` data/exams.json names. The old exam-<id>.html pages repeated these
+    guides and are gone (25 Dec 2026)."""
+    return f"{'pa/' if pa else ''}exams/{EXAMS_BY_ID[eid]['guide']}.html"
 
 
 def rel_url(filename):
@@ -778,105 +777,21 @@ def fmt_date(ms):
         return ""
 
 
-def guides_for(subject_ids=(), category=None):
-    """Study guides ranked by how well they match (same idea as related.js)."""
-    best = []
-    for a in articles:
-        overlap = len(set(a.get("subjects", [])) & set(subject_ids))
-        cat_hit = 1 if (category and category in (a.get("categories") or [])) else 0
-        score = overlap * 10 + cat_hit
-        if score:
-            best.append((score, a))
-    best.sort(key=lambda x: -x[0])
-    return [a for _, a in best]
-
-
 def exams_for(subject_id=None, category_id=None):
-    out = []
+    """The exams that ask a subject or category, one per guide page. An exam
+    with no guide of its own has no page to link, so it is not listed."""
+    out, seen = [], set()
     for e in exams_cfg:
+        if not e.get("guide") or e["guide"] in seen:
+            continue
+        n = len(out)
         if subject_id and subject_id in (e.get("subjects") or []):
             out.append(e)
         elif category_id and category_id in (e.get("categories") or []):
             out.append(e)
+        if len(out) > n:
+            seen.add(e["guide"])
     return out
-
-
-# ------------------------------------------- exam -> strategy / PYQ / notes --
-# An exam page is the hub that ranks for its exam, so it links DOWN to every
-# kind of page that serves that exam: the official pattern (strategy guides),
-# the papers (Previous Year Questions), the notes (Study) and the quizzes.
-# Strategy and PYQ links are named in data/exams.json (`strategy`, `pyq`);
-# notes are derived from the exam's subjects + categories through the Study
-# hierarchy, so a chapter added under content/study-material links itself.
-_content_items = read_json(os.path.join(DATA, "content-manifest.json")).get("items", [])
-STRATEGY_BY_SLUG = {}
-for _it in _content_items:
-    _f = str(_it.get("file", ""))
-    # Keyed by the guide's file name in content/strategy/ (the slug data/exams.json
-    # names); the page itself lives at exams/<slug>.html (scripts/exam_hubs.py).
-    _p = str(_it.get("path", ""))
-    if _it.get("collection") == "strategy" and _p.endswith(".md") \
-            and not _p.endswith(".pa.md") and _it.get("lang") == "en":
-        STRATEGY_BY_SLUG[_p.rsplit("/", 1)[-1][:-3]] = _it
-PYQ_BY_ID = {x["id"]: x for x in
-             read_json(os.path.join(DATA, "pyq-manifest.json")).get("exams", [])}
-_study = read_json(os.path.join(DATA, "study-manifest.json")).get("subjects", [])
-STUDY_BY_ID = {x.get("id"): x for x in _study}
-_meta = read_json(os.path.join(ROOT, "content", "study-material", "metadata.json"))
-GK_FOLDERS_BY_CAT, GK_FOLDERS = {}, []
-for _r in ((_meta.get("hierarchies") or {}).get("gk") or {}).get("regions", []):
-    for _c in _r.get("categories", []):
-        _fs = [f for f in (_c.get("folders") or []) if f in STUDY_BY_ID]
-        GK_FOLDERS_BY_CAT[_c.get("id")] = _fs
-        GK_FOLDERS_BY_CAT.setdefault(_r.get("id"), []).extend(_fs)
-        GK_FOLDERS.extend(_fs)
-
-
-def exam_strategy(e):
-    return [STRATEGY_BY_SLUG[x] for x in (e.get("strategy") or []) if x in STRATEGY_BY_SLUG]
-
-
-def exam_pyq(e):
-    return [PYQ_BY_ID[x] for x in (e.get("pyq") or []) if x in PYQ_BY_ID]
-
-
-def exam_notes(e, limit=6):
-    """[(chapter name, first-part file, languages, pages)] for the exam's
-    subjects, the exam's own categories first. One card per chapter."""
-    folders = []
-    for c in e.get("categories") or []:
-        folders += GK_FOLDERS_BY_CAT.get(c, [])
-    for sid in e.get("subjects") or []:
-        folders += GK_FOLDERS if sid == "gk" else ([sid] if sid in STUDY_BY_ID else [])
-    seen, out = set(), []
-    for f in folders:
-        if f in seen:
-            continue
-        seen.add(f)
-        chapters = {}
-        for lang in STUDY_BY_ID[f].get("languages", []):
-            for ch in lang.get("chapters", []):
-                key = re.sub(r"[^a-z0-9]+", "", str(ch.get("name", "")).lower())
-                # the same chapter is filed per language, sometimes with a typo
-                # or a plural in one of them ("Punajb Folk Dances") - merge
-                # near-identical names so a chapter is one card, not two
-                key = next((k for k in chapters
-                            if difflib.SequenceMatcher(None, k, key).ratio() >= 0.85), key)
-                parts = sorted(ch.get("parts") or [], key=lambda x: x.get("n", 0))
-                if not parts:
-                    continue
-                row = chapters.setdefault(key, {"name": ch.get("name"), "file": "",
-                                                "langs": [], "pages": 0, "parts": 0})
-                if lang.get("id") == "en" or not row["file"]:
-                    row["name"] = ch.get("name") or row["name"]
-                    row["file"] = parts[0]["file"]
-                    row["pages"] = int(ch.get("pages") or 0)
-                    row["parts"] = len(parts)
-                row["langs"].append(lang.get("name"))
-        for row in chapters.values():
-            if os.path.exists(os.path.join(ROOT, row["file"])):
-                out.append(row)
-    return out[:limit]
 
 
 def related_subjects(subject, limit=6):
@@ -943,24 +858,17 @@ def card_section(eyebrow, title, hint, items, empty_note=None, cols=3, button=No
     return section_wrap(inner)
 
 
-def guide_cards(guides):
-    """Guide cards keep the site-wide `.html` href convention (relative paths +
-    shared chrome). Only the CANONICAL/og:url is extensionless."""
-    return [(a["title"], a["description"], a["url"], "Study guide") for a in guides]
-
-
 # ============================================================ SUBJECT PAGE ===
 def build_subject(s):
     sid, name = s["id"], s["name"]
     filename = subject_file(sid)
     url = u(filename)
-    cats = s.get("categories", [])
+    cats = [c for c in s.get("categories", []) if c.get("topics")]
     topics = all_topics(s)
     live = live_topics(s)
     n_topics, n_live = len(topics), len(live)
     q_total = sum(t.get("count", 0) for _, t in topics)
     ex_list = exams_for(subject_id=sid)
-    guides = guides_for([sid])
     authored = copy_subjects.get(sid, {})
     cfg_desc = s.get("description", "").strip()
 
@@ -1006,9 +914,7 @@ def build_subject(s):
     if ex_list:
         intro.append(
             f"These are the papers {name} shows up in most: "
-            + ", ".join(e["name"] for e in ex_list[:5]) + ". "
-            + (f"Written guides on the portal cover the same ground: "
-               + "; ".join(a["title"] for a in guides[:2]) + "." if guides else ""))
+            + ", ".join(e["name"] for e in ex_list[:5]) + ".")
     intro_html = f'        <div class="landing-intro" data-landing="intro">\n{join_paras(intro)}\n        </div>'
 
     # ---- facts ---------------------------------------------------------------
@@ -1017,7 +923,7 @@ def build_subject(s):
                             ("Questions", str(q_total)), ("Live MCQ sets", str(n_live))])
     else:
         facts = facts_grid([("Topic sets", str(n_topics)), ("Questions", str(q_total)),
-                            ("Live MCQ sets", str(n_live)), ("Study guides", str(len(guides)))])
+                            ("Live MCQ sets", str(n_live))])
 
     # ---- sections ------------------------------------------------------------
     body = []
@@ -1049,8 +955,7 @@ def build_subject(s):
            note_box(f"{name} topic sets are being published",
                     "The first topic MCQ tests for this subject are still being written. "
                     "Meanwhile the daily MCQ test and the mock test keep the subject covered.",
-                    [("Daily MCQs", "quiz.html?mode=daily"), ("Mock Tests", "mock.html"),
-                     ("Open the subject view", f"subject.html?subject={sid}")]))))
+                    [("Daily MCQs", "quiz.html?mode=daily"), ("Mock Tests", "mock.html")]))))
 
     # Subject -> Chapter: the derived chapters of a flat subject (quant,
     # reasoning), each a page of its own in both languages.
@@ -1096,47 +1001,25 @@ def build_subject(s):
         empty_note=note_box("How is this subject tested?",
                             "Every Punjab recruitment paper draws on general awareness. "
                             "Check the exam hub for the full list of papers this portal covers.",
-                            [("All Punjab exams", "punjab-exams.html")]))
+                            [("All exams", "exams.html")]))
     if exam_section:
         body.append(exam_section)
     for e in ex_list:
         link_record(filename, "subject", exam_file(e["id"]), "exam", e["name"])
 
-    # Subject -> Cluster. Without this the cluster pages would only ever link
-    # to each other, leaving the whole lane subgraph unreachable from the hub.
-    subj_clusters = [x for x in clusters_cfg if x.get("subject") == sid]
-    if subj_clusters:
-        body.append(card_section(
-            "Study lanes", f"What {name} covers",
-            "Each lane is its own page: the syllabus areas it covers and what to run first.",
-            [(x["name"],
-              "Covers " + ", ".join((x.get("topics") or ["the core syllabus"])[:3]),
-              cluster_file(x["id"]), x.get("difficulty") or "")
-             for x in subj_clusters[:12]]))
-        for x in subj_clusters:
-            link_record(filename, "subject", cluster_file(x["id"]), "cluster", x["name"])
-
     # Subject -> Subject
     body.append(card_section(
         "Keep going", "Related subjects",
-        "Subjects that share exams, study guides or a lane of the same paper.",
+        "Subjects that share exams or a lane of the same paper.",
         [(r["name"], r["description"], subject_file(r["id"]), "") for r in related_subjects(s)],
         cols=3))
     for r in related_subjects(s):
         link_record(filename, "subject", subject_file(r["id"]), "subject", r["name"])
 
-    # Study guides
-    if guides:
-        body.append(card_section(
-            "Read next", "Study guides for this subject",
-            "Long-form study guides that pair with the tests above.",
-            guide_cards(guides), cols=3))
-
     body.append(section_wrap(cta_card(
         "Start practising", f"Practise {name} now",
-        f"Open the live subject view for the full topic grid, or jump straight into "
-        f"today's mixed set.",
-        [(f"Open {name} view", f"subject.html?subject={sid}"),
+        f"Pick a set from the list above, or jump straight into today's mixed set.",
+        [("All MCQs", "practice.html"),
          ("Daily MCQs", "quiz.html?mode=daily"), ("Mock Tests", "mock.html"),
          ("Track progress", "progress.html")]), pad_top=False))
 
@@ -1174,7 +1057,7 @@ def build_subject(s):
     ]
 
     crumbs = [("Home", "index.html", f"{BASE}/"),
-              ("Subjects", "subject.html", f"{BASE}/subject"),
+              ("MCQs", "practice.html", f"{BASE}/practice"),
               (name, None, None)]
     ld = [
         ld_script({"@context": "https://schema.org", "@graph": [
@@ -1235,7 +1118,6 @@ def build_category(s, c):
     live = [t for t in topics if t.get("available")]
     q_total = sum(t.get("count", 0) for t in topics)
     ex_list = exams_for(category_id=cid)
-    guides = guides_for([sid], category=cid)
     authored = copy_categories.get(cid, {})
 
     # A month folder (Current Affairs "August 2026") is not a chapter: it
@@ -1349,21 +1231,6 @@ def build_category(s, c):
         for e in ex_list:
             link_record(filename, "category", exam_file(e["id"]), "exam", e["name"])
 
-    # Category -> Cluster (guarantees every lane has an inbound link even when
-    # the parent subject page caps how many lanes it shows)
-    lane_clusters = [x for x in clusters_cfg
-                     if x.get("subject") == sid and x.get("category") == cid]
-    if lane_clusters:
-        body.append(card_section(
-            "Study lanes", f"Study lanes inside {name}",
-            "The syllabus areas this lane splits into - each one is its own page.",
-            [(x["name"],
-              "Covers " + ", ".join((x.get("topics") or ["the core syllabus"])[:3]),
-              cluster_file(x["id"]), x.get("difficulty") or "")
-             for x in lane_clusters]))
-        for x in lane_clusters:
-            link_record(filename, "category", cluster_file(x["id"]), "cluster", x["name"])
-
     body.append(card_section(
         "Keep going", "Related subjects",
         "Other lanes of the same papers.",
@@ -1371,15 +1238,10 @@ def build_category(s, c):
     for r in related_subjects(s):
         link_record(filename, "category", subject_file(r["id"]), "subject", r["name"])
 
-    if guides:
-        body.append(card_section("Read next", "Study guides",
-                                 "Guides that rank this lane highest.", guide_cards(guides)))
-
     body.append(section_wrap(cta_card(
         "Start practising", f"Practise {name} now",
-        "Open the live subject view with this lane pre-selected, or take today's mixed set.",
-        [(f"Open {s['name']} view", f"subject.html?subject={sid}&category={cid}"),
-         ("Parent subject", subject_file(sid)), ("Daily MCQs", "quiz.html?mode=daily")]
+        "Pick a set from the list above, or take today's mixed set.",
+        [(f"All {s['name']} MCQs", subject_file(sid)), ("Daily MCQs", "quiz.html?mode=daily")]
         + ([("ਪੰਜਾਬੀ ਵਿੱਚ (Punjabi)", category_pa_file(sid, cid))]
            if category_pa_topics(c) else [])),
         pad_top=False))
@@ -1399,7 +1261,7 @@ def build_category(s, c):
            f"Every Punjab recruitment paper touches this lane, so it is worth a weekly set "
            f"regardless of which exam you are sitting.")
     q3a = (f"{name} is one of {len(s.get('categories', []))} lanes inside {s['name']}. Open "
-           f"the subject page to see every lane, its exam links and the guides that cover it.")
+           f"the subject page to see every lane, its exam links and its sets.")
     faqs = [
         (f"What is covered in {name}?", q1a),
         (f"Which exams ask {name} questions?", q2a),
@@ -1407,7 +1269,7 @@ def build_category(s, c):
     ]
 
     crumbs = [("Home", "index.html", f"{BASE}/"),
-              ("Subjects", "subject.html", f"{BASE}/subject"),
+              ("MCQs", "practice.html", f"{BASE}/practice"),
               (s["name"], subject_file(sid), u(subject_file(sid))),
               (name, None, None)]
     ld = [ld_script({"@context": "https://schema.org", "@graph": [
@@ -1548,7 +1410,7 @@ def build_topic(s, c, t):
                           f"{SITE_DAILY} fresh mixed questions a day, plus the current-affairs "
                           f"sets examiners keep reusing.",
                           [("Daily MCQs", "quiz.html?mode=daily"),
-                           ("Expected MCQs", "expected-mcqs.html")]),
+                           ("All MCQs", "practice.html")]),
         pad_top=False))
 
     body.append(section_wrap(section_head(
@@ -1561,7 +1423,7 @@ def build_topic(s, c, t):
         + "\n" + note_box("Where the previous-year sets live",
                           "Real past papers are collected on the Previous Year Questions "
                           "page; the daily mixed MCQ test keeps the same topics in rotation.",
-                          [("Previous Year Questions", "previous-year-questions.html"),
+                          [("Previous Year Papers", "pyq.html"),
                            ("Daily MCQs", "quiz.html?mode=daily")]),
         pad_top=False))
 
@@ -1614,7 +1476,7 @@ def build_topic(s, c, t):
     ]
 
     crumbs = [("Home", "index.html", f"{BASE}/"),
-              ("Subjects", "subject.html", f"{BASE}/subject"),
+              ("MCQs", "practice.html", f"{BASE}/practice"),
               (s["name"], subject_file(sid), u(subject_file(sid)))]
     if c:
         crumbs.append((cat_name, category_file(sid, c["id"]), u(category_file(sid, c["id"]))))
@@ -1853,9 +1715,9 @@ def build_topic_pa(s, c, t):
         body.append(card_section(
             "ਪ੍ਰੀਖਿਆਵਾਂ", "ਇਹ ਸਵਾਲ ਕਿਹੜੀਆਂ ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਆਉਂਦੇ ਹਨ",
             "ਪ੍ਰੀਖਿਆ ਦਾ ਪੰਨਾ ਖੋਲ੍ਹੋ: ਸਿਲੇਬਸ, ਪਿਛਲੇ ਪੇਪਰ ਅਤੇ ਨੋਟਸ।",
-            [(e["name"], "", exam_file(e["id"]), "") for e in ex_list[:6]]))
+            [(e["name"], "", exam_file(e["id"], pa=True), "") for e in ex_list[:6]]))
         for e in ex_list[:6]:
-            link_record(filename, "topic-pa", exam_file(e["id"]), "exam", e["name"])
+            link_record(filename, "topic-pa", exam_file(e["id"], pa=True), "exam", e["name"])
 
     siblings = [(c2, t2) for c2, t2 in all_topics(s)
                 if t2["id"] != tid and topic_pa_variant(t2)]
@@ -2179,7 +2041,7 @@ def build_quiz(s, c, t):
     ]
 
     crumbs = [("Home", "index.html", f"{BASE}/"),
-              ("Subjects", "subject.html", f"{BASE}/subject"),
+              ("MCQs", "practice.html", f"{BASE}/practice"),
               (s["name"], subject_file(sid), u(subject_file(sid)))]
     if c:
         crumbs.append((c["name"], category_file(sid, c["id"]), u(category_file(sid, c["id"]))))
@@ -2660,13 +2522,12 @@ def quiz_shell(*, lang, title, description, kw, url, h1, graph, top_block, botto
 
 
 # ========================================================= MCQ EDITIONS ====
-# Every MCQ hub, subject, chapter, set and quiz page exists once per language:
+# Every subject, chapter, set and quiz page exists once per language:
 # English at the site root, Punjabi under /pa/ with the same file name. A pair
 # links both ways with hreflang en / pa / x-default (x-default = English), each
 # page is canonical to itself, and each speaks one language only. A subject or
 # set with no Punjabi file is listed in the Punjabi section with an "English
 # only" badge that links to its English page - never an empty Punjabi page.
-HUB_FILE, HUB_PA_FILE = "expected-mcqs.html", "pa/expected-mcqs.html"
 RESULT_PA_FILE = "pa/result.html"
 EN_ONLY = '<span class="badge-en-only" lang="pa">English only / ਸਿਰਫ਼ ਅੰਗਰੇਜ਼ੀ</span>'
 PA_TAILS = [" Punjab Police, PSSSB ਅਤੇ PPSC ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਅਭਿਆਸ, ਲੌਗਇਨ ਦੀ ਲੋੜ ਨਹੀਂ।",
@@ -2783,7 +2644,7 @@ def pa_trail(s, c=None, chapter=None):
     Gurmukhi, every link to a Punjabi edition."""
     sid = s["id"]
     out = [("ਹੋਮ", "index.html", f"{BASE}/"),
-           ("ਸੰਭਾਵਿਤ MCQs", HUB_PA_FILE, u(HUB_PA_FILE)),
+           ("MCQs", "practice.html", u("practice.html")),
            (SUBJECT_PA.get(sid, s["name"]), subject_pa_file(sid), u(subject_pa_file(sid)))]
     if c and category_pa_topics(c):
         out.append((CATEGORY_PA.get(c["id"], c["name"]), category_pa_file(sid, c["id"]),
@@ -3004,7 +2865,7 @@ def subject_chapters(s):
     grouped by title."""
     sid = s["id"]
     out = []
-    cats = s.get("categories", [])
+    cats = [c for c in s.get("categories", []) if c.get("topics")]
     for i, c in enumerate(cats):
         name = clean_chapter_name(c["name"])
         out.append({
@@ -3251,7 +3112,7 @@ def build_cat_chapter(s, c, ch, lang):
                 (f"Is {name} available in Punjabi?",
                  "Yes - pick ਪੰਜਾਬੀ in the menu above for the same parts and questions.")]
         crumbs = [("Home", "index.html", f"{BASE}/"),
-                  ("Subjects", "subject.html", f"{BASE}/subject"),
+                  ("MCQs", "practice.html", f"{BASE}/practice"),
                   (s["name"], subject_file(sid), u(subject_file(sid))),
                   (cat_en, category_file(sid, c["id"]), u(category_file(sid, c["id"]))),
                   (name, None, None)]
@@ -3439,7 +3300,7 @@ def build_chapter(s, ch, lang):
         items = [(t["name"], f"{t.get('count', 0)} MCQs", quiz_file(sid, t["id"]), False)
                  for t in sets]
         crumbs = [("Home", "index.html", f"{BASE}/"),
-                  ("Expected MCQs", HUB_FILE, u(HUB_FILE)),
+                  ("MCQs", "practice.html", u("practice.html")),
                   (s["name"], subject_file(sid), u(subject_file(sid))), (name, None, None)]
         sec = section_head("Parts", f"{name}: every part", "Open a part and start straight away.")
         bank = [(f"{t['name']} - question bank", "", topic_file(sid, t["id"]), False)
@@ -3477,77 +3338,6 @@ def build_chapter(s, ch, lang):
     register(filename, url, kind, f"{sid}/{ch['id']}", title, description, h1,
              words(" ".join(intro)), {"WebPage", "BreadcrumbList", "FAQPage"})
     info(f"{kind:<8} {filename}  {len(sets)} parts")
-    return filename
-
-
-# ------------------------------------------------------------ PUNJABI HUB --
-def build_hub_pa():
-    """pa/expected-mcqs.html - the Punjabi MCQ hub. English-only subjects are
-    listed with a badge and link to their English page."""
-    filename = HUB_PA_FILE
-    url = u(filename)
-    subj_items, set_pool = [], []
-    for s in subjects:
-        live = [t for _c, t in live_topics(s)]
-        if not live:
-            continue
-        pa_sets = subject_pa_sets(s)
-        if pa_sets:
-            subj_items.append((SUBJECT_PA.get(s["id"], s["name"]), f"{len(pa_sets)} ਸੈੱਟ",
-                               subject_pa_file(s["id"]), False))
-            set_pool += [(s, t) for _c, t in pa_sets]
-        else:
-            subj_items.append((SUBJECT_PA.get(s["id"], s["name"]), f"{len(live)} ਸੈੱਟ",
-                               subject_file(s["id"]), True))
-    set_pool.sort(key=lambda st: st[1].get("updatedAt") or 0, reverse=True)
-    n_sets = len(set_pool)
-    q_total = sum(int(t.get("count") or 0) for _s, t in set_pool)
-    title = "ਸੰਭਾਵਿਤ MCQs ਪੰਜਾਬੀ ਵਿੱਚ | Expected MCQs in Punjabi"
-    description = pa_desc(f"ਪੰਜਾਬ ਦੀਆਂ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਸੰਭਾਵਿਤ MCQs ਪੰਜਾਬੀ ਵਿੱਚ: {n_sets} ਸੈੱਟ, "
-                          f"{q_total} ਸਵਾਲ, ਹਰ ਉੱਤਰ ਦੀ ਵਿਆਖਿਆ ਨਾਲ।")
-    kw = keywords("ਸੰਭਾਵਿਤ MCQs", "Expected MCQs in Punjabi", "ਪੰਜਾਬੀ ਵਿੱਚ MCQ",
-                  "Punjab exam MCQs Punjabi")
-    h1 = "ਸੰਭਾਵਿਤ MCQs ਪੰਜਾਬੀ ਵਿੱਚ"
-    lead = f"ਵਿਸ਼ਾ ਚੁਣੋ, ਅਧਿਆਇ ਖੋਲ੍ਹੋ, ਅਭਿਆਸ ਸ਼ੁਰੂ ਕਰੋ - {n_sets} ਸੈੱਟ, {q_total} ਸਵਾਲ।"
-    answer = ("ਹਰ ਸੈੱਟ ਪੰਜਾਬ ਦੀਆਂ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਦੇ ਪੈਟਰਨ ਉੱਤੇ ਹੈ: ਚਾਰ ਵਿਕਲਪ, ਇੱਕ ਸਹੀ "
-              "ਉੱਤਰ ਅਤੇ ਹਰ ਉੱਤਰ ਦੀ ਵਿਆਖਿਆ। ਹਰ ਸੈੱਟ ਦਾ ਅੰਗਰੇਜ਼ੀ ਰੂਪ ਵੀ ਹੈ।")
-    body = [section_wrap(lang_choice(HUB_FILE, filename) + "\n"
-                         + section_head("ਵਿਸ਼ੇ", "ਵਿਸ਼ਾ ਚੁਣੋ",
-                                        "ਜਿਨ੍ਹਾਂ ਵਿਸ਼ਿਆਂ ਦੇ ਸੈੱਟ ਹਾਲੇ ਸਿਰਫ਼ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ, "
-                                        "ਉਹ ਅੰਗਰੇਜ਼ੀ ਪੰਨੇ ਉੱਤੇ ਖੁੱਲ੍ਹਦੇ ਹਨ।")
-                         + "\n" + edition_cards(subj_items))]
-    newest = [(pa_set_name(s["id"], t), f"{SUBJECT_PA.get(s['id'], s['name'])} · "
-               f"{t.get('count', 0)} ਸਵਾਲ", quiz_pa_file(s["id"], t["id"]), False)
-              for s, t in set_pool[:24]]
-    body.append(section_wrap(section_head("ਨਵੇਂ ਸੈੱਟ", "ਨਵੇਂ ਪ੍ਰਕਾਸ਼ਿਤ ਸੈੱਟ",
-                                          "ਸਭ ਤੋਂ ਨਵੇਂ ਪਹਿਲਾਂ।")
-                             + "\n" + edition_cards(newest), pad_top=False))
-    for _n, _m, href, _e in subj_items + newest:
-        link_record(filename, "hub-pa", href, "subject-pa", _n)
-    faqs = [("ਕੀ ਇਹ MCQs ਲਈ ਲੌਗਇਨ ਜ਼ਰੂਰੀ ਹੈ?",
-             "ਨਹੀਂ। ਹਰ ਸੈੱਟ ਲੌਗਇਨ ਤੋਂ ਬਿਨਾਂ ਤੁਰੰਤ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।"),
-            ("ਕੀ ਹਰ ਸੈੱਟ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਹੈ?",
-             "ਹਾਂ। ਉੱਪਰ English ਚੁਣੋ; ਹਰ ਸਵਾਲ ਹੇਠਾਂ \"Show in English\" ਨਾਲ ਉਸਦਾ ਅੰਗਰੇਜ਼ੀ "
-             "ਰੂਪ ਵੀ ਵੇਖ ਸਕਦੇ ਹੋ।"),
-            ("ਮੇਰੀ ਤਰੱਕੀ ਭਾਸ਼ਾ ਬਦਲਣ ਨਾਲ ਮਿਟ ਤਾਂ ਨਹੀਂ ਜਾਵੇਗੀ?",
-             "ਨਹੀਂ। ਉੱਤਰ, ਬੁੱਕਮਾਰਕ ਅਤੇ ਸਕੋਰ ਸੈੱਟ ਨਾਲ ਜੁੜੇ ਹਨ, ਭਾਸ਼ਾ ਨਾਲ ਨਹੀਂ - ਦੋਵਾਂ ਭਾਸ਼ਾਵਾਂ "
-             "ਵਿੱਚ ਉਹੀ ਰਹਿੰਦੇ ਹਨ।")]
-    crumbs = [("ਹੋਮ", "index.html", f"{BASE}/"), ("ਸੰਭਾਵਿਤ MCQs", None, None)]
-    page_ld = webpage_ld(url, h1, description, f"{url}#breadcrumb",
-                         has_part=[{"@id": f"{url}#faq"}])
-    page_ld["inLanguage"] = "pa-IN"
-    ld = [ld_script({"@context": "https://schema.org", "@graph": [
-        page_ld, crumb_ld(url, [(l, i) for l, _, i in crumbs]), faq_ld(url, faqs)]})]
-    html = render_page(
-        title=title, description=description, kw=kw, url=url, ld_blocks=ld,
-        crumbs=[(l, h) for l, h, _ in crumbs], eyebrow="ਅਭਿਆਸ", h1=h1, lead=lead,
-        answer=answer, body="\n".join(body),
-        faq=faq_section("ਸਵਾਲ", "ਆਮ ਸਵਾਲ", "ਪੰਜਾਬੀ MCQs ਬਾਰੇ।", faqs, lang="pa"),
-        lang="pa", alternates=pa_alternates(HUB_FILE, filename), answer_label="ਛੋਟਾ ਜਵਾਬ")
-    write_page(filename, html)
-    register(filename, url, "hub-pa", "expected-mcqs", title, description, h1, 0,
-             {"WebPage", "BreadcrumbList", "FAQPage"})
-    info(f"hub-pa   {filename}  {n_sets} sets")
     return filename
 
 
@@ -3589,10 +3379,10 @@ QUIZ_UI_PA = [
     (">📅 Daily Expected MCQs</a>", ">📅 ਰੋਜ਼ਾਨਾ ਸੰਭਾਵਿਤ MCQs</a>"),
     (">🧪 Mock Tests</a>", ">🧪 ਮੌਕ ਟੈਸਟ</a>"),
     (">Previous Year Questions</a>", ">ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਸਵਾਲ</a>"),
-    ('href="expected-mcqs">Expected MCQs</a>',
-     'href="pa/expected-mcqs">ਸੰਭਾਵਿਤ MCQs</a>'),
+    ('href="practice">All MCQs</a>',
+     'href="practice">ਸਾਰੇ MCQs</a>'),
     (">📌 Punjab GK</a>", ">📌 ਪੰਜਾਬ ਜੀਕੇ</a>"),
-    (">📚 Study Guides</a>", ">📚 ਅਧਿਐਨ ਗਾਈਡ</a>"),
+    (">📚 Study Notes</a>", ">📚 ਸਟੱਡੀ ਨੋਟਸ</a>"),
     (">🏆 Leaderboard</a>", ">🏆 ਲੀਡਰਬੋਰਡ</a>"),
     (">★ Bookmarks</a>", ">★ ਬੁੱਕਮਾਰਕ</a>"),
 ]
@@ -3644,7 +3434,7 @@ RESULT_UI_PA = [
     ("<h3>Drill the topic this paper covered</h3>", "<h3>ਇਸ ਪੇਪਰ ਦਾ ਟੌਪਿਕ ਹੋਰ ਪੱਕਾ ਕਰੋ</h3>"),
     ("<h3>Take a full mock test</h3>", "<h3>ਪੂਰਾ ਮੌਕ ਟੈਸਟ ਦਿਓ</h3>"),
     ("<h3>Syllabus and pattern for every exam</h3>", "<h3>ਹਰ ਪ੍ਰੀਖਿਆ ਦਾ ਸਿਲੇਬਸ ਅਤੇ ਪੈਟਰਨ</h3>"),
-    ("<h3>Four long-form preparation guides</h3>", "<h3>ਤਿਆਰੀ ਲਈ ਚਾਰ ਵਿਸਥਾਰਤ ਗਾਈਡਾਂ</h3>"),
+    ("<h3>Chapter notes in Punjabi and English</h3>", "<h3>ਪੰਜਾਬੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅਧਿਆਇ ਦੇ ਨੋਟਸ</h3>"),
 ]
 
 
@@ -3676,446 +3466,6 @@ def build_result_pa():
     return RESULT_PA_FILE
 
 
-# =============================================================== EXAM PAGE ===
-def build_exam(e):
-    eid, name = e["id"], e["name"]
-    filename = exam_file(eid)
-    url = u(filename)
-    summary = e.get("summary", "").strip()
-    subj_ids = [sid for sid in (e.get("subjects") or []) if sid in SUBJECTS_BY_ID]
-    cat_ids = [cid for cid in (e.get("categories") or []) if cid]
-    exam_subjects = [SUBJECTS_BY_ID[sid] for sid in subj_ids]
-    ex_guides = guides_for(subj_ids)
-
-    derived = []
-    for s in exam_subjects:
-        for c, t in live_topics(s):
-            derived.append((s, c, t))
-    # the exam's own lanes first (up to 4), then one set per subject in
-    # turn, so a hub shows the spread of the paper rather than one subject
-    own = [x for x in derived if x[1] and x[1]["id"] in cat_ids][:4]
-    rest = [x for x in derived if x not in own]
-    by_subj = defaultdict(list)
-    for x in rest:
-        by_subj[x[0]["id"]].append(x)
-    queues = [by_subj[sid] for sid in subj_ids if by_subj.get(sid)]
-    mixed = []
-    while any(queues):
-        for q in queues:
-            if q:
-                mixed.append(q.pop(0))
-    derived = (own + mixed)[:9]
-    ex_strategy = exam_strategy(e)
-    ex_pyq = exam_pyq(e)
-    ex_notes = exam_notes(e)
-    related = [x for x in exams_cfg
-               if x["id"] != eid
-               and (set(x.get("subjects") or []) & set(subj_ids)
-                    or set(x.get("categories") or []) & set(cat_ids))][:4]
-
-    title = fit_title(f"{name}: Preparation, Subjects and MCQs",
-                      f"{name}: Preparation and MCQs")
-    description = fit_desc(
-        f"Prepare for {name} - which subjects to study, which topic MCQ tests to run and the "
-        f"MCQ sets that cover them on House of Aspirants.")
-    kw = keywords(f"{name} preparation", f"{name} syllabus", f"{name} MCQs",
-                  "Punjab government exam", "Online MCQ test")
-    h1 = f"{name} - Preparation and MCQs"
-    lead = (f"What to study for {name}, in the order that scores: subjects first, topic "
-            f"tests second, mock tests last.")
-    answer = (f"To prepare for {name}, study the subjects it leans on"
-              + (f" - {', '.join(s['name'] for s in exam_subjects[:3])}" if exam_subjects else "")
-              + f", run their topic MCQ tests at your own pace, then finish with a full mock test. "
-                f"Every part of that route links out from this page.")
-
-    intro = [summary] if summary else []
-    if exam_subjects:
-        intro.append(
-            f"{name} preparation on this portal starts from the subjects it actually tests: "
-            + ", ".join(f"{s['name']}" for s in exam_subjects)
-            + (f" (with {len(cat_ids)} lanes called out specifically)"
-               if cat_ids else "")
-            + ". Each subject page below lays out its categories, the MCQ sets inside them "
-              "and the other exams that lean on the same material, so the route from exam to "
-              "question set takes two clicks.")
-        intro.append(
-            "Practise in the order the marks come: untimed topic sets until the pattern is "
-            f"familiar, then a timed full mock test at {SITE_PASS}% to clear. Wrong answers save themselves to "
-            "bookmarks, so revision stays inside the tool you practise in.")
-    else:
-        intro.append(
-            f"{name} papers are syllabus-heavy, so this portal does not guess at a subject "
-            "list for them. The route below still works: pick the study guide that matches "
-            "your timeline, run the subject library as short untimed sets, and finish with a "
-            "full mock test to find the lane costing you marks.")
-        intro.append(
-            f"Every topic set is untimed and opens Submit once all questions are answered; it clears at "
-            f"{SITE_PASS}% and explains each answer the moment you submit it.")
-    intro_html = f'        <div class="landing-intro" data-landing="intro">\n{join_paras(intro)}\n        </div>'
-
-    facts = facts_grid([("Subjects mapped", str(len(exam_subjects))),
-                        ("Topic tests", str(len(derived))),
-                        ("PYQ exams", str(len(ex_pyq))),
-                        ("Notes chapters", str(len(ex_notes)))])
-
-    body = []
-    # Answer-first intro (measured on .landing-intro by the gate)
-    body.append(section_wrap(
-        section_head("About this exam", f"Preparing for {name}",
-                     "Why this paper is on the portal and what to run for it.")
-        + "\n" + intro_html))
-    body.append(curator_box())
-    body.append(section_wrap(
-        section_head("Start here", f"What to study for {name}",
-                     ("Subjects first - every one opens its own landing page."
-                      if exam_subjects else
-                      "This paper has no subject list in the exam config yet, so every "
-                      "subject the portal covers is offered below - nothing is guessed."))
-        + "\n" + card_grid([(s["name"], s["description"], subject_file(s["id"]),
-                             "" if exam_subjects else "all subjects")
-                            for s in (exam_subjects or subjects)], 3)))
-    for s in (exam_subjects or subjects):
-        link_record(filename, "exam", subject_file(s["id"]), "subject", s["name"])
-
-    if ex_strategy:
-        body.append(card_section(
-            "Official pattern", f"{name} syllabus and exam pattern",
-            "Read from the official notification - marks, sections and how to plan.",
-            [(x["title"], x.get("description", ""), x["file"],
-              f"{x.get('readingMinutes', 0)} min read" if x.get("readingMinutes") else "")
-             for x in ex_strategy]))
-        for x in ex_strategy:
-            link_record(filename, "exam", x["file"], "strategy", x["title"])
-
-    if ex_pyq:
-        body.append(card_section(
-            "Previous year papers", f"{name} previous year question papers",
-            "Real question papers, with a chapter-wise analysis where we have counted them.",
-            [(x["title"], "Papers from "
-              + ", ".join(sorted({str(g.get("year")) for g in (x.get("papers") or [])
-                                  if g.get("year")}, reverse=True)[:4]),
-              x["file"],
-              f"{x.get('count', 0)} file{'s' if x.get('count', 0) != 1 else ''}")
-             for x in ex_pyq]))
-        for x in ex_pyq:
-            link_record(filename, "exam", x["file"], "pyq", x["title"])
-
-    if derived:
-        body.append(card_section(
-            "Question sets", f"Topic tests for {name}",
-            "Derived from the subjects and lanes this paper leans on.",
-            [(f"{t['name']}", f"{sub['name']}" + (f" > {c['name']}" if c else ""),
-              topic_file(sub["id"], t["id"]), f"{t.get('count',0)} MCQs")
-             for sub, c, t in derived]))
-        for sub, c, t in derived:
-            link_record(filename, "exam", topic_file(sub["id"], t["id"]), "topic", t["name"])
-    else:
-        body.append(section_wrap(note_box(
-            "No topic file matches this paper yet",
-            "Topic sets are added as question files are verified. Until then the daily MCQ test "
-            "and the mock test still cover the general sections.",
-            [("Daily MCQs", "quiz.html?mode=daily"), ("Mock Tests", "mock.html")])))
-
-    if ex_notes:
-        body.append(card_section(
-            "Notes", f"Notes for {name}",
-            "Chapter notes for the subjects this paper tests - read online or download the PDF.",
-            [(x["name"], f"{x['parts']} part{'s' if x['parts'] != 1 else ''}"
-              + (f" \u00b7 {x['pages']} pages" if x["pages"] else ""),
-              x["file"], " + ".join(dict.fromkeys(x["langs"])))
-             for x in ex_notes]))
-        for x in ex_notes:
-            link_record(filename, "exam", x["file"], "material", x["name"])
-
-    if ex_guides:
-        body.append(card_section("Read next", f"Study guides for {name}",
-                                 "Written strategy that pairs with the sets above.",
-                                 guide_cards(ex_guides)))
-
-    if related:
-        body.append(card_section(
-            "Related exams", "Papers that share the same syllabus",
-            "Same subjects, different interview board.",
-            [(x["name"], x["summary"], exam_file(x["id"]), "") for x in related]))
-        for x in related:
-            link_record(filename, "exam", exam_file(x["id"]), "exam", x["name"])
-
-    # Exam -> Cluster: the syllabus lanes this paper draws on, so an exam page
-    # reaches the cluster subgraph instead of stopping at its subjects.
-    ex_clusters = [x for x in clusters_cfg
-                   if x.get("subject") in subj_ids
-                   or (cat_ids and x.get("category") in cat_ids)][:6]
-    if ex_clusters:
-        body.append(card_section(
-            "Study lanes", f"Lanes to revise for {name}",
-            "The syllabus areas this paper draws on - open one and start there.",
-            [(x["name"],
-              "Covers " + ", ".join((x.get("topics") or ["the core syllabus"])[:3]),
-              cluster_file(x["id"]), x.get("difficulty") or "")
-             for x in ex_clusters]))
-        for x in ex_clusters:
-            link_record(filename, "exam", cluster_file(x["id"]), "cluster", x["name"])
-
-    body.append(section_wrap(cta_card(
-        "Keep practising", f"Start preparing for {name}",
-        "Open the exam hub for the full list, or take today's mixed set right now.",
-        [("All Punjab exams", "punjab-exams.html"), ("Daily MCQs", "quiz.html?mode=daily"),
-         ("Mock Tests", "mock.html"), ("Track progress", "progress.html")]),
-        pad_top=False))
-
-    if exam_subjects:
-        q1a = ("Start with "
-               + ", ".join(s["name"] for s in exam_subjects[:3])
-               + (" and the rest of the subject library" if len(exam_subjects) > 3 else "")
-               + ". Each subject page above lists its categories, its tests and the exams "
-                 "that rely on it, so you never have to guess what to open next.")
-    else:
-        q1a = ("This portal does not publish a subject list for this paper. The study guide "
-               "above covers the planning side, and the subject library covers the questions.")
-    q2a = ("No. Every test, mock test and study guide on House of Aspirants opens without an "
-           "account - no sign-in is needed to open a set - Google sign-in is optional and only saves "
-           "scores, bookmarks and progress.")
-    q3a = ("No, and that is deliberate. Vacancies, dates, marks and admit cards change and "
-           "this portal does not track them - always read the official notification on the "
-           "recruiting body's own website before acting on a date.")
-    faqs = [
-        (f"Where should I start for {name}?", q1a),
-        ("Do I need an account to use this portal?", q2a),
-        ("Do you publish dates, marks or admit cards?", q3a),
-    ]
-
-    crumbs = [("Home", "index.html", f"{BASE}/"),
-              ("Punjab Exams", "punjab-exams.html", f"{BASE}/punjab-exams"),
-              (name, None, None)]
-    ld = [ld_script({"@context": "https://schema.org", "@graph": [
-        webpage_ld(url, h1, description, f"{url}#breadcrumb",
-                   has_part=[{"@id": f"{url}#faq"}]),
-        crumb_ld(url, [(l, i) for l, _, i in crumbs]),
-        faq_ld(url, faqs),
-    ]})]
-
-    html = render_page(
-        title=title, description=description, kw=kw, url=url, ld_blocks=ld,
-        crumbs=[(l, h) for l, h, _ in crumbs], eyebrow="Exam", h1=h1, lead=lead,
-        answer=answer, facts=facts, body="\n".join(b for b in body if b),
-        faq=faq_section("Questions", f"{name} - common questions",
-                        "Answered the way this portal actually behaves.", faqs))
-
-    write_page(filename, html)
-    register(filename, url, "exam", eid, title, description, h1, words(intro_html),
-             {"WebPage", "BreadcrumbList", "FAQPage"})
-    info(f"exam     {filename}  subjects={len(exam_subjects)} topics={len(derived)}")
-    return filename
-
-
-# =========================================================== CLUSTER PAGE ===
-def build_cluster(c):
-    """Subject-cluster landing page (data/clusters.json).
-
-    A cluster is a syllabus lane, not a question folder, so its Related Topics
-    are the areas an exam draws from rather than links to pages of their own.
-    Every anchor this emits is derived from something that really exists on
-    disk; where no verified question file covers the lane the page says so
-    instead of pointing at a quiz that is not there.
-    """
-    cid, name = c["id"], c["name"]
-    filename = cluster_file(cid)
-    url = u(filename)
-    subj = SUBJECTS_BY_ID.get(c.get("subject"))
-    cat_id = c.get("category")
-    cat = None
-    if subj and cat_id:
-        for cc in subj.get("categories", []):
-            if isinstance(cc, dict) and cc.get("id") == cat_id:
-                cat = cc
-    subj_name = subj["name"] if subj else ""
-    difficulty = (c.get("difficulty") or "Foundation").strip()
-    topics = [str(t).strip() for t in (c.get("topics") or []) if str(t).strip()]
-    intro_text = (c.get("intro") or "").strip()
-
-    # --- links that are real: sibling lanes, live question sets, exams --------
-    siblings = [x for x in clusters_cfg
-                if x["id"] != cid and x.get("subject") == c.get("subject")]
-    if cat_id:
-        same_lane = [x for x in siblings if x.get("category") == cat_id]
-        siblings = same_lane + [x for x in siblings if x not in same_lane]
-    siblings = siblings[:6]
-
-    live = []
-    if subj:
-        for cc, t in live_topics(subj):
-            if cat_id and (not cc or cc.get("id") != cat_id):
-                continue
-            live.append((subj, cc, t))
-
-    related_exams = [x for x in exams_cfg
-                     if c.get("subject") in (x.get("subjects") or [])
-                     or (cat_id and cat_id in (x.get("categories") or []))][:4]
-    guides = guides_for([subj["id"]] if subj else [], cat_id)
-
-    # --- metadata -------------------------------------------------------------
-    title = fit_title(f"{name}: Syllabus, Topics and MCQs",
-                      f"{name}: Topics and MCQs")
-    description = fit_desc(
-        f"Study {name} for Punjab competitive exams - what the syllabus covers, which "
-        f"areas to revise first and the MCQ practice behind them.")
-    kw = keywords(f"{name} syllabus", f"{name} topics", f"{name} questions",
-                  f"{name} MCQs", "Punjab exam preparation")
-    h1 = f"{name} - Study Guide and MCQs"
-    lead = f"What {name} covers, which areas to revise first, and where to practise them."
-    answer = (f"{name} is a study lane under {subj_name or 'this portal'}"
-              + (f", inside {cat['name']}, " if cat else " ")
-              + f"split into {len(topics)} syllabus areas so you can revise one at a "
-                f"time instead of reading the whole subject. Each area links back to "
-                f"the page that hosts it, and question sets for this lane appear here "
-                f"as they are verified.")
-
-    intro_html = (f'        <div class="landing-intro" data-landing="intro">\n'
-                  + join_paras([intro_text]) + "\n        </div>")
-
-    facts = facts_grid([("Syllabus areas", str(len(topics))),
-                        ("Study lane", subj_name or "-"),
-                        ("Preparation level", difficulty),
-                        ("Live question sets", str(len(live)))])
-
-    body = []
-    # Answer-first intro (measured on .landing-intro by the gate)
-    body.append(section_wrap(
-        section_head("About this cluster", f"What {name} covers",
-                     "Why the lane is split this way and the order to work through it.")
-        + "\n" + intro_html))
-
-    # Related topics are syllabus areas, not pages: plain <h3>, never a dead link.
-    if topics:
-        body.append(section_wrap(
-            section_head("Related topics", f"Inside {name}",
-                         "Syllabus areas this lane is built from - revise them one at a time.")
-            + "\n" + card_grid([(t, "", "", "") for t in topics], 3)))
-
-    where = []
-    if subj:
-        where.append((subj_name, subj.get("description", ""),
-                      subject_file(subj["id"]), "Subject"))
-        link_record(filename, "cluster", subject_file(subj["id"]), "subject", subj_name)
-    if subj and cat:
-        where.append((cat["name"], f"Every lane inside {subj_name}",
-                      category_file(subj["id"], cat["id"]), "Lane"))
-        link_record(filename, "cluster", category_file(subj["id"], cat["id"]),
-                    "category", cat["name"])
-    if where:
-        body.append(card_section(
-            "Start here", f"Where {name} sits",
-            "Open the subject library, or the lane this cluster belongs to.",
-            where, cols=2))
-
-    if live:
-        body.append(card_section(
-            "Question sets", f"MCQ sets for {name}",
-            "Verified question files that sit inside this lane.",
-            [(t["name"], sub["name"] + (f" > {cc['name']}" if cc else ""),
-              quiz_file(sub["id"], t["id"]), f"{t.get('count', 0)} MCQs")
-             for sub, cc, t in live]))
-        for sub, cc, t in live:
-            link_record(filename, "cluster", quiz_file(sub["id"], t["id"]), "quiz", t["name"])
-    else:
-        body.append(section_wrap(note_box(
-            "No question file covers this lane yet",
-            "Topic sets are published as they are verified, so this page does not link to "
-            "a test that does not exist. The subject page lists what is live now.",
-            [(subj_name, subject_file(subj["id"])) if subj
-             else ("All subjects", "index.html#subjects")])))
-        if subj:
-            link_record(filename, "cluster", subject_file(subj["id"]), "subject", subj_name)
-
-    if siblings:
-        body.append(card_section(
-            "More study lanes", f"Lanes alongside {name}",
-            "Same subject, different area - jump across without going back to the hub.",
-            [(x["name"],
-              "Covers " + ", ".join((x.get("topics") or ["the core syllabus"])[:3]),
-              cluster_file(x["id"]), x.get("difficulty") or "")
-             for x in siblings]))
-        for x in siblings:
-            link_record(filename, "cluster", cluster_file(x["id"]), "cluster", x["name"])
-
-    if related_exams:
-        body.append(card_section(
-            "Related exams", f"Papers that draw on {name}",
-            "Same subject or lane, different recruitment.",
-            [(x["name"], x["summary"], exam_file(x["id"]), "") for x in related_exams]))
-        for x in related_exams:
-            link_record(filename, "cluster", exam_file(x["id"]), "exam", x["name"])
-
-    if guides:
-        body.append(card_section("Read next", f"Study guides for {name}",
-                                 "Written strategy that pairs with the lanes above.",
-                                 guide_cards(guides)))
-
-    body.append(section_wrap(cta_card(
-        "Keep practising", f"Practise {name} now",
-        "Open the subject hub for the full library, or take today's mixed set.",
-        [(subj_name or "All subjects",
-          subject_file(subj["id"]) if subj else "index.html#subjects"),
-         ("Daily MCQs", "quiz.html?mode=daily"),
-         ("Mock Tests", "mock.html"),
-         ("Study guides", "articles.html")]),
-        pad_top=False))
-
-    # ---- FAQ -----------------------------------------------------------------
-    area_list = ", ".join(topics[:4]) + (" and the rest" if len(topics) > 4 else "")
-    q1a = (f"{name} covers {area_list}. The lane sits under "
-           f"{subj_name or 'the subject library'}"
-           + (f", inside {cat['name']}. " if cat else ". ")
-           + "Every area listed above links back to the page that hosts it.")
-    q2a = (f"Revise one area at a time and test it before moving on - the topics above are "
-           f"ordered so each rests on the one before it. Once they are familiar, switch to "
-           f"a timed mock test, which clears at "
-           f"{SITE_PASS}% accuracy.")
-    q3a = ("No. Every test, mock test and study guide on House of Aspirants opens without an "
-           "account - no sign-in is needed to open a set - Google sign-in is optional and only saves "
-           "scores, bookmarks and progress.")
-    faqs = [
-        (f"What does {name} cover?", q1a),
-        (f"How should I study {name}?", q2a),
-        ("Do I need an account to use this portal?", q3a),
-    ]
-
-    crumbs = [("Home", "index.html", f"{BASE}/")]
-    # A lane can share its subject's name (Computer, English, Punjabi ...); two
-    # identical crumbs in a row read as a bug, so the subject level is dropped
-    # when it adds nothing to the trail.
-    if subj and subj_name != name:
-        crumbs.append((subj_name, subject_file(subj["id"]), u(subject_file(subj["id"]))))
-        # Same rule one level down: the Economy lane sits inside the Economy
-        # category, and a level that repeats the next one adds no orientation.
-        if cat and cat["name"] != name:
-            crumbs.append((cat["name"], category_file(subj["id"], cat["id"]),
-                           u(category_file(subj["id"], cat["id"]))))
-    crumbs.append((name, None, None))
-
-    ld = [ld_script({"@context": "https://schema.org", "@graph": [
-        webpage_ld(url, h1, description, f"{url}#breadcrumb",
-                   has_part=[{"@id": f"{url}#faq"}]),
-        crumb_ld(url, [(l, i) for l, _, i in crumbs]),
-        faq_ld(url, faqs),
-    ]})]
-
-    html = render_page(
-        title=title, description=description, kw=kw, url=url, ld_blocks=ld,
-        crumbs=[(l, h) for l, h, _ in crumbs], eyebrow="Study lane", h1=h1, lead=lead,
-        answer=answer, facts=facts, body="\n".join(b for b in body if b),
-        faq=faq_section("Questions", f"{name} - common questions",
-                        "Answered the way this portal actually behaves.", faqs))
-
-    write_page(filename, html)
-    register(filename, url, "cluster", cid, title, description, h1, words(intro_html),
-             {"WebPage", "BreadcrumbList", "FAQPage"})
-    info(f"cluster  {filename}  topics={len(topics)} live={len(live)} "
-         f"siblings={len(siblings)} exams={len(related_exams)}")
-    return filename
-
-
-# ================================================================ WRITING ====
 def write_page(filename, html):
     with open(os.path.join(ROOT, filename), "w", encoding="utf-8") as fh:
         fh.write(html)
@@ -4200,11 +3550,8 @@ PAIR_LABEL = {
     ("subject", "topic"): "Subject → Topic",
     ("topic", "quiz"): "Topic → Test",
     ("quiz", "subject"): "Test → Subject",
-    ("exam", "subject"): "Exam → Subject",
-    ("exam", "topic"): "Exam → Topic",
 }
-REQUIRED_PAIRS = [("subject", "topic"), ("topic", "quiz"), ("quiz", "subject"),
-                  ("exam", "subject"), ("exam", "topic")]
+REQUIRED_PAIRS = [("subject", "topic"), ("topic", "quiz"), ("quiz", "subject")]
 
 
 def scan_links(records):
@@ -4290,10 +3637,8 @@ def write_report(records):
         "category": ("/category-\<subject\>-\<category\>", "`category-<subject>-<category>.html`"),
         "topic": ("/topic-\<subject\>-\<topic\>", "`topic-<subject>-<topic>.html`"),
         "quiz": ("/quiz-\<subject\>-\<topic\>", "`quiz-<subject>-<topic>.html`"),
-        "exam": ("/exam-\<id\>", "`exam-<id>.html`"),
-        "cluster": ("/cluster-\<id\>", "`cluster-<id>.html`"),
     }
-    for kind in ("subject", "category", "topic", "quiz", "exam", "cluster"):
+    for kind in ("subject", "category", "topic", "quiz"):
         if by_type.get(kind):
             add(f"| {kind.capitalize()} | {by_type[kind]} | {patterns[kind][1]} |")
     add(f"| **Total** | **{len(records)}** | emitted at repo root (relative assets, "
@@ -4391,13 +3736,11 @@ def write_report(records):
             "is unique, and none matches an existing root page.")
     add("")
     add("Parameter URLs are canonicalised onto their landing page at runtime "
-        "(`assets/js/subject.js`, `assets/js/quiz.js`), so the app views never compete with "
+        "(`assets/js/quiz.js`), so the app views never compete with "
         "the landing pages:")
     add("")
     add("| Parameter URL | Canonical target | Set by |")
     add("| --- | --- | --- |")
-    add("| `/subject?subject=<id>` | `/subject-<id>` | `subject.js` |")
-    add("| `/subject?subject=<id>&category=<c>` | `/category-<id>-<c>` | `subject.js` |")
     add("| `/quiz?subject=<s>&topic=<t>` | `/quiz-<s>-<t>` | `quiz.js` (seeded page) |")
     add("| `/quiz?mode=daily` / `?mode=mock` | *(self, `noindex`)* | `quiz.js` (unchanged) |")
     add("| `/quiz?subject=<s>&topic=<t>` (no landing page yet) | `/quiz?...` self | `quiz.js` |")
@@ -4411,8 +3754,8 @@ def write_report(records):
     add("- Landing pages share site chrome (header, footer, related cards) by design; body "
         "copy, H1, FAQ answers and link sets are entity-specific, so pages stay "
         "distinguishable even where sections rhyme.")
-    add("- Lanes with no question file yet publish an explicit 'being published' state rather "
-        "than padded content - no doorway pages, no invented counts.")
+    add("- A category with no question file has no page: it is written the moment its first "
+        "set lands (`scripts/retired_pages.py` answers its old URL until then).")
     add("- `sitemap.xml` is built from `data/landing-manifest.json`, so a landing URL can "
         "never enter the sitemap without its file existing on disk.")
     if WARNINGS:
@@ -4447,7 +3790,8 @@ def main():
         built.append(build_subject(s))
     for s in subjects:
         for c in s.get("categories", []):
-            built.append(build_category(s, c))
+            if c.get("topics"):          # an empty category is not a page
+                built.append(build_category(s, c))
     for s in subjects:
         for c, t in all_topics(s):
             built.append(build_topic(s, c, t))
@@ -4476,12 +3820,7 @@ def main():
             for ch in category_chapters(s, c):
                 built.append(build_cat_chapter(s, c, ch, "en"))
                 built.append(build_cat_chapter(s, c, ch, "pa"))
-    built.append(build_hub_pa())
     built.append(build_result_pa())
-    for e in exams_cfg:
-        built.append(build_exam(e))
-    for c in clusters_cfg:
-        built.append(build_cluster(c))
 
     expected = set(built)
     # Pages another builder owns. build_content.py renders the content hubs
@@ -4517,6 +3856,7 @@ def main():
         warn("stale landing pages removed: " + ", ".join(removed))
 
     write_redirects()
+    retired_pages.apply()  # old URLs of removed pages -> their 301s
 
     dupes = check_unique(PAGES)
     for d in dupes:

@@ -63,8 +63,8 @@ TEMPLATES = {
              "reserved": "Scheme explainers appear here as they are published."},
             {"src": "subject:gk", "eyebrow": "Punjab GK",
              "title": "The static side of this event", "limit": 1,
-             "fallback": "category-gk-punjab-gk.html",
-             "fallback_title": "Punjab GK practice"},
+             "fallback": "subject-gk.html",
+             "fallback_title": "GK practice"},
         ],
     },
     "preparation-strategy": {
@@ -110,8 +110,6 @@ TEMPLATES = {
              "title": "Turn the feeling into a plan", "limit": 3},
             {"src": "quiz", "eyebrow": "MCQ test",
              "title": "The fastest way to feel progress", "limit": 3},
-            {"src": "hub:sessions", "eyebrow": "Live session",
-             "title": "Ask the doubts live", "limit": 1},
         ],
     },
     "book-review": {
@@ -196,8 +194,6 @@ TEMPLATES = {
              "title": "Expected Questions", "limit": 3,
              "reserved": "Expected questions are published only after they "
                          "are reviewed."},
-            {"src": "hub:sessions", "eyebrow": "Live session",
-             "title": "Ask the doubts live", "limit": 1},
         ],
     },
     "exam-analysis": {
@@ -548,7 +544,7 @@ def build_silos(index, articles, exams, landing, records):
             "pillar": str(pillar["url"]).lstrip("/") if pillar else None,
             "hub": (subject_pages.get(sid)
                     or _page(subj.get("landing"))
-                    or f"subject.html?subject={sid}"),
+                    or "practice.html"),
             "clusters": sorted(set(clusters)),
             "leaves": sorted(set(leaves)),
         })
@@ -586,7 +582,7 @@ def build_silos(index, articles, exams, landing, records):
             "kind": "exam",
             "name": name,
             "pillar": str(pillar["url"]).lstrip("/") if pillar else None,
-            "hub": exam_pages.get(eid) or f"exam-{eid}.html",
+            "hub": f"exams/{ex['guide']}.html" if ex.get("guide") else "exams.html",
             "clusters": sorted(set(clusters)),
             "leaves": sorted(set(leaves)),
         })

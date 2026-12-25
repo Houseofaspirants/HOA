@@ -129,4 +129,4 @@
 - ਮੈਂ → ਮੈਨੂੰ, ਮੇਰਾ · ਅਸੀਂ → ਸਾਨੂੰ, ਸਾਡਾ · ਤੁਸੀਂ → ਤੁਹਾਨੂੰ, ਤੁਹਾਡਾ।
 - ਨਾਂਵ ਤੋਂ ਪਹਿਲਾਂ "ਇਹ/ਉਹ/ਕੋਈ" = ਪੜਨਾਂਵੀ ਵਿਸ਼ੇਸ਼ਣ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਪੜਨਾਂਵ MCQ ਟੈਸਟ](/category-punjabi-08-parnaanv-pronoun) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਕਾਰਕ](/material-punjabi-grammar-karak-case-notes)। ਅਗਲਾ: [ਵਿਸ਼ੇਸ਼ਣ](/material-punjabi-grammar-visheshan-adjective-notes)।
+ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਪੜਨਾਂਵ MCQ ਟੈਸਟ](/category-punjabi-08-pronoun) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਕਾਰਕ](/material-punjabi-grammar-karak-case-notes)। ਅਗਲਾ: [ਵਿਸ਼ੇਸ਼ਣ](/material-punjabi-grammar-visheshan-adjective-notes)।

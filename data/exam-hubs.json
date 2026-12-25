@@ -346,8 +346,7 @@
           "pa": "pa/exams/psssb-clerk.html#syllabus"
         }
       },
-      "pyq": "pyq/psssb-clerk/index.html",
-      "practice": "exam-clerk.html"
+      "pyq": "pyq/psssb-clerk/index.html"
     },
     {
       "slug": "psssb-clerk-accounts",
@@ -387,8 +386,7 @@
           "pa": "pa/exams/psssb-clerk-accounts.html#syllabus"
         }
       },
-      "pyq": "pyq/psssb-clerk-accounts/index.html",
-      "practice": "exam-clerk.html"
+      "pyq": "pyq/psssb-clerk-accounts/index.html"
     },
     {
       "slug": "psssb-clerk-data-entry-operator",
@@ -428,8 +426,7 @@
           "pa": "pa/exams/psssb-clerk-data-entry-operator.html#syllabus"
         }
       },
-      "pyq": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
-      "practice": "exam-clerk.html"
+      "pyq": "pyq/psssb-clerk-cum-data-entry-operator/index.html"
     },
     {
       "slug": "psssb-clerk-it",
@@ -469,8 +466,7 @@
           "pa": "pa/exams/psssb-clerk-it.html#syllabus"
         }
       },
-      "pyq": "pyq/psssb-clerk-it/index.html",
-      "practice": "exam-clerk.html"
+      "pyq": "pyq/psssb-clerk-it/index.html"
     },
     {
       "slug": "psssb-clerk-legal",
@@ -510,8 +506,7 @@
           "pa": "pa/exams/psssb-clerk-legal.html#syllabus"
         }
       },
-      "pyq": "pyq/psssb-clerk-legal/index.html",
-      "practice": "exam-clerk.html"
+      "pyq": "pyq/psssb-clerk-legal/index.html"
     },
     {
       "slug": "psssb-craft-instructor",
@@ -780,8 +775,7 @@
           "pa": "pa/exams/psssb-excise-inspector.html#syllabus"
         }
       },
-      "pyq": "pyq/psssb-excise-taxation-inspector/index.html",
-      "practice": "exam-excise-inspector.html"
+      "pyq": "pyq/psssb-excise-taxation-inspector/index.html"
     },
     {
       "slug": "psssb-fireman",
@@ -869,8 +863,7 @@
           "pa": "pa/exams/psssb-forest-guard.html#syllabus"
         }
       },
-      "pyq": "pyq/psssb-forest-guard/index.html",
-      "practice": "exam-forest-guard.html"
+      "pyq": "pyq/psssb-forest-guard/index.html"
     },
     {
       "slug": "psssb-forester",
@@ -910,8 +903,7 @@
           "pa": "pa/exams/psssb-forester.html#syllabus"
         }
       },
-      "pyq": "pyq/psssb-forester/index.html",
-      "practice": "exam-forest-guard.html"
+      "pyq": "pyq/psssb-forester/index.html"
     },
     {
       "slug": "psssb-group-d",
@@ -1075,8 +1067,7 @@
           "pa": "pa/exams/psssb-jail-warder.html#syllabus"
         }
       },
-      "pyq": "pyq/psssb-jail-warder/index.html",
-      "practice": "exam-punjab-police-jail-warder.html"
+      "pyq": "pyq/psssb-jail-warder/index.html"
     },
     {
       "slug": "psssb-junior-draftsman",
@@ -1147,8 +1138,7 @@
           "en": "exams/psssb-lab-attendant.html#syllabus",
           "pa": "pa/exams/psssb-lab-attendant.html#syllabus"
         }
-      },
-      "practice": "exam-lab-attendant.html"
+      }
     },
     {
       "slug": "psssb-labour-inspector",
@@ -1927,8 +1917,7 @@
           "pa": "pa/exams/punjab-naib-tehsildar.html#syllabus"
         }
       },
-      "pyq": "pyq/ppsc-naib-tehsildar/index.html",
-      "practice": "exam-naib-tehsildar.html"
+      "pyq": "pyq/ppsc-naib-tehsildar/index.html"
     },
     {
       "slug": "punjab-panchayat-secretary",
@@ -2004,8 +1993,7 @@
           "pa": "pa/exams/punjab-patwari.html#syllabus"
         }
       },
-      "pyq": "pyq/psssb-patwari/index.html",
-      "practice": "exam-patwari.html"
+      "pyq": "pyq/psssb-patwari/index.html"
     },
     {
       "slug": "punjab-pcs",
@@ -2053,8 +2041,7 @@
           "pa": "pa/exams/punjab-pcs.html#salary"
         }
       },
-      "pyq": "pyq/ppsc-punjab-civil-services/index.html",
-      "practice": "exam-punjab-pcs.html"
+      "pyq": "pyq/ppsc-punjab-civil-services/index.html"
     },
     {
       "slug": "punjab-pcs-judicial",
@@ -2146,8 +2133,7 @@
           "pa": "pa/exams/punjab-police-constable.html#syllabus"
         }
       },
-      "pyq": "pyq/punjab-police-constable/index.html",
-      "practice": "exam-punjab-police-constable.html"
+      "pyq": "pyq/punjab-police-constable/index.html"
     },
     {
       "slug": "punjab-police-head-constable",
@@ -2191,8 +2177,7 @@
           "pa": "pa/exams/punjab-police-head-constable.html#syllabus"
         }
       },
-      "pyq": "pyq/punjab-police-head-constable/index.html",
-      "practice": "exam-punjab-police-head-constable.html"
+      "pyq": "pyq/punjab-police-head-constable/index.html"
     },
     {
       "slug": "punjab-police-intelligence-constable",
@@ -2236,8 +2221,7 @@
           "pa": "pa/exams/punjab-police-intelligence-constable.html#syllabus"
         }
       },
-      "pyq": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-      "practice": "exam-punjab-police-intelligence-assistant.html"
+      "pyq": "pyq/punjab-police-constable-intelligence-investigation/index.html"
     },
     {
       "slug": "punjab-police-sub-inspector",
@@ -2281,8 +2265,7 @@
           "pa": "pa/exams/punjab-police-sub-inspector.html#syllabus"
         }
       },
-      "pyq": "pyq/punjab-police-sub-inspector/index.html",
-      "practice": "exam-punjab-police-sub-inspector.html"
+      "pyq": "pyq/punjab-police-sub-inspector/index.html"
     },
     {
       "slug": "upsc-cse",

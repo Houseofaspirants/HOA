@@ -17,10 +17,10 @@
     ],
     "mcqLabel": "Practise Computer MCQs",
     "weightage": [
-      ["[Punjab Police IT Cadre](exam-punjab-police-it-cadre), [Intelligence Assistant](exam-punjab-police-intelligence-assistant)", "Very high", "Fundamentals in depth, plus networking, operating systems and security."],
-      ["[Senior Assistant](exam-senior-assistant), [Clerk](exam-clerk)", "High", "Fundamentals, MS Office, abbreviations; clerk posts also have a typing or skill test on the computer."],
-      ["[Punjab Police Constable](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector), [Patwari](exam-patwari)", "Medium", "Fundamentals, devices, memory units and abbreviations."],
-      ["[Banking](exam-banking), [SSC](exam-ssc) (central)", "Medium", "Computer awareness: basics, internet, security and abbreviations."]
+      ["Punjab Police IT Cadre, [Intelligence Assistant](exams/punjab-police-intelligence-constable)", "Very high", "Fundamentals in depth, plus networking, operating systems and security."],
+      ["[Senior Assistant](exams/psssb-senior-assistant), [Clerk](exams/psssb-clerk)", "High", "Fundamentals, MS Office, abbreviations; clerk posts also have a typing or skill test on the computer."],
+      ["[Punjab Police Constable](exams/punjab-police-constable), [SI](exams/punjab-police-sub-inspector), [Patwari](exams/punjab-patwari)", "Medium", "Fundamentals, devices, memory units and abbreviations."],
+      ["Banking, SSC (central)", "Medium", "Computer awareness: basics, internet, security and abbreviations."]
     ]
   },
   "pa": {
@@ -38,10 +38,10 @@
     ],
     "mcqLabel": "ਕੰਪਿਊਟਰ ਦੇ MCQ ਹੱਲ ਕਰੋ",
     "weightage": [
-      ["[ਪੰਜਾਬ ਪੁਲਿਸ IT ਕਾਡਰ](exam-punjab-police-it-cadre), [ਇੰਟੈਲੀਜੈਂਸ ਅਸਿਸਟੈਂਟ](exam-punjab-police-intelligence-assistant)", "ਬਹੁਤ ਜ਼ਿਆਦਾ", "ਮੂਲ ਗੱਲਾਂ ਡੂੰਘਾਈ ਨਾਲ, ਨਾਲ ਹੀ ਨੈੱਟਵਰਕਿੰਗ, ਆਪਰੇਟਿੰਗ ਸਿਸਟਮ ਅਤੇ ਸੁਰੱਖਿਆ।"],
-      ["[ਸੀਨੀਅਰ ਅਸਿਸਟੈਂਟ](exam-senior-assistant), [ਕਲਰਕ](exam-clerk)", "ਜ਼ਿਆਦਾ", "ਮੂਲ ਗੱਲਾਂ, MS Office, ਸੰਖੇਪ ਰੂਪ; ਕਲਰਕ ਅਸਾਮੀਆਂ ਲਈ ਕੰਪਿਊਟਰ ਉੱਤੇ ਟਾਈਪਿੰਗ ਜਾਂ ਸਕਿੱਲ ਟੈਸਟ ਵੀ ਹੁੰਦਾ ਹੈ।"],
-      ["[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector), [ਪਟਵਾਰੀ](exam-patwari)", "ਦਰਮਿਆਨੀ", "ਮੂਲ ਗੱਲਾਂ, ਡਿਵਾਈਸਾਂ, ਮੈਮਰੀ ਦੀਆਂ ਇਕਾਈਆਂ ਅਤੇ ਸੰਖੇਪ ਰੂਪ।"],
-      ["[ਬੈਂਕਿੰਗ](exam-banking), [SSC](exam-ssc) (ਕੇਂਦਰੀ)", "ਦਰਮਿਆਨੀ", "ਕੰਪਿਊਟਰ ਜਾਗਰੂਕਤਾ: ਮੂਲ ਗੱਲਾਂ, ਇੰਟਰਨੈੱਟ, ਸੁਰੱਖਿਆ ਅਤੇ ਸੰਖੇਪ ਰੂਪ।"]
+      ["ਪੰਜਾਬ ਪੁਲਿਸ IT ਕਾਡਰ, [ਇੰਟੈਲੀਜੈਂਸ ਅਸਿਸਟੈਂਟ](exams/punjab-police-intelligence-constable)", "ਬਹੁਤ ਜ਼ਿਆਦਾ", "ਮੂਲ ਗੱਲਾਂ ਡੂੰਘਾਈ ਨਾਲ, ਨਾਲ ਹੀ ਨੈੱਟਵਰਕਿੰਗ, ਆਪਰੇਟਿੰਗ ਸਿਸਟਮ ਅਤੇ ਸੁਰੱਖਿਆ।"],
+      ["[ਸੀਨੀਅਰ ਅਸਿਸਟੈਂਟ](exams/psssb-senior-assistant), [ਕਲਰਕ](exams/psssb-clerk)", "ਜ਼ਿਆਦਾ", "ਮੂਲ ਗੱਲਾਂ, MS Office, ਸੰਖੇਪ ਰੂਪ; ਕਲਰਕ ਅਸਾਮੀਆਂ ਲਈ ਕੰਪਿਊਟਰ ਉੱਤੇ ਟਾਈਪਿੰਗ ਜਾਂ ਸਕਿੱਲ ਟੈਸਟ ਵੀ ਹੁੰਦਾ ਹੈ।"],
+      ["[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exams/punjab-police-constable), [SI](exams/punjab-police-sub-inspector), [ਪਟਵਾਰੀ](exams/punjab-patwari)", "ਦਰਮਿਆਨੀ", "ਮੂਲ ਗੱਲਾਂ, ਡਿਵਾਈਸਾਂ, ਮੈਮਰੀ ਦੀਆਂ ਇਕਾਈਆਂ ਅਤੇ ਸੰਖੇਪ ਰੂਪ।"],
+      ["ਬੈਂਕਿੰਗ, SSC (ਕੇਂਦਰੀ)", "ਦਰਮਿਆਨੀ", "ਕੰਪਿਊਟਰ ਜਾਗਰੂਕਤਾ: ਮੂਲ ਗੱਲਾਂ, ਇੰਟਰਨੈੱਟ, ਸੁਰੱਖਿਆ ਅਤੇ ਸੰਖੇਪ ਰੂਪ।"]
     ]
   },
   "topics": [

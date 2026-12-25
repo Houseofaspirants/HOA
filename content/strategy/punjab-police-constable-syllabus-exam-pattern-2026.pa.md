@@ -51,7 +51,7 @@ seoTitle: ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ ਸਿਲੇ�
 keywords: [ਪੰਜਾਬ ਪੁਲਿਸ ਭਰਤੀ 2027, punjab police bharti 2027, ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ ਸਿਲੇਬਸ, ਪੰਜਾਬ ਪੁਲਿਸ ਭਰਤੀ 2026, ਪੰਜਾਬ ਪੁਲਿਸ ਪੇਪਰ ਪੈਟਰਨ, punjab police constable syllabus 2026, punjab police constable exam pattern, punjab police bharti 2026]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exam-punjab-police-constable.html, previous-year-questions.html, current-affairs.html]
+relatedContent: [pyq/punjab-police-constable/index.html, current-affairs.html]
 faq:
   - q: ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ ਪੇਪਰ ਵਿੱਚ ਕਿੰਨੇ ਸਵਾਲ ਹੁੰਦੇ ਹਨ?
     a: ਪੇਪਰ-1 ਵਿੱਚ 1-1 ਅੰਕ ਦੇ 100 ਬਹੁ-ਵਿਕਲਪੀ ਸਵਾਲ ਅਤੇ 2 ਘੰਟੇ ਹੁੰਦੇ ਹਨ। ਪੇਪਰ-2 ਮੈਟ੍ਰਿਕ ਪੱਧਰ ਦੀ ਪੰਜਾਬੀ ਦਾ ਵੱਖਰਾ 50 ਸਵਾਲਾਂ ਅਤੇ 1 ਘੰਟੇ ਦਾ qualifying ਪੇਪਰ ਹੈ।
@@ -204,13 +204,13 @@ Coaching ਸਾਈਟਾਂ 'ਤੇ in-hand ਤਨਖ਼ਾਹ ਦੇ ਅੰਕ�
 
 **ਆਮ ਗਿਆਨ**
 - [DPSP ਅਤੇ ਮੌਲਿਕ ਕਰਤੱਵ](material-chapter-05-dpsp-and-fundamental-duties.html)
-- [ਪੰਜਾਬ ਜੀਕੇ ਅਭਿਆਸ](category-gk-punjab-gk.html)
+- [ਪੰਜਾਬ ਜੀਕੇ ਅਭਿਆਸ](subject-gk)
 - [ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ](quiz-gk-basic-concepts-of-economy-part-1.html)
 
 **ਕੰਪਿਊਟਰ**
 - [ਕੰਪਿਊਟਰ ਦੀਆਂ ਬੁਨਿਆਦੀ ਗੱਲਾਂ](topic-computer-01-fundamentals-of-computers-part1.html)
-- [MS Word ਭਾਗ 1](subject.html?subject=computer)
-- [ਮੋਬਾਈਲ ਫ਼ੋਨ](subject.html?subject=computer)
+- [MS Word ਭਾਗ 1](subject-computer)
+- [ਮੋਬਾਈਲ ਫ਼ੋਨ](subject-computer)
 
 **ਕਰੰਟ ਅਫੇਅਰਜ਼**
 - [ਜੁਲਾਈ 2026 ਭਾਗ 1](quiz-current-affairs-current-affairs-july-2026-part1-punjab-national-states.html)

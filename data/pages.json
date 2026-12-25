@@ -4,9 +4,7 @@
     { "file": "study.html", "priority": "0.9", "title": "Study" },
     { "file": "practice.html", "priority": "0.9", "title": "Practice" },
     { "file": "rank-2-blueprint.html", "priority": "0.9", "title": "Rank 2 Blueprint" },
-    { "file": "books.html", "priority": "0.8", "title": "Recommended Books" },
     { "file": "pyq.html", "priority": "0.9", "title": "Previous Year Papers" },
-    { "file": "revision.html", "priority": "0.7", "title": "Revision Tests" },
     { "file": "disclaimer.html", "priority": "0.4", "title": "Disclaimer" }
   ]
 }

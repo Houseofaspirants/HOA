@@ -138,4 +138,4 @@
 - ਨਾਂਵ ਨਾਲ "ਤੇਜ਼" = ਵਿਸ਼ੇਸ਼ਣ; ਕਿਰਿਆ ਨਾਲ "ਤੇਜ਼" = ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ।
 - ਨਾਂਵ ਨਾਲ ਜੁੜਿਆ "ਅੰਦਰ" = ਸੰਬੰਧਕ; ਇਕੱਲਾ = ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ MCQ ਟੈਸਟ](/category-punjabi-10-kiriya-visheshan-adverb) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਵਿਸ਼ੇਸ਼ਣ](/material-punjabi-grammar-visheshan-adjective-notes)। ਅਗਲਾ: [ਸੰਬੰਧਕ](/material-punjabi-grammar-sambandhak-preposition-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਵਿਸ਼ੇਸ਼ਣ](/material-punjabi-grammar-visheshan-adjective-notes)। ਅਗਲਾ: [ਸੰਬੰਧਕ](/material-punjabi-grammar-sambandhak-preposition-notes)।

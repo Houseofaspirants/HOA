@@ -13,7 +13,9 @@
  *   2. the AdSense code is on every content page and on no thin / tool page
  *   3. sitemap.xml lists no noindex page and no missing page
  *   4. no two indexed pages share a <title>
- *   5. scripts/seo_check.py and scripts/site_check.py pass
+ *   5. every page belongs to a section of the top menu and no removed page is
+ *      back (config/site-pages.json, the owner's list)
+ *   6. scripts/seo_check.py and scripts/site_check.py pass
  */
 import { execFile, execFileSync } from "node:child_process";
 import fs from "node:fs";
@@ -26,6 +28,20 @@ const pages = execFileSync("git", ["ls-files", "-z", "*.html"],
   .filter((f) => f && !NOT_SITE.test(f) && fs.existsSync(path.join(ROOT, f)));
 
 const errors = [];
+/* The owner's rule of 25 Dec 2026: the site holds what the top menu has and
+   nothing else. A builder that starts writing a new kind of page stops here. */
+const site = JSON.parse(fs.readFileSync(path.join(ROOT, "config", "site-pages.json"), "utf8"));
+const allowed = Object.values(site.sections).flat().map((g) =>
+  new RegExp(`^${g.split("*").map((x) => x.replace(/[.+?^${}()|[\]\\]/g, "\\$&")).join("[^/]*")}$`));
+const emptyCategories = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, "data", "index.json"), "utf8"))
+  .subjects.flatMap((s) => (s.categories || []).filter((c) => !(c.topics || []).length)
+    .map((c) => `category-${s.id}-${c.id}.html`)));
+for (const f of pages) {
+  if (/^google[0-9a-f]+\.html$/.test(f)) continue;       // Search Console's token file
+  if (!allowed.some((r) => r.test(f)))
+    errors.push(`${f}: not a page of any menu section (config/site-pages.json)`);
+  else if (emptyCategories.has(f)) errors.push(`${f}: MCQ category page with no question set`);
+}
 const noindexed = new Set();
 const titles = new Map();
 for (const f of pages) {

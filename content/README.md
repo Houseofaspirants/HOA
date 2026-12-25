@@ -1,5 +1,11 @@
 # content/ — the Markdown source of truth
 
+> **Changed on 25 Dec 2026.** Archives, topic clusters, `exam-*` pages, study guides
+> (`/articles`), live-session pages and the hubs `/study-material`, `/expected-mcqs`,
+> `/previous-year-questions`, `/punjab-exams`, `/books`, `/revision` and `/subject` were
+> removed and are no longer built. Parts of this file that still describe them are
+> history. The pages the site may have are listed in `config/site-pages.json`.
+
 House of Aspirants has no CMS. Every note, current affairs article, magazine
 issue, strategy guide, live session, recruitment record, blog post, news item,
 announcement, PDF listing, personal note, subject guide, topic guide, daily

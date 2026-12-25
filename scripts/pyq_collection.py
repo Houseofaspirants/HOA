@@ -312,7 +312,7 @@ def build(drops, err, warn, info=None):
             "keyFiles": sum(len(p["keys"]) for p in papers),
             "file": f"pyq/{slug}/index.html",
             "url": f"{DOMAIN}/pyq/{slug}",
-            "hub": "previous-year-questions.html",
+            "hub": "pyq.html",
         }
         analysis = pyq_analysis.summary(slug)
         if analysis:                      # pyq.html labels the card by it

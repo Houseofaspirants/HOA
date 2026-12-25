@@ -48,12 +48,8 @@
   ],
   "relatedQuizzes": [
     {
-      "label": "Quantitative Aptitude study material",
-      "href": "subject.html?subject=quant"
-    },
-    {
       "label": "Quant practice sets",
-      "href": "subject.html?subject=quant"
+      "href": "subject-quant.html"
     }
   ],
   "featured": false,

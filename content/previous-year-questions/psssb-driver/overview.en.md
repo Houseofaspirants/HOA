@@ -24,7 +24,7 @@ The paper prints a 0.25 negative mark for each wrong answer in Part B.
 
 ## What this means for your preparation
 
-- Part A only has to be cleared, but you cannot skip it. Revise [Punjabi grammar](/category-punjabi-16-shudh-ashudh-spelling) and [history of Punjab](/category-gk-history-of-punjab).
+- Part A only has to be cleared, but you cannot skip it. Revise [Punjabi grammar](/material-punjabi-grammar-shudh-ashudh-correct-usage-notes) and [history of Punjab](/category-gk-history-of-punjab).
 - Your merit comes from Part B, and 70 of its 100 questions are about driving and road rules.
 - With negative marking, leave a question blank rather than guess wildly.
 

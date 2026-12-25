@@ -16,22 +16,22 @@
     ],
     "weightage": [
       [
-        "[Punjab Police SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi), [Constable](exam-punjab-police-constable)",
+        "[Punjab Police SI](exams/punjab-police-sub-inspector), [ASI](exams/punjab-police-sub-inspector), [Constable](exams/punjab-police-constable)",
         "High",
         "Articles and their subjects, rights and writs, the Preamble; police work itself rests on Articles 20 to 22."
       ],
       [
-        "[Patwari](exam-patwari), [Clerk](exam-clerk), [PSSSB posts](exam-psssb)",
+        "[Patwari](exams/punjab-patwari), [Clerk](exams/psssb-clerk), PSSSB posts",
         "Medium",
         "Direct questions: who chaired which committee, which article says what."
       ],
       [
-        "[Naib Tehsildar](exam-naib-tehsildar), [Punjab Civil Services](exam-punjab-pcs)",
+        "[Naib Tehsildar](exams/punjab-naib-tehsildar), [Punjab Civil Services](exams/punjab-pcs)",
         "High, in depth",
         "The relation between rights and directive principles, federalism, amendments and court judgments."
       ],
       [
-        "[SSC](exam-ssc), [Railways](exam-railways), [UPSC](exam-upsc), [CAPF](exam-capf) (central)",
+        "SSC, Railways, [UPSC](exams/upsc-cse), CAPF (central)",
         "High",
         "Polity is a fixed part of every general awareness paper; articles, amendments and schedules are favourites."
       ]
@@ -52,22 +52,22 @@
     ],
     "weightage": [
       [
-        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi), [ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable)",
+        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exams/punjab-police-sub-inspector), [ASI](exams/punjab-police-sub-inspector), [ਕਾਂਸਟੇਬਲ](exams/punjab-police-constable)",
         "ਜ਼ਿਆਦਾ",
         "ਅਨੁਛੇਦ ਅਤੇ ਉਹਨਾਂ ਦੇ ਵਿਸ਼ੇ, ਅਧਿਕਾਰ ਅਤੇ ਰਿੱਟਾਂ, ਪ੍ਰਸਤਾਵਨਾ; ਪੁਲਿਸ ਦਾ ਕੰਮ ਆਪ ਅਨੁਛੇਦ 20 ਤੋਂ 22 ਉੱਤੇ ਟਿਕਿਆ ਹੈ।"
       ],
       [
-        "[ਪਟਵਾਰੀ](exam-patwari), [ਕਲਰਕ](exam-clerk), [PSSSB ਅਸਾਮੀਆਂ](exam-psssb)",
+        "[ਪਟਵਾਰੀ](exams/punjab-patwari), [ਕਲਰਕ](exams/psssb-clerk), PSSSB ਅਸਾਮੀਆਂ",
         "ਦਰਮਿਆਨੀ",
         "ਸਿੱਧੇ ਸਵਾਲ: ਕਿਹੜੀ ਕਮੇਟੀ ਦਾ ਪ੍ਰਧਾਨ ਕੌਣ ਸੀ, ਕਿਹੜਾ ਅਨੁਛੇਦ ਕੀ ਕਹਿੰਦਾ ਹੈ।"
       ],
       [
-        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exam-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exam-punjab-pcs)",
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exams/punjab-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exams/punjab-pcs)",
         "ਜ਼ਿਆਦਾ, ਡੂੰਘਾਈ ਨਾਲ",
         "ਅਧਿਕਾਰਾਂ ਅਤੇ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤਾਂ ਦਾ ਰਿਸ਼ਤਾ, ਸੰਘਵਾਦ, ਸੋਧਾਂ ਅਤੇ ਅਦਾਲਤੀ ਫ਼ੈਸਲੇ।"
       ],
       [
-        "[SSC](exam-ssc), [ਰੇਲਵੇ](exam-railways), [UPSC](exam-upsc), [CAPF](exam-capf) (ਕੇਂਦਰੀ)",
+        "SSC, ਰੇਲਵੇ, [UPSC](exams/upsc-cse), CAPF (ਕੇਂਦਰੀ)",
         "ਜ਼ਿਆਦਾ",
         "ਪੋਲਿਟੀ ਹਰ ਜਨਰਲ ਅਵੇਅਰਨੈੱਸ ਪੇਪਰ ਦਾ ਪੱਕਾ ਹਿੱਸਾ ਹੈ; ਅਨੁਛੇਦ, ਸੋਧਾਂ ਅਤੇ ਅਨੁਸੂਚੀਆਂ ਮਨਪਸੰਦ ਸਵਾਲ ਹਨ।"
       ]

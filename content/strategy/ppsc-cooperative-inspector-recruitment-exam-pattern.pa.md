@@ -155,7 +155,7 @@ references:
 - [ਕੋਆਪਰੇਟਿਵ ਇੰਸਪੈਕਟਰ ਮੌਕ ਟੈਸਟ, ਪੇਪਰ ਦੇ ਪੈਟਰਨ ਵਿੱਚ](mock?exam=ppsc-cooperative-inspector)
 - [ਕੋਆਪਰੇਟਿਵ ਇੰਸਪੈਕਟਰ ਦਾ ਪਿਛਲਾ ਪੇਪਰ](pyq/ppsc-cooperative-inspector/index.html)
 - [PSSSB, PPSC ਅਤੇ ਪੰਜਾਬ ਪੁਲਿਸ ਦੇ ਸਾਰੇ ਪੇਪਰ](pyq.html)
-- [ਪੰਜਾਬ ਜੀਕੇ ਅਭਿਆਸ](category-gk-punjab-gk.html)
+- [ਪੰਜਾਬ ਜੀਕੇ ਅਭਿਆਸ](subject-gk)
 - [ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ](quiz-gk-basic-concepts-of-economy-part-1.html)
 - [ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਕਰਤੱਵ](material-chapter-05-dpsp-and-fundamental-duties.html)
 - [ਕਰੰਟ ਅਫੇਅਰਜ਼](current-affairs.html)

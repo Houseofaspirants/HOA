@@ -1,11 +1,12 @@
 {
-  "$note": "EXAM CONFIG (no coding needed). This file registers the recruitment papers that get their own SEO landing page (exam-<id>.html). Each entry needs: id (url slug), name (used in the H1, title and breadcrumb), summary (1-2 sentences describing the paper - keep it factual, never dates/marks/eligibility), subjects (subject ids from subjects.json this paper leans on - drives Exam -> Subject links), categories (optional category folder ids, e.g. 'punjab-gk' - drives Exam -> Topic links through that category). Topic links are derived automatically from subjects/categories, so you never list topics by hand. `tagLabels` (optional) gives a human label to a topic filter tag that is not an exam id of its own - the Books shelf and any tag chip read their labels from `exams[].name` first and from `tagLabels` second, so labels are never hardcoded in a page. `strategy` (optional) lists content/strategy slugs and `pyq` (optional) lists Previous Year Questions exam ids from data/pyq-manifest.json - the exam page links each one, so a hub reaches its official pattern and its papers in one click. To publish a NEW exam: add an entry here, run python3 scripts/build_landing_pages.py, then python3 scripts/seo_check.py. The generator also refreshes SEO-LANDING-REPORT.md and the sitemap entries.",
+  "$note": "EXAM CONFIG (no coding needed). This file registers the recruitment papers the MCQ pages link to. `guide` is the slug of the exam's own page (exams/<slug>.html, config/exam-hubs.json); an entry without one is never linked. No page is built from this file. Each entry needs: id (url slug), name (used in the H1, title and breadcrumb), summary (1-2 sentences describing the paper - keep it factual, never dates/marks/eligibility), subjects (subject ids from subjects.json this paper leans on - drives Exam -> Subject links), categories (optional category folder ids, e.g. 'punjab-gk' - drives Exam -> Topic links through that category). Topic links are derived automatically from subjects/categories, so you never list topics by hand. `tagLabels` (optional) gives a human label to a topic filter tag that is not an exam id of its own - the Books shelf and any tag chip read their labels from `exams[].name` first and from `tagLabels` second, so labels are never hardcoded in a page. `strategy` (optional) lists content/strategy slugs and `pyq` (optional) lists Previous Year Questions exam ids from data/pyq-manifest.json - the exam page links each one, so a hub reaches its official pattern and its papers in one click. To publish a NEW exam: add an entry here, run python3 scripts/build_landing_pages.py, then python3 scripts/seo_check.py. The generator also refreshes SEO-LANDING-REPORT.md and the sitemap entries.",
   "tagLabels": {
     "general": "General competitive"
   },
   "exams": [
     {
       "id": "punjab-police-constable",
+      "guide": "punjab-police-constable",
       "name": "Punjab Police Constable",
       "summary": "The highest-volume recruitment on this list. Build your base with Punjab GK and current affairs, then drill reasoning until speed is automatic.",
       "subjects": ["gk", "reasoning", "quant", "computer", "punjabi", "english", "current-affairs"],
@@ -15,6 +16,7 @@
     },
     {
       "id": "punjab-police-asi",
+      "guide": "punjab-police-sub-inspector",
       "name": "Punjab Police ASI",
       "summary": "Assistant Sub-Inspector papers separate candidates on English and Punjabi accuracy as much as on general awareness. Practise language daily.",
       "subjects": ["gk", "reasoning", "quant", "computer", "punjabi", "english", "current-affairs"],
@@ -24,6 +26,7 @@
     },
     {
       "id": "punjab-police-sub-inspector",
+      "guide": "punjab-police-sub-inspector",
       "name": "Punjab Police Sub-Inspector (SI)",
       "summary": "The most competitive paper here. Polity, history and quant reasoning decide the rank - so take full timed mocks before the exam.",
       "subjects": ["gk", "reasoning", "quant", "computer", "punjabi", "english", "current-affairs"],
@@ -33,6 +36,7 @@
     },
     {
       "id": "punjab-police-intelligence-assistant",
+      "guide": "punjab-police-intelligence-constable",
       "name": "Punjab Police Intelligence Assistant",
       "summary": "Data handling, mental ability and computer awareness carry most of the weight. Use short topic sets and check every explanation.",
       "subjects": ["quant", "computer"],
@@ -41,6 +45,7 @@
     },
     {
       "id": "punjab-police-jail-warder",
+      "guide": "psssb-jail-warder",
       "name": "Punjab Police Jail Warder",
       "summary": "A tighter syllabus: general awareness, Punjabi and basic reasoning. Perfect for a daily MCQ habit - short sessions, high consistency.",
       "subjects": ["gk", "reasoning", "quant", "punjabi", "english"],
@@ -80,6 +85,7 @@
     },
     {
       "id": "patwari",
+      "guide": "punjab-patwari",
       "name": "Patwari",
       "summary": "Revenue work starts with Punjab geography, history and current affairs. Add quant for the sections that reward calculation speed.",
       "subjects": ["gk", "reasoning", "quant", "computer", "punjabi", "english"],
@@ -89,6 +95,7 @@
     },
     {
       "id": "excise-inspector",
+      "guide": "psssb-excise-inspector",
       "name": "Excise Inspector",
       "summary": "General awareness and English carry this paper. Track Punjab policy news daily and revise it as MCQs, not as notes.",
       "subjects": ["gk", "reasoning", "quant", "computer", "punjabi", "english", "current-affairs"],
@@ -98,6 +105,7 @@
     },
     {
       "id": "forest-guard",
+      "guide": "psssb-forest-guard",
       "name": "Forest Guard",
       "summary": "Environment, geography and general science, with a physical test after the written paper. Keep science revision short and frequent.",
       "subjects": ["gk"],
@@ -106,6 +114,7 @@
     },
     {
       "id": "naib-tehsildar",
+      "guide": "punjab-naib-tehsildar",
       "name": "Naib Tehsildar",
       "summary": "Land records, Punjab history and polity, plus data interpretation. A strong polity base is the fastest score to build.",
       "subjects": ["gk", "quant"],
@@ -114,6 +123,7 @@
     },
     {
       "id": "senior-assistant",
+      "guide": "psssb-senior-assistant",
       "name": "Senior Assistant",
       "summary": "Office procedure, computer applications and both languages. Computer MCQs are the highest-yield block - practise them until they are easy marks.",
       "subjects": ["computer", "punjabi"],
@@ -121,6 +131,7 @@
     },
     {
       "id": "clerk",
+      "guide": "psssb-clerk",
       "name": "Clerk",
       "summary": "Grammar, comprehension, typing and basic computer knowledge. Accuracy beats speed here - review every wrong answer.",
       "subjects": ["gk", "reasoning", "quant", "computer", "punjabi", "english"],
@@ -144,6 +155,7 @@
     },
     {
       "id": "lab-attendant",
+      "guide": "psssb-lab-attendant",
       "name": "Lab Attendant",
       "summary": "A short, high-scoring paper: lab safety, general science and reasoning. Ten focused minutes a day is usually enough to cover it.",
       "subjects": ["gk", "reasoning"],
@@ -176,6 +188,7 @@
     },
     {
       "id": "punjab-police-head-constable",
+      "guide": "punjab-police-head-constable",
       "name": "Punjab Police Head Constable",
       "summary": "The communication and clerical tier of Punjab Police. Punjabi, English and general knowledge carry the paper, and computer awareness is worth real marks.",
       "subjects": ["gk", "reasoning", "quant", "computer", "punjabi", "english", "current-affairs"],
@@ -185,6 +198,7 @@
     },
     {
       "id": "punjab-pcs",
+      "guide": "punjab-pcs",
       "name": "Punjab Civil Services",
       "summary": "The state civil services paper. Polity, history and economy run deep here, and the descriptive sections reward candidates who have read a subject rather than skimmed it.",
       "subjects": ["gk", "current-affairs"],
@@ -215,6 +229,7 @@
     },
     {
       "id": "upsc",
+      "guide": "upsc-cse",
       "name": "Union Public Service Commission",
       "summary": "The civil services examination. The preliminary paper tests a broad syllabus on precision, and the preparation it needs is the preparation a state services candidate needs too.",
       "subjects": ["gk", "current-affairs"],

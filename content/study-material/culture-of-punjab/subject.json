@@ -16,27 +16,27 @@
     ],
     "weightage": [
       [
-        "[Punjab Police Constable](exam-punjab-police-constable), [Head Constable](exam-punjab-police-head-constable)",
+        "[Punjab Police Constable](exams/punjab-police-constable), [Head Constable](exams/punjab-police-head-constable)",
         "High",
         "Straight pairs: fair and town, dance, instrument, book and writer."
       ],
       [
-        "[Punjab Police SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "[Punjab Police SI](exams/punjab-police-sub-inspector), [ASI](exams/punjab-police-sub-inspector)",
         "High",
         "Match-the-pairs, award-winning writers and their works."
       ],
       [
-        "[Patwari](exam-patwari), [Clerk](exam-clerk), [other PSSSB posts](exam-psssb)",
+        "[Patwari](exams/punjab-patwari), [Clerk](exams/psssb-clerk), other PSSSB posts",
         "High",
         "A few questions in Punjab GK every time; the Punjabi paper also asks about literature and script."
       ],
       [
-        "[Naib Tehsildar](exam-naib-tehsildar), [Punjab Civil Services](exam-punjab-pcs)",
+        "[Naib Tehsildar](exams/punjab-naib-tehsildar), [Punjab Civil Services](exams/punjab-pcs)",
         "Medium",
         "Literary movements, the Sufi and qissa traditions, and how culture shaped society."
       ],
       [
-        "[SSC](exam-ssc), [Railways](exam-railways) (central)",
+        "SSC, Railways (central)",
         "Low",
         "Now and then inside Indian culture: Bhangra and Giddha, Lohri, Jnanpith winners."
       ]
@@ -57,27 +57,27 @@
     ],
     "weightage": [
       [
-        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [ਹੈੱਡ ਕਾਂਸਟੇਬਲ](exam-punjab-police-head-constable)",
+        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exams/punjab-police-constable), [ਹੈੱਡ ਕਾਂਸਟੇਬਲ](exams/punjab-police-head-constable)",
         "ਜ਼ਿਆਦਾ",
         "ਮੇਲਾ-ਸ਼ਹਿਰ, ਨਾਚ, ਸਾਜ਼ ਅਤੇ ਕਿਤਾਬ-ਲੇਖਕ ਦੇ ਸਿੱਧੇ ਜੋੜੇ।"
       ],
       [
-        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exams/punjab-police-sub-inspector), [ASI](exams/punjab-police-sub-inspector)",
         "ਜ਼ਿਆਦਾ",
         "ਜੋੜੇ ਮਿਲਾਉਣ ਵਾਲੇ ਸਵਾਲ, ਪੁਰਸਕਾਰ ਜੇਤੂ ਲੇਖਕ ਅਤੇ ਉਹਨਾਂ ਦੀਆਂ ਰਚਨਾਵਾਂ।"
       ],
       [
-        "[ਪਟਵਾਰੀ](exam-patwari), [ਕਲਰਕ](exam-clerk), [PSSSB ਦੀਆਂ ਹੋਰ ਅਸਾਮੀਆਂ](exam-psssb)",
+        "[ਪਟਵਾਰੀ](exams/punjab-patwari), [ਕਲਰਕ](exams/psssb-clerk), PSSSB ਦੀਆਂ ਹੋਰ ਅਸਾਮੀਆਂ",
         "ਜ਼ਿਆਦਾ",
         "ਪੰਜਾਬ GK ਵਿੱਚ ਹਰ ਵਾਰ ਕੁਝ ਸਵਾਲ; ਪੰਜਾਬੀ ਦੇ ਪੇਪਰ ਵਿੱਚ ਵੀ ਸਾਹਿਤ ਅਤੇ ਲਿਪੀ ਵਾਲੇ ਸਵਾਲ ਆਉਂਦੇ ਹਨ।"
       ],
       [
-        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exam-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exam-punjab-pcs)",
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exams/punjab-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exams/punjab-pcs)",
         "ਦਰਮਿਆਨੀ",
         "ਸਾਹਿਤਕ ਲਹਿਰਾਂ, ਸੂਫ਼ੀ ਅਤੇ ਕਿੱਸਾ ਪਰੰਪਰਾ, ਅਤੇ ਸੱਭਿਆਚਾਰ ਦਾ ਸਮਾਜ ਉੱਤੇ ਅਸਰ।"
       ],
       [
-        "[SSC](exam-ssc), [ਰੇਲਵੇ](exam-railways) (ਕੇਂਦਰੀ)",
+        "SSC, ਰੇਲਵੇ (ਕੇਂਦਰੀ)",
         "ਘੱਟ",
         "ਭਾਰਤੀ ਸੱਭਿਆਚਾਰ ਦੇ ਸਵਾਲਾਂ ਵਿੱਚ ਕਦੇ-ਕਦੇ: ਭੰਗੜਾ-ਗਿੱਧਾ, ਲੋਹੜੀ, ਗਿਆਨਪੀਠ ਜੇਤੂ।"
       ]

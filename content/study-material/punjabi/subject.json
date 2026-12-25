@@ -17,22 +17,22 @@
     "mcqLabel": "ਪੰਜਾਬੀ ਦੇ MCQ ਹੱਲ ਕਰੋ",
     "weightage": [
       [
-        "[PSSSB ਅਸਾਮੀਆਂ](exam-psssb), [ਕਲਰਕ](exam-clerk), [ਪਟਵਾਰੀ](exam-patwari)",
+        "PSSSB ਅਸਾਮੀਆਂ, [ਕਲਰਕ](exams/psssb-clerk), [ਪਟਵਾਰੀ](exams/punjab-patwari)",
         "ਬਹੁਤ ਜ਼ਿਆਦਾ",
         "ਪੰਜਾਬੀ ਯੋਗਤਾ ਪੇਪਰ: ਵਿਆਕਰਨ, ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ, ਮੁਹਾਵਰੇ ਅਤੇ ਅਨੁਵਾਦ; ਇਸ ਨੂੰ ਪਾਸ ਕਰਨਾ ਲਾਜ਼ਮੀ ਹੈ।"
       ],
       [
-        "[ਸੀਨੀਅਰ ਅਸਿਸਟੈਂਟ](exam-senior-assistant)",
+        "[ਸੀਨੀਅਰ ਅਸਿਸਟੈਂਟ](exams/psssb-senior-assistant)",
         "ਬਹੁਤ ਜ਼ਿਆਦਾ",
         "ਪੰਜਾਬੀ ਅਤੇ ਕੰਪਿਊਟਰ ਇਸ ਅਸਾਮੀ ਦੇ ਮੁੱਖ ਵਿਸ਼ੇ ਹਨ।"
       ],
       [
-        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exams/punjab-police-constable), [SI](exams/punjab-police-sub-inspector), [ASI](exams/punjab-police-sub-inspector)",
         "ਜ਼ਿਆਦਾ",
         "ਪੰਜਾਬੀ ਯੋਗਤਾ ਭਾਗ ਅਤੇ ਵਿਆਕਰਨ ਦੇ ਸਿੱਧੇ ਸਵਾਲ।"
       ],
       [
-        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exam-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exam-punjab-pcs)",
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exams/punjab-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exams/punjab-pcs)",
         "ਜ਼ਿਆਦਾ",
         "ਪੰਜਾਬੀ ਦਾ ਲਾਜ਼ਮੀ ਪੇਪਰ, ਜਿਸ ਵਿੱਚ ਲੇਖ, ਅਨੁਵਾਦ ਅਤੇ ਵਿਆਕਰਨ ਸ਼ਾਮਲ ਹਨ।"
       ]

@@ -30,7 +30,7 @@ The 2021 paper of 11 December was one common paper for all clerk posts, so it ha
 ## What this means for your preparation
 
 - Accounting, auditing and banking together decide the result. Give them most of your time.
-- The general part is only 30 questions, but every mark counts in the merit list. Keep it warm with our [reasoning](/category-reasoning-01-number-series), [Punjabi grammar](/category-punjabi-16-shudh-ashudh-spelling) and [English](/category-english-06-subject-verb-agreement) quizzes.
+- The general part is only 30 questions, but every mark counts in the merit list. Keep it warm with our [reasoning](/category-reasoning-01-number-series), [Punjabi grammar](/material-punjabi-grammar-shudh-ashudh-correct-usage-notes) and [English](/category-english-06-subject-verb-agreement) quizzes.
 
 ## How to use these papers
 

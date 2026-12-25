@@ -74,8 +74,8 @@ Download this whole syllabus and keep it on your desk: **[UPSC CSE syllabus in E
 #### Paper I — General Studies (200 marks)
 
 - Current events of national and international importance ([current affairs](current-affairs.html)).
-- History of India and Indian National Movement ([history notes and MCQs](category-gk-history.html)).
-- Indian and World Geography — Physical, Social, Economic Geography of India and the World ([geography notes and MCQs](category-gk-geography-environment.html)).
+- History of India and Indian National Movement ([history notes and MCQs](study-history)).
+- Indian and World Geography — Physical, Social, Economic Geography of India and the World ([geography notes and MCQs](study-gk)).
 - Indian Polity and Governance — Constitution, Political System, Panchayati Raj, Public Policy, Rights Issues, etc. ([polity notes and MCQs](category-gk-polity.html)).
 - Economic and Social Development — Sustainable Development, Poverty, Inclusion, Demographics, Social Sector Initiatives, etc. ([economy notes and MCQs](category-gk-economy.html)).
 - General issues on Environmental Ecology, Bio-diversity and Climate Change that do not require subject specialisation.
@@ -220,8 +220,8 @@ Any one subject (standard: honours degree level): Agriculture · Animal Husbandr
 
 ## Practice on House of Aspirants
 
-- [History notes and MCQs](category-gk-history.html)
-- [Geography and environment notes and MCQs](category-gk-geography-environment.html)
+- [History notes and MCQs](study-history)
+- [Geography and environment notes and MCQs](study-gk)
 - [Polity notes and MCQs](category-gk-polity.html)
 - [Economy notes and MCQs](category-gk-economy.html)
 - [Current affairs](current-affairs.html)

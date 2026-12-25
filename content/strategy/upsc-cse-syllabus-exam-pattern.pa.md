@@ -78,8 +78,8 @@ UPSC ਆਪਣਾ ਪ੍ਰੀਖਿਆ ਕੈਲੰਡਰ ਇੱਕ ਸਾਲ �
 #### ਪੇਪਰ I: General Studies (GS) — 200 ਨੰਬਰ
 
 - ਰਾਸ਼ਟਰੀ ਅਤੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਮਹੱਤਤਾ ਵਾਲੀਆਂ ਤਾਜ਼ਾ ਘਟਨਾਵਾਂ ([ਕਰੰਟ ਅਫੇਅਰਜ਼](current-affairs.html))
-- ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ ਅਤੇ ਭਾਰਤੀ ਰਾਸ਼ਟਰੀ ਅੰਦੋਲਨ ([ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ ਅਤੇ MCQ](category-gk-history.html))
-- ਭਾਰਤ ਅਤੇ ਸੰਸਾਰ ਦਾ ਭੂਗੋਲ: ਭੌਤਿਕ, ਸਮਾਜਿਕ ਅਤੇ ਆਰਥਿਕ ਭੂਗੋਲ ([ਭੂਗੋਲ ਦੇ ਨੋਟਸ ਅਤੇ MCQ](category-gk-geography-environment.html))
+- ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ ਅਤੇ ਭਾਰਤੀ ਰਾਸ਼ਟਰੀ ਅੰਦੋਲਨ ([ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ ਅਤੇ MCQ](study-history))
+- ਭਾਰਤ ਅਤੇ ਸੰਸਾਰ ਦਾ ਭੂਗੋਲ: ਭੌਤਿਕ, ਸਮਾਜਿਕ ਅਤੇ ਆਰਥਿਕ ਭੂਗੋਲ ([ਭੂਗੋਲ ਦੇ ਨੋਟਸ ਅਤੇ MCQ](study-gk))
 - ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਅਤੇ ਸ਼ਾਸਨ (Polity & Governance): ਸੰਵਿਧਾਨ, ਰਾਜਨੀਤਿਕ ਪ੍ਰਣਾਲੀ, ਪੰਚਾਇਤੀ ਰਾਜ, ਜਨਤਕ ਨੀਤੀ, ਅਧਿਕਾਰਾਂ ਦੇ ਮੁੱਦੇ ਆਦਿ ([ਰਾਜਨੀਤੀ ਦੇ ਨੋਟਸ ਅਤੇ MCQ](category-gk-polity.html))
 - ਆਰਥਿਕ ਅਤੇ ਸਮਾਜਿਕ ਵਿਕਾਸ: ਟਿਕਾਊ ਵਿਕਾਸ, ਗ਼ਰੀਬੀ, ਸਮਾਵੇਸ਼ (inclusion), ਜਨਸੰਖਿਆ, ਸਮਾਜਿਕ ਖੇਤਰ ਦੀਆਂ ਸਕੀਮਾਂ ਆਦਿ ([ਅਰਥਸ਼ਾਸਤਰ ਦੇ ਨੋਟਸ ਅਤੇ MCQ](category-gk-economy.html))
 - ਵਾਤਾਵਰਣ, ਜੈਵ-ਵਿਭਿੰਨਤਾ (Bio-diversity) ਅਤੇ ਜਲਵਾਯੂ ਤਬਦੀਲੀ ਦੇ ਆਮ ਮੁੱਦੇ
@@ -235,8 +235,8 @@ UPSC ਆਪਣਾ ਪ੍ਰੀਖਿਆ ਕੈਲੰਡਰ ਇੱਕ ਸਾਲ �
 
 ## House of Aspirants 'ਤੇ ਪ੍ਰੈਕਟਿਸ
 
-- [ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ ਅਤੇ MCQ](category-gk-history.html)
-- [ਭੂਗੋਲ ਅਤੇ ਵਾਤਾਵਰਣ ਦੇ ਨੋਟਸ ਅਤੇ MCQ](category-gk-geography-environment.html)
+- [ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ ਅਤੇ MCQ](study-history)
+- [ਭੂਗੋਲ ਅਤੇ ਵਾਤਾਵਰਣ ਦੇ ਨੋਟਸ ਅਤੇ MCQ](study-gk)
 - [ਰਾਜਨੀਤੀ (Polity) ਦੇ ਨੋਟਸ ਅਤੇ MCQ](category-gk-polity.html)
 - [ਅਰਥਸ਼ਾਸਤਰ ਦੇ ਨੋਟਸ ਅਤੇ MCQ](category-gk-economy.html)
 - [ਕਰੰਟ ਅਫੇਅਰਜ਼](current-affairs.html)

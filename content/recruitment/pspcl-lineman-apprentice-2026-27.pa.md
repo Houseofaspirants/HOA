@@ -68,4 +68,4 @@ PSPCL ਸਾਲ 2026-27 ਲਈ **ਲਾਈਨਮੈਨ ਟ੍ਰੇਡ ਵਿੱ
 
 ## ਤਿਆਰੀ ਕਿੱਥੇ ਕਰੀਏ
 
-ਟ੍ਰੇਡ ਤੋਂ ਬਾਹਰਲੇ 30 ਅੰਕਾਂ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ](subject-punjabi.html), [ਰੀਜ਼ਨਿੰਗ](subject-reasoning.html) ਅਤੇ [ਹਿਸਾਬ](subject-quant.html) ਦਾ ਅਭਿਆਸ ਕਰੋ, ਅਤੇ ਬੋਰਡ ਦੀਆਂ ਪੱਕੀਆਂ ਅਸਾਮੀਆਂ ਲਈ [PSPCL ਨੌਕਰੀਆਂ ਦੀ ਗਾਈਡ](exam-pspcl-jobs.html) ਪੜ੍ਹੋ।
+ਟ੍ਰੇਡ ਤੋਂ ਬਾਹਰਲੇ 30 ਅੰਕਾਂ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ](subject-punjabi.html), [ਰੀਜ਼ਨਿੰਗ](subject-reasoning.html) ਅਤੇ [ਹਿਸਾਬ](subject-quant.html) ਦਾ ਅਭਿਆਸ ਕਰੋ।

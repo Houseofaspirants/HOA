@@ -3,16 +3,7 @@
   "version": 1,
   "domain": "https://houseofaspirants.in",
   "generatedBy": "scripts/books_engine.py",
-  "hubs": [
-    {
-      "collection": "books",
-      "file": "books.html",
-      "url": "https://houseofaspirants.in/books",
-      "title": "Recommended Books for Punjab Exams | House of Aspirants",
-      "description": "Compare preparation books for Punjab Police, PSSSB, PPSC, SSC, banking and railway exams - what each one covers, who it suits and who should skip it.",
-      "count": 9
-    }
-  ],
+  "hubs": [],
   "pages": [
     {
       "file": "book-spectrum-modern-india.html",

@@ -193,7 +193,7 @@
     if (last && last !== "mixed") {
       const subject = (idx.subjects || []).find((s) => s.id === last);
       cards.push(card({
-        href: `subject?subject=${encodeURIComponent(last)}`,
+        href: subject ? HOA.hubHref(subject) : "practice",
         eyebrow: "Continue learning",
         title: subject ? subject.name : last,
         sub: prog.quizzes

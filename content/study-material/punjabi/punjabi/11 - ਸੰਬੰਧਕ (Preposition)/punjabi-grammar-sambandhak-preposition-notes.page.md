@@ -104,4 +104,4 @@
 - 'ਦਾ' ਦਾ ਰੂਪ ਅਗਲੇ ਨਾਂਵ ਦੇ ਲਿੰਗ-ਵਚਨ ਨਾਲ ਮਿਲਦਾ ਹੈ।
 - ਨਾਂਵ ਨਾਲ ਜੁੜਿਆ 'ਅੰਦਰ/ਉੱਤੇ' = ਸੰਬੰਧਕ; ਇਕੱਲਾ, ਕਿਰਿਆ ਬਾਰੇ ਦੱਸਦਾ = ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਸੰਬੰਧਕ MCQ ਟੈਸਟ](/category-punjabi-11-sambandhak-postposition) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ [ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ](/material-punjabi-grammar-kiriya-visheshan-adverb-notes) ਨਾਲ ਪੜ੍ਹਨ ਨਾਲ ਆਖ਼ਰੀ ਹਿੱਸਾ ਹੋਰ ਸਾਫ਼ ਹੋ ਜਾਵੇਗਾ। ਅਗਲਾ: [ਯੋਜਕ](/material-punjabi-grammar-yojak-conjunction-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ [ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ](/material-punjabi-grammar-kiriya-visheshan-adverb-notes) ਨਾਲ ਪੜ੍ਹਨ ਨਾਲ ਆਖ਼ਰੀ ਹਿੱਸਾ ਹੋਰ ਸਾਫ਼ ਹੋ ਜਾਵੇਗਾ। ਅਗਲਾ: [ਯੋਜਕ](/material-punjabi-grammar-yojak-conjunction-notes)।

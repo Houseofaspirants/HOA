@@ -16,7 +16,7 @@ seoTitle: Punjab Excise Inspector 2027 - Syllabus & Exam Pattern
 keywords: [psssb excise inspector 2027, psssb excise inspector, punjab excise inspector recruitment 2026, excise and taxation inspector punjab, psssb excise inspector syllabus, psssb excise inspector exam pattern, psssb excise inspector salary, punjab excise inspector age limit, psssb eti 197 posts]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exam-excise-inspector.html, exams/punjab-patwari.html, current-affairs.html]
+relatedContent: [exams/punjab-patwari.html, current-affairs.html]
 faq:
   - q: What is the qualification for PSSSB Excise and Taxation Inspector?
     a: A bachelor's degree in any discipline, a 120-hour computer course (or a DOEACC 'O' Level equivalent), and matriculation with Punjabi.
@@ -153,7 +153,7 @@ Part B is checked only if you score at least 25 in Part A.
 - [Excise Inspector previous year papers](pyq/psssb-excise-taxation-inspector/index.html)
 - [All PSSSB, PPSC and Punjab Police papers](pyq.html)
 - [Fundamentals of Computers](topic-computer-01-fundamentals-of-computers-part1.html)
-- [MS Word Part 1](subject.html?subject=computer)
+- [MS Word Part 1](subject-computer)
 - [Basic Concepts of Economy](quiz-gk-basic-concepts-of-economy-part-1.html)
 
 ## Download the official notification

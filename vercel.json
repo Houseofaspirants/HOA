@@ -1377,32 +1377,22 @@
     },
     {
       "source": "/archive-category-fundamentals-of-computer",
-      "destination": "/archive-category-computer",
+      "destination": "/study-computer",
       "permanent": true
     },
     {
       "source": "/archive-category-arrival-of-europeans",
-      "destination": "/archive-category-history",
+      "destination": "/study-history",
       "permanent": true
     },
     {
       "source": "/archive-category-chapter-1-arrival-of-europeans",
-      "destination": "/archive-category-history",
-      "permanent": true
-    },
-    {
-      "source": "/archive-category-english",
-      "destination": "/study-material",
-      "permanent": true
-    },
-    {
-      "source": "/archive-category-punjabi",
-      "destination": "/study-material",
+      "destination": "/study-history",
       "permanent": true
     },
     {
       "source": "/book-punjab-gk-study-material",
-      "destination": "/punjab-gk-study-guide",
+      "destination": "/study-punjab-gk",
       "permanent": true
     },
     {
@@ -1462,7 +1452,7 @@
     },
     {
       "source": "/book-india-year-book",
-      "destination": "/books",
+      "destination": "/rank-2-blueprint",
       "statusCode": 301
     },
     {
@@ -1482,7 +1472,7 @@
     },
     {
       "source": "/book-pratiyogita-darpan",
-      "destination": "/books",
+      "destination": "/rank-2-blueprint",
       "statusCode": 301
     },
     {
@@ -2347,27 +2337,27 @@
     },
     {
       "source": "/study-notes",
-      "destination": "/study-material",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/pdfs",
-      "destination": "/study-material",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/topic-guides",
-      "destination": "/study-material",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/subject-guides",
-      "destination": "/study-material",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/personal-notes",
-      "destination": "/study-material",
+      "destination": "/study",
       "statusCode": 301
     },
     {
@@ -2382,7 +2372,7 @@
     },
     {
       "source": "/announcements",
-      "destination": "/live-sessions",
+      "destination": "/blogs",
       "statusCode": 301
     },
     {
@@ -2397,7 +2387,7 @@
     },
     {
       "source": "/book-recommendations",
-      "destination": "/books",
+      "destination": "/rank-2-blueprint",
       "statusCode": 301
     },
     {
@@ -2482,22 +2472,22 @@
     },
     {
       "source": "/tguide-percentage-profit-and-loss",
-      "destination": "/study-material",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/pa/tguide-percentage-profit-and-loss",
-      "destination": "/study-material",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/tguide-punjab-fairs-festivals-folk-dances",
-      "destination": "/study-material",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/pa/tguide-punjab-fairs-festivals-folk-dances",
-      "destination": "/study-material",
+      "destination": "/study",
       "statusCode": 301
     },
     {
@@ -2522,297 +2512,297 @@
     },
     {
       "source": "/tguide-time-work-speed-distance",
-      "destination": "/study-material",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/pa/tguide-time-work-speed-distance",
-      "destination": "/study-material",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-akhan",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-alphabet-series",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-anglo-sikh-wars",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-articles",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-blood-relations",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-boats-and-streams",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-coded-relations",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-coding-decoding",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-computer-awareness",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-constitution",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-dal-khalsa",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-discount",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-doab",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-ejoty",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-error-spotting",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-fairs-of-punjab",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-family-tree",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-folk-dances",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-fundamental-rights",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-grammar",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-indian-polity",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-keyboard-shortcuts",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-laxmikanth",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-letter-shift",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-lok-sabha",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-maharaja-duleep-singh",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-maharaja-ranjit-singh",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-majha-doaba-malwa",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-maths",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-memory-units",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-modern-history",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-ms-office",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-muhavare",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-networking",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-one-word-substitution",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-parliament",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-percentage",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-phulkari",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-prepositions",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-profit-and-loss",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-punjab-gk",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-punjabi-vyakaran",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-rajya-sabha",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-ramsar-sites",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-rivers-of-punjab",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-rs-aggarwal",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-samas",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-sikh-empire",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-sikh-misls",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-sikh-takhts",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-speed-distance",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-subject-verb-agreement",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-time-and-work",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-trains",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-verbal-reasoning",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-vidhan-sabha",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
       "source": "/archive-tag-writs",
-      "destination": "/archives",
+      "destination": "/study",
       "statusCode": 301
     },
     {
@@ -10169,6 +10159,1616 @@
       "source": "/topic-reasoning-08%20-%20Sequencing%20-%20MCQ%20-%20EN%20-%20Part%204",
       "destination": "/topic-reasoning-08-sequencing-part-4",
       "statusCode": 301
+    },
+    {
+      "source": "/archive-category-book-reviews",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-computer",
+      "destination": "/study-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-culture-of-punjab",
+      "destination": "/study-culture-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-economy",
+      "destination": "/study-economy",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-economy-of-punjab",
+      "destination": "/study-economy-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-english",
+      "destination": "/study-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-geography-of-punjab",
+      "destination": "/study-geography-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-history",
+      "destination": "/study-history",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-history-of-punjab",
+      "destination": "/study-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-mistakes",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-motivation",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-polity",
+      "destination": "/study-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-preparation-experience",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-preparation-strategy",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-punjabi",
+      "destination": "/study",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-quantitative-aptitude",
+      "destination": "/study-quant",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-reasoning",
+      "destination": "/study-reasoning",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-strategy-articles",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-study-plans",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-category-time-management",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-1-7-30-rule",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-2026",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-accountancy",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-accounting",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-after-12th",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-agriculture",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-agriculture-department",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-aircraft-maintenance",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-anganwadi-supervisor",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-animal-husbandry",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-assistant-sub-inspector",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-aviation",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-b-ed",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-beginner-guide",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-bijli-saz",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-building-inspector",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-chandigarh-police",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-chemistry",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-chowkidar",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-civil",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-civil-judge",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-civil-services",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-clerk",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-clerk-accounts",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-clerk-it",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-clerk-legal",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-commerce",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-computer-science",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-consistency",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-constable",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-cooperative-inspector",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-copy-holder",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-craft-instructor",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-current-affairs",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-dairy",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-dairy-development-inspector",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-data-entry-operator",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-deo",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-deputy-ranger",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-descriptive-exam",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-diet",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-diploma",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-discipline",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-district-treasurer",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-doubt-session",
+      "destination": "/study",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-draftsman",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-driver",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-driving-licence",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-education-recruitment-board",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-electrical",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-electrical-engineering",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-electrician",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-eligibility",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-ett",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-exam-motivation",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-exam-pattern",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-exam-strategy",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-excise-and-taxation-inspector",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-excise-inspector",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-failure",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-finance-department",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-fire-services",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-fireman",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-fitness",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-forest-department",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-forest-guard",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-forester",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-functional-manager",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-government-exams",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-government-job",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-gram-sewak",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-group-b",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-group-c",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-group-d",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-gym",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-head-draftsman",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-health",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-high-court-clerk",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-horticulture-supervisor",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-hostel-superintendent",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-ias",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-icds",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-industries-and-commerce",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-information-technology",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-inspector-cooperative-societies",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-intelligence-cadre",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-investigation-cadre",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-ips",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-iti",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-iti-instructor",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-jail-warder",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-judiciary",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-junior-auditor",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-junior-draftsman",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-junior-technician",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-lab-assistant",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-lab-attendant",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-laboratory",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-laboratory-assistant",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-labour-department",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-labour-inspector",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-last-3-months",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-law",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-librarian",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-library-science",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-line-superintendent",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-live-session",
+      "destination": "/study",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-llb",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-local-government",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-master-cadre",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-mathematics",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-matron",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-mechanical",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-memory",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-mindset",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-mock-tests",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-monthly-magazine",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-mother-tongue",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-naib-tehsildar",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-negative-people",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-panchayat-secretary",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-panchayati-raj",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-pcs-judicial",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-personal-assistant",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-physical-education",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-physical-test",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-ppsc",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-precis-writing",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-preparation-mistakes",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-preparation-strategy",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-previous-year-papers",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-primary-teacher",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-printing-and-stationery",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-proof-reader",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-psssb",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-psssb-clerk",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-pstet",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-pti",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-puda",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-and-haryana-high-court",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-civil-services",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-government-jobs",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-history",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-patwari",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-pcs",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-police",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-police-asi",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-police-constable",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-police-head-constable",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-police-physical",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-police-recruitment-2027",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-police-si",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-tet",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjabi-steno",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-pyq",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-restorer",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-revenue-department",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-revenue-patwari",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-revision",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-roadmap",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-rural-development",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-school-librarian",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-school-teacher",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-science",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-senior-assistant",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-senior-assistant-accounts",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-senior-assistant-it",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-senior-technical-assistant",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-sevadar",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-sitting-time",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-sleep",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-social-media",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-social-security-women-and-child",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-statistics",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-steno-typist",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-stenography",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-study-hours",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-study-plan",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-study-routine",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-study-timetable",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-study-with-job",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-sub-inspector",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-surveying",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-surveyor",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-syllabus",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-teacher-eligibility-test",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-technical-assistant",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-technical-education",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-technical-officer",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-technician",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-time-management",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-typing-test",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-upsc",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-ut-chandigarh",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-vdo",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-veterinary-inspector",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-village-development-organiser",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-water-resources",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/archives",
+      "destination": "/study",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles",
+      "destination": "/study",
+      "statusCode": 301
+    },
+    {
+      "source": "/books",
+      "destination": "/rank-2-blueprint",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-gk-ancient-history",
+      "destination": "/study-history",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-gk-geography-environment",
+      "destination": "/study-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-gk-history",
+      "destination": "/study-history",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-gk-medieval-history",
+      "destination": "/study-history",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-gk-others",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-gk-punjab-gk",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-07-karak-case",
+      "destination": "/material-punjabi-grammar-karak-case-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-08-parnaanv-pronoun",
+      "destination": "/material-punjabi-grammar-parnanv-pronoun-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-09-visheshan-adjective",
+      "destination": "/material-punjabi-grammar-visheshan-adjective-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-10-kiriya-visheshan-adverb",
+      "destination": "/material-punjabi-grammar-kiriya-visheshan-adverb-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-11-sambandhak-postposition",
+      "destination": "/material-punjabi-grammar-sambandhak-preposition-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-12-yojak-conjunction",
+      "destination": "/material-punjabi-grammar-yojak-conjunction-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-13-vismik-interjection",
+      "destination": "/material-punjabi-grammar-vismik-interjection-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-14-samas-compound-words",
+      "destination": "/material-punjabi-grammar-samas-compound-words-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-15-vaak-bodh-sentence",
+      "destination": "/material-punjabi-grammar-vak-bodh-sentence-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-16-shudh-ashudh-spelling",
+      "destination": "/material-punjabi-grammar-shudh-ashudh-correct-usage-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-17-muhavare-idioms",
+      "destination": "/material-punjabi-grammar-muhavre-idioms-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-18-samanarthak-virodhi-shabad",
+      "destination": "/material-punjabi-grammar-samanarthak-virodhi-shabad-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-19-akhaan-proverbs",
+      "destination": "/material-punjabi-grammar-akhan-proverbs-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-20-english-to-punjabi-translation",
+      "destination": "/material-punjabi-grammar-english-to-punjabi-translation-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-punjabi-21-shabad-badal-one-word-substitution",
+      "destination": "/material-punjabi-grammar-shabad-badal-one-word-substitution-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-ancient-history",
+      "destination": "/study-history",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-awards",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-biology",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-books-authors",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-chemistry",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-computer",
+      "destination": "/subject-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-constitution",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-current-affairs",
+      "destination": "/subject-current-affairs",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-directive-principles",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-economy",
+      "destination": "/category-gk-economy",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-emergency-provisions",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-english",
+      "destination": "/subject-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-environment",
+      "destination": "/study-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-fundamental-duties",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-fundamental-rights",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-geography",
+      "destination": "/study-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-important-days",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-indian-history",
+      "destination": "/study-history",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-indian-polity",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-judiciary",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-local-government",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-medieval-history",
+      "destination": "/study-history",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-modern-history",
+      "destination": "/category-gk-modern-history",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-panchayati-raj",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-parliament",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-physics",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-president",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-prime-minister",
+      "destination": "/category-gk-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-punjab-art",
+      "destination": "/category-gk-culture-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-punjab-culture",
+      "destination": "/category-gk-culture-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-punjab-current-affairs",
+      "destination": "/subject-current-affairs",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-punjab-geography",
+      "destination": "/category-gk-geography-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-punjab-history",
+      "destination": "/category-gk-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-punjabi",
+      "destination": "/subject-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-reasoning",
+      "destination": "/subject-reasoning",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-science",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-sports",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/cluster-static-gk",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/current-affairs-preparation",
+      "destination": "/current-affairs",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-banking",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-capf",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-clerk",
+      "destination": "/exams/psssb-clerk",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-excise-inspector",
+      "destination": "/exams/psssb-excise-inspector",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-food-supply-inspector",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-forest-guard",
+      "destination": "/exams/psssb-forest-guard",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-lab-attendant",
+      "destination": "/exams/psssb-lab-attendant",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-naib-tehsildar",
+      "destination": "/exams/punjab-naib-tehsildar",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-patwari",
+      "destination": "/exams/punjab-patwari",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-ppsc-posts",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-pspcl-jobs",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-psssb",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-punjab-pcs",
+      "destination": "/exams/punjab-pcs",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-punjab-police",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-punjab-police-asi",
+      "destination": "/exams/punjab-police-sub-inspector",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-punjab-police-constable",
+      "destination": "/exams/punjab-police-constable",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-punjab-police-driver",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-punjab-police-head-constable",
+      "destination": "/exams/punjab-police-head-constable",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-punjab-police-intelligence-assistant",
+      "destination": "/exams/punjab-police-intelligence-constable",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-punjab-police-it-cadre",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-punjab-police-jail-warder",
+      "destination": "/exams/psssb-jail-warder",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-punjab-police-sub-inspector",
+      "destination": "/exams/punjab-police-sub-inspector",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-punjab-police-wireless-operator",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-railways",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-revenue-officer",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-senior-assistant",
+      "destination": "/exams/psssb-senior-assistant",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-ssc",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-upsc",
+      "destination": "/exams/upsc-cse",
+      "statusCode": 301
+    },
+    {
+      "source": "/expected-mcqs",
+      "destination": "/practice",
+      "statusCode": 301
+    },
+    {
+      "source": "/live-sessions",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/expected-mcqs",
+      "destination": "/practice",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/session-sunday-live-doubt-session-2026-10-04",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/previous-year-questions",
+      "destination": "/pyq",
+      "statusCode": 301
+    },
+    {
+      "source": "/punjab-exams",
+      "destination": "/exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/punjab-gk-study-guide",
+      "destination": "/study-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/punjab-police-exam-preparation",
+      "destination": "/exams/punjab-police-constable",
+      "statusCode": 301
+    },
+    {
+      "source": "/reasoning-quant-preparation",
+      "destination": "/study-reasoning",
+      "statusCode": 301
+    },
+    {
+      "source": "/revision",
+      "destination": "/practice",
+      "statusCode": 301
+    },
+    {
+      "source": "/session-sunday-live-doubt-session-2026-10-04",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/study-material",
+      "destination": "/study",
+      "statusCode": 301
+    },
+    {
+      "source": "/subject",
+      "destination": "/practice",
+      "statusCode": 301
     }
   ],
   "headers": [
@@ -10240,7 +11840,7 @@
       ]
     },
     {
-      "source": "/(index|subject|quiz|result|mock|bookmarks|leaderboard|progress|about|contact|privacy|terms|articles|punjab-police-exam-preparation|punjab-gk-study-guide|current-affairs-preparation|reasoning-quant-preparation)",
+      "source": "/(index|quiz|result|mock|bookmarks|leaderboard|progress|about|contact|privacy|terms)",
       "headers": [
         {
           "key": "Cache-Control",

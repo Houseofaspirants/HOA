@@ -114,4 +114,4 @@
 - ਮਿਸ਼ਰਿਤ ਵਾਕ ਦਾ ਅਧੀਨ ਉਪਵਾਕ ਇਕੱਲਾ ਅਧੂਰਾ ਹੁੰਦਾ ਹੈ।
 - ਵਾਕ ਬਦਲਦੇ ਸਮੇਂ ਅਰਥ ਉਹੀ ਰਹਿਣਾ ਚਾਹੀਦਾ ਹੈ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਵਾਕ ਬੋਧ MCQ ਟੈਸਟ](/category-punjabi-15-vaak-bodh-sentence) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਸਮਾਸ ਰਚਨਾ](/material-punjabi-grammar-samas-compound-words-notes)। ਅਗਲਾ: [ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ](/material-punjabi-grammar-shudh-ashudh-correct-usage-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਸਮਾਸ ਰਚਨਾ](/material-punjabi-grammar-samas-compound-words-notes)। ਅਗਲਾ: [ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ](/material-punjabi-grammar-shudh-ashudh-correct-usage-notes)।

@@ -16,7 +16,7 @@ seoTitle: ਪੰਜਾਬ ਆਬਕਾਰੀ ਇੰਸਪੈਕਟਰ 2027 - ਸ
 keywords: [ਆਬਕਾਰੀ ਇੰਸਪੈਕਟਰ ਭਰਤੀ 2027, ਆਬਕਾਰੀ ਇੰਸਪੈਕਟਰ ਭਰਤੀ ਪੰਜਾਬ, ਆਬਕਾਰੀ ਅਤੇ ਕਰ ਇੰਸਪੈਕਟਰ, PSSSB ਆਬਕਾਰੀ ਇੰਸਪੈਕਟਰ ਸਿਲੇਬਸ, ਆਬਕਾਰੀ ਇੰਸਪੈਕਟਰ ਪੇਪਰ ਪੈਟਰਨ, psssb excise inspector, punjab excise inspector recruitment 2026, psssb excise inspector syllabus, psssb eti 197 posts]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exam-excise-inspector.html, exams/punjab-patwari.html, current-affairs.html]
+relatedContent: [exams/punjab-patwari.html, current-affairs.html]
 faq:
   - q: PSSSB ਆਬਕਾਰੀ ਅਤੇ ਕਰ ਇੰਸਪੈਕਟਰ ਲਈ ਯੋਗਤਾ ਕੀ ਹੈ?
     a: ਕਿਸੇ ਵੀ ਵਿਸ਼ੇ ਵਿੱਚ ਗ੍ਰੈਜੂਏਸ਼ਨ, 120 ਘੰਟੇ ਦਾ ਕੰਪਿਊਟਰ ਕੋਰਸ (ਜਾਂ DOEACC 'O' Level ਦੇ ਬਰਾਬਰ), ਅਤੇ ਮੈਟ੍ਰਿਕ ਵਿੱਚ ਪੰਜਾਬੀ।
@@ -153,7 +153,7 @@ OMR ਸ਼ੀਟ 'ਤੇ **2 ਘੰਟੇ 30 ਮਿੰਟ ਦਾ ਇੱਕ MCQ �
 - [ਆਬਕਾਰੀ ਇੰਸਪੈਕਟਰ ਦੇ ਪਿਛਲੇ ਪੇਪਰ](pyq/psssb-excise-taxation-inspector/index.html)
 - [PSSSB, PPSC ਅਤੇ ਪੰਜਾਬ ਪੁਲਿਸ ਦੇ ਸਾਰੇ ਪੇਪਰ](pyq.html)
 - [Fundamentals of Computers](topic-computer-01-fundamentals-of-computers-part1.html)
-- [MS Word Part 1](subject.html?subject=computer)
+- [MS Word Part 1](subject-computer)
 - [Basic Concepts of Economy](quiz-gk-basic-concepts-of-economy-part-1.html)
 
 ## Official notification download ਕਰੋ

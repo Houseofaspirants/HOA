@@ -358,7 +358,7 @@ const HOA = (() => {
       "ਪੰਜਾਬ ਦੀਆਂ ਮੁਕਾਬਲਾ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਬਣਾਇਆ ਗਿਆ",
     "Choose a subject, master a topic": "ਵਿਸ਼ਾ ਚੁਣੋ, ਟੌਪਿਕ ਮਾਸਟਰ ਕਰੋ",
     "Freshly published practice sets": "ਨਵੇਂ ਪ੍ਰਕਾਸ਼ਿਤ ਅਭਿਆਸ ਸੈੱਟ",
-    "Prepare smarter with guides": "ਗਾਈਡਾਂ ਨਾਲ ਹੋਸ਼ਿਆਰ ਬਣੋ",
+    "Chapter notes by subject": "ਵਿਸ਼ੇ ਅਨੁਸਾਰ ਅਧਿਆਇ ਦੇ ਨੋਟਸ",
     "Learn from Someone Who Cleared the Exam":
       "ਉਸ ਵਿਅਕਤੀ ਤੋਂ ਸਿੱਖੋ ਜਿਸਨੇ ਪ੍ਰੀਖਿਆ ਪਾਸ ਕੀਤੀ",
     "Everything you get after joining": "ਸ਼ਾਮਲ ਹੋਣ ਉੱਤੇ ਕੀ ਕੁਝ ਮਿਲਦਾ ਹੈ",
@@ -368,8 +368,8 @@ const HOA = (() => {
       "ਵਿਸ਼ਾ ਚੁਣੋ, ਟੌਪਿਕ ਚੁਣੋ, ਅਭਿਆਸ ਸ਼ੁਰੂ ਕਰੋ।",
     "A fresh mixed challenge every single day.":
       "ਹਰ ਰੋਜ਼ ਨਵੀਂ ਮਿਕਸਡ ਚੁਣੌਤੀ।",
-    "Guides, study plans and revision strategy.":
-      "ਗਾਈਡਾਂ, ਅਧਿਐਨ ਯੋਜਨਾਵਾਂ ਅਤੇ ਰਿਵਿਜ਼ਨ ਰਣਨੀਤੀ।",
+    "Chapter-wise notes in Punjabi and English.":
+      "ਪੰਜਾਬੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ।",
     "See how your scores rank against other aspirants.":
       "ਵੇਖੋ ਤੁਹਾਡੇ ਸਕੋਰ ਹੋਰ ਅਸਪਿਰੈਂਟਾਂ ਨਾਲ ਕਿੱਥੇ ਹਨ।",
     "Daily MCQs, PDFs, current affairs and recruitment alerts.":
@@ -568,16 +568,15 @@ const HOA = (() => {
   /** Clean, indexable URL of a subject or category hub: its generated landing
    *  page (subject.landing / category.landing in data/index.json, written by
    *  scripts/build_landing_pages.py). Internal links go there rather than to
-   *  the subject?subject= app view, which canonicalises onto the same page, so
-   *  every link Google follows lands on the URL it indexes. No landing page
-   *  yet → the app view, exactly as before.
+   *  a query-string view, so every link Google follows lands on the URL it
+   *  indexes. No landing page yet → the MCQs page.
    *  @param {{id: string, landing?: string}} subj
    *  @param {{id: string, landing?: string}} [cat] */
   function hubHref(subj, cat) {
     const landing = cat ? cat.landing : subj.landing;
     if (landing) return landing.replace(/^\//, "");
-    const q = `subject?subject=${encodeURIComponent(subj.id)}`;
-    return cat ? `${q}&category=${encodeURIComponent(cat.id)}` : q;
+    // An empty category has no page: its subject's page stands in.
+    return cat ? hubHref(subj) : "practice";
   }
 
   /** Where a link to one MCQ set goes: its static quiz page (quiz-<s>-<t>,
@@ -646,9 +645,8 @@ const HOA = (() => {
    * the navigation. Only the generated blocks are touched; the hand-authored
    * Practice menu is marked and left alone. */
   const SHELF_DEMOTED = [
-    "expected-mcqs.html",
-    "previous-year-questions.html",
-    "book-recommendations.html",
+    "practice.html",
+    "pyq.html",
   ];
   /* SYSTEM SEPARATION -------------------------------------------------------
    * The five systems each own a door now — Study, Practice, Previous Year
@@ -658,9 +656,7 @@ const HOA = (() => {
    * into one list. Dropped from the STUDY menu only: the footer keeps every one
    * of them, so nothing becomes unreachable and no link is orphaned. */
   const STUDY_MENU_DEMOTED = [
-    "current-affairs.html", "magazine.html", "archives.html",
-    "live-sessions.html", "daily-practice.html", "success-stories.html",
-    "recruitment.html", "news.html", "announcements.html",
+    "current-affairs.html", "recruitment.html", "blogs.html",
   ];
   const MENU_DEMOTED = SHELF_DEMOTED.concat(STUDY_MENU_DEMOTED);
 
@@ -973,13 +969,8 @@ const HOA = (() => {
                    the de-duplication below never sees them. -->
               <template data-study-material-col>
                 <!-- HOA-NAV:menu -->
-                <a data-nav="notes" href="study-material"><span data-i18n="Study Material">Study Material</span></a>
                 <a data-nav="ca" href="current-affairs"><span data-i18n="Monthly Current Affairs">Monthly Current Affairs</span></a>
-                <a data-nav="sessions" href="live-sessions"><span data-i18n="Live Sessions">Live Sessions</span></a>
-                <a data-nav="expected-mcqs" href="expected-mcqs"><span data-i18n="Expected MCQs">Expected MCQs</span></a>
-                <a data-nav="previous-year-questions" href="previous-year-questions"><span data-i18n="Previous Year Questions">Previous Year Questions</span></a>
                 <a data-nav="blogs" href="blogs"><span data-i18n="Topper's Diary">Topper's Diary</span></a>
-                <a data-nav="archives" href="archives"><span data-i18n="Archives">Archives</span></a>
                 <!-- /HOA-NAV:menu -->
               </template>
             </div>
@@ -1010,7 +1001,6 @@ const HOA = (() => {
               <div class="nav-col">
                 <span class="nav-col-head" data-i18n="Tests">Tests</span>
                 <a href="quiz?mode=daily"><span class="nav-ico" aria-hidden="true">⚡</span> <span data-i18n="Daily Expected MCQs">Daily Expected MCQs</span></a>
-                <a href="revision"><span class="nav-ico" aria-hidden="true">🔁</span> <span data-i18n="Revision Tests">Revision Tests</span></a>
                 <a href="bookmarks"><span class="nav-ico" aria-hidden="true">🔖</span> <span data-i18n="Bookmarks">Bookmarks</span></a>
                 <a data-nav="progress" href="progress"><span class="nav-ico" aria-hidden="true">📈</span> <span data-i18n="My Progress">My Progress</span></a>
                 <a href="leaderboard"><span class="nav-ico" aria-hidden="true">🏆</span> <span data-i18n="Leaderboard">Leaderboard</span></a>
@@ -1164,8 +1154,6 @@ const HOA = (() => {
     <div data-mm-study>
       <!-- HOA-NAV:drawer -->
       <a class="mm-link" data-nav="ca" href="current-affairs"><span class="mm-emoji">🗞️</span> <span data-i18n="Monthly Current Affairs">Monthly Current Affairs</span></a>
-      <a class="mm-link" data-nav="sessions" href="live-sessions"><span class="mm-emoji">🎥</span> <span data-i18n="Live Sessions">Live Sessions</span></a>
-      <a class="mm-link" data-nav="expected-mcqs" href="expected-mcqs"><span class="mm-emoji">🧠</span> <span data-i18n="Expected MCQs">Expected MCQs</span></a>
       <!-- /HOA-NAV:drawer -->
     </div>
 
@@ -1246,12 +1234,10 @@ const HOA = (() => {
 
         <div class="footer-col">
           <h2 data-i18n="MCQs &amp; Tests">MCQs &amp; Tests</h2>
-          <a href="punjab-exams" data-i18n="Punjab Exams">Punjab Exams</a>
           <a href="quiz?mode=daily" data-i18n="Daily Expected MCQs">Daily Expected MCQs</a>
-          <a href="expected-mcqs" data-i18n="Expected MCQs">Expected MCQs</a>
+          <a href="practice" data-i18n="Expected MCQs">Expected MCQs</a>
           <a href="mock" data-i18n="Mock Tests">Mock Tests</a>
           <a href="pyq" data-i18n="Previous Year Questions">Previous Year Questions</a>
-          <a href="revision" data-i18n="Revision Tests">Revision Tests</a>
           <a href="bookmarks" data-i18n="Bookmarks">Bookmarks</a>
           <a href="progress" data-i18n="My Progress">My Progress</a>
           <a href="leaderboard" data-i18n="Leaderboard">Leaderboard</a>
@@ -1260,7 +1246,6 @@ const HOA = (() => {
         <div class="footer-col">
           <h2 data-i18n="Subjects">Subjects</h2>
           <a data-i18n="All Subjects" href="./#subjects">All Subjects</a>
-          <a href="category-gk-punjab-gk"><span aria-hidden="true">📌</span> <span data-i18n="Punjab GK">Punjab GK</span></a>
           ${SUBJECT_LINKS.map(
             ([id, , name]) => `<a href="subject-${id}">${name}</a>`
           ).join("")}
@@ -1268,20 +1253,16 @@ const HOA = (() => {
 
         <div class="footer-col">
           <h2 data-i18n="Study">Study</h2>
+          <a href="study" data-i18n="Study Notes">Study Notes</a>
           <!-- HOA-NAV:footer -->
-          <a href="study-material" data-i18n="Study Material">Study Material</a>
           <a href="current-affairs" data-i18n="Monthly Current Affairs">Monthly Current Affairs</a>
           <a href="exams" data-i18n="Exams">Exams</a>
-          <a href="live-sessions" data-i18n="Live Sessions">Live Sessions</a>
           <a href="recruitment" data-i18n="Recruitment">Recruitment</a>
-          <a href="expected-mcqs" data-i18n="Expected MCQs">Expected MCQs</a>
-          <a href="previous-year-questions" data-i18n="Previous Year Questions">Previous Year Questions</a>
           <a href="blogs" data-i18n="Topper's Diary">Topper's Diary</a>
-          <a href="archives" data-i18n="Archives">Archives</a>
           <a href="search" data-i18n="Search">Search</a>
           <a href="author-gurpreet-singh" data-i18n="Gurpreet Singh">Gurpreet Singh</a>
           <!-- /HOA-NAV:footer -->
-          <a href="articles" data-i18n="Study Guides">Study Guides</a>
+          <a href="rank-2-blueprint" data-i18n="Rank 2 Blueprint">Rank 2 Blueprint</a>
         </div>
 
         <div class="footer-col">
@@ -1431,9 +1412,9 @@ const HOA = (() => {
     keys.forEach((k) =>
       document.querySelectorAll(`[data-nav="${k}"], [data-nav-subject="${k}"]`).forEach(mark)
     );
-    // Bottom tab bar: "Subjects" is the MCQ side (practice.html → subject.html
-    // → quiz), "Notes" is the reading side (study.html → notes and PDFs).
-    const tab = ["practice", "subject", "quiz", "mock", "revision", "expected-mcqs"].includes(page)
+    // Bottom tab bar: "Subjects" is the MCQ side (practice.html → a subject
+    // page → quiz), "Notes" is the reading side (study.html → notes and PDFs).
+    const tab = ["practice", "quiz", "mock"].includes(page)
       ? "mcq"
       : ["study", "notes"].includes(page) || page.startsWith("material-")
         ? "notes" : "";
@@ -1569,16 +1550,16 @@ const HOA = (() => {
   const SEARCH_DESTINATIONS = [
     { type: "hub", label: "Study Material",
       sub: "Chapter notes and PDFs, in Punjabi and English",
-      href: "study-material.html", icon: "📝" },
+      href: "study.html", icon: "📝" },
     { type: "hub", label: "Expected MCQs",
       sub: "Topic-wise expected question sets",
-      href: "expected-mcqs.html", icon: "🎯" },
+      href: "practice.html", icon: "🎯" },
     { type: "hub", label: "Mock Tests",
       sub: "Full-length timed practice papers",
       href: "mock.html", icon: "⏱️" },
     { type: "hub", label: "Previous Year Questions",
       sub: "Solved papers by exam — Punjab Police, PSSSB, SSC",
-      href: "previous-year-questions.html", icon: "📚" },
+      href: "pyq.html", icon: "📚" },
   ];
 
   /**
@@ -2779,7 +2760,6 @@ const HOA = (() => {
       },
       sub: "Doubt session with Gurpreet Singh, Punjab Police SI Rank 2 (713/800). Exam doubts, strategy, how to use this site - send your question in the channel.",
       join: "Join on Telegram",
-      more: "Session details",
       dlTitle: "Download started ✓",
       dlSub: "Doubt in this paper or topic? Ask it LIVE on Sunday 8 PM.",
       close: "Close",
@@ -2794,7 +2774,6 @@ const HOA = (() => {
       },
       sub: "ਗੁਰਪ੍ਰੀਤ ਸਿੰਘ (ਪੰਜਾਬ ਪੁਲਿਸ SI ਰੈਂਕ 2, 713/800) ਨਾਲ doubt session। ਪੇਪਰ ਦੇ doubts, ਰਣਨੀਤੀ, ਵੈੱਬਸਾਈਟ ਕਿਵੇਂ ਵਰਤਣੀ ਹੈ - ਆਪਣਾ ਸਵਾਲ channel ਵਿੱਚ ਭੇਜੋ।",
       join: "Telegram 'ਤੇ ਜੁੜੋ",
-      more: "Session ਬਾਰੇ",
       dlTitle: "Download ਸ਼ੁਰੂ ✓",
       dlSub: "ਇਸ ਪੇਪਰ ਜਾਂ ਵਿਸ਼ੇ ਵਿੱਚ doubt ਹੈ? ਐਤਵਾਰ ਰਾਤ 8 ਵਜੇ LIVE ਪੁੱਛੋ।",
       close: "ਬੰਦ ਕਰੋ",
@@ -2822,14 +2801,13 @@ const HOA = (() => {
       </div>
       <div class="lc-actions">
         <a class="btn btn-telegram" href="${TG_URL}" target="_blank" rel="noopener" data-telegram data-lc="join"></a>
-        <a class="btn btn-soft" href="live-sessions" data-lc="more"></a>
       </div>`;
 
     const paint = () => {
       const c = LIVE_CARD_COPY[liveLang()];
       const state = liveState();
       /** @type {Record<string, string>} */
-      const map = { eyebrow: c.eyebrow, title: c.title[state], sub: c.sub, join: c.join + " →", more: c.more };
+      const map = { eyebrow: c.eyebrow, title: c.title[state], sub: c.sub, join: c.join + " →" };
       card.querySelectorAll("[data-lc]").forEach((el) => {
         const v = map[el.getAttribute("data-lc") || ""];
         if (v && el.textContent !== v) el.textContent = v;
@@ -2883,7 +2861,7 @@ const HOA = (() => {
 
   async function initMyExam() {
     const home = document.querySelector("[data-my-exam]");
-    const examPage = /\/exam-([a-z0-9-]+)(\.html)?$/.exec(location.pathname);
+    const examPage = /\/exams\/([a-z0-9-]+)(\.html)?$/.exec(location.pathname);
     if (!home && !examPage) return;
     const [exams, hubs] = await Promise.all([
       loadExams(),
@@ -2918,7 +2896,7 @@ const HOA = (() => {
           if (st && hubByGuide[st]) links.push([hubByGuide[st], "📘 " + T.syl]);
           const pq = (e.pyq || [])[0];
           if (pq) links.push([`pyq/${pq}/index.html`, "📄 " + T.pyq]);
-          links.push([`exam-${e.id}.html`, "🧠 " + T.quiz]);
+          links.push(["practice.html", "🧠 " + T.quiz]);
           body.innerHTML = `
             <span class="eyebrow">${esc(T.mine)}</span>
             <h2 id="myExamTitle" style="margin:4px 0 12px">${esc(e.name)}</h2>
@@ -2937,7 +2915,7 @@ const HOA = (() => {
             <p class="muted" style="margin:0 0 12px">${esc(T.hint)}</p>
             <div class="chip-wrap">
               ${picks.map((x) => `<button type="button" class="chip-filter" data-pick="${esc(x.id)}">${esc(x.name)}</button>`).join("")}
-              <a class="chip-filter" href="punjab-exams">${esc(T.other)}</a>
+              <a class="chip-filter" href="exams">${esc(T.other)}</a>
             </div>`;
           body.querySelectorAll("[data-pick]").forEach((b) =>
             b.addEventListener("click", () => { choose(b.getAttribute("data-pick") || ""); render(); }));
@@ -2947,8 +2925,11 @@ const HOA = (() => {
       render();
     }
 
-    if (examPage && byId[examPage[1]]) {
-      const id = examPage[1];
+    // data/exams.json: `guide` is the slug of the exam's page (exams/<slug>).
+    const pageExam = examPage && (exams.find((e) => e.id === examPage[1] && e.guide)
+      || exams.find((e) => e.guide === examPage[1]));
+    if (pageExam) {
+      const id = pageExam.id;
       const hero = document.querySelector(".page-hero .container");
       if (!hero) return;
       const btn = document.createElement("button");
@@ -2968,8 +2949,7 @@ const HOA = (() => {
   function initLiveFloat() {
     const page = document.body.dataset.page || "";
     // Result pages carry the full card right under the score instead.
-    if (page === "home" || page === "sessions" || page === "result" || isQuizAttempt()) return;
-    if (/(^|\/)session-/.test(location.pathname)) return;
+    if (page === "home" || page === "result" || isQuizAttempt()) return;
     if (document.querySelector(".live-ribbon")) return;
     try { if (sessionStorage.getItem("hoa-live-float-off") === "1") return; } catch (e) {}
 

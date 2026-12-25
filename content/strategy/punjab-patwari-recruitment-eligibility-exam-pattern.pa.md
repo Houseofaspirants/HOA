@@ -16,7 +16,7 @@ seoTitle: ਪੰਜਾਬ ਪਟਵਾਰੀ ਭਰਤੀ 2027 - ਯੋਗਤਾ
 keywords: [ਪਟਵਾਰੀ ਭਰਤੀ 2027, ਪੰਜਾਬ ਪਟਵਾਰੀ ਭਰਤੀ 2026, ਪਟਵਾਰੀ ਭਰਤੀ ਪੰਜਾਬ, ਪੰਜਾਬ ਪਟਵਾਰੀ ਯੋਗਤਾ, ਪੰਜਾਬ ਪਟਵਾਰੀ ਪੇਪਰ ਪੈਟਰਨ, ਪੰਜਾਬ ਪਟਵਾਰੀ ਸਿਲੇਬਸ, punjab patwari recruitment 2026, punjab patwari bharti 2026, punjab patwari eligibility, punjab patwari exam pattern]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exam-patwari.html, exams/punjab-police-constable.html, current-affairs.html]
+relatedContent: [exams/punjab-police-constable.html, current-affairs.html]
 faq:
   - q: ਪੰਜਾਬ ਪਟਵਾਰੀ ਲਈ ਯੋਗਤਾ ਕੀ ਹੈ?
     a: ਕਿਸੇ ਵੀ ਵਿਸ਼ੇ ਵਿੱਚ ਗ੍ਰੈਜੂਏਸ਼ਨ, 120 ਘੰਟੇ ਦਾ ਕੰਪਿਊਟਰ ਕੋਰਸ (ਜਾਂ DOEACC ਦਾ 'O' Level ਸਰਟੀਫਿਕੇਟ), ਅਤੇ ਮੈਟ੍ਰਿਕ ਵਿੱਚ ਪੰਜਾਬੀ ਵਿਸ਼ਾ।
@@ -144,10 +144,10 @@ Notification ਵਿੱਚ ਲਿਖਿਆ ਸੀ ਕਿ ਪੂਰਾ ਸਿਲ�
 
 - [ਪੰਜਾਬ ਪਟਵਾਰੀ ਮੌਕ ਟੈਸਟ](mock?exam=psssb-patwari)
 - [ਪੰਜਾਬ ਪਟਵਾਰੀ ਦੇ ਪਿਛਲੇ ਪੇਪਰ](pyq/psssb-patwari/index.html)
-- [ਪੰਜਾਬ ਜੀਕੇ ਅਭਿਆਸ](category-gk-punjab-gk.html)
+- [ਪੰਜਾਬ ਜੀਕੇ ਅਭਿਆਸ](subject-gk)
 - [ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਕਰਤੱਵ](material-chapter-05-dpsp-and-fundamental-duties.html)
 - [ਕੰਪਿਊਟਰ ਦੀਆਂ ਮੁੱਢਲੀਆਂ ਗੱਲਾਂ](topic-computer-01-fundamentals-of-computers-part1.html)
-- [MS Word ਭਾਗ 1](subject.html?subject=computer)
+- [MS Word ਭਾਗ 1](subject-computer)
 - [PSSSB, PPSC ਅਤੇ ਪੰਜਾਬ ਪੁਲਿਸ ਦੇ ਸਾਰੇ ਪੇਪਰ](pyq.html)
 
 ## Official notification download ਕਰੋ

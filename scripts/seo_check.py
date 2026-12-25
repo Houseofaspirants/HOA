@@ -93,7 +93,7 @@ try:
 except Exception:  # pragma: no cover
     THIN_PAGES = set()
 NOINDEX_PAGES |= THIN_PAGES
-# generated index pages the content builder flags noindex (thin archives)
+# generated index pages the content builder flags noindex
 try:
     NOINDEX_PAGES |= {p.get("file") for p in json.loads(
         read_audit_source(ROOT / "data" / "content-manifest.json", encoding="utf-8")
@@ -114,29 +114,15 @@ try:
     ).get("items", []) if i.get("canonical")}
 except (OSError, ValueError):
     COPY_PAGES = {}
-# Exam guide slug (content/strategy/<slug>.md, as data/exams.json names it) ->
-# the exam page it publishes as (exams/<exam>.html, scripts/exam_hubs.py).
-try:
-    GUIDE_FILES = {str(x["guide"]): str(x["file"]) for x in json.loads(
-        (ROOT / "data" / "exam-hubs.json").read_text(encoding="utf-8")
-    ).get("exams", [])}
-except (OSError, ValueError):
-    GUIDE_FILES = {}
 PAGES = [
-    "index.html", "subject.html", "quiz.html", "mock.html", "leaderboard.html",
+    "index.html", "quiz.html", "mock.html", "leaderboard.html",
     "bookmarks.html", "progress.html", "result.html", "about.html",
     "contact.html", "privacy.html", "terms.html", "editorial-policy.html",
     "404.html",
-    # Exam index (target: Punjab Government competitive exams)
-    "punjab-exams.html",
     # AEO hub: site-wide Q&A for answer engines
     "faq.html",
-    # Study-guides hub + registered articles (data/articles.json)
-    "articles.html", "punjab-police-exam-preparation.html",
-    "punjab-gk-study-guide.html", "current-affairs-preparation.html",
-    "reasoning-quant-preparation.html",
-    # Practice + shelf destinations (hand-written, config-driven content)
-    "books.html", "revision.html", "pyq.html",
+    # Previous year papers (hand-written, config-driven content)
+    "pyq.html",
     # Learning-first module roots: five systems, each with one entry point.
     "study.html", "practice.html", "rank-2-blueprint.html",
 ]
@@ -152,8 +138,6 @@ PAIR_LABEL = {
     ("subject", "topic"): "Subject → Topic",
     ("topic", "quiz"): "Topic → Test",
     ("quiz", "subject"): "Test → Subject",
-    ("exam", "subject"): "Exam → Subject",
-    ("exam", "topic"): "Exam → Topic",
 }
 landing_pages = []          # ordered records from the manifest
 landing_files = set()       # generated .html filenames
@@ -221,7 +205,6 @@ else:
     except json.JSONDecodeError as e:
         errors.append(f"data/books-manifest.json: invalid JSON: {e}")
 
-ART_HUB = "articles.html"
 REQUIRED_LINKS = [
     'href="index.html"', 'href="index.html#subjects"',
     'href="quiz.html?mode=daily"', 'href="mock.html"',
@@ -651,7 +634,7 @@ core = read_audit_source(ROOT / "assets/js/core.js", encoding="utf-8")
 # The Previous Year Questions collection publishes nested pages under pyq/.
 # They are deliberately not in the global chrome - the hub is what lists them,
 # so this is the file their link coverage is proved against.
-PYQ_HUB = "previous-year-questions.html"
+PYQ_HUB = "pyq.html"
 pyq_hub_src = (read_audit_source(ROOT / PYQ_HUB, encoding="utf-8")
                if (ROOT / PYQ_HUB).exists() else "")
 # The Current Affairs section is the other nested route family: its language
@@ -672,12 +655,9 @@ if '["current-affairs"' not in core and '"current-affairs"' not in core:
     errors.append("footer: Current Affairs subject missing")
 if 'href="index.html#subjects">All Subjects' not in core:
     errors.append("footer: All Subjects link must target index.html#subjects")
-if 'href="subject.html">' in core:
-    errors.append("footer: bare subject.html link (soft-404 target)")
 
 # --- runtime structured data (not present in the static HTML) --------------
-# quiz.js builds Google's Education Q&A graph and subject.js builds the
-# CollectionPage's ItemList on the client, so seo_check can only assert that
+# quiz.js builds Google's Education Q&A graph on the client, so seo_check can only assert that
 # the required pieces stay wired into those builders.
 quiz_js = read_audit_source(ROOT / "assets/js/quiz.js", encoding="utf-8")
 # Education Q&A requires the questions to be immediately visible on the page.
@@ -687,19 +667,17 @@ for marker in ('eduQuestionType: "Flashcard"', "hasPart: flashcards"):
     if marker in quiz_js:
         errors.append(f"quiz.js: runtime Quiz must not carry flashcards ({marker!r}) - "
                       f"its questions are not visible on the page")
-subj_js = read_audit_source(ROOT / "assets/js/subject.js", encoding="utf-8")
-for marker in ('"@type": "ItemList"', "`${canonical}#list`"):
-    if marker not in subj_js:
-        errors.append(f"subject.js: CollectionPage ItemList missing {marker!r}")
-
-# --- intelligent internal linking: the 13 destinations every page links to --
+# --- intelligent internal linking: the destinations every page links to --
 # Header + footer are rendered from core.js on every page, so each destination
 # must exist in that one template, and every page must mount the chrome.
 DESTINATIONS = {
     "Home": 'href="index.html"',
     "Subjects": 'href="index.html#subjects"',
     "Current Affairs": 'subject-current-affairs',
-    "Punjab GK": 'category-gk-punjab-gk',
+    "Study": 'href="study.html"',
+    "Exams": 'href="exams.html"',
+    "Recruitment": 'href="recruitment.html"',
+    "Rank 2 Blueprint": 'href="rank-2-blueprint.html"',
     "Mock Tests": 'href="mock.html"',
     "Expected MCQs": ">Expected MCQs<",
     "Previous Year Questions": ">Previous Year Questions<",
@@ -723,8 +701,6 @@ for label, frag in DESTINATIONS.items():
             and '"current-affairs"' in core):
         continue
     errors.append(f"chrome missing destination link: {label}")
-if 'href="articles.html"' not in core:
-    errors.append("chrome missing Study Guides hub link (articles.html)")
 for page in PAGES:
     html = read_audit_source(ROOT / page, encoding="utf-8")
     if "data-site-header" not in html or "data-site-footer" not in html:
@@ -765,67 +741,6 @@ for _f in sorted(NOINDEX_PAGES):
     if f"{DOMAIN}/{_f[:-5]}" in locs:
         errors.append(f"sitemap: {_f} is in data/noindex.json but listed")
 notes.append(f"sitemap: {len(locs)} URLs")
-
-# --- study guides: registry <-> pages <-> sitemap <-> hub cross-links --------
-registry = None
-try:
-    registry = json.loads(read_audit_source(ROOT / "data/articles.json", encoding="utf-8")).get("articles", [])
-except Exception as e:
-    errors.append(f"data/articles.json unreadable: {e}")
-if registry is not None:
-    if not registry:
-        errors.append("data/articles.json: no articles registered")
-    subj_ids = {s.get("id") for s in json.loads(
-        read_audit_source(ROOT / "data/subjects.json", encoding="utf-8")).get("subjects", [])}
-    hub_html = read_audit_source(ROOT / ART_HUB, encoding="utf-8") if (ROOT / ART_HUB).exists() else ""
-    if not hub_html:
-        errors.append(f"{ART_HUB}: hub page missing")
-    seen_urls, seen_titles = set(), set()
-    for a in registry or []:
-        aid = a.get("id", "?")
-        for field in ("id", "title", "url", "description", "subjects", "published", "modified"):
-            if not a.get(field):
-                errors.append(f"articles.json[{aid}]: missing {field!r}")
-        url, title = str(a.get("url", "")), str(a.get("title", ""))
-        desc = str(a.get("description", ""))
-        if url in seen_urls:
-            errors.append(f"articles.json: duplicate url {url}")
-        seen_urls.add(url)
-        if title in seen_titles:
-            errors.append(f"articles.json: duplicate title {title!r}")
-        seen_titles.add(title)
-        if len(title) > 60:
-            errors.append(f"articles.json[{aid}]: title {len(title)} chars > 60")
-        if not (140 <= len(desc) <= 160):
-            errors.append(f"articles.json[{aid}]: description {len(desc)} chars outside 140-160")
-        for sid in a.get("subjects", []):
-            if sid not in subj_ids:
-                errors.append(f"articles.json[{aid}]: unknown subject id {sid!r}")
-        if url not in {p for p in PAGES}:
-            errors.append(f"articles.json[{aid}]: url not in audited PAGES ({url})")
-        # the page file must exist and carry the registry's title/description
-        if not url.endswith(".html") or not (ROOT / url).exists():
-            errors.append(f"articles.json[{aid}]: page file missing ({url})")
-            continue
-        html = read_audit_source(ROOT / url, encoding="utf-8")
-        m = re.search(r"<title>(.*?)</title>", html, re.S)
-        page_title = html_mod.unescape(m.group(1).strip()) if m else ""
-        if page_title != title:
-            errors.append(f"{url}: <title> does not match articles.json title")
-        if html_mod.unescape(meta(html, "description")) != desc:
-            errors.append(f"{url}: meta description does not match articles.json description")
-        # hub links every guide; every guide links back to the hub
-        if hub_html and f'href="{url}"' not in hub_html:
-            errors.append(f"{ART_HUB}: missing link to {url}")
-        if 'href="articles.html"' not in html:
-            errors.append(f"{url}: missing link back to {ART_HUB}")
-        # every guide must be in the sitemap (extensionless)
-        want = DOMAIN + "/" + url[:-5] if url.endswith(".html") else ""
-        if want and want not in locs:
-            errors.append(f"sitemap: missing article URL {want}")
-    notes.append(f"study guides: {len(registry or [])} registered, hub + sitemap + metadata synced")
-if DOMAIN + "/articles" not in locs:
-    errors.append("sitemap: missing /articles hub")
 
 # --- Markdown content system: manifest <-> pages <-> sitemap <-> chrome ------
 # scripts/build_content.py is the only writer of these files. The gate checks
@@ -985,15 +900,7 @@ if CONTENT_MANIFEST.exists():
         notes.append(f"content: {len(hubs_cm)} hubs + {len(items_cm)} document "
                      f"page(s) in sync with manifest, sitemap and chrome")
 
-        # --- generated index pages (archives.html, tag/category archives,
-        #     author profiles, search) ---------------------------------------
-        # Two rules differ by page kind: the site-level index pages (archives,
-        # author profiles, search) live in the chrome footer, while a tag or
-        # category archive is reached through archives.html and through the
-        # documents that carry its tag - and only archives.html is supposed to
-        # list every document (the rest list exactly their own slice).
-        arch_src = (read_audit_source(ROOT / "archives.html", encoding="utf-8")
-                    if (ROOT / "archives.html").exists() else "")
+        # --- generated index pages (author profiles, search) ---------------------------------------
         for pg in cm.get("pages", []):
             f = pg.get("file", "")
             if not f or not (ROOT / f).exists():
@@ -1004,11 +911,7 @@ if CONTENT_MANIFEST.exists():
             if GEN_MARK not in src_pg:
                 errors.append(f"{f}: generated page edited by hand - rerun "
                               f"scripts/build_content.py")
-            tax_page = f.startswith(("archive-tag-", "archive-category-"))
-            if tax_page:
-                if f'href="{f}"' not in arch_src:
-                    errors.append(f"{f}: not linked from archives.html")
-            elif f.startswith("pyq/"):
+            if f.startswith("pyq/"):
                 # A nested collection page hangs off its own hub, never off the
                 # global chrome: the hub is the page that lists it. A paper
                 # analysis (pyq/<exam>/<paper>/) hangs off its exam's page.
@@ -1074,12 +977,6 @@ if CONTENT_MANIFEST.exists():
                 errors.append(f"sitemap: missing content index page {want_pg}")
             if canonical(src_pg) != want_pg:
                 errors.append(f"{f}: canonical {canonical(src_pg)!r} != {want_pg!r}")
-            if f == "archives.html":
-                for p in items_cm:
-                    if f'href="{p.get("file", "")}"' not in src_pg:
-                        errors.append(f"{f}: does not list document {p.get('file')}")
-                        break
-
         # --- language pairs: /slug <-> /pa/slug -----------------------------
         n_pairs = 0
         for p in items_cm:
@@ -1116,7 +1013,7 @@ if CONTENT_MANIFEST.exists():
                      f"(English at the root, Punjabi under /pa/)")
         if not items_cm:
             notes.append("content: no documents published yet - search corpus, "
-                         "RSS feed and archives are all empty but valid")
+                         "RSS feed are both empty but valid")
 
         # --- search corpus (full-site search) --------------------------------
         si_path = ROOT / "data" / "search-index.json"
@@ -1126,21 +1023,12 @@ if CONTENT_MANIFEST.exists():
             try:
                 si = json.loads(read_audit_source(si_path, encoding="utf-8"))
                 rows = si.get("items", [])
-                guide_urls = {"/" + str(g.get("url", ""))
-                              for g in (registry or []) if g.get("url")}
-                try:
-                    exam_urls = {f"/exam-{e.get('id')}.html" for e in json.loads(
-                        read_audit_source(ROOT / "data" / "exams.json", encoding="utf-8")
-                    ).get("exams", []) if e.get("id")}
-                except Exception:
-                    exam_urls = set()
                 want_urls = ({"/" + str(p.get("file", "")) for p in items_cm}
                              | {"/" + str(e.get("file", ""))
                                 for e in (pyq_data.get("exams") or [])
                                 if e.get("file")}
                              | {"/" + pg for e in (pyq_data.get("exams") or [])
-                                for pg in (e.get("analysis") or {}).get("pages", [])}
-                             | guide_urls | exam_urls)
+                                for pg in (e.get("analysis") or {}).get("pages", [])})
                 got_urls = {str(r.get("u", "")) for r in rows}
                 for u in sorted(got_urls - want_urls):
                     errors.append(f"search index: {u} is not a published page")
@@ -1211,27 +1099,6 @@ if CONTENT_MANIFEST.exists():
                     errors.append(f"{f}: no link to its profile author-{aid}.html")
         notes.append(f"bylines: {n_byline} document(s) link a registered profile, "
                      f"{len(profiled)} profile page(s) in the registry")
-
-        # Taxonomy: every tag and category in use has a page, and archives.html
-        # links it (English only - the Punjabi edition shares the same taxonomy).
-        tax = lambda v: re.sub(r"[^a-z0-9]+", "-", str(v).strip().lower()).strip("-")
-        want_tax = set()
-        for p in items_cm:
-            if p.get("lang") != "en":
-                continue
-            for t in p.get("tags") or []:
-                want_tax.add(f"archive-tag-{tax(t)}.html")
-            if p.get("category"):
-                want_tax.add(f"archive-category-{tax(p['category'])}.html")
-        arch_txt = (read_audit_source(ROOT / "archives.html", encoding="utf-8")
-                    if (ROOT / "archives.html").exists() else "")
-        for f in sorted(want_tax):
-            if f not in pages_cm:
-                errors.append(f"taxonomy: {f} not registered although a document carries it")
-            elif f'href="{f}"' not in arch_txt:
-                errors.append(f"taxonomy: {f} not linked from archives.html")
-        notes.append(f"taxonomy: {len(want_tax)} tag/category page(s) registered "
-                     f"and linked from archives.html")
 
         # Filter bar: a listing with more than one thing to pick between must
         # ship the chips (the JS and CSS halves are checked with the assets).
@@ -1377,12 +1244,6 @@ if CONTENT_MANIFEST.exists():
                    (newest(by_coll.get("magazine", [])) or {}).get("file"))
         check_feed("recruitment", bool(by_coll.get("recruitment")),
                    (newest(by_coll.get("recruitment", [])) or {}).get("file"))
-        # The sessions block states the standing weekly slot (no dated
-        # heading that goes stale), so it shows whenever any session exists
-        # and links the hub rather than one session page.
-        check_feed("sessions", bool(by_coll.get("sessions")),
-                   "live-sessions.html" if by_coll.get("sessions") else None)
-
         # current-affairs feed = newest CA documents + newest available CA sets
         try:
             idx_feed = json.loads(read_audit_source(ROOT / "data" / "index.json", encoding="utf-8"))
@@ -1553,22 +1414,6 @@ if "Disallow: /go/" not in robots_txt:
     errors.append("robots.txt: /go/ affiliate hops must be disallowed "
                   "(they are redirects, not content)")
 
-# --- related-content modules (subject pages) --------------------------------
-subj_html = read_audit_source(ROOT / "subject.html", encoding="utf-8")
-if 'id="relatedSection"' not in subj_html or 'id="relatedGrid"' not in subj_html:
-    errors.append("subject.html: related-content module placeholder missing")
-if "assets/js/related.js" not in subj_html:
-    errors.append("subject.html: related.js not loaded")
-rel_js_path = ROOT / "assets/js/related.js"
-if not rel_js_path.exists():
-    errors.append("assets/js/related.js missing")
-else:
-    rel_js = read_audit_source(rel_js_path, encoding="utf-8")
-    for frag in ("data/index.json", "data/articles.json", "HOA.hubHref("):
-        if frag not in rel_js:
-            errors.append(f"related.js: missing {frag}")
-notes.append("linking: 13 chrome destinations + related subjects/quizzes/guides modules enforced")
-
 # --- content graph + the >=5 contextual-link floor (Phase 3) ----------------
 # Two promises from the content engine, verified against the HTML that
 # actually ships: (a) no page is a dead end - five contextual internal links
@@ -1664,8 +1509,6 @@ else:
             if item.get("file") and item["file"] not in node_ids:
                 errors.append(f"content-graph.json: document "
                               f"{item.get('file')} is not a node")
-        if "archives.html" not in node_ids:
-            errors.append("content-graph.json: archives.html is not a node")
 
         # every edge must point at a page the site serves
         dead = sorted({e.get("to") for e in edges
@@ -1709,6 +1552,11 @@ else:
 # template and for every collection its plan recommends.
 if TEMPLATES:
     hub_collections = {h.get("collection") for h in (content_hubs or [])}
+    # collections whose own hub was removed: a main menu page lists them
+    hub_collections |= {c for c, page in {
+        "study-material": "study.html", "expected-mcqs": "practice.html",
+        "previous-year-questions": "pyq.html", "sessions": "blogs.html",
+    }.items() if (ROOT / page).exists()}
     for key, tpl in TEMPLATES.items():
         if tpl.get("collection") not in hub_collections:
             errors.append(f"template {key}: its collection "
@@ -1737,14 +1585,9 @@ for path in ROOT.rglob("*"):
 BC_PAGES = {"about.html", "bookmarks.html", "contact.html", "leaderboard.html",
             "mock.html", "privacy.html", "progress.html", "terms.html",
             "editorial-policy.html",
-            "articles.html", "punjab-exams.html", "faq.html",
-            "punjab-police-exam-preparation.html",
-            "punjab-gk-study-guide.html", "current-affairs-preparation.html",
-            "reasoning-quant-preparation.html",
-            "books.html", "revision.html", "pyq.html"} | set(landing_files) | \
+            "faq.html",
+            "pyq.html"} | set(landing_files) | \
            set(content_pages) | set(book_files)
-ARTICLE_PAGES = {"punjab-police-exam-preparation.html", "punjab-gk-study-guide.html",
-                 "current-affairs-preparation.html", "reasoning-quant-preparation.html"}
 for page in PAGES:
     tps = types_by_page.get(page, set())
     if page == "404.html":
@@ -1756,11 +1599,6 @@ for page in PAGES:
 for p in sorted(BC_PAGES):
     if "BreadcrumbList" not in types_by_page.get(p, set()):
         errors.append(f"{p}: missing BreadcrumbList (visible breadcrumb exists)")
-for p in sorted(ARTICLE_PAGES):
-    if "Article" not in types_by_page.get(p, set()):
-        errors.append(f"{p}: missing Article schema (visible article content)")
-if "CollectionPage" not in types_by_page.get(ART_HUB, set()):
-    errors.append(f"{ART_HUB}: missing CollectionPage schema")
 for t in ("WebSite", "SearchAction", "EntryPoint", "Organization",
           "EducationalOrganization", "WebPage"):
     if t not in types_by_page.get("index.html", set()):
@@ -1769,25 +1607,14 @@ for t in ("WebSite", "SearchAction", "EntryPoint", "Organization",
 # --- AEO / GEO layer: direct answers, FAQ, EEAT bylines, named sources -----
 # Every page that ranks for a question must answer it in the first screenful
 # (40-60 words in .answer-box) and expose the same Q&A as FAQPage schema.
-AEO_PAGES = {"index.html", "faq.html", "punjab-exams.html", "articles.html",
-             "about.html", "subject.html", "mock.html",
-             "editorial-policy.html"} | ARTICLE_PAGES | set(landing_files)
+AEO_PAGES = {"index.html", "faq.html", "about.html", "mock.html",
+             "editorial-policy.html"} | set(landing_files)
 for p in sorted(AEO_PAGES):
     h = read_audit_source(ROOT / p, encoding="utf-8")
     if 'class="answer-box"' not in h:
         errors.append(f"{p}: AEO quick-answer block (.answer-box) missing")
     if "FAQPage" not in types_by_page.get(p, set()):
         errors.append(f"{p}: missing FAQPage schema")
-
-# EEAT: attributed byline + a named, checkable source list on every guide
-for p in sorted(ARTICLE_PAGES):
-    h = read_audit_source(ROOT / p, encoding="utf-8")
-    if 'class="byline"' not in h:
-        errors.append(f"{p}: EEAT byline (author + review date) missing")
-    if 'class="sources"' not in h:
-        errors.append(f"{p}: named-sources block missing")
-    if 'href="contact.html"' not in h:
-        errors.append(f"{p}: corrections/contact link missing")
 
 # FAQ hub: enough real questions, and schema must mirror the visible page
 faq_html = read_audit_source(ROOT / "faq.html", encoding="utf-8")
@@ -1801,12 +1628,12 @@ if "faq.html" not in core:
     errors.append("core.js: FAQ hub not linked from footer/drawer")
 if f"{DOMAIN}/faq" not in locs:
     errors.append("sitemap: missing /faq URL")
-notes.append(f"aeo: {len(AEO_PAGES)} pages answer-first, {vis_q} FAQ pairs mirrored in schema, {len(ARTICLE_PAGES)} guides carry byline + sources")
+notes.append(f"aeo: {len(AEO_PAGES)} pages answer-first, {vis_q} FAQ pairs mirrored in schema")
 
 # --- programmatic SEO landing pages: per-type content contracts ------------
 # data/landing-manifest.json (written by scripts/build_landing_pages.py) is the
 # source of truth for WHICH pages exist; every promise below is re-derived from
-# data/index.json + data/exams.json + data/articles.json and measured against
+# data/index.json and measured against
 # the HTML on disk - never from SEO-LANDING-REPORT.md prose. Each landing file
 # is already in PAGES, so title/description/canonical uniqueness, robots,
 # chrome, resource hints and schema-family rules above apply to them too.
@@ -1821,8 +1648,7 @@ def set_slug(tid):
     return re.sub(r"[^a-z0-9]+", "-", _SLUG_LANG.sub("", tid).lower()).strip("-")
 
 
-MIN_INTRO_WORDS = {"subject": 250, "category": 150, "topic": 60, "quiz": 60,
-                   "exam": 90, "cluster": 100}
+MIN_INTRO_WORDS = {"subject": 250, "category": 150, "topic": 60, "quiz": 60}
 
 
 def ld_nodes(page_html):
@@ -1865,13 +1691,6 @@ def intro_words(page_html):
 if landing_pages:
     idx_land = json.loads(read_audit_source(ROOT / "data" / "index.json", encoding="utf-8"))
     subj_by_id = {s["id"]: s for s in idx_land.get("subjects", [])}
-    exams_land = json.loads(read_audit_source(ROOT / "data" / "exams.json", encoding="utf-8")).get("exams", [])
-    exam_by_id = {e["id"]: e for e in exams_land}
-    _cl_path = ROOT / "data" / "clusters.json"
-    clusters_land = (json.loads(read_audit_source(_cl_path, encoding="utf-8")).get("clusters", [])
-                     if _cl_path.exists() else [])
-    cluster_by_id = {c["id"]: c for c in clusters_land}
-
     # (subject_id, topic_id) -> topic record, walking flat topics + categories
     topic_by_key = {}
     for s in idx_land.get("subjects", []):
@@ -1881,7 +1700,7 @@ if landing_pages:
             for t in c.get("topics", []) or []:
                 topic_by_key[(s["id"], t["id"])] = t
 
-    LINK_RX = re.compile(r'href="((?:pa/)?(?:(?:subject|category|chapter|topic|quiz|exam|cluster)-[^\"<>]+|expected-mcqs)\.html)"')
+    LINK_RX = re.compile(r'href="((?:pa/)?(?:subject|category|chapter|topic|quiz)-[^\"<>]+\.html)"')
     lpages = {r["file"]: r for r in landing_pages}
     landing_h = {f: read_audit_source(ROOT / f, encoding="utf-8")
                  for f in lpages if (ROOT / f).exists()}
@@ -2112,7 +1931,7 @@ if landing_pages:
     # English); the twin must exist and declare the same three back; each side
     # says its own language in <html lang> and data-page-lang; and an
     # indexable pair is in the sitemap on both sides.
-    MCQ_PAGE_PREFIXES = ("expected-mcqs", "subject-", "chapter-", "category-", "topic-", "study-",
+    MCQ_PAGE_PREFIXES = ("subject-", "chapter-", "category-", "topic-", "study-",
                          "quiz-", "result")
     HREFLANG_RX = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">')
     n_pairs_all = 0
@@ -2209,105 +2028,6 @@ if landing_pages:
                           f"needs the oblique form (ਦੇ ... ਦੇ)")
     notes.append(f"study notes: {len(notes_items)} page(s), {n_note_pa} in Punjabi, "
                  f"{n_note_pairs} en/pa pair(s) link both ways")
-
-    # --- Exam page: Exam -> Subject (configured) and Exam -> Topic (derived)
-    for r in [x for x in landing_pages if x["type"] == "exam"]:
-        f, h = r["file"], landing_h.get(r["file"], "")
-        if not h:
-            continue
-        eid = r.get("entity", "")
-        e = exam_by_id.get(eid)
-        if e is None:
-            errors.append(f"{f}: {eid} not found in data/exams.json")
-            continue
-        if not re.search(r"<h2>What to study for ", h):
-            errors.append(f"{f}: exam route section (What to study for ...) missing")
-        got = links_of.get(f, [])
-        subj_ids = [sid for sid in (e.get("subjects") or []) if sid in subj_by_id]
-        want_subjects = {f"subject-{sid}.html" for sid in subj_ids}
-        if not subj_ids:
-            # honest fallback: unmapped exam still links the whole subject library
-            want_subjects = {f2 for f2 in lpages if f2.startswith("subject-")}
-            if len({s for s in got if s.startswith("subject-")}) < len(want_subjects):
-                errors.append(f"{f}: unmapped exam must link every subject page")
-        miss = sorted(want_subjects - set(got))
-        if miss and subj_ids:
-            errors.append(f"{f}: Exam->Subject links missing {miss}")
-        # Exam -> Topic: mirror the generator's derivation in build_exam():
-        # the exam's own category lanes first (up to 4), then one set per
-        # subject in turn, first 9 in all.
-        cat_ids = [c for c in (e.get("categories") or []) if c]
-        own, by_subj = [], {}
-        for sid in subj_ids:
-            s = subj_by_id.get(sid) or {}
-            # One pass over the subject's flat topic list (it already holds the
-            # categorized quizzes — see all_topics() in build_landing_pages),
-            # with the category each record declares attached to it.
-            by_cat = {c.get("id"): c for c in (s.get("categories") or [])}
-            for t in (s.get("topics") or []):
-                c = by_cat.get(t.get("category"))
-                tf = f"topic-{sid}-{set_slug(t['id'])}.html"
-                if tf not in lpages:
-                    continue
-                if c and c["id"] in cat_ids and len(own) < 4 and tf not in own:
-                    own.append(tf)
-                else:
-                    by_subj.setdefault(sid, []).append(tf)
-        queues = [list(by_subj[sid]) for sid in subj_ids if by_subj.get(sid)]
-        mixed = []
-        while any(queues):
-            for q in queues:
-                if q:
-                    mixed.append(q.pop(0))
-        want_topics = (own + [t for t in mixed if t not in own])[:9]
-        miss_t = [t for t in want_topics if t not in got]
-        if miss_t:
-            errors.append(f"{f}: Exam->Topic links missing {miss_t}")
-        # Exam -> strategy / PYQ: every one the exam config names is linked
-        for slug in (e.get("strategy") or []):
-            want = GUIDE_FILES.get(slug, "")
-            if want and (ROOT / want).exists() and f'href="{want}"' not in h:
-                errors.append(f"{f}: strategy link missing {want}")
-        for pid in (e.get("pyq") or []):
-            want = f"pyq/{pid}/index.html"
-            if (ROOT / want).exists() and f'href="{want}"' not in h:
-                errors.append(f"{f}: PYQ link missing {want}")
-
-    # --- Cluster: lane page must link its subject, its lane and its siblings --
-    for r in [x for x in landing_pages if x["type"] == "cluster"]:
-        f, h = r["file"], landing_h.get(r["file"], "")
-        if not h:
-            continue
-        cid = r.get("entity", "")
-        c = cluster_by_id.get(cid)
-        if c is None:
-            errors.append(f"{f}: {cid} not found in data/clusters.json")
-            continue
-        if not re.search(r"<h2>Inside ", h):
-            errors.append(f"{f}: Related Topics section (Inside ...) missing")
-        if not re.search(r'class="landing-intro"', h):
-            errors.append(f"{f}: answer-first intro block missing")
-        got = links_of.get(f, [])
-        sid = c.get("subject")
-        if sid in subj_by_id and f"subject-{sid}.html" not in got:
-            errors.append(f"{f}: Cluster->Subject link missing")
-        cat = c.get("category")
-        if sid and cat and f"category-{sid}-{cat}.html" not in got:
-            errors.append(f"{f}: Cluster->Category link missing")
-        if any(x.get("subject") == sid and x["id"] != cid for x in clusters_land) \
-                and not any(g.startswith("cluster-") for g in got):
-            errors.append(f"{f}: Cluster->Cluster links missing (lane subgraph unreachable)")
-        if faq_count(h) < 3:
-            errors.append(f"{f}: needs >= 3 FAQ questions (has {faq_count(h)})")
-
-    # --- no orphan cluster pages: a lane nobody links to is invisible ---------
-    inbound = {}
-    for _f, _dsts in links_of.items():
-        for _d in _dsts:
-            inbound.setdefault(_d, set()).add(_f)
-    for r in [x for x in landing_pages if x["type"] == "cluster"]:
-        if r["file"] not in inbound:
-            errors.append(f"{r['file']}: no inbound link from any landing page (orphan)")
 
     # --- sitemap must never carry query-string (duplicate) URLs ------------
     for u in locs:
@@ -2418,8 +2138,7 @@ for tps in types_by_page.values():
         inv[t] = inv.get(t, 0) + 1
 notes.append("schema (static): " + ", ".join(f"{k}x{v}" for k, v in sorted(inv.items())))
 notes.append(
-    "schema (runtime): CollectionPage + ItemList + BreadcrumbList via subject.js; "
-    "WebPage + Quiz + Question/Answer (Education Q&A) via quiz.js"
+    "schema (runtime): WebPage + Quiz + Question/Answer (Education Q&A) via quiz.js"
 )
 
 # --- performance + accessibility enforcement --------------------------------
@@ -2521,8 +2240,6 @@ try:
     # max-age=0 + ETag revalidation costs a 304 when nothing changed.
     if not any("must-revalidate" in v and "max-age=0" in v for k, v in rules.items() if "index" in k):
         errors.append("vercel.json: no HTML rule with max-age=0, must-revalidate")
-    if not any("index" in k and "articles" in k for k in rules):
-        errors.append("vercel.json: HTML cache rule does not cover articles pages")
 except Exception as e:
     errors.append(f"vercel.json: header validation failed: {e}")
 notes.append("perf: deferred scripts, dns-prefetch x3, style+logo preloads, quantized images (-78%), explicit cache headers")
@@ -2628,7 +2345,6 @@ for marker in ("Continue to Result", "Congratulations", "completion-overlay"):
 for page, markers in (
     ("progress.html", ("Telegram Community Benefits", "tg-res-grid", "Today&rsquo;s resources")),
     ("leaderboard.html", ("Improve Your Rank", "tg-boost")),
-    ("articles.html", ("tg-lock-grid", "Premium Resources")),
     ("result.html", ("data-tg-rotator",)),
 ):
     text = read_audit_source(ROOT / page, encoding="utf-8")
@@ -2640,8 +2356,8 @@ rot_slots = sum(
     read_audit_source(ROOT / page, encoding="utf-8").count("data-tg-rotator")
     for page in PAGES
 )
-if rot_slots < 8:
-    errors.append(f"rotating Telegram banners: expected >=8 slots, found {rot_slots}")
+if rot_slots < 5:
+    errors.append(f"rotating Telegram banners: expected >=5 slots, found {rot_slots}")
 if "data-tg-rotator" in read_audit_source(ROOT / "quiz.html", encoding="utf-8"):
     errors.append("quiz.html: rotating banners must not appear on the quiz attempt")
 

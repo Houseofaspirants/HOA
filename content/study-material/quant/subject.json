@@ -17,22 +17,22 @@
     "mcqLabel": "Practise Maths MCQs",
     "weightage": [
       [
-        "[SSC](exam-ssc), [Banking](exam-banking), [Railways](exam-railways) (central)",
+        "SSC, Banking, Railways (central)",
         "Very high",
         "A full section on arithmetic, and data interpretation in banking."
       ],
       [
-        "[Punjab Police Intelligence Assistant](exam-punjab-police-intelligence-assistant), [PSPCL](exam-pspcl-jobs)",
+        "[Punjab Police Intelligence Assistant](exams/punjab-police-intelligence-constable), PSPCL",
         "High",
         "Arithmetic and numerical ability."
       ],
       [
-        "[Punjab Police Constable](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "[Punjab Police Constable](exams/punjab-police-constable), [SI](exams/punjab-police-sub-inspector), [ASI](exams/punjab-police-sub-inspector)",
         "Medium to high",
         "Number system, percentages, averages, ratio and time-work."
       ],
       [
-        "[Patwari](exam-patwari), [Clerk](exam-clerk), [PSSSB posts](exam-psssb)",
+        "[Patwari](exams/punjab-patwari), [Clerk](exams/psssb-clerk), PSSSB posts",
         "Medium",
         "Basic arithmetic and simplification."
       ]

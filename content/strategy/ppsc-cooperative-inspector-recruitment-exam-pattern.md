@@ -155,7 +155,7 @@ The full PPSC "General Information" booklet for the **320-post Inspector, Cooper
 - [Cooperative Inspector mock test in the exam pattern](mock?exam=ppsc-cooperative-inspector)
 - [Cooperative Inspector previous year paper](pyq/ppsc-cooperative-inspector/index.html)
 - [All PSSSB, PPSC and Punjab Police papers](pyq.html)
-- [Punjab GK practice](category-gk-punjab-gk.html)
+- [Punjab GK practice](subject-gk)
 - [Basic Concepts of Economy](quiz-gk-basic-concepts-of-economy-part-1.html)
 - [DPSP & Fundamental Duties](material-chapter-05-dpsp-and-fundamental-duties.html)
 - [Current affairs](current-affairs.html)

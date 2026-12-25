@@ -1,5 +1,11 @@
 # House of Aspirants - Free Competitive Exam Learning Platform
 
+> **Changed on 25 Dec 2026.** Archives, topic clusters, `exam-*` pages, study guides
+> (`/articles`), live-session pages and the hubs `/study-material`, `/expected-mcqs`,
+> `/previous-year-questions`, `/punjab-exams`, `/books`, `/revision` and `/subject` were
+> removed and are no longer built. Parts of this file that still describe them are
+> history. The pages the site may have are listed in `config/site-pages.json`.
+
 > **An empty, production-ready quiz ENGINE.**
 > It contains **zero questions, zero MCQs and zero sample data** on purpose —
 > you add every question yourself, one JSON file at a time, with no coding.

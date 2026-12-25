@@ -16,27 +16,27 @@
     ],
     "weightage": [
       [
-        "[Excise Inspector](exam-excise-inspector), [Food Supply Inspector](exam-food-supply-inspector)",
+        "[Excise Inspector](exams/psssb-excise-inspector), Food Supply Inspector",
         "High",
         "Taxes, the budget, inflation, procurement and the RBI."
       ],
       [
-        "[Punjab Police SI](exam-punjab-police-sub-inspector), [Constable](exam-punjab-police-constable), [PSSSB posts](exam-psssb)",
+        "[Punjab Police SI](exams/punjab-police-sub-inspector), [Constable](exams/punjab-police-constable), PSSSB posts",
         "Medium",
         "Definitions, the Five-Year Plans, the RBI's tools and the latest budget news."
       ],
       [
-        "[Banking](exam-banking)",
+        "Banking",
         "Very high",
         "Banking terms, RBI functions, monetary policy rates and financial awareness."
       ],
       [
-        "[Naib Tehsildar](exam-naib-tehsildar), [Punjab Civil Services](exam-punjab-pcs), [UPSC](exam-upsc)",
+        "[Naib Tehsildar](exams/punjab-naib-tehsildar), [Punjab Civil Services](exams/punjab-pcs), [UPSC](exams/upsc-cse)",
         "High, in depth",
         "Growth, inflation, fiscal policy and reforms, with analysis."
       ],
       [
-        "[SSC](exam-ssc), [Railways](exam-railways) (central)",
+        "SSC, Railways (central)",
         "Medium",
         "Basic terms, plans and institutions."
       ]
@@ -57,27 +57,27 @@
     ],
     "weightage": [
       [
-        "[ਐਕਸਾਈਜ਼ ਇੰਸਪੈਕਟਰ](exam-excise-inspector), [ਫ਼ੂਡ ਸਪਲਾਈ ਇੰਸਪੈਕਟਰ](exam-food-supply-inspector)",
+        "[ਐਕਸਾਈਜ਼ ਇੰਸਪੈਕਟਰ](exams/psssb-excise-inspector), ਫ਼ੂਡ ਸਪਲਾਈ ਇੰਸਪੈਕਟਰ",
         "ਜ਼ਿਆਦਾ",
         "ਟੈਕਸ, ਬਜਟ, ਮਹਿੰਗਾਈ, ਖ਼ਰੀਦ ਅਤੇ RBI।"
       ],
       [
-        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exam-punjab-police-sub-inspector), [ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [PSSSB ਅਸਾਮੀਆਂ](exam-psssb)",
+        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exams/punjab-police-sub-inspector), [ਕਾਂਸਟੇਬਲ](exams/punjab-police-constable), PSSSB ਅਸਾਮੀਆਂ",
         "ਦਰਮਿਆਨੀ",
         "ਪਰਿਭਾਸ਼ਾਵਾਂ, ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ, RBI ਦੇ ਸਾਧਨ ਅਤੇ ਬਜਟ ਦੀਆਂ ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ।"
       ],
       [
-        "[ਬੈਂਕਿੰਗ](exam-banking)",
+        "ਬੈਂਕਿੰਗ",
         "ਬਹੁਤ ਜ਼ਿਆਦਾ",
         "ਬੈਂਕਿੰਗ ਸ਼ਬਦ, RBI ਦੇ ਕੰਮ, ਮੁਦਰਾ ਨੀਤੀ ਦੀਆਂ ਦਰਾਂ ਅਤੇ ਵਿੱਤੀ ਜਾਗਰੂਕਤਾ।"
       ],
       [
-        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exam-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exam-punjab-pcs), [UPSC](exam-upsc)",
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exams/punjab-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exams/punjab-pcs), [UPSC](exams/upsc-cse)",
         "ਜ਼ਿਆਦਾ, ਡੂੰਘਾਈ ਨਾਲ",
         "ਵਿਕਾਸ, ਮਹਿੰਗਾਈ, ਵਿੱਤੀ ਨੀਤੀ ਅਤੇ ਸੁਧਾਰ, ਵਿਸ਼ਲੇਸ਼ਣ ਸਮੇਤ।"
       ],
       [
-        "[SSC](exam-ssc), [ਰੇਲਵੇ](exam-railways) (ਕੇਂਦਰੀ)",
+        "SSC, ਰੇਲਵੇ (ਕੇਂਦਰੀ)",
         "ਦਰਮਿਆਨੀ",
         "ਮੂਲ ਸ਼ਬਦ, ਯੋਜਨਾਵਾਂ ਅਤੇ ਸੰਸਥਾਵਾਂ।"
       ]

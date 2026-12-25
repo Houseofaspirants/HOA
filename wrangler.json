@@ -14,11 +14,7 @@
       "/study.html",
       "/*.html",
       "/*/",
-      "!/",
-      "/archive-category-english",
-      "/archive-category-english.html",
-      "/archive-category-punjabi",
-      "/archive-category-punjabi.html"
+      "!/"
     ]
   },
   "routes": [

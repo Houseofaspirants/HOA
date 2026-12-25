@@ -140,4 +140,4 @@ PSTCL puts the document-checking date on pstcl.org and emails it. You must come 
 
 ## Related
 
-For an ITI route into the same field, see the [PSPCL Lineman Apprentice 2026-27](recruit-pspcl-lineman-apprentice-2026-27.html) page, and read the [PSPCL jobs guide](exam-pspcl-jobs.html) for the regular posts of Punjab's power companies.
+For an ITI route into the same field, see the [PSPCL Lineman Apprentice 2026-27](recruit-pspcl-lineman-apprentice-2026-27.html) page.

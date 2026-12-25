@@ -330,4 +330,4 @@
 - ਨੌਂ-ਦੋ ਗਿਆਰਾਂ ਹੋਣਾ = ਭੱਜ ਜਾਣਾ · ਚਾਰ ਚੰਨ ਲਾਉਣਾ = ਸ਼ੋਭਾ ਵਧਾਉਣਾ।
 - ਊਠ ਦੇ ਮੂੰਹ ਵਿੱਚ ਜੀਰਾ = ਲੋੜ ਨਾਲੋਂ ਬਹੁਤ ਥੋੜ੍ਹਾ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਮੁਹਾਵਰੇ MCQ ਟੈਸਟ](/category-punjabi-17-muhavare-idioms) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ](/material-punjabi-grammar-shudh-ashudh-correct-usage-notes)। ਅਗਲਾ: [ਸਮਾਨਾਰਥਕ ਅਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ](/material-punjabi-grammar-samanarthak-virodhi-shabad-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ](/material-punjabi-grammar-shudh-ashudh-correct-usage-notes)। ਅਗਲਾ: [ਸਮਾਨਾਰਥਕ ਅਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ](/material-punjabi-grammar-samanarthak-virodhi-shabad-notes)।

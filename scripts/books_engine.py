@@ -84,8 +84,9 @@ SHELF_FILE = ROOT / "data" / "books.json"
 MANIFEST_FILE = ROOT / "data" / "books-manifest.json"
 GO_DIR = ROOT / "go" / "book"
 
-HUB_FILE = "books.html"
-HUB_URL = f"{DOMAIN}/books"
+# The shelf lives on the Rank 2 Blueprint; /books was a second copy of it.
+HUB_FILE = "rank-2-blueprint.html"
+HUB_URL = f"{DOMAIN}/rank-2-blueprint"
 
 DIFFICULTY_ORDER = ["Beginner", "Intermediate", "Advanced"]
 MAX_RELATED = 4
@@ -303,7 +304,7 @@ def validate(book: dict, where: str, subject_ids: set, seen: set,
 
     # The affiliate-link quarantine: content may never hold a destination.
     # The related* arrays are the one exception, because they are site-internal
-    # navigation (books.html, study-notes.html) - they are validated below.
+    # navigation (rank-2-blueprint.html) - they are validated below.
     for key, value in book.items():
         if key in RELATED_KEYS:
             continue
@@ -535,7 +536,7 @@ def related_for(book: dict, seed: dict, pool: list, quizzes: list):
     pyq = ranked(PYQ_COLLECTIONS)
     ca = seed_links("relatedCurrentAffairs") + ranked(CA_COLLECTIONS)
     # The curated `relatedQuizzes` seeds are Practice destinations
-    # (subject.html, cluster pages), so they belong with the practice slots.
+    # (subject pages), so they belong with the practice slots.
     practice = (seed_links("relatedQuizzes")
                 + [{"href": "mock.html", "label": "Mock tests",
                     "eyebrow": "Practice"},
@@ -546,21 +547,15 @@ def related_for(book: dict, seed: dict, pool: list, quizzes: list):
     # Hubs are real pages, so an empty collection still lands the reader
     # somewhere honest instead of on an empty box.
     if not notes:
-        notes = [{"href": "study-material.html", "label": "Study material",
-                  "eyebrow": "Study"},
-                 {"href": "articles.html", "label": "Study guides",
+        notes = [{"href": "study.html", "label": "Study notes",
                   "eyebrow": "Study"},
                  {"href": bc.study_page_for(subject),
                   "label": f"{subject_name} in Study", "eyebrow": "Study"}]
     if not mcqs:
-        mcqs = [{"href": "expected-mcqs.html", "label": "Topic-wise expected MCQs",
-                 "eyebrow": "Practice"},
-                {"href": "practice.html", "label": "Daily practice sets",
+        mcqs = [{"href": "practice.html", "label": "Topic-wise MCQs",
                  "eyebrow": "Practice"}]
     if not pyq:
-        pyq = [{"href": "previous-year-questions.html",
-                "label": "Previous Year Questions", "eyebrow": "Papers"},
-               {"href": "pyq.html", "label": "Solved papers by exam",
+        pyq = [{"href": "pyq.html", "label": "Solved papers by exam",
                 "eyebrow": "Papers"}]
     if not ca:
         ca = [{"href": "current-affairs.html", "label": "Current affairs",
@@ -685,12 +680,12 @@ def keep_going(book: dict) -> str:
         (bc.study_page_for(subject), "Study",
          f"{label_for(SUBJECT_LABELS, subject)} notes and guides"),
         ((f"subject-{subject}.html" if (ROOT / f"subject-{subject}.html").exists()
-          else "subject.html?subject=" + subject), "MCQs",
+          else "practice.html"), "MCQs",
          f"{label_for(SUBJECT_LABELS, subject)} questions to attempt"),
-        ("books.html", "Books", "Back to the whole shelf"),
-        ("expected-mcqs.html", "Practice", "Topic-wise expected MCQs"),
+        ("rank-2-blueprint.html#books", "Books", "Back to the whole shelf"),
+        ("practice.html", "Practice", "Topic-wise MCQs"),
         ("mock.html", "Practice", "A full-length timed paper"),
-        ("previous-year-questions.html", "Papers", "Solved papers by exam"),
+        ("pyq.html", "Papers", "Solved papers by exam"),
     ]
     body = "".join(
         f'<a class="card card-pad reveal" href="{esc(href)}">'
@@ -706,7 +701,7 @@ def keep_going(book: dict) -> str:
 
 
 # Amazon Associates requires this disclosure wherever affiliate links appear.
-# books.html carries the same sentence under the shelf.
+# The Blueprint carries the same sentence under the shelf.
 AFFILIATE_NOTE = ('<p class="text-sm muted affiliate-note">As an Amazon Associate, '
                   'House of Aspirants earns from qualifying purchases.</p>')
 
@@ -738,7 +733,7 @@ def book_page(book: dict, providers: list, related: dict, nodes: list) -> str:
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a><span>/</span><a href="books.html">Books</a><span>/</span><span>{esc(title)}</span>
+          <a href="index.html">Home</a><span>/</span><a href="rank-2-blueprint.html#books">Books</a><span>/</span><span>{esc(title)}</span>
         </nav>
         <span class="eyebrow">{esc(book["group"])}</span>
         <h1>{esc(title)}</h1>
@@ -1102,14 +1097,7 @@ def build() -> dict:
         "version": 1,
         "domain": DOMAIN,
         "generatedBy": "scripts/books_engine.py",
-        "hubs": [{
-            "collection": "books", "file": HUB_FILE, "url": HUB_URL,
-            "title": "Recommended Books for Punjab Exams | House of Aspirants",
-            "description": ("Compare preparation books for Punjab Police, PSSSB, "
-                            "PPSC, SSC, banking and railway exams - what each one "
-                            "covers, who it suits and who should skip it."),
-            "count": len(shelf),
-        }],
+        "hubs": [],          # the shelf is a section of the Rank 2 Blueprint
         "pages": pages,
         "items": items,
         "redirects": redirects,

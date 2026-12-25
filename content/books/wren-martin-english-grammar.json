@@ -51,7 +51,7 @@
   "relatedQuizzes": [
     {
       "label": "English Study Material",
-      "href": "subject.html?subject=english"
+      "href": "subject-english.html"
     },
     {
       "label": "English Expected MCQs",

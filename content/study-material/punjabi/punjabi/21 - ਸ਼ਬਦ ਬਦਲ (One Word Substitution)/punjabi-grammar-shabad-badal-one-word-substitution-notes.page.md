@@ -196,4 +196,4 @@
 - ਮੁਲਜ਼ਮ (ਦੋਸ਼ ਲੱਗਿਆ) ≠ ਦੋਸ਼ੀ (ਦੋਸ਼ ਸਾਬਤ) ≠ ਨਿਰਦੋਸ਼ (ਬੇਕਸੂਰ)।
 - -ਕਾਰ = ਰਚਣ ਵਾਲਾ: ਕਹਾਣੀਕਾਰ, ਨਾਟਕਕਾਰ, ਚਿੱਤਰਕਾਰ, ਮੂਰਤੀਕਾਰ, ਸੰਗੀਤਕਾਰ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਸ਼ਬਦ-ਬਦਲ MCQ ਟੈਸਟ](/category-punjabi-21-shabad-badal-one-word-substitution) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ](/material-punjabi-grammar-english-to-punjabi-translation-notes)। ਇਸ ਨਾਲ ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ ਸਾਰੇ ਅਧਿਆਇ ਪੂਰੇ ਹੁੰਦੇ ਹਨ; ਸ਼ੁਰੂ ਤੋਂ ਦੁਹਰਾਈ ਲਈ ਵੇਖੋ: [ਪੰਜਾਬੀ ਭਾਸ਼ਾ](/material-punjabi-grammar-punjabi-bhasha-language-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ](/material-punjabi-grammar-english-to-punjabi-translation-notes)। ਇਸ ਨਾਲ ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ ਸਾਰੇ ਅਧਿਆਇ ਪੂਰੇ ਹੁੰਦੇ ਹਨ; ਸ਼ੁਰੂ ਤੋਂ ਦੁਹਰਾਈ ਲਈ ਵੇਖੋ: [ਪੰਜਾਬੀ ਭਾਸ਼ਾ](/material-punjabi-grammar-punjabi-bhasha-language-notes)।

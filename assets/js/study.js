@@ -815,7 +815,7 @@
             `Study material publishes into a language folder under ` +
             `<code>content/study-material/${esc(folderId)}/</code>. Until one ` +
             `exists there is nothing to choose.`,
-            `<p class="mt-2"><a class="btn btn-soft" href="study-material">All study material →</a></p>`),
+            `<p class="mt-2"><a class="btn btn-soft" href="study">All study notes →</a></p>`),
         "grid grid-3 subjects-grid");
       setCount(`${plural(langs.length, "language")} · ${plural(subjectCount, "file")} in ${nodeName} · nothing is listed until you choose one`);
     };

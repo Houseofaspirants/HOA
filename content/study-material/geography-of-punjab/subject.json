@@ -16,27 +16,27 @@
     ],
     "weightage": [
       [
-        "[Patwari](exam-patwari), [Revenue Officer](exam-revenue-officer)",
+        "[Patwari](exams/punjab-patwari), Revenue Officer",
         "Very high",
         "Districts, tehsils, divisions, regions and rivers; it is part of the job too."
       ],
       [
-        "[Punjab Police Constable](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector)",
+        "[Punjab Police Constable](exams/punjab-police-constable), [SI](exams/punjab-police-sub-inspector)",
         "High",
         "Borders, border districts, river-and-dam pairs, and \"largest / newest\" questions."
       ],
       [
-        "[Forest Guard](exam-forest-guard), [other PSSSB posts](exam-psssb)",
+        "[Forest Guard](exams/psssb-forest-guard), other PSSSB posts",
         "High",
         "Wetlands, the Kandi belt, soils and environment."
       ],
       [
-        "[Naib Tehsildar](exam-naib-tehsildar), [Punjab Civil Services](exam-punjab-pcs)",
+        "[Naib Tehsildar](exams/punjab-naib-tehsildar), [Punjab Civil Services](exams/punjab-pcs)",
         "High, in depth",
         "River-water sharing, groundwater, floods and how geography shapes farming."
       ],
       [
-        "[SSC](exam-ssc), [Railways](exam-railways) (central)",
+        "SSC, Railways (central)",
         "Low",
         "Inside Indian geography: the Indus river system, the Bhakra dam."
       ]
@@ -57,27 +57,27 @@
     ],
     "weightage": [
       [
-        "[ਪਟਵਾਰੀ](exam-patwari), [ਰੈਵੇਨਿਊ ਅਫ਼ਸਰ](exam-revenue-officer)",
+        "[ਪਟਵਾਰੀ](exams/punjab-patwari), ਰੈਵੇਨਿਊ ਅਫ਼ਸਰ",
         "ਬਹੁਤ ਜ਼ਿਆਦਾ",
         "ਜ਼ਿਲ੍ਹੇ, ਤਹਿਸੀਲਾਂ, ਮੰਡਲ, ਖੇਤਰ ਅਤੇ ਦਰਿਆ; ਇਹ ਨੌਕਰੀ ਦੇ ਕੰਮ ਦਾ ਹਿੱਸਾ ਵੀ ਹੈ।"
       ],
       [
-        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector)",
+        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exams/punjab-police-constable), [SI](exams/punjab-police-sub-inspector)",
         "ਜ਼ਿਆਦਾ",
         "ਹੱਦਾਂ, ਸਰਹੱਦੀ ਜ਼ਿਲ੍ਹੇ, ਦਰਿਆ-ਬੰਨ੍ਹ ਜੋੜੇ ਅਤੇ \"ਸਭ ਤੋਂ ਵੱਡਾ / ਨਵਾਂ\" ਵਾਲੇ ਸਵਾਲ।"
       ],
       [
-        "[ਜੰਗਲਾਤ ਗਾਰਡ](exam-forest-guard), [PSSSB ਦੀਆਂ ਹੋਰ ਅਸਾਮੀਆਂ](exam-psssb)",
+        "[ਜੰਗਲਾਤ ਗਾਰਡ](exams/psssb-forest-guard), PSSSB ਦੀਆਂ ਹੋਰ ਅਸਾਮੀਆਂ",
         "ਜ਼ਿਆਦਾ",
         "ਜਲਗਾਹਾਂ, ਕੰਢੀ ਖੇਤਰ, ਮਿੱਟੀ ਅਤੇ ਵਾਤਾਵਰਨ।"
       ],
       [
-        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exam-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exam-punjab-pcs)",
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exams/punjab-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exams/punjab-pcs)",
         "ਜ਼ਿਆਦਾ, ਡੂੰਘਾਈ ਨਾਲ",
         "ਪਾਣੀ ਦੀ ਵੰਡ, ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ, ਹੜ੍ਹ ਅਤੇ ਭੂਗੋਲ ਦਾ ਖੇਤੀ ਉੱਤੇ ਅਸਰ।"
       ],
       [
-        "[SSC](exam-ssc), [ਰੇਲਵੇ](exam-railways) (ਕੇਂਦਰੀ)",
+        "SSC, ਰੇਲਵੇ (ਕੇਂਦਰੀ)",
         "ਘੱਟ",
         "ਭਾਰਤ ਦੇ ਭੂਗੋਲ ਦੇ ਅੰਦਰ: ਸਿੰਧ ਦਰਿਆ ਪ੍ਰਣਾਲੀ, ਭਾਖੜਾ ਬੰਨ੍ਹ।"
       ]

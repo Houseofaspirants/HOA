@@ -108,4 +108,4 @@
 - ਸਮਾਸੀ ਸ਼ਬਦ ਖੋਲ੍ਹਣਾ = **ਸਮਾਸ-ਵਿਗ੍ਰਹ**।
 - **ਛੇ ਸਮਾਸ:** ਦਵੰਦ (ਮਾਂ-ਪਿਉ), ਤਤਪੁਰਖ (ਦੇਸ਼ਭਗਤ), ਕਰਮਧਾਰਿਆ (ਨੀਲਕਮਲ), ਦਵਿਗੂ (ਪੰਜਾਬ), ਬਹੁਬ੍ਰੀਹੀ (ਨੀਲਕੰਠ), ਅਵਿਅਈਭਾਵ (ਪ੍ਰਤੀਦਿਨ)।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਸਮਾਸ ਰਚਨਾ MCQ ਟੈਸਟ](/category-punjabi-14-samas-compound-words) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਵਿਸਮਿਕ](/material-punjabi-grammar-vismik-interjection-notes)। ਅਗਲਾ: [ਵਾਕ ਬੋਧ](/material-punjabi-grammar-vak-bodh-sentence-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਵਿਸਮਿਕ](/material-punjabi-grammar-vismik-interjection-notes)। ਅਗਲਾ: [ਵਾਕ ਬੋਧ](/material-punjabi-grammar-vak-bodh-sentence-notes)।

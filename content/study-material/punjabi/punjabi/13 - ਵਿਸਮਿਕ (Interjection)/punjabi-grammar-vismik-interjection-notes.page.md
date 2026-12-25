@@ -87,4 +87,4 @@
 - ਨੀ!/ਵੇ!/ਓਏ! = ਸੰਬੋਧਨੀ · ਜੀ ਆਇਆਂ ਨੂੰ! = ਸਤਿਕਾਰ · ਖ਼ਬਰਦਾਰ! = ਚੇਤਾਵਨੀ।
 - ਇੱਕੋ ਵਿਸਮਿਕ ਦਾ ਭਾਵ ਵਾਕ ਅਨੁਸਾਰ ਬਦਲ ਸਕਦਾ ਹੈ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਵਿਸਮਿਕ MCQ ਟੈਸਟ](/category-punjabi-13-vismik-interjection) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਯੋਜਕ](/material-punjabi-grammar-yojak-conjunction-notes)। ਅਗਲਾ: [ਸਮਾਸ ਰਚਨਾ](/material-punjabi-grammar-samas-compound-words-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਯੋਜਕ](/material-punjabi-grammar-yojak-conjunction-notes)। ਅਗਲਾ: [ਸਮਾਸ ਰਚਨਾ](/material-punjabi-grammar-samas-compound-words-notes)।

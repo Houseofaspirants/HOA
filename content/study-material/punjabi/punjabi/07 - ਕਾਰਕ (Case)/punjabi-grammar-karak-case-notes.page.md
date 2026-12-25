@@ -140,4 +140,4 @@
 - "ਨੂੰ": ਅਸਰ ਪਵੇ ਤਾਂ ਕਰਮ, ਕੁਝ ਦਿੱਤਾ ਜਾਵੇ ਤਾਂ ਸੰਪਰਦਾਨ।
 - ਜੁੜੇ ਰੂਪ: ਘਰੋਂ (ਅਪਾਦਾਨ), ਹੱਥੀਂ (ਕਰਨ)।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਕਾਰਕ MCQ ਟੈਸਟ](/category-punjabi-07-karak-case) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਵਚਨ](/material-punjabi-grammar-vachan-number-notes)। ਅਗਲਾ: [ਪੜਨਾਂਵ](/material-punjabi-grammar-parnanv-pronoun-notes)।
+ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਕਾਰਕ MCQ ਟੈਸਟ](/category-punjabi-07-case) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਵਚਨ](/material-punjabi-grammar-vachan-number-notes)। ਅਗਲਾ: [ਪੜਨਾਂਵ](/material-punjabi-grammar-parnanv-pronoun-notes)।

@@ -17,22 +17,22 @@
     "mcqLabel": "Practise Reasoning MCQs",
     "weightage": [
       [
-        "[SSC](exam-ssc), [Banking](exam-banking), [Railways](exam-railways) (central)",
+        "SSC, Banking, Railways (central)",
         "Very high",
         "A full section; speed matters as much as method."
       ],
       [
-        "[Punjab Police Constable](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "[Punjab Police Constable](exams/punjab-police-constable), [SI](exams/punjab-police-sub-inspector), [ASI](exams/punjab-police-sub-inspector)",
         "High",
         "Series, coding, blood relations, ranking and direction sense."
       ],
       [
-        "[Punjab Police IT Cadre](exam-punjab-police-it-cadre), [PSPCL](exam-pspcl-jobs)",
+        "Punjab Police IT Cadre, PSPCL",
         "High",
         "Mental ability alongside the technical or quantitative section."
       ],
       [
-        "[PSSSB posts](exam-psssb), [Patwari](exam-patwari), [Clerk](exam-clerk)",
+        "PSSSB posts, [Patwari](exams/punjab-patwari), [Clerk](exams/psssb-clerk)",
         "Medium",
         "The basic topics: series, analogy, classification and coding."
       ]

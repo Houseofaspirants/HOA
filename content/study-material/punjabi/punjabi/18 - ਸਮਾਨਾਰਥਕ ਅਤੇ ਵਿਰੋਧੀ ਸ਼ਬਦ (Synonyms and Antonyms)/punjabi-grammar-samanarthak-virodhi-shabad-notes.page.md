@@ -293,4 +293,4 @@
 - ਉੱਤਮ × ਅਧਮ · ਉੱਨਤੀ × ਅਵਨਤੀ · ਤਾਜ਼ਾ × ਬਾਸੀ · ਤਿੱਖਾ × ਖੁੰਢਾ · ਚੜ੍ਹਦੀ × ਲਹਿੰਦੀ।
 - ਅ-, ਅਨ-, ਨਿਰ-, ਨਾ-, ਗ਼ੈਰ-, ਬੇ-, ਅਵ- ਅਗੇਤਰ ਵਿਰੋਧੀ ਸ਼ਬਦ ਬਣਾਉਂਦੇ ਹਨ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਸਮਾਨਾਰਥਕ-ਵਿਰੋਧੀ ਸ਼ਬਦ MCQ ਟੈਸਟ](/category-punjabi-18-samanarthak-virodhi-shabad) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਮੁਹਾਵਰੇ](/material-punjabi-grammar-muhavre-idioms-notes)। ਅਗਲਾ: [ਅਖਾਣ](/material-punjabi-grammar-akhan-proverbs-notes)।
+ਅਭਿਆਸ ਲਈ [ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੇ MCQ](/subject-punjabi) ਕਰੋ। ਪਿਛਲਾ: [ਮੁਹਾਵਰੇ](/material-punjabi-grammar-muhavre-idioms-notes)। ਅਗਲਾ: [ਅਖਾਣ](/material-punjabi-grammar-akhan-proverbs-notes)।
