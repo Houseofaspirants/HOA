@@ -1,0 +1,36 @@
+{
+  "computer-primary-memory-notes-english.pdf": {
+    "title": "Chapter 9A: Primary Memory (English)",
+    "seoTitle": "Primary Memory Notes: RAM vs ROM, SRAM vs DRAM, EPROM",
+    "description": "Primary memory explained simply: RAM vs ROM, SRAM vs DRAM, DDR, PROM, EPROM, EEPROM and flash, with tricks and questions asked in real Punjab Police papers.",
+    "keywords": [
+      "primary memory",
+      "RAM vs ROM",
+      "SRAM vs DRAM",
+      "PROM EPROM EEPROM",
+      "Punjab Police computer notes"
+    ],
+    "faq": [
+      {
+        "q": "Why is RAM called volatile memory?",
+        "a": "Because it can hold data only while it has power. When the computer is switched off, everything in RAM disappears, so work must be saved to an SSD or hard disk."
+      },
+      {
+        "q": "Can data in ROM ever be changed?",
+        "a": "In MROM never, and in PROM only once. EPROM can be erased with ultraviolet light, and EEPROM and flash with electricity. That is how a BIOS update works."
+      },
+      {
+        "q": "Is a pen drive RAM or ROM?",
+        "a": "Neither in daily use: it is secondary storage. The chip inside is flash memory, which is a kind of EEPROM, so it keeps files without power."
+      },
+      {
+        "q": "What happens if a computer has too little RAM?",
+        "a": "The system moves some data to the disk and brings it back when needed. The disk is much slower, so programs open slowly and may hang. This borrowed disk space is called virtual memory."
+      },
+      {
+        "q": "Which RAM is used in cache memory?",
+        "a": "SRAM, because it is fast and needs no refreshing. It is costly, so it is used only in the small cache, while the large main memory uses cheaper DRAM."
+      }
+    ]
+  }
+}

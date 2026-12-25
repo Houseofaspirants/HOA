@@ -1,0 +1,36 @@
+{
+  "reasoning-sequencing-notes-punjabi-english.pdf": {
+    "title": "Chapter 8: Sequencing (Punjabi + English)",
+    "seoTitle": "Sequencing Reasoning: Letter Series, Dictionary Order Tricks",
+    "description": "Sequencing in Punjabi and English: six question types with solved examples, the 27 rule, dictionary order, letter series and real Punjab Police questions.",
+    "keywords": [
+      "sequencing reasoning",
+      "letter series tricks",
+      "dictionary order questions",
+      "logical order of words",
+      "reasoning notes in Punjabi"
+    ],
+    "faq": [
+      {
+        "q": "Why do we subtract from 27 and not 26?",
+        "a": "Because the two positions of a letter always add up to 27. A is 1st from the left and 26th from the right, B is 2nd and 25th, and so on."
+      },
+      {
+        "q": "How can I tell that two series are mixed?",
+        "a": "The letters go forward, then back, then forward again, or the series is long with seven or more terms. Write the odd places and the even places on separate lines and each becomes a simple series."
+      },
+      {
+        "q": "How do I solve letter series with blanks quickly?",
+        "a": "Count all the places, including blanks, and divide by 3, 4 or 5 to guess the block length. Cut the series into those blocks and compare them. If you are stuck, try the options one by one."
+      },
+      {
+        "q": "Which word comes first in a dictionary, STAR or START?",
+        "a": "STAR. When one word is the complete beginning of another, the shorter word is placed first."
+      },
+      {
+        "q": "ਸ਼ਬਦਾਂ ਦਾ ਅਰਥ ਵਾਲਾ ਕ੍ਰਮ ਕਿਵੇਂ ਲੱਭੀਏ?",
+        "a": "ਪਹਿਲਾਂ ਵੇਖੋ ਕਿ ਕ੍ਰਮ ਸਮੇਂ, ਆਕਾਰ, ਵਾਧੇ ਜਾਂ ਕੰਮ ਦੇ ਪੜਾਵਾਂ ਦਾ ਹੈ। ਫਿਰ ਸਭ ਤੋਂ ਪਹਿਲੀ ਅਤੇ ਆਖ਼ਰੀ ਚੀਜ਼ ਚੁਣ ਕੇ ਗਲਤ ਵਿਕਲਪ ਕੱਟ ਦਿਓ।"
+      }
+    ]
+  }
+}

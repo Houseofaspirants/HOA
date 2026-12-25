@@ -1,0 +1,36 @@
+{
+  "computer-memory-notes-english.pdf": {
+    "title": "Chapter 9: Computer Memory (English)",
+    "seoTitle": "Computer Memory Notes: Registers, Cache, Bit, Byte, Buses",
+    "description": "Computer memory notes in simple English: memory hierarchy, bit to terabyte, registers, buses and L1, L2, L3 cache, with questions asked in Punjab Police papers.",
+    "keywords": [
+      "computer memory notes",
+      "memory hierarchy",
+      "types of registers",
+      "cache memory L1 L2 L3",
+      "Punjab Police computer notes"
+    ],
+    "faq": [
+      {
+        "q": "Which is the fastest memory in a computer?",
+        "a": "The registers inside the CPU. Cache comes second, RAM third and secondary storage last. If registers are not among the options, choose cache."
+      },
+      {
+        "q": "What is the difference between cache and RAM?",
+        "a": "Cache is a small, costly and very fast memory close to the CPU that keeps recently used data. RAM is much bigger and slower, and holds every program that is open."
+      },
+      {
+        "q": "How many bits are there in 1 KB?",
+        "a": "8,192 bits. One KB is 1,024 bytes and each byte has 8 bits, so 1,024 × 8 = 8,192."
+      },
+      {
+        "q": "Why does a memory address start from 0?",
+        "a": "Because with all address bits off, the pattern is a valid number: zero. Starting there wastes no pattern, so 1,024 locations run from 0 to 1,023."
+      },
+      {
+        "q": "Is cache memory primary or secondary memory?",
+        "a": "It is not secondary memory. The CPU reads it directly, so it is grouped with the computer's internal memory. Head Constable 2021 marked the statement that cache is secondary memory as wrong."
+      }
+    ]
+  }
+}

@@ -1,140 +1,140 @@
-## Organisation of Parliament
+## Chapter at a glance
 
-- Parliament is the legislative organ of the Union government.
-- The Parliament of India consists of three parts: 1. the President; 3. the House of the People (Lok Sabha).
-
-## Composition of the Rajya Sabha
-
-- Maximum strength: 250 — 238 representatives of states and union territories, and 12 nominated by the President.
-- Representatives of states: elected by the elected members of the state Legislative Assemblies. Seats are allocated on the basis of population — e.g., Punjab has 7 seats, Uttar Pradesh has 31.
-- Representatives of union territories: of the 8 UTs, only Delhi, Puducherry and Jammu & Kashmir have seats in the Rajya Sabha. The other 5 UTs have too small a population.
-
-## Duration of the Rajya Sabha
-
-- It is a permanent body and is not subject to dissolution.
-- One-third of its members retire every second year. Retiring members are eligible for re-election and re-nomination any number of times.
-- The term of a member is six years.
-
-## Composition of the Lok Sabha
-
-- Maximum strength: 550 — 530 representing the states and 20 representing the union territories.
-- At present the Lok Sabha has 543 elected seats.
-- Representatives of states: directly elected by the people from territorial constituencies on the basis of universal adult franchise. Every citizen above 18 years who is not disqualified can vote. The voting age was reduced from 21 to 18 by the 61st Amendment Act, 1988.
-
-## System of Elections to the Lok Sabha
-
-- Each state is allotted seats on the basis of population — e.g., Punjab has 13, Uttar Pradesh has 80.
-- Each state is divided into territorial constituencies so that the ratio between population and seats is the same throughout the state.
-- Seats are reserved for Scheduled Castes and Scheduled Tribes on the basis of population. 4. Rajya Sabha uses proportional representation; Lok Sabha uses territorial representation.
-
-## Duration of the Lok Sabha
-
-- It is not a continuing chamber. Its normal term is five years from the date of its first meeting after general elections, after which it automatically dissolves.
-- The President can dissolve it at any time before five years; this cannot be challenged in a court of law.
-- During a national emergency, its term can be extended by a law of Parliament for one year at a time (for any length of time).
+The Parliament of India makes laws for the whole country. Under Article 79 it has three parts: the President, the Rajya Sabha (Council of States) and the Lok Sabha (House of the People). The Rajya Sabha never dissolves, while the Lok Sabha is elected by the people for five years. The Vice-President chairs the first; the Speaker chairs the second.
 
 | Point | Rajya Sabha | Lok Sabha |
 |---|---|---|
-| Maximum strength | 250 (238 elected + 12 nominated) | 550 (530 states + 20 UTs) |
-| Present strength | — | 543 elected seats |
-| Election | Indirect (by elected MLAs) | Direct (by the people) |
-| System | Proportional representation | Territorial representation |
-| Nature | Permanent; not dissolved | Dissolved after 5 years |
-| Term of member | 6 years (⅓ retire every 2 years) | 5 years |
-| Minimum age | 30 years | 25 years |
+| Other name | Council of States, Upper House | House of the People, Lower House |
+| Maximum strength | 250 (238 elected + 12 nominated) | 550 (530 states + 20 union territories) |
+| Present seats | 245 (233 elected + 12 nominated) | 543, all elected |
+| Punjab's seats | 7 | 13 |
+| Elected by | Elected MLAs, indirectly | Voters aged 18 or above, directly |
+| Method | Proportional representation | One winner from each constituency |
+| Term | Permanent; each member 6 years | 5 years, unless dissolved earlier |
+| Minimum age | 30 | 25 |
+| Presiding officer | Chairman (the Vice-President) | Speaker |
 
-## Qualifications
+The President is a part of Parliament but does not sit in either House. No bill becomes law without the President's assent.
 
-A person must be a citizen of India, and at least 30 years old for the Rajya Sabha and 25 years old for the Lok Sabha.
+## Composition of the Rajya Sabha
 
-## Disqualifications
+The Rajya Sabha speaks for the states. Seats go by population, so Uttar Pradesh has 31 and Punjab has 7. The **Fourth Schedule** lists the seats of each state and union territory. Only three union territories have seats: Delhi, Puducherry, and Jammu and Kashmir.
 
-On whether a member is disqualified on these grounds, the President's decision is final, but he must obtain the opinion of the Election Commission and act accordingly.
+The President nominates 12 members with special knowledge or experience in literature, science, art or social service.
 
-## Oath
+One-third of the members retire every second year. That is why the House is always there, even while each member serves six years. A retiring member can be elected or nominated again any number of times.
 
-Every member, before taking his seat, makes an oath or affirmation before the President or a person appointed by him.
+## Composition of the Lok Sabha
 
-## Vacating of Seats
+Each state is divided into constituencies, and voters of each choose one MP. Seats go by population: Uttar Pradesh has 80, Punjab has 13. Some seats are reserved for Scheduled Castes and Scheduled Tribes.
 
-- Double membership — under the Representation of the People Act, 1951: If a sitting member of one House is elected to the other House, his seat in the first House becomes vacant.
-- If elected to both Houses, he must choose within 10 days; otherwise his seat in the Rajya Sabha becomes vacant.
-- If elected to two seats in one House, he must choose one; otherwise both seats become vacant.
+The voting age came down from 21 to 18 through the **61st Amendment Act, 1988**.
 
-## Presiding Officers of Parliament
+**550 or 552?** Older books give the maximum as 552. Punjab Police Constable 2023 had both figures among its options and still marked 552 as correct. That figure counted two Anglo-Indian members nominated by the President. The 104th Amendment ended that nomination in January 2020, so the maximum is now 530 + 20 = 550.
 
-- Each House of Parliament has its own presiding officer, who is the head of that House.
-- In the Lok Sabha, the presiding officer is called the Speaker.
-- In the Rajya Sabha, the presiding officer is called the Chairman.
+The Lok Sabha's five years are counted from its first meeting. The President can dissolve it sooner. During a national emergency, Parliament can extend the term by law, one year at a time, but not beyond six months after the emergency ends.
 
-## Election and Tenure
+## Who can become a member of Parliament
 
-- The Speaker is elected by the Lok Sabha from among its members, as soon as may be after its first sitting. The date of election is fixed by the President.
-- He usually remains in office during the life of the Lok Sabha. He vacates office earlier if he: 1. ceases to be a member of the Lok Sabha; 3. is removed by a resolution passed by a majority of all the members of the Lok Sabha, moved after 14 days' advance notice.
-- When the Lok Sabha is dissolved, the Speaker does not vacate his office; he continues until the newly-elected Lok Sabha meets.
+A candidate must be a citizen of India and at least 30 years old for the Rajya Sabha or 25 for the Lok Sabha. A person is disqualified on these grounds:
 
-## Role, Powers and Functions
+- holds an office of profit under the government
+- is of unsound mind, as declared by a court
+- is an undischarged insolvent (bankrupt)
+- has taken the citizenship of another country
+- is disqualified by a law of Parliament
 
-- He is the head and representative of the Lok Sabha and its principal spokesman; his decision on all parliamentary matters is final.
-- His powers come from three sources: the Constitution, the Rules of Procedure and Conduct of Business of Lok Sabha, and Parliamentary Conventions.
-- He maintains order and decorum in the House.
+The **President** decides these cases, but must follow the opinion of the **Election Commission**. Defection, that is, changing party after election, is different: there the **Speaker or Chairman** decides.
 
-## Removal
+## When a seat becomes vacant
 
-He can be removed only by a resolution passed by an absolute majority of the Lok Sabha. The motion can be considered only if supported by at least 50 members.
+| Situation | Time to choose | If the member does not choose |
+|---|---|---|
+| Elected to both Houses | 10 days | Rajya Sabha seat falls vacant |
+| Elected from two seats of one House | As the rules fix | Both seats fall vacant |
+| Elected to Parliament and a state legislature | 14 days | Parliament seat falls vacant |
+| Absent from all meetings for 60 days without permission | – | House may declare the seat vacant |
 
-## Deputy Speaker
+## Speaker of the Lok Sabha
 
-- Acts as Speaker when the Speaker's office is vacant.
-- Elected by the Lok Sabha from among its members; the date of election is fixed by the Speaker.
-- Special privilege: whenever appointed to a parliamentary committee, he automatically becomes its chairman.
+The members of the Lok Sabha elect the Speaker from among themselves, on a date fixed by the **President**. The Speaker's main powers are:
 
-## Facts about the Speaker and Deputy Speaker
+- keeps order in the House and interprets its rules
+- adjourns the House when there is no quorum (one-tenth of the members)
+- decides whether a bill is a money bill; this decision is final
+- presides over a joint sitting of the two Houses
+- votes only to break a tie (the *casting vote*)
+- heads the Business Advisory, Rules and General Purposes Committees
 
-- They do not take any separate oath on assuming office.
-- The institutions of Speaker and Deputy Speaker originated in 1921 under the Government of India Act, 1919.
-- In 1925, Vithalbhai J. Patel became the first Indian and first elected Speaker of the Central Legislative Assembly.
+**Resigning:** the Speaker writes to the Deputy Speaker. The Deputy Speaker writes to the Speaker.
 
-## Panel of Chairpersons
+**Removal:** needs 14 days' notice, the support of 50 members to be taken up, and a majority of all the members of the House at that time.
 
-- The Speaker nominates a panel of not more than ten chairpersons from among the members.
-- Any of them can preside in the absence of the Speaker or Deputy Speaker.
-- A member of the panel cannot preside when the office of Speaker or Deputy Speaker is vacant. Then the Speaker's duties are performed by a member appointed by the President, and elections are held as soon as possible.
+When the Lok Sabha is dissolved, the Speaker stays in office until just before the new House first meets.
 
-## Speaker Pro Tem
+> **Memory trick:** the two officers *resign to each other*, like two friends handing over the same key.
 
-- The Speaker of the last Lok Sabha vacates office immediately before the first meeting of the new Lok Sabha.
-- So the President appoints a member of the Lok Sabha as Speaker Pro Tem — usually the senior-most member.
-- The President himself administers the oath to the Speaker Pro Tem.
+## Deputy Speaker, panel and Speaker pro tem
 
-## Chairman of the Rajya Sabha
+| Officer | Chosen by | Main work |
+|---|---|---|
+| Deputy Speaker | Lok Sabha, on a date fixed by the Speaker | Acts when the Speaker is absent or the post is vacant |
+| Panel of chairpersons (up to 10) | Speaker | Presides when both are absent |
+| Speaker pro tem | President; usually the senior-most member | Gives the oath to new MPs and gets the new Speaker elected |
 
-- The Vice-President of India is the ex-officio Chairman of the Rajya Sabha.
-- When the Vice-President acts as President, he does not perform the duties of Chairman.
-- Removal: he can be removed as Chairman only if he is removed as Vice-President. He cannot preside while a resolution for his removal is under consideration.
+The panel cannot preside when the *posts* are vacant. Then the President appoints a member. The convention of giving the Deputy Speaker's post to the opposition is not a rule, and the 17th Lok Sabha (2019–24) had no Deputy Speaker at all.
 
-## Deputy Chairman of the Rajya Sabha
+These offices began in 1921 under the Government of India Act, 1919. In 1925 **Vithalbhai Patel** became the first Indian to be elected to the chair. **G. V. Mavalankar** was the first Speaker of the Lok Sabha.
 
-- Elected by the Rajya Sabha from among its members.
-- Vacates office if he ceases to be a member, resigns by writing to the Chairman, or is removed by a resolution passed by a majority of all members (after 14 days' notice).
-- Performs the Chairman's duties when that office is vacant, when the Vice-President acts as President, or when the Chairman is absent. In these cases he has all the powers of the Chairman.
+## Chairman and Deputy Chairman of the Rajya Sabha
 
-## Leader of the House
+The Vice-President is the *ex-officio* Chairman, which means the post comes with the office. The Chairman's powers are like the Speaker's with two exceptions: the Chairman does not decide money bills and does not preside over a joint sitting. Unlike the Speaker, the Chairman is not a member of the House.
 
-- In the Lok Sabha: the Prime Minister (if a member of the Lok Sabha), or a minister who is a member of the Lok Sabha nominated by the Prime Minister.
-- In the Rajya Sabha: a minister who is a member of the Rajya Sabha, nominated by the Prime Minister.
-- He exercises direct influence on the conduct of business and can nominate a deputy leader.
+The Rajya Sabha elects its Deputy Chairman from among its members. The Deputy Chairman presides when the Chairman is absent or is acting as President.
 
-## Leader of the Opposition
+## Leader of the House, Leader of the Opposition and whip
 
-- The leader of the largest opposition party having at least one-tenth of the total strength of the House.
-- Main functions: constructive criticism of government policies and providing an alternative government.
-- Given statutory recognition in 1977. The offices of Leader of the House and Leader of the Opposition are not mentioned in the Constitution; they are mentioned in the Rules of the House and a Parliamentary Statute respectively.
+- **Leader of the House:** in the Lok Sabha, the Prime Minister, or a minister named by the Prime Minister if he or she is not a member there.
+- **Leader of the Opposition:** leader of the largest opposition party with at least one-tenth of the seats. The post got legal recognition in 1977 and has the rank of a Cabinet Minister.
+- **Whip:** a party member who makes sure the party's MPs attend and vote as the party has decided.
 
-## Whip
+None of these three posts is in the Constitution.
 
-- Every political party has its own whip, appointed by the party as an assistant floor leader.
-- He ensures the attendance of party members and secures their support for or against an issue; he regulates and monitors their behaviour.
-- Members are supposed to follow the whip's directives.
+## Asked in real papers
 
-The full explanation, examples and practice questions are in the PDF below.
+These are from Punjab Police papers on this site, with the official answers.
+
+| Question, in short | Answer | Paper |
+|---|---|---|
+| Which article gives the composition of Parliament? | Article 79 | Constable 2023 |
+| How many Lok Sabha seats does Punjab have? | 13 | Constable 2023 |
+| How many Rajya Sabha members come from Punjab? | 7 | Constable 2023 |
+| How many Rajya Sabha members retire every two years? | One-third | Constable 2023 |
+| What is the term of a Rajya Sabha member? | 6 years | Sub Inspector 2023 |
+| Who is the ex-officio Chairman of the Rajya Sabha? | Vice-President | Constable 2023 |
+| Who appoints the pro-tem Speaker? | President | Constable 2023 |
+| Who was the first woman Speaker of the Lok Sabha? | Meira Kumar | Sub Inspector 2021 |
+| Who was the first Deputy Chairman of the Rajya Sabha? | S. V. Krishnamurthy Rao | Constable 2023 |
+| When was Sardar Hukam Singh elected Deputy Speaker? | 1956 | Constable 2023 |
+| How many members does the Business Advisory Committee have? | 15 | Constable 2023 |
+| Who summons and prorogues the Houses? | President | Sub Inspector 2023 |
+
+## Common mistakes
+
+- **Leaving out the President** when naming the parts of Parliament.
+- **"The Rajya Sabha has a six-year term."** Its *members* do. The House is permanent.
+- **"The Vice-President presides over a joint sitting."** The Speaker does.
+- **Mixing up the dates:** the President fixes the Speaker's election, the Speaker fixes the Deputy Speaker's.
+- **"The Speaker decides every disqualification."** Only defection. The President decides the rest.
+
+## Quick revision
+
+- Parliament = President + Rajya Sabha + Lok Sabha (Article 79).
+- Rajya Sabha 250 at most, 245 now. Lok Sabha 550 at most, 543 now.
+- Age: 30 and 25. Voting: 18.
+- Quorum: one-tenth. Absence: 60 days.
+- Speaker: money bill, joint sitting, casting vote.
+- Removal of Speaker: 14 days' notice, 50 members.
+- Pro tem: appointed by the President, usually the senior-most member.
+
+Practise now: [Parliament MCQs, part 1](/quiz-gk-08-parliament-composition-and-presiding-officers-part1), [part 2](/quiz-gk-08-parliament-composition-and-presiding-officers-part2) and [part 3](/quiz-gk-08-parliament-composition-and-presiding-officers-part3). Read before this: [Union Executive](/material-union-executive-notes-english).

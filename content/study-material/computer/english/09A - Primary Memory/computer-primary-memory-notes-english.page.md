@@ -1,413 +1,112 @@
-**COMPUTER · CHAPTER 9A**
+## Chapter at a glance
 
-### ਮੁੱਖ ਮੈਮੋਰੀ
+Primary memory is the memory the CPU can use directly. It is also called main memory, internal memory or semiconductor memory. It has two parts. RAM holds the programs you are running and forgets them when the power goes. ROM keeps the start-up instructions even when the computer is off.
 
-**IN THIS CHAPTER**
-
-- Primary Memory (Main Memory)
-- Ram (Random Access Memory)
-- Register Vs Cache Vs Ram
-- Rom (Read Only Memory)
-- Quick Revision Notes
-- Most Important Facts For Competitive Exams
-
-## PRIMARY MEMORY (MAIN MEMORY)
-
-Primary Memory is the memory directly accessible by the CPU. It is also known as:
-
-- Main Memory
-- Internal Memory
-- Semiconductor Memory
-
-Primary memory stores data and instructions that are currently being used by the CPU.
-
-Primary Memory │ ├── RAM (Random Access Memory) │ └── ROM (Read Only Memory)
-
-## RAM (RANDOM ACCESS MEMORY)
-
-It is the working memory of a computer where data, instructions, and program results are temporarily stored while the computer is running.
-
-RAM is usually installed on the motherboard and is directly accessed by the CPU.
-
-Why is it called Random Access Memory?
-
-Because any memory location can be accessed directly without following a sequence.
-
-Example:
-
-The CPU can directly access the 500th memory location without reading the previous 499 locations.
-
-Features of RAM
-
-- Read and Write Memory
-- Volatile Memory
-- Temporary Storage
-- Fast Access Speed
-- Directly Accessible by CPU
-- Located on Motherboard
-
-#### What is Volatile Memory?
-
-Volatile memory loses its contents when computer power is switched off.
-
-Example
-
-If you are typing a document and suddenly electricity goes off before saving, unsaved data stored in RAM is lost.
-
-#### Working of RAM
-
-When a computer is switched on:
-
-1. Operating System is loaded from storage (HDD/SSD) into RAM.
-
-2. Application programs are loaded into RAM.
-
-3. CPU processes data directly from RAM.
-
-When the computer is switched off, RAM loses all stored information.
-
-#### Importance of RAM
-
-The performance of a computer largely depends upon RAM capacity.
-
-#### Types of RAM
-
-RAM │ ├── SRAM │ └── DRAM
-
-#### 1. STATIC RAM (SRAM)
-
-SRAM stands for Static Random Access Memory.
-
-It stores data using flip-flops and does not require continuous refreshing.
-
-Characteristics of SRAM
-
-- Faster than DRAM
-- More expensive
-- Consumes less power
-- Does not require refreshing
-- Used in Cache Memory
-
-Uses
-
-- Cache Memory
-- High-speed memory applications
-
-Important Exam Point
-
-Cache Memory is generally made of SRAM.
-
-#### 2. DYNAMIC RAM (DRAM)
-
-DRAM stands for Dynamic Random Access Memory.
-
-It stores data using capacitors.
-
-Since capacitors gradually lose charge, DRAM must be refreshed continuously.
-
-Characteristics of DRAM
-
-- Slower than SRAM
-- Less expensive
-- Higher storage capacity
-- Requires periodic refreshing
-- Used as Main Memory
-
-Uses
-
-- Main Memory (RAM modules)
-- Personal Computers
-- Laptops
-
-Important Exam Point
-
-Main Memory is generally made of DRAM.
-
-TYPES OF DRAM
-
-1. Asynchronous DRAM (ADRAM)
-
-- Older type of DRAM
-- Does not synchronize with CPU clock
-- Slower performance
-
-2. Synchronous DRAM (SDRAM)
-
-- Synchronized with CPU clock
-- Faster than Asynchronous DRAM
-- Widely used in older computer systems
-
-3. DDR SDRAM
-
-DDR = Double Data Rate
-
-It transfers data on both rising and falling edges of the clock signal.
-
-Advantages
-
-- Faster data transfer
-- Better performance
-- Lower power consumption in modern versions
-
-Types
-
-- DDR
-- DDR2
-- DDR3
-- DDR4
-- DDR5
-
-Speed Order
-
-DDR5 > DDR4 > DDR3 > DDR2 > DDR
-
-#### SRAM VS DRAM
-
-| Feature | SRAM | DRAM |
+| Point | RAM | ROM |
 |---|---|---|
-| Full Form | Static RAM | Dynamic RAM |
+| Full form | Random Access Memory | Read Only Memory |
+| Power off | Data is lost (volatile) | Data stays (non-volatile) |
+| Use | Open programs and files | Booting and firmware |
+| Read or write | Both, all the time | Mostly read |
 | Speed | Faster | Slower |
-| Cost | Expensive | Cheaper |
-| Refreshing | Not Required | Required |
-| Storage Capacity | Lower | Higher |
-| Power Consumption | Lower | Higher |
-| Uses | Cache Memory | Main Memory |
+| Types | SRAM, DRAM | MROM, PROM, EPROM, EEPROM, flash |
 
-## REGISTER VS CACHE VS RAM
+## What RAM does and why it is called random access
 
-| Feature | Register | Cache | RAM |
+RAM is the computer's working table. When you switch on, the operating system is copied from the SSD or hard disk to RAM. When you open a program, it comes to RAM too. The CPU works on this copy because the disk is too slow.
+
+**Random access** means the CPU can go straight to any location. To read location 500, it does not pass through the first 499. A cassette tape is the opposite: you must wind it to reach your song.
+
+RAM is **volatile**. If the light goes while you are typing an application and you have not saved it, the typing is gone, because it was only in RAM.
+
+## SRAM vs DRAM
+
+| Point | SRAM (Static RAM) | DRAM (Dynamic RAM) |
+|---|---|---|
+| Stores a bit in | A flip-flop | A tiny capacitor |
+| Refreshing | Not needed | Needed again and again |
+| Speed | Faster | Slower |
+| Cost | Expensive | Cheap |
+| Capacity | Small | Large |
+| Used as | Cache memory | Main memory (the RAM stick) |
+
+A capacitor is like a bucket with a small hole: the charge leaks, so DRAM must be refilled many times every second. That refilling is called **refreshing**. Both types are volatile. SRAM needs no refreshing, but it too loses its data without power.
+
+> **Memory trick:** **S**RAM is **s**table and **s**peedy. **D**RAM **d**rains.
+
+## Types of DRAM: from SDRAM to DDR5
+
+- **Asynchronous DRAM (ADRAM):** the oldest kind; it does not keep time with the system clock.
+- **Synchronous DRAM (SDRAM):** works in step with the clock, so it is faster.
+- **DDR SDRAM:** DDR means *double data rate*. It sends data twice in each clock beat, once as the signal rises and once as it falls.
+
+Each new generation is faster: DDR, DDR2, DDR3, DDR4, DDR5. They do not fit in each other's slots, so a DDR5 stick cannot go in a DDR4 motherboard.
+
+## What ROM does: booting, BIOS and firmware
+
+ROM is **non-volatile**. A new computer has nothing in RAM when you press the power button, so the first instructions must come from a memory that never forgets.
+
+1. The CPU runs the BIOS (Basic Input Output System) kept in ROM.
+2. The BIOS checks the hardware.
+3. It finds the operating system and starts loading it into RAM.
+4. The computer is ready to use.
+
+**Firmware** is software stored permanently inside a device. The BIOS is firmware, and so are the small programs inside a printer, router or keyboard. In new computers the BIOS (now usually UEFI) sits in a flash chip, which is why it can be updated. In an exam, "Where is the BIOS stored?" is still answered with ROM.
+
+## MROM, PROM, EPROM, EEPROM and flash memory
+
+Ask one question about each type: *how can it be changed?*
+
+| Type | Full form | How it is written or erased |
+|---|---|---|
+| MROM | Masked ROM | Written in the factory; never changed |
+| PROM | Programmable ROM | Bought blank, written once by the user |
+| EPROM | Erasable Programmable ROM | Erased with ultraviolet light |
+| EEPROM | Electrically Erasable Programmable ROM | Erased with electricity, byte by byte |
+| Flash | A fast kind of EEPROM | Erased with electricity, a block at a time |
+
+PROM is also called one-time programmable (OTP) memory. Flash memory is in your pen drive, memory card, phone and SSD. Erasing a whole block at once makes it faster than ordinary EEPROM.
+
+> **Memory trick:** each new letter adds one power. **P** = program once. **E**P = erase by light. **EE**P = erase by **e**lectricity.
+
+## Asked in real papers
+
+These are from Punjab Police papers on this site, with answers from the official response sheets.
+
+| Question, in short | Answer | Why | Paper |
 |---|---|---|---|
-| Location | Inside CPU | Between CPU & RAM | Motherboard |
-| Speed | Fastest | Very Fast | Fast |
-| Size | Smallest | Small | Large |
-| Cost | Highest | High | Moderate |
-| Access Time | Lowest | Low | Higher |
-
-## ROM (READ ONLY MEMORY)
-
-It is a non-volatile memory that permanently stores important instructions required for starting and operating a computer.
-
-Why is it called Read Only Memory?
-
-Traditionally, data stored in ROM could only be read and not modified by users.However, modern ROM technologies allow limited rewriting.
-
-Features of ROM
-
-- Non-Volatile Memory
-- Permanent Storage
-- Stores Boot Instructions
-- Stores Firmware
-- Retains Data Without Power
-
-#### What is Non-Volatile Memory?
-
-A memory that retains data even after power is switched off.
-
-Example
-
-Mobile phone settings remain saved even after turning off the phone.
-
-#### BOOTING PROCESS
-
-When a computer is switched on ROM provides startup instructions.
-
-- BIOS is executed.
-- Hardware is checked.
-- Operating System is loaded into RAM.
-- Computer becomes ready for use.
-
-Important Exam Point
-
-ROM contains instructions required during booting.
-
-#### BIOS (Basic Input Output System)
-
-It is a firmware program stored in ROM.
-
-Functions of BIOS
-
-- Starts the computer
-- Checks hardware components
-- Loads operating system
-- Controls basic input/output operations
-
-#### FIRMWARE
-
-Firmware is software permanently embedded into hardware.
-
-It helps hardware communicate with the operating system and other devices.
-
-Examples:
-
-- Keyboard Firmware
-- Hard Disk Firmware
-- Printer Firmware
-- Router Firmware
-
-#### TYPES OF ROM
-
-ROM │ ├── MROM ├── PROM ├── EPROM ├── EEPROM └── Flash ROM
-
-#### 1. MROM (MASKED ROM)
-
-Characteristics
-
-- Oldest ROM technology
-- Programmed during manufacturing
-- Cannot be modified
-
-Status
-
-Mostly obsolete and rarely used today.
-
-#### 2. PROM (PROGRAMMABLE ROM)
-
-PROM stands for Programmable Read Only Memory
-
-Characteristics:
-
-- Manufactured blank
-- User programs it once
-- Cannot be modified later
-
-Other Name :One-Time Programmable (OTP) Memory
-
-Uses
-
-- Mobile phones
-- Medical devices
-- RFID tags
-- Gaming consoles
-
-3. EPROM (ERASABLE PROGRAMMABLE ROM)
-
-EPROM stands for: Erasable Programmable Read Only Memory
-
-Characteristics
-
-- Can be erased
-- Can be reprogrammed
-- Erased using Ultraviolet (UV) light
-
-4. EEPROM (ELECTRICALLY ERASABLE PROGRAMMABLE ROM)
-
-EEPROM stands for: Electrically Erasable Programmable Read Only Memory
-
-Characteristics
-
-- Electrically erasable
-- Reprogrammable
-- No ultraviolet light required
-- Can be rewritten thousands of times
-
-Uses
-
-- BIOS Storage
-- Embedded Systems
-
-Memory Trick
-
-EEPROM = Erase by Electricity
-
-5. FLASH ROM
-
-Flash ROM is an advanced version of EEPROM.
-
-Characteristics
-
-- Faster than EEPROM
-- Erases data in blocks
-- High storage capacity
-- Most commonly used ROM today
-
-Advantages
-
-EEPROM: 1 Byte erased at a time
-
-Flash ROM: Block of data erased at a time
-
-Therefore Flash ROM is much faster.
-
-Uses
-
-- Smartphones
-- SSDs
-- Pen Drives
-- Memory Cards
-- Digital Cameras
-
-#### KEY DIFFERENCES RAM VS ROM
-
-| Feature | RAM | ROM |
-|---|---|---|
-| Full Form | Random Access Memory | Read Only Memory |
-| Nature | Volatile | Non-Volatile |
-| Storage | Temporary | Permanent |
-| Read/Write | Read and Write | Mostly Read |
-| Speed | Faster | Slower |
-| Data Retention | Lost after power off | Retained after power off |
-| Use | Running Programs | Booting & Firmware |
-
-## QUICK REVISION NOTES
-
-✓RAM is volatile memory.
-
-✓ROM is non-volatile memory.
-
-✓SRAM is faster than DRAM.
-
-✓DRAM requires refreshing.
-
-✓Cache Memory uses SRAM.
-
-✓Main Memory uses DRAM.
-
-✓BIOS is stored in ROM.
-
-✓Firmware is embedded software.
-
-✓PROM can be programmed only once.
-
-✓EPROM is erased using UV light.
-
-✓EEPROM is erased electrically.
-
-✓Flash ROM is faster than EEPROM.
-
-## MOST IMPORTANT FACTS FOR COMPETITIVE EXAMS
-
-1. RAM = Volatile Memory
-
-2. ROM = Non-Volatile Memory
-
-3. SRAM is used in Cache Memory
-
-4. DRAM is used in Main Memory
-
-5. BIOS is stored in ROM
-
-6. PROM = One Time Programmable
-
-7. EPROM uses Ultraviolet Light
-
-8. EEPROM uses Electricity
-
-9. Flash ROM is an advanced version of EEPROM
-
-10. DDR5 is faster than DDR4
-
-11. RAM = Runs And Melts (Data disappears after power off)
-
-12. ROM = Remains On Memory
-
-13. PROM = Program Once
-
-14. EPROM = Erase by Light
-
-15. EEPROM = Erase by Electricity
-
-16. Flash = Fast Block Erasing
-
-17. SRAM = Static = Stable = No Refresh
-
-18. DRAM = Dynamic = Needs Refresh
+| Which is a part of main memory? | RAM and ROM | Hard disk and CD are secondary | Constable 2023 |
+| Which is the fastest: DRAM, EEPROM, EPROM or SRAM? | SRAM | Flip-flops, no refreshing | Constable 2023 |
+| Which statement about memory is wrong? | "SRAM needs constant refreshing" | Only DRAM does | Constable 2023 |
+| Which stores a bit in a capacitor? | Dynamic RAM | SRAM uses a flip-flop | Head Constable 2021 |
+| Compared with DRAM, SRAM is? | Fast and expensive | More parts for each bit | Head Constable 2021 |
+| Which memory needs power to keep its data? | Volatile | This is its definition | Constable 2023 |
+| Which is volatile: hard disk, cache, ROM or USB storage? | Cache | It is made of SRAM | Constable 2023 |
+| Full form of MROM? | Masked Read Only Memory | Not "master" or "marked" | Constable 2023 |
+| Which memory can be erased electrically? | EEPROM | The first E is for electrically | Constable 2023 |
+| Which is also called flash memory? | EEPROM | Flash is a kind of EEPROM | Head Constable 2021 |
+| Where is the BIOS stored? | ROM | It must survive power-off | Head Constable 2021, Sub Inspector 2023 |
+| Work was lost at a sudden shutdown. Where was it? | RAM | It had not been saved | Intelligence Assistant 2021 |
+| RAM is also called secondary memory. True or false? | False | RAM is primary memory | Sub Inspector 2023 |
+
+Head Constable 2021 also asked about power use: the official answer is that an SRAM module uses **less** power than a DRAM module.
+
+## Common mistakes
+
+- **"SRAM is static, so it keeps data without power."** Static only means it needs no refreshing. It is still volatile.
+- **Mixing up EPROM and EEPROM.** One E: ultraviolet light. Two Es: electricity.
+- **Calling a pen drive volatile.** It uses flash memory, which keeps data without power. Constable 2023 asked this.
+- **Calling ROM secondary memory.** ROM is part of primary memory.
+- **"Phone storage is RAM."** The 128 GB on the box is flash storage. RAM is the smaller figure, such as 8 GB.
+
+## Quick revision
+
+- Primary memory = RAM + ROM.
+- RAM is volatile; ROM is non-volatile.
+- SRAM: flip-flop, no refresh, cache. DRAM: capacitor, refresh, main memory.
+- DDR sends data twice in each clock beat.
+- BIOS is firmware kept in ROM.
+- PROM once, EPROM by UV light, EEPROM by electricity.
+- Flash erases in blocks: pen drive, SSD, memory card.
+
+Practise now: [Primary Memory MCQs, part 1](/quiz-computer-09a-primary-memory-part1) and [part 2](/quiz-computer-09a-primary-memory-part2). Read before this: [Computer Memory](/material-computer-memory-notes-english). Next: [Secondary Memory](/material-computer-secondary-memory-notes-english).

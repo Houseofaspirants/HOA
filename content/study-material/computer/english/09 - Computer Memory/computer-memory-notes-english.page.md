@@ -1,385 +1,131 @@
-**COMPUTER · CHAPTER 9**
+## Chapter at a glance
 
-### ਕੰਪਿਊਟਰ ਮੈਮੋਰੀ
+Computer memory is the part of a computer that holds data, instructions and results so the CPU can use them. It has four levels: registers, cache, primary memory (RAM and ROM) and secondary storage. As you move away from the CPU, memory gets bigger and cheaper, but slower.
 
-**IN THIS CHAPTER**
+| Level | Where it is | Speed | Size | What it holds |
+|---|---|---|---|---|
+| Registers | Inside the CPU | Fastest | A few bytes each | The item being processed this moment |
+| Cache | Between CPU and RAM | Very fast | KB to MB | Data the CPU is likely to need again |
+| Primary memory | On the motherboard | Fast | Usually GB | Programs that are open now |
+| Secondary storage | SSD, hard disk, pen drive | Slowest | GB to TB | Files kept for later |
 
-- Working Of A Computer
-- What Is Memory?
-- Memory Cells
-- Memory Address
-- Classification Of Memory
-- Data Representation In Memory
+## Why a computer needs memory
 
-A computer is an electronic device that accepts raw data (input), processes it according to a set of instructions, and produces meaningful information (output).
+A computer takes input, processes it and gives output. Memory supports every stage. When a clerk types the marks of 40 students, the marks wait in memory, the CPU reads them to work out the totals, and the totals go back to memory before they appear on the screen. Because it turns raw data into useful information this way, a computer is also called a **data processing system**.
 
-In simple words, a computer takes data from the user, stores it temporarily in memory, processes it using the CPU, and then provides the desired result.
+Two words describe all traffic with memory. **Writing** puts data in, as when you save a file. **Reading** brings it back, as when you open that file.
 
-## WORKING OF A COMPUTER
+## Memory cells and memory address
 
-INPUT → PROCESSING → OUTPUT
+Memory is a very long row of small boxes called **cells** or locations. Each box has its own number, the **memory address**. Think of a street: the address is the house number, and the data is whoever lives there.
 
-During processing, the computer stores both data and instructions in memory.
+Addresses begin at 0, not 1. So a memory with 1,000 locations has addresses 0 to 999. The last address is always *size minus one*.
 
-#### Example
+## Bit, nibble, byte and word
 
-Input: Student marks entered into a computer
+A computer stores everything as 0 (off) and 1 (on). A photo, a song and a WhatsApp message are all long strings of these two digits.
 
-Processing: Calculation of total marks and percentage
+| Unit | Size | Worth knowing |
+|---|---|---|
+| Bit | One 0 or 1 | Short for *binary digit*; the smallest unit |
+| Nibble | 4 bits | Half a byte |
+| Byte | 8 bits | 256 different patterns (2 to the power 8) |
+| Word | 8, 16, 32 or 64 bits | What the CPU handles in one go |
+| KB, MB, GB, TB | Each is 1,024 of the one before | 1 KB = 1,024 bytes |
 
-Output: Result displayed on the screen
+The number of bits in a word is the **word length**. A 64-bit CPU handles more data in one step than a 32-bit CPU.
 
-#### Important Exam Point
+## ASCII vs EBCDIC
 
-A computer is also known as a Data Processing System because it converts raw data into useful information.
+Letters also have to become 0s and 1s, so each letter gets a code number.
 
-## WHAT IS MEMORY?
+| Point | ASCII | EBCDIC |
+|---|---|---|
+| Full form | American Standard Code for Information Interchange | Extended Binary Coded Decimal Interchange Code |
+| Bits | 7 | 8 |
+| Characters | 128 | 256 |
+| Used in | Personal computers | IBM mainframes |
 
-Memory is the storage area of a computer where data, instructions, and information are stored.
+ASCII uses 7 bits, but a byte still has 8. Do not let one fact change the other.
 
-It performs a function similar to the human brain by storing information and providing it when required.
+## Registers and their jobs
 
-#### Functions of Memory
+Registers are the smallest and fastest memory. They sit inside the CPU and are **not** part of main memory. Each is built from **flip-flops**, and one flip-flop stores one bit, so an 8-bit register has 8 flip-flops.
 
-- Stores data
-- Stores instructions
-- Stores intermediate results
-- Stores final output
-
-## MEMORY CELLS
-
-Computer memory is divided into many small storage locations called Memory Cells.
-
-The memory unit of the CPU consists of a large number of cells called locations
-
-Each memory cell:
-
-- Stores data or instructions
-- Has a unique address
-- Is identified by its address
-
-## MEMORY ADDRESS
-
-A memory address is a unique number assigned to each memory location.
-
-Addresses usually start from 0 and continue up to the memory size minus one.
-
-Example
-
-| Address | Data |
+| Register | What it keeps |
 |---|---|
-| 0 | A |
-| 1 | B |
-| 2 | C |
+| Program counter (PC) | Address of the **next** instruction |
+| Instruction register (IR) | The instruction running **now** |
+| Accumulator (AC) | Data and results of calculations |
+| Data register (DR) | Data on its way to or from memory |
+| Address register (AR) | Address of the memory location to use |
+| I/O address register | Which input or output device is meant |
+| I/O buffer register | Data moving between CPU and that device |
 
-## CLASSIFICATION OF MEMORY
+*Example:* to add 45 and 30, the CPU keeps the result 75 in the accumulator until it is sent to memory.
 
-#### Computer Memory
+> **Memory trick:** **P**C **p**oints ahead, **I**R is **i**n progress.
 
-│ ├── Register Memory ├── Cache Memory ├── Primary Memory │ ├── RAM │ └── ROM │ └── Secondary Memory
+## Address bus, data bus and control bus
 
-#### Memory Hierarchy
+A bus is a set of wires on the motherboard that carries signals between the parts of a computer.
 
-Fastest ↓ Register ↓ Cache ↓ RAM ↓ Secondary Storage ↓ Slowest
+| Bus | Carries | Direction |
+|---|---|---|
+| Address bus | The location wanted | One way: CPU to memory |
+| Data bus | The data itself | Both ways |
+| Control bus | Read, write and interrupt signals | Signals to and from the CPU |
 
-Register → Cache → RAM → Storage
+Think of a courier: the address bus is the address on the parcel, the data bus is the parcel, and the control bus is the instruction "deliver" or "collect".
 
-(Fastest to Slowest)
+## Cache memory: L1, L2 and L3
 
-## DATA REPRESENTATION IN MEMORY
+The CPU works much faster than RAM. Cache is a small, fast memory between them that keeps recently used data close by. If the data is found there, it is a **cache hit** and the CPU does not wait for RAM. If not, it is a **cache miss**.
 
-Computers understand only Binary Language.
+It is like keeping today's register on your desk instead of walking to the record room each time.
 
-Binary language consists of two digits:
+| Level | Speed | Size | Place |
+|---|---|---|---|
+| L1 | Fastest | Smallest | Inside each CPU core |
+| L2 | Slower than L1 | Bigger than L1 | Usually in each core |
+| L3 | Slowest of the three | Biggest | Usually shared by all cores |
 
-- 0 = OFF State
-- 1 = ON State
+## Asked in real papers
 
-All data, instructions, images, videos, and programs are stored as combinations of 0s and 1s.
+All of these are from Punjab Police papers on this site. The answers are from the official response sheets.
 
-#### Write Operation
+| Question, in short | Answer | Why | Paper |
+|---|---|---|---|
+| Which is called half a byte? | Nibble | 4 of the 8 bits | Head Constable 2021 |
+| Which holds the address of the next instruction? | Program counter | The IR holds the current one | Head Constable 2021; asked again in Sub Inspector 2021 |
+| What does the accumulator do? | Holds data and results | It works with the ALU | Sub Inspector 2021 |
+| Is a register part of main memory? | No, it only holds data temporarily | It is inside the CPU | Sub Inspector 2021 |
+| The size of the registers is also called? | Word size | It fixes how much is handled at once | Head Constable 2021 |
+| What are the levels of cache? | L1, L2 and L3 | L4 was the wrong option | Head Constable 2021 |
+| Which small, fast memory feeds current programs to the CPU? | Cache | "Small but high-speed" is the clue | Head Constable 2021 |
+| The data bus is a set of wires on the? | Motherboard | It joins the parts together | Head Constable 2021 |
+| Which bus does not move data between components? | Security bus | There is no such bus | Sub Inspector 2023 |
+| Full form of 7-bit ASCII? | American Standard Code for Information Interchange | Watch "Interchange" | Sub Inspector 2023 |
+| Which is secondary memory? | Hard disk drive | Cache, registers and RAM are not | Constable 2023 |
 
-The process of storing data into memory is called Writing.
+**A trap from Sub Inspector 2021:** "Which is a buffer between the CPU and main memory?" The options were all registers, so the answer was the *memory data register*. When cache is among the options, cache is the usual answer.
 
-Example: Saving a file.
+## Common mistakes
 
-#### Read Operation
+- **Writing 1 to 1,000 for 1,000 locations.** Addresses run from 0 to 999.
+- **Swapping PC and IR.** PC is the next instruction, IR the current one.
+- **Calling cache secondary memory.** A Head Constable 2021 question was built on this error.
+- **Taking L3 as the fastest because 3 is bigger.** L1 is the fastest.
+- **Saying the address bus works both ways.** Only the data bus carries data both ways.
 
-The process of retrieving data from memory is called Reading.
+## Quick revision
 
-Example: Opening a saved file.
+- Speed: register, cache, RAM, secondary storage. Size runs the opposite way.
+- 1 nibble = 4 bits, 1 byte = 8 bits, 1 KB = 1,024 bytes.
+- ASCII 7 bits, EBCDIC 8 bits.
+- One flip-flop = one bit.
+- PC = next, IR = now, AC = results.
+- Address bus one way, data bus two ways.
+- L1 fastest and smallest, L3 slowest and biggest.
 
-#### WORD LENGTH
-
-Each memory location can store a fixed number of bits called Word Length.
-
-Common word lengths are:
-
-- 8-bit
-- 16-bit
-- 32-bit
-- 64-bit
-
-Important Exam Point
-
-Larger word length means the CPU can process more data at one time.
-
-#### BASIC MEMORY UNITS
-
-- Bit
-- Bit stands for Binary Digit.
-- It is the smallest unit of memory.
-- A bit can store either: 0 or 1
-- Nibble
-- 1 Nibble = 4 Bits
-- Example:
-- 1010 = 1 Nibble
-- Byte
-- 1 Byte = 8 Bits
-- A byte can represent 256 different combinations.
-- Important Correction
-- ASCII uses 7 bits for character coding, but a Byte always consists of 8 bits.
-- Many students confuse these two concepts.
-- Word
-- A Word is a group of bits processed together by the CPU.
-
-#### CHARACTER CODING SYSTEMS
-
-- ASCII
-- ASCII stands for:American Standard Code for Information Interchange
-- Uses 7 bits
-- Most commonly used coding scheme
-- EBCDIC
-- EBCDIC stands for:Extended Binary Coded Decimal Interchange Code
-- Uses 8 bits
-- Developed by IBM
-- Mainly used in mainframe computers
-
-## REGISTER MEMORY
-
-Register Memory is the smallest and fastest memory in a computer.
-
-It is located inside the CPU and is not considered part of the main memory.
-
-Registers temporarily store data, instructions, and addresses required by the CPU.
-
-Features of Register Memory
-
-| Feature | Description |
-|---|---|
-| Location | Inside CPU |
-| Speed | Fastest |
-| Capacity | Very Small |
-| Cost | Highest |
-| Access Time | Lowest |
-
-Important Exam Point
-
-Every piece of data must pass through registers before processing.
-
-#### FLIP-FLOP
-
-Registers are made up of electronic circuits called Flip-Flops.
-
-1 Flip-Flop stores 1 bit of data.
-
-Example
-
-8 Flip-Flops = 8 Bits = 1 Byte
-
-## TYPES OF REGISTERS
-
-1. Data Register (DR)
-
-It is a 16-bit register
-
-Stores data that are to be processed.
-
-Functions:
-
-- Holds input data
-- Holds output data
-- Exchanges data with peripheral devices(all inputs and output devices)
-
-Peripheral Devices: Keyboard, Mouse, Scanner, Printer, Monitor, etc.
-
-2. Program Counter (PC)
-
-Stores the address of the next instruction to be executed.
-
-Function:
-
-Maintains the sequence of program execution.
-
-3. Instruction Register (IR)
-
-It is a 16-bit register
-
-Stores the instruction currently being executed.
-
-Functions:
-
-- Receives instruction from memory
-- Sends instruction to Control Unit
-- Helps in decoding and execution
-
-4. Accumulator Register (AC)
-
-Stores intermediate and final results generated by the CPU.
-
-Example:
-
-10 + 20 = 30
-
-The result (30) is temporarily stored in the Accumulator.
-
-5. Address Register (AR)
-
-Stores addresses of memory locations where data or instructions are located.
-
-6. I/O Address Register
-
-Stores the address of an input or output device.
-
-7. I/O Buffer Register
-
-Transfers data between CPU and input/output devices.
-
-## COMPUTER BUSES
-
-Registers communicate using communication pathways called Buses.
-
-A Bus is a set of wires that transfers data, addresses, and control signals.
-
-#### TYPES OF BUSES
-
-1. Address Bus
-
-Used to transfer memory addresses.
-
-Address Bus is generally UNIDIRECTIONAL.
-
-CPU → Memory
-
-2. Data Bus
-
-Used to transfer data.
-
-Data Bus is BIDIRECTIONAL.
-
-CPU ↔ Memory
-
-3. Control Bus
-
-Used to transfer control signals.
-
-Examples:
-
-- Read Signal
-- Write Signal
-- Interrupt Signal
-
-## CACHE MEMORY
-
-Cache Memory is a high-speed memory located between the CPU and RAM.
-
-It is:
-
-- Faster than RAM
-- Slower than Registers
-- Smaller in size
-
-Function:
-
-Stores frequently used data and instructions.
-
-This reduces CPU waiting time and increases system performance.
-
-Important Exam Point:
-
-Cache acts as a BUFFER between CPU and RAM.
-
-#### WORKING OF CACHE MEMORY
-
-Without Cache
-
-CPU → RAM → Data
-
-With Cache
-
-CPU → Cache → Data
-
-If data is available in Cache Memory, the CPU accesses it immediately without searching RAM.This process significantly improves performance.
-
-## TYPES OF CACHE MEMORY
-
-1. L1 Cache (Level 1)
-
-- Fastest Cache
-- Smallest Size
-- Located inside CPU
-
-2. L2 Cache (Level 2)
-
-- Larger than L1
-- Slightly slower
-
-3. L3 Cache (Level 3)
-
-- Largest Cache
-- Shared among processor cores
-- Slower than L1 and L2
-
-## QUICK REVISION NOTES
-
-✓Computer is a Data Processing System.
-
-✓Memory stores data and instructions.
-
-✓Memory consists of cells.
-
-✓Each cell has a unique address.
-
-✓Bit is the smallest memory unit.
-
-✓1 Nibble = 4 Bits.
-
-✓1 Byte = 8 Bits.
-
-✓ASCII uses 7 bits.
-
-✓EBCDIC uses 8 bits.
-
-✓Register is the fastest memory.
-
-✓Cache acts as a buffer between CPU and RAM.
-
-✓Program Counter stores the next instruction address.
-
-✓Accumulator stores processing results.
-
-✓Address Bus is unidirectional.
-
-✓Data Bus is bidirectional.
-
-MOST IMPORTANT FACTS FOR COMPETITIVE EXAMS
-
-1. Fastest Memory → Register
-
-2. Second Fastest Memory → Cache
-
-3. Smallest Memory Unit → Bit
-
-4. 1 Byte = 8 Bits
-
-5. ASCII → 7 Bits
-
-6. EBCDIC → 8 Bits
-
-7. Program Counter stores next instruction address
-
-8. Accumulator stores results
-
-9. Cache stores frequently used data
-
-10. Flip-Flop stores 1 bit
+Practise now: [Computer Memory MCQs](/quiz-computer-09-computer-memory-part1). Read next: [Primary Memory: RAM and ROM](/material-computer-primary-memory-notes-english), then [Secondary Memory](/material-computer-secondary-memory-notes-english).

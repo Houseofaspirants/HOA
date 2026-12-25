@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1058,
-  "edges": 8376,
+  "nodes": 1071,
+  "edges": 8412,
   "silos": 35,
   "clusters": 288,
   "pillars": 0
@@ -5372,7 +5372,7 @@
    "url": "/material-english-grammar-adjectives-notes.html",
    "type": "study-material",
    "template": "",
-   "title": "Chapter 9: Adjectives (English)",
+   "title": "Chapter 9: Adjectives (Punjabi + English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -5564,7 +5564,7 @@
    "url": "/material-english-grammar-verbs-notes.html",
    "type": "study-material",
    "template": "",
-   "title": "Chapter 8: Verbs (English)",
+   "title": "Chapter 8: Verbs (Punjabi + English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -6428,7 +6428,7 @@
    "url": "/material-parliament-composition-and-presiding-officers-notes-english.html",
    "type": "study-material",
    "template": "",
-   "title": "Parliament I Composition and Presiding Officers (English)",
+   "title": "Chapter 8: Parliament I (English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -6452,7 +6452,7 @@
    "url": "/material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 08 ਸੰਸਦ I ਬਣਤਰ ਅਤੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+   "title": "ਅਧਿਆਇ 8: ਸੰਸਦ I (Parliament I)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -7316,7 +7316,7 @@
    "url": "/material-reasoning-sequencing-notes-punjabi-english.html",
    "type": "study-material",
    "template": "",
-   "title": "Chapter 8: Sequencing (English)",
+   "title": "Chapter 8: Sequencing (Punjabi + English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -13294,6 +13294,18 @@
    "hub": ""
   },
   {
+   "id": "quiz-computer-09-computer-memory-part1",
+   "url": "/quiz-computer-09-computer-memory-part1",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-computer-09-computer-memory-part1.html",
    "url": "/quiz-computer-09-computer-memory-part1.html",
    "type": "quiz",
@@ -13306,8 +13318,32 @@
    "hub": ""
   },
   {
+   "id": "quiz-computer-09a-primary-memory-part1",
+   "url": "/quiz-computer-09a-primary-memory-part1",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-computer-09a-primary-memory-part1.html",
    "url": "/quiz-computer-09a-primary-memory-part1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-computer-09a-primary-memory-part2",
+   "url": "/quiz-computer-09a-primary-memory-part2",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -13642,8 +13678,68 @@
    "hub": ""
   },
   {
+   "id": "quiz-english-08-verbs-part-1",
+   "url": "/quiz-english-08-verbs-part-1",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-08-verbs-part-2",
+   "url": "/quiz-english-08-verbs-part-2",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-08-verbs-part-3",
+   "url": "/quiz-english-08-verbs-part-3",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-09-adjectives-part-1",
+   "url": "/quiz-english-09-adjectives-part-1",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-english-09-adjectives-part-1.html",
    "url": "/quiz-english-09-adjectives-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-09-adjectives-part-2",
+   "url": "/quiz-english-09-adjectives-part-2",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -13798,8 +13894,44 @@
    "hub": ""
   },
   {
+   "id": "quiz-gk-08-parliament-composition-and-presiding-officers-part1",
+   "url": "/quiz-gk-08-parliament-composition-and-presiding-officers-part1",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-gk-08-parliament-composition-and-presiding-officers-part1.html",
    "url": "/quiz-gk-08-parliament-composition-and-presiding-officers-part1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-08-parliament-composition-and-presiding-officers-part2",
+   "url": "/quiz-gk-08-parliament-composition-and-presiding-officers-part2",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-08-parliament-composition-and-presiding-officers-part3",
+   "url": "/quiz-gk-08-parliament-composition-and-presiding-officers-part3",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -14350,8 +14482,32 @@
    "hub": ""
   },
   {
+   "id": "quiz-reasoning-08-sequencing-part-1",
+   "url": "/quiz-reasoning-08-sequencing-part-1",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-reasoning-08-sequencing-part-1.html",
    "url": "/quiz-reasoning-08-sequencing-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-reasoning-08-sequencing-part-2",
+   "url": "/quiz-reasoning-08-sequencing-part-2",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -34051,7 +34207,25 @@
   },
   {
    "from": "material-computer-memory-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "material-computer-secondary-memory-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-english.html",
+   "to": "quiz-computer-09-computer-memory-part1",
    "rel": "contextual",
    "weight": 1
   },
@@ -34147,6 +34321,18 @@
   },
   {
    "from": "material-computer-memory-notes-punjabi.html",
+   "to": "material-computer-primary-memory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "material-computer-secondary-memory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
    "to": "pa/study-computer.html",
    "rel": "contextual",
    "weight": 1
@@ -34154,6 +34340,12 @@
   {
    "from": "material-computer-memory-notes-punjabi.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
+   "to": "quiz-computer-09-computer-memory-part1",
    "rel": "contextual",
    "weight": 1
   },
@@ -34453,7 +34645,19 @@
   },
   {
    "from": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-memory-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
    "to": "material-computer-primary-memory-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-secondary-memory-notes-english",
    "rel": "contextual",
    "weight": 1
   },
@@ -34465,7 +34669,19 @@
   },
   {
    "from": "material-computer-primary-memory-notes-english.html",
+   "to": "quiz-computer-09a-primary-memory-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
    "to": "quiz-computer-09a-primary-memory-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-english.html",
+   "to": "quiz-computer-09a-primary-memory-part2",
    "rel": "contextual",
    "weight": 1
   },
@@ -34549,7 +34765,19 @@
   },
   {
    "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
    "to": "material-computer-primary-memory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-computer-secondary-memory-notes-punjabi",
    "rel": "contextual",
    "weight": 1
   },
@@ -34567,7 +34795,19 @@
   },
   {
    "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "quiz-computer-09a-primary-memory-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
    "to": "quiz-computer-09a-primary-memory-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "quiz-computer-09a-primary-memory-part2",
    "rel": "contextual",
    "weight": 1
   },
@@ -36151,13 +36391,43 @@
   },
   {
    "from": "material-english-grammar-adjectives-notes.html",
+   "to": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "material-english-grammar-verbs-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "material-punjabi-grammar-visheshan-adjective-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-english-grammar-adjectives-notes.html",
+   "to": "quiz-english-09-adjectives-part-1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
    "to": "quiz-english-09-adjectives-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adjectives-notes.html",
+   "to": "quiz-english-09-adjectives-part-2",
    "rel": "contextual",
    "weight": 1
   },
@@ -37057,6 +37327,18 @@
   },
   {
    "from": "material-english-grammar-verbs-notes.html",
+   "to": "material-english-grammar-adjectives-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "material-english-grammar-subject-verb-agreement-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
    "to": "material-english-grammar-verbs-notes",
    "rel": "contextual",
    "weight": 1
@@ -37070,6 +37352,24 @@
   {
    "from": "material-english-grammar-verbs-notes.html",
    "to": "quiz-english-06-subject-verb-agreement-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "quiz-english-08-verbs-part-1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "quiz-english-08-verbs-part-2",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-verbs-notes.html",
+   "to": "quiz-english-08-verbs-part-3",
    "rel": "contextual",
    "weight": 1
   },
@@ -41071,13 +41371,37 @@
   },
   {
    "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "material-union-executive-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
    "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part2",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-english.html",
+   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part3",
    "rel": "contextual",
    "weight": 1
   },
@@ -41167,19 +41491,43 @@
   },
   {
    "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "material-union-executive-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "to": "pa/study-polity.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
-   "to": "practice.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part2",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part3",
    "rel": "contextual",
    "weight": 1
   },
@@ -45307,6 +45655,18 @@
   },
   {
    "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "material-reasoning-coding-and-decoding-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
    "to": "material-reasoning-sequencing-notes-punjabi-english",
    "rel": "contextual",
    "weight": 1
@@ -45319,7 +45679,19 @@
   },
   {
    "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "quiz-reasoning-08-sequencing-part-1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
    "to": "quiz-reasoning-08-sequencing-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "to": "quiz-reasoning-08-sequencing-part-2",
    "rel": "contextual",
    "weight": 1
   },

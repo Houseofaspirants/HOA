@@ -1,0 +1,36 @@
+{
+  "english-grammar-verbs-notes.pdf": {
+    "title": "Chapter 8: Verbs (Punjabi + English)",
+    "seoTitle": "Verbs in English Grammar: Types, Examples (With Punjabi)",
+    "description": "Verbs explained in English and Punjabi: action, linking, helping, transitive and intransitive verbs, two quick tests, common errors and real exam questions.",
+    "keywords": [
+      "verbs in English grammar",
+      "transitive and intransitive verbs",
+      "linking verbs",
+      "helping verbs",
+      "verb in Punjabi"
+    ],
+    "faq": [
+      {
+        "q": "How do I find the verb in a sentence?",
+        "a": "Change the time of the sentence from today to yesterday. The word that changes is the verb: She walks to school today, she walked to school yesterday."
+      },
+      {
+        "q": "Can one verb be both transitive and intransitive?",
+        "a": "Yes, it depends on the sentence. In 'The boy broke the glass' broke has an object, so it is transitive. In 'The glass broke' there is no object, so it is intransitive."
+      },
+      {
+        "q": "Is 'have' a main verb or a helping verb?",
+        "a": "Both. It is the main verb when it means own, as in 'I have a pen'. It is a helping verb when another verb follows, as in 'I have lost my pen'."
+      },
+      {
+        "q": "Which verbs do not take a preposition?",
+        "a": "Marry, discuss, enter, reach, resemble and order are common in exams. Say 'We discussed the plan', not 'discussed about the plan'."
+      },
+      {
+        "q": "Transitive ਅਤੇ Intransitive verb ਦੀ ਪਛਾਣ ਕਿਵੇਂ ਕਰੀਏ?",
+        "a": "Verb ਤੋਂ ਬਾਅਦ 'ਕੀ?' ਜਾਂ 'ਕਿਸ ਨੂੰ?' ਪੁੱਛੋ। 'The clerk signed the letter' ਵਿੱਚ ਜਵਾਬ the letter ਮਿਲਦਾ ਹੈ, ਇਸ ਲਈ ਇਹ Transitive ਹੈ। 'The baby laughed' ਵਿੱਚ ਕੋਈ ਜਵਾਬ ਨਹੀਂ, ਇਸ ਲਈ Intransitive ਹੈ।"
+      }
+    ]
+  }
+}
