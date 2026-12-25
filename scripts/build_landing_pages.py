@@ -839,7 +839,7 @@ def cta_card(eyebrow, title, text, links):
     out = ['        <div class="card card-pad">',
            f'          <span class="eyebrow">{esc(eyebrow)}</span>',
            f"          <h2>{esc(title)}</h2>",
-           f'          <p class="muted">{esc(text)}</p>',
+           *([f'          <p class="muted">{esc(text)}</p>'] if text else []),
            '          <div class="btn-row mt-3">']
     for label, href in links:
         out.append(f'            <a class="btn btn-sm btn-soft" href="{esc(href)}">{esc(label)}</a>')
@@ -1110,8 +1110,130 @@ def chapter_topic_grid(sid, topics):
     return "\n".join(out)
 
 
+def load_category_copy():
+    """config/category-copy/<subject>.md -> {(subject, category): block}. The
+    format is described in that folder's README.md."""
+    out = {}
+    base = os.path.join(ROOT, "config", "category-copy")
+    for fn in sorted(os.listdir(base) if os.path.isdir(base) else []):
+        if not fn.endswith(".md") or fn == "README.md":
+            continue
+        sid = fn[:-3]
+        with open(os.path.join(base, fn), encoding="utf-8") as fh:
+            parts = re.split(r"(?m)^=== +(\S+)\s*$", fh.read())
+        for cid, text in zip(parts[1::2], parts[2::2]):
+            block = {"papers": "", "lead": "", "answer": "", "body": [], "faq": []}
+            for line in (x.strip() for x in text.split("\n")):
+                m = re.match(r"(papers|lead|answer|q|a): +(.*)$", line)
+                if not line:
+                    continue
+                if not m:
+                    block["body"].append(line)
+                elif m[1] == "q":
+                    block["faq"].append((m[2], ""))
+                elif m[1] == "a":
+                    block["faq"][-1] = (block["faq"][-1][0], m[2])
+                else:
+                    block[m[1]] = m[2]
+            if not (block["lead"] and block["answer"] and block["body"]
+                    and len(block["faq"]) >= 3 and all(a for _q, a in block["faq"])):
+                raise SystemExit(f"config/category-copy/{fn}: {cid} is incomplete")
+            out[(sid, cid)] = block
+    return out
+
+
+CATEGORY_COPY = load_category_copy()
+
+
+def copy_inline(text):
+    text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", esc(text))
+    return re.sub(r"(?<!\*)\*([^*\s][^*]*?)\*(?!\*)", r"<em>\1</em>", text)
+
+
+def copy_table(rows):
+    head, *body = [[copy_inline(x.strip()) for x in r.strip("|").split("|")] for r in rows]
+    if any(len(r) != len(head) for r in body):
+        raise SystemExit(f"category copy: uneven table under {rows[0]!r}")
+    # A <figure>, not a <div>: the SEO gate reads the intro up to its first </div>.
+    return ('          <figure class="fact-table-wrap" style="margin:0 0 18px">'
+            '<table class="fact-table"><thead><tr>'
+            + "".join(f"<th>{x}</th>" for x in head) + "</tr></thead><tbody>"
+            + "".join("<tr>" + "".join(f"<td>{x}</td>" for x in r) + "</tr>" for r in body)
+            + "</tbody></table></figure>")
+
+
+def copy_body_html(lines):
+    out, i = [], 0
+    while i < len(lines):
+        kind = next((k for k in ("## ", "- ", "|") if lines[i].startswith(k)), "")
+        j = i + 1
+        while kind in ("- ", "|") and j < len(lines) and lines[j].startswith(kind):
+            j += 1
+        if kind == "|":
+            out.append(copy_table(lines[i:j]))
+        elif kind == "- ":
+            out.append("          <ul>" + "".join(
+                f"<li>{copy_inline(x[2:])}</li>" for x in lines[i:j]) + "</ul>")
+        elif kind:
+            out.append(f"          <h2>{copy_inline(lines[i][3:])}</h2>")
+        else:
+            out.append(f"          <p>{copy_inline(lines[i])}</p>")
+        i = j
+    return "\n".join(out)
+
+
+def _paper_counts():
+    """[(paper name, url, year, [(subject, sub, chapter, n)])] for every paper
+    analysis under content/previous-year-questions/_analysis."""
+    import pyq_analysis
+    import pyq_template
+    out = []
+    for d in sorted(p for p in pyq_analysis.SRC.iterdir() if p.is_dir()):
+        _trend, papers = pyq_analysis._papers(d.name)
+        for p in papers:
+            rows = []
+            for part in p["parts"]:
+                data = pyq_template.parse(part)
+                for sub_, grp, ch, n, _emh, _q in (pyq_template.chapters(data) if data else []):
+                    rows.append((sub_[1], grp[1], pyq_template.ALIAS.get(ch[1], ch[1]), n))
+            if rows:
+                url = f"/pyq/{d.name}" + (f"/{p['id']}" if len(papers) > 1 else "")
+                out.append((p["title"].replace(" Paper Analysis", ""), url, p["year"], rows))
+    return out
+
+
+PAPER_COUNTS = _paper_counts()
+
+
+def paper_evidence(spec):
+    """(total, papers, [(name, url, n)], [chapter names]) for a copy block's
+    'papers:' line: which real papers asked this topic, and how often."""
+    wants = [w.strip() for w in spec.split(";") if w.strip()]
+    if not wants:
+        return None
+    hit, used = [], set()
+    for name, url, year, rows in PAPER_COUNTS:
+        n = 0
+        for subj, grp, ch, k in rows:
+            for w in wants:
+                if w in (ch, f"{subj}: {ch}", f"sub:{grp}"):
+                    n += k
+                    used.add(w)
+                    break
+        if n:
+            hit.append((n, year, name, url))
+    lost = [w for w in wants if w not in used]
+    if lost:
+        raise SystemExit(f"category copy: no paper analysis has the chapter {lost}")
+    hit.sort(key=lambda h: (-h[0], -int(h[1]), h[2]))
+    return (sum(h[0] for h in hit), len(hit), [(h[2], h[3], h[0]) for h in hit[:6]],
+            [re.sub(r"^(sub|[A-Z][A-Za-z ]+): ?", "", w) for w in wants])
+
+
 def build_category(s, c):
-    sid, cid, name = s["id"], c["id"], c["name"]
+    sid, cid = s["id"], c["id"]
+    # "06   Blood Relations": the number only orders the folders.
+    name = re.sub(r"^\d+[A-Z]?\s+", "", c["name"])
     filename = category_file(sid, cid)
     url = u(filename)
     topics = c.get("topics", [])
@@ -1119,6 +1241,8 @@ def build_category(s, c):
     q_total = sum(t.get("count", 0) for t in topics)
     ex_list = exams_for(category_id=cid)
     authored = copy_categories.get(cid, {})
+    own = CATEGORY_COPY.get((sid, cid))
+    evidence = paper_evidence(own["papers"]) if own else None
 
     # A month folder (Current Affairs "August 2026") is not a chapter: it
     # leads with the subject so the title still says what the MCQs are about.
@@ -1135,55 +1259,50 @@ def build_category(s, c):
     kw = keywords(f"{name} MCQs", f"{name} questions", f"{s['name']} test",
                   "Punjab Police MCQ", "Online MCQ test")
     h1 = f"{name} MCQs for Punjab Exams"
-    lead = (f"A focused lane inside {s['name']} - one folder, one set of facts, "
-            f"and a short test to prove you know them.")
-    answer = authored.get("answer") or (
-        f"{name} is a lane inside {s['name']}. Practise it here as short untimed MCQ sets with "
+    lead = own["lead"] if own else f"{len(topics)} practice sets from {s['name']}, with answers explained."
+    answer = own["answer"] if own else authored.get("answer") or (
+        f"{name} is a chapter of {s['name']}. Practise it here as short untimed MCQ sets with "
         f"four options, an instant result and a full explanation after every question.")
 
     intro = list(authored.get("intro", []))
-    intro.append(
-        f"This lane sits inside {s['name']} ({len(s.get('categories', []))} lanes in total), "
-        f"so it stays narrow on purpose: {len(topics)} topic sets and {q_total} questions "
-        f"currently publish under {name}. Every set is untimed; each question "
-        f"carries four options and explains why the right answer is right.")
-    intro.append(
-        f"Run a set once to find the gaps, then retake it a few days later. The "
-        f"questions you miss twice are your revision list - keep them to one line each and "
-        f"revise the file the night before the paper.")
-    if not authored.get("intro"):
-        # Authored copy is an enrichment, never a requirement: a lane that
-        # appears the day somebody drops a question folder in has no writer
-        # behind it, and a page with no copy fails the SEO gate. So the
-        # generated intro carries its own weight - how to work the set and what
-        # happens as the lane grows - and only a human who wants to say more
-        # has to say anything at all.
+    if not own:
+        # No writing for this category yet (config/category-copy): say what is
+        # inside it and how to use it, from the data alone.
+        names = list(dict.fromkeys(re.sub(r"\s*-\s*Part \d+$", "", t["name"]) for t in topics))
         intro.append(
-            f"Work each set twice. The first pass is open-book: read the material with the "
-            f"explanations beside you, so the reasoning lands before the fact does. The "
-            f"second is closed - answer cold, then read only the questions you missed. "
-            f"Anything you miss twice goes into one column, one line each, the fact and "
-            f"not the sentence.")
+            f"{name} is part of {s['name']} on this site. It has {len(topics)} sets with "
+            f"{q_total} questions" + (f" on {', '.join(names[:8])}." if names else ".")
+            + " Every question has four options, the right answer and the reason for it.")
         intro.append(
-            f"A lane this size also grows without being rewritten. When the next topic set "
-            f"publishes it arrives here with its own page, its own questions and its own "
-            f"explanation, so what you are reading stays true to what is inside the folder "
-            f"without anybody coming back to edit this page by hand.")
-    if ex_list:
+            "Work each set twice. On the first pass, read the explanation after every "
+            "question, right or wrong, so that the reason is clear before the fact is "
+            "learnt. On the second pass, a few days later, answer without help and read only "
+            "the questions you missed. Write each one as a single line: the fact, not the "
+            "whole question. That short list is what you need the night before the paper.")
         intro.append(
-            f"Papers that ask for it: {', '.join(e['name'] for e in ex_list[:4])}.")
-    intro_html = f'        <div class="landing-intro" data-landing="intro">\n{join_paras(intro)}\n        </div>'
+            "If a set goes badly, do not repeat it at once, because you would only remember "
+            "the options. Read the chapter in your book or in our notes, do another set, and "
+            "come back to the first one later.")
+    intro_html = f'        <div class="prose">\n        <div class="landing-intro" data-landing="intro">\n{copy_body_html(own["body"]) if own else join_paras(intro)}\n        </div>\n        </div>'
 
     facts = facts_grid([("Topic sets", str(len(topics))), ("Questions", str(q_total)),
-                        ("Parent subject", s["name"]),
-                        ("Exams asking", str(len(ex_list)))])
+                        *([("Times asked in real papers", str(evidence[0]))] if evidence else [])])
 
     body = []
     # Answer-first intro (measured on .landing-intro by the gate)
     body.append(section_wrap(
-        section_head("About this category", f"All about {name}",
-                     f"Where this lane sits inside {s['name']}.")
-        + "\n" + intro_html))
+        (section_head("", f"About {name}") + "\n" if not own else "") + intro_html))
+    if evidence:
+        total, n_papers, top, chapters_ = evidence
+        rows = "".join(f'<tr><td><a class="ilink" href="{esc(h)}">{esc(n)}</a></td><td>{k}</td></tr>'
+                       for n, h, k in top)
+        body.append(section_wrap(
+            section_head("Previous year papers", f"Where {name} was asked",
+                         f"{total} questions in {n_papers} of the {len(PAPER_COUNTS)} papers we "
+                         f"have counted, under {', '.join(chapters_)}.")
+            + '\n        <div class="fact-table-wrap"><table class="fact-table"><thead><tr>'
+              '<th>Paper</th><th>Questions</th></tr></thead><tbody>' + rows
+            + "</tbody></table></div>"))
     ch_cards = cat_chapter_cards(s, c, "en", filename)
     if ch_cards:
         # First thing below the hero: one icon card per chapter.
@@ -1192,8 +1311,7 @@ def build_category(s, c):
                          "Open a chapter for its MCQ parts."
                          ) + "\n" + ch_cards, pad_top=False))
     body.append(section_wrap(
-        section_head("Structure", f"Topics in {name}",
-                     "Each topic opens its own landing page, then the test itself.")
+        section_head("Practice", f"{name} sets")
         + "\n" + (card_grid([(t["name"], "", topic_file(sid, t["id"]),
                                f"{t.get('count', 0)} MCQs"
                                + ("" if t.get("available") else " - being written"))
@@ -1208,64 +1326,42 @@ def build_category(s, c):
     for t in topics:
         link_record(filename, "category", topic_file(sid, t["id"]), "topic", t["name"])
 
-    own_quizzes = [(t["name"], "", quiz_file(sid, t["id"]), f"{t.get('count',0)} MCQs")
-                   for t in live]
-    other = [(t["name"], f"From {sub['name']}", quiz_file(sub["id"], t["id"]),
-              f"{t.get('count',0)} MCQs") for sub, _c, t in all_quizzes()][:3]
-    qs = own_quizzes or other
-    body.append(card_section("Practice", f"Related tests - {name}",
-                             "Start with the sets inside this lane, then the rest of the portal.",
-                             qs,
-                             empty_note=note_box("Nothing live in this lane yet",
-                                                 "The daily MCQ test still mixes in this subject.",
-                                                 [("Daily MCQs", "quiz.html?mode=daily"),
-                                                  ("Open " + s["name"], subject_file(sid))])))
-    for _t, _b, href, _m in qs:
-        link_record(filename, "category", href, "quiz", _t)
-
-    if ex_list:
-        body.append(card_section(
-            "Exam relevance", f"Exams that ask {name}",
-            "Where this lane actually shows up on paper.",
-            [(e["name"], e["summary"], exam_file(e["id"]), "") for e in ex_list]))
-        for e in ex_list:
-            link_record(filename, "category", exam_file(e["id"]), "exam", e["name"])
-
-    body.append(card_section(
-        "Keep going", "Related subjects",
-        "Other lanes of the same papers.",
-        [(r["name"], r["description"], subject_file(r["id"]), "") for r in related_subjects(s)]))
-    for r in related_subjects(s):
-        link_record(filename, "category", subject_file(r["id"]), "subject", r["name"])
+    # Names only: the blurbs belong to those pages.
+    also = ([(e["name"], exam_file(e["id"]), "exam", e["name"]) for e in ex_list]
+            + [(r["name"], subject_file(r["id"]), "subject", r["name"])
+               for r in related_subjects(s)])
+    if also:
+        body.append(section_wrap(
+            section_head("", "Exams and other subjects")
+            + '\n        <div class="btn-row mt-3">'
+            + "".join(f'<a class="btn btn-sm btn-soft" href="{esc(h)}">{esc(n)}</a>'
+                      for n, h, _k, _a in also) + "</div>"))
+        for n, h, k, anchor in also:
+            link_record(filename, "category", h, k, anchor)
 
     body.append(section_wrap(cta_card(
         "Start practising", f"Practise {name} now",
-        "Pick a set from the list above, or take today's mixed set.",
-        [(f"All {s['name']} MCQs", subject_file(sid)), ("Daily MCQs", "quiz.html?mode=daily")]
+        "",
+        ([(f"Start {live[0]['name']}", quiz_file(sid, live[0]["id"]))] if live else [])
+        + [(f"All {s['name']} MCQs", subject_file(sid))]
         + ([("ਪੰਜਾਬੀ ਵਿੱਚ (Punjabi)", category_pa_file(sid, cid))]
            if category_pa_topics(c) else [])),
         pad_top=False))
+    if live:
+        link_record(filename, "category", quiz_file(sid, live[0]["id"]), "quiz", live[0]["name"])
     if category_pa_topics(c):
         link_record(filename, "category", category_pa_file(sid, cid), "category-pa",
                     f"{name} MCQ in Punjabi")
 
-    if topics:
-        q1a = (f"{len(topics)} topic sets publish under {name}, carrying {q_total} questions "
-               f"in total. Each set lists its count and estimated time before you start.")
-    else:
-        q1a = (f"No topic set has been added to the {name} folder yet. The build scans that "
-               f"folder on every deploy, so the first file dropped in appears here "
-               f"automatically.")
-    q2a = (f"{', '.join(e['name'] for e in ex_list[:4])} draw on {name}. Each exam page on "
-           f"this portal links straight back to the lanes it needs." if ex_list else
-           f"Every Punjab recruitment paper touches this lane, so it is worth a weekly set "
-           f"regardless of which exam you are sitting.")
-    q3a = (f"{name} is one of {len(s.get('categories', []))} lanes inside {s['name']}. Open "
-           f"the subject page to see every lane, its exam links and its sets.")
-    faqs = [
-        (f"What is covered in {name}?", q1a),
-        (f"Which exams ask {name} questions?", q2a),
-        (f"Where do I find the rest of {s['name']}?", q3a),
+    faqs = own["faq"] if own else [
+        (f"What is covered in {name}?",
+         f"{len(topics)} sets with {q_total} questions. Each set shows its question count "
+         f"and time before you start."),
+        (f"Which exams ask {name} questions?",
+         f"{', '.join(e['name'] for e in ex_list[:4])}." if ex_list else
+         f"Check the syllabus of your exam under {s['name']}; the exam pages here list it."),
+        (f"Where do I find the rest of {s['name']}?",
+         f"On the {s['name']} page, which lists every chapter and its sets."),
     ]
 
     crumbs = [("Home", "index.html", f"{BASE}/"),

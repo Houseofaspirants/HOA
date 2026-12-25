@@ -29,60 +29,60 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 5 | `/subject-english` | subject | English MCQs Chapter Wise with Answers | Punjab Exams (53) | 145 | English MCQs for Punjab Exams | 315 | BreadcrumbList, FAQPage, WebPage |
 | 6 | `/subject-computer` | subject | Computer MCQs Chapter Wise with Answers | Punjab Exams (54) | 146 | Computer MCQs for Punjab Exams | 319 | BreadcrumbList, FAQPage, WebPage |
 | 7 | `/subject-current-affairs` | subject | Current Affairs MCQs Chapter Wise for Punjab Exams (50) | 153 | Current Affairs MCQs for Punjab Exams | 289 | BreadcrumbList, FAQPage, WebPage |
-| 8 | `/category-gk-modern-history` | category | Modern History MCQs Chapter Wise for Punjab Exams (49) | 153 | Modern History MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 9 | `/category-gk-polity` | category | Indian Polity MCQs Chapter Wise for Punjab Exams (48) | 152 | Indian Polity MCQs for Punjab Exams | 186 | BreadcrumbList, FAQPage, WebPage |
-| 10 | `/category-gk-economy` | category | Indian Economy MCQs Chapter Wise for Punjab Exams (49) | 153 | Indian Economy MCQs for Punjab Exams | 179 | BreadcrumbList, FAQPage, WebPage |
-| 11 | `/category-gk-history-of-punjab` | category | History of Punjab MCQs Chapter Wise for Punjab Exams (52) | 142 | History of Punjab MCQs for Punjab Exams | 217 | BreadcrumbList, FAQPage, WebPage |
-| 12 | `/category-gk-culture-of-punjab` | category | Culture of Punjab MCQs Chapter Wise for Punjab Exams (52) | 141 | Culture of Punjab MCQs for Punjab Exams | 209 | BreadcrumbList, FAQPage, WebPage |
-| 13 | `/category-gk-geography-of-punjab` | category | Geography of Punjab MCQs Chapter Wise for Punjab Exams (54) | 142 | Geography of Punjab MCQs for Punjab Exams | 212 | BreadcrumbList, FAQPage, WebPage |
-| 14 | `/category-gk-economy-of-punjab` | category | Economy of Punjab MCQs Chapter Wise for Punjab Exams (52) | 140 | Economy of Punjab MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 15 | `/category-quant-01-number-system` | category | 01 Number System MCQs Chapter Wise for Punjab Exams (51) | 144 | 01   Number System MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 16 | `/category-quant-02-hcf-and-lcm-of-numbers` | category | 02 HCF And LCM Of Numbers MCQs Chapter Wise for Punjab Exams (60) | 153 | 02   HCF And LCM Of Numbers MCQs for Punjab Exams | 210 | BreadcrumbList, FAQPage, WebPage |
-| 17 | `/category-quant-03-decimal-fractions` | category | 03 Decimal Fractions MCQs Chapter Wise for Punjab Exams (55) | 148 | 03   Decimal Fractions MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 18 | `/category-quant-04-simplification` | category | 04 Simplification MCQs Chapter Wise for Punjab Exams (52) | 145 | 04   Simplification MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 19 | `/category-quant-05-average` | category | 05 Average MCQs Chapter Wise for Punjab Exams (45) | 152 | 05   Average MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 20 | `/category-quant-06-problems-on-numbers` | category | 06 Problems On Numbers MCQs Chapter Wise for Punjab Exams (57) | 150 | 06   Problems On Numbers MCQs for Punjab Exams | 208 | BreadcrumbList, FAQPage, WebPage |
-| 21 | `/category-quant-07-problems-on-ages` | category | 07 Problems On Ages MCQs Chapter Wise for Punjab Exams (54) | 147 | 07   Problems On Ages MCQs for Punjab Exams | 208 | BreadcrumbList, FAQPage, WebPage |
-| 22 | `/category-reasoning-01-number-series` | category | 01 Number Series MCQs Chapter Wise for Punjab Exams (51) | 159 | 01   Number Series MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 23 | `/category-reasoning-02-analogy` | category | 02 Analogy MCQs Chapter Wise for Punjab Exams (45) | 157 | 02   Analogy MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 24 | `/category-reasoning-03-verbal-classifications` | category | 03 Verbal Classifications MCQs Chapter Wise for Punjab Exams (60) | 141 | 03   Verbal Classifications MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 25 | `/category-reasoning-04-coding-and-decoding` | category | 04 Coding And Decoding MCQs Chapter Wise for Punjab Exams (57) | 152 | 04   Coding And Decoding MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 26 | `/category-reasoning-05-ranking-and-time-sequence-test` | category | 05 Ranking And Time Sequence Test MCQs Chapter Wise (51) | 149 | 05   Ranking And Time Sequence Test MCQs for Punjab Exams | 209 | BreadcrumbList, FAQPage, WebPage |
-| 27 | `/category-reasoning-06-blood-relations` | category | 06 Blood Relations MCQs Chapter Wise for Punjab Exams (53) | 148 | 06   Blood Relations MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 28 | `/category-reasoning-07-directions` | category | 07 Directions MCQs Chapter Wise for Punjab Exams (48) | 160 | 07   Directions MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 29 | `/category-reasoning-08-sequencing` | category | 08 Sequencing MCQs Chapter Wise for Punjab Exams (48) | 160 | 08   Sequencing MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 30 | `/category-punjabi-01-punjabi-bhasha-language` | category | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs Chapter Wise (49) | 144 | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 31 | `/category-punjabi-02-gurmukhi-lipi-bodh` | category | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs Chapter Wise (48) | 143 | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 32 | `/category-punjabi-03-shabad-bodh` | category | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs Chapter Wise for Punjab Exams (60) | 152 | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 33 | `/category-punjabi-04-naanv-noun` | category | ਨਾਂਵ (Noun) MCQs Chapter Wise for Punjab Exams (46) | 155 | ਨਾਂਵ (Noun) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 34 | `/category-punjabi-05-ling-gender` | category | ਲਿੰਗ (Gender) MCQs Chapter Wise for Punjab Exams (48) | 157 | ਲਿੰਗ (Gender) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 35 | `/category-punjabi-06-vachan-number` | category | ਵਚਨ (Number) MCQs Chapter Wise for Punjab Exams (47) | 156 | ਵਚਨ (Number) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 36 | `/category-punjabi-07-case` | category | 07 ਕਾਰਕ (Case) MCQs Chapter Wise for Punjab Exams (49) | 158 | 07   ਕਾਰਕ (Case) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 37 | `/category-punjabi-08-pronoun` | category | 08 ਪੜਨਾਂਵ (Pronoun) MCQs Chapter Wise for Punjab Exams (54) | 159 | 08   ਪੜਨਾਂਵ (Pronoun) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 38 | `/category-english-01-subject-and-predicate` | category | 01 Subject And Predicate MCQs Chapter Wise for Punjab Exams (59) | 151 | 01   Subject And Predicate MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 39 | `/category-english-02-clauses-and-phrases` | category | 02 Clauses And Phrases MCQs Chapter Wise for Punjab Exams (57) | 149 | 02   Clauses And Phrases MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 40 | `/category-english-03-types-of-sentences` | category | 03 Types Of Sentences MCQs Chapter Wise for Punjab Exams (56) | 148 | 03   Types Of Sentences MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 41 | `/category-english-04-simple-compound-and-complex-sentences` | category | 04 Simple Compound And Complex Sentences MCQs Chapter Wise (58) | 153 | 04   Simple Compound And Complex Sentences MCQs for Punjab Exams | 209 | BreadcrumbList, FAQPage, WebPage |
-| 42 | `/category-english-06-subject-verb-agreement` | category | 06 Subject Verb Agreement MCQs Chapter Wise for Punjab Exams (60) | 152 | 06   Subject Verb Agreement MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 43 | `/category-english-07-parts-of-speech-nouns-and-pronouns` | category | 07 Parts Of Speech Nouns And Pronouns MCQs Chapter Wise (55) | 150 | 07   Parts Of Speech Nouns And Pronouns MCQs for Punjab Exams | 210 | BreadcrumbList, FAQPage, WebPage |
-| 44 | `/category-english-08-verbs` | category | 08 Verbs MCQs Chapter Wise for Punjab Exams (43) | 152 | 08   Verbs MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 45 | `/category-english-09-adjectives` | category | 09 Adjectives MCQs Chapter Wise for Punjab Exams (48) | 157 | 09   Adjectives MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 46 | `/category-computer-01-fundamentals-of-computers` | category | 01 Fundamentals Of Computers MCQs Chapter Wise (46) | 142 | 01   Fundamentals Of Computers MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 47 | `/category-computer-02-evolution-of-computers` | category | 02 Evolution Of Computers MCQs Chapter Wise for Punjab Exams (60) | 153 | 02   Evolution Of Computers MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 48 | `/category-computer-03-generations-of-computers` | category | 03 Generations Of Computers MCQs Chapter Wise (45) | 141 | 03   Generations Of Computers MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 49 | `/category-computer-04-input-devices` | category | 04 Input Devices MCQs Chapter Wise for Punjab Exams (51) | 157 | 04   Input Devices MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 50 | `/category-computer-05-output-devices` | category | 05 Output Devices MCQs Chapter Wise for Punjab Exams (52) | 158 | 05   Output Devices MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 51 | `/category-computer-06-central-processing-unit` | category | 06 Central Processing Unit MCQs Chapter Wise (44) | 140 | 06   Central Processing Unit MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 52 | `/category-computer-07-computer-system` | category | 07 Computer System MCQs Chapter Wise for Punjab Exams (53) | 159 | 07   Computer System MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 53 | `/category-computer-08-software` | category | 08 Software MCQs Chapter Wise for Punjab Exams (46) | 156 | 08   Software MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 54 | `/category-computer-09-computer-memory` | category | 09 Computer Memory MCQs Chapter Wise for Punjab Exams (53) | 159 | 09   Computer Memory MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 55 | `/category-computer-09a-primary-memory` | category | 09A Primary Memory MCQs Chapter Wise for Punjab Exams (53) | 159 | 09A   Primary Memory MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 56 | `/category-computer-09b-secondary-memory` | category | 09B Secondary Memory MCQs Chapter Wise for Punjab Exams (55) | 148 | 09B   Secondary Memory MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 57 | `/category-current-affairs-november` | category | Current Affairs November 2026 MCQs for Punjab Exams (51) | 149 | November 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 58 | `/category-current-affairs-october` | category | Current Affairs October 2026 MCQs for Punjab Exams (50) | 148 | October 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 59 | `/category-current-affairs-september` | category | Current Affairs September 2026 MCQs for Punjab Exams (52) | 150 | September 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 60 | `/category-current-affairs-august` | category | Current Affairs August 2026 MCQs for Punjab Exams (49) | 160 | August 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 61 | `/category-current-affairs-july` | category | Current Affairs July 2026 MCQs for Punjab Exams (47) | 158 | July 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 8 | `/category-gk-modern-history` | category | Modern History MCQs Chapter Wise for Punjab Exams (49) | 153 | Modern History MCQs for Punjab Exams | 471 | BreadcrumbList, FAQPage, WebPage |
+| 9 | `/category-gk-polity` | category | Indian Polity MCQs Chapter Wise for Punjab Exams (48) | 152 | Indian Polity MCQs for Punjab Exams | 430 | BreadcrumbList, FAQPage, WebPage |
+| 10 | `/category-gk-economy` | category | Indian Economy MCQs Chapter Wise for Punjab Exams (49) | 153 | Indian Economy MCQs for Punjab Exams | 418 | BreadcrumbList, FAQPage, WebPage |
+| 11 | `/category-gk-history-of-punjab` | category | History of Punjab MCQs Chapter Wise for Punjab Exams (52) | 142 | History of Punjab MCQs for Punjab Exams | 505 | BreadcrumbList, FAQPage, WebPage |
+| 12 | `/category-gk-culture-of-punjab` | category | Culture of Punjab MCQs Chapter Wise for Punjab Exams (52) | 141 | Culture of Punjab MCQs for Punjab Exams | 434 | BreadcrumbList, FAQPage, WebPage |
+| 13 | `/category-gk-geography-of-punjab` | category | Geography of Punjab MCQs Chapter Wise for Punjab Exams (54) | 142 | Geography of Punjab MCQs for Punjab Exams | 445 | BreadcrumbList, FAQPage, WebPage |
+| 14 | `/category-gk-economy-of-punjab` | category | Economy of Punjab MCQs Chapter Wise for Punjab Exams (52) | 140 | Economy of Punjab MCQs for Punjab Exams | 451 | BreadcrumbList, FAQPage, WebPage |
+| 15 | `/category-quant-01-number-system` | category | Number System MCQs Chapter Wise for Punjab Exams (48) | 141 | Number System MCQs for Punjab Exams | 420 | BreadcrumbList, FAQPage, WebPage |
+| 16 | `/category-quant-02-hcf-and-lcm-of-numbers` | category | HCF And LCM Of Numbers MCQs Chapter Wise for Punjab Exams (57) | 150 | HCF And LCM Of Numbers MCQs for Punjab Exams | 370 | BreadcrumbList, FAQPage, WebPage |
+| 17 | `/category-quant-03-decimal-fractions` | category | Decimal Fractions MCQs Chapter Wise for Punjab Exams (52) | 145 | Decimal Fractions MCQs for Punjab Exams | 390 | BreadcrumbList, FAQPage, WebPage |
+| 18 | `/category-quant-04-simplification` | category | Simplification MCQs Chapter Wise for Punjab Exams (49) | 142 | Simplification MCQs for Punjab Exams | 360 | BreadcrumbList, FAQPage, WebPage |
+| 19 | `/category-quant-05-average` | category | Average MCQs Chapter Wise for Punjab Exams (42) | 149 | Average MCQs for Punjab Exams | 368 | BreadcrumbList, FAQPage, WebPage |
+| 20 | `/category-quant-06-problems-on-numbers` | category | Problems On Numbers MCQs Chapter Wise for Punjab Exams (54) | 147 | Problems On Numbers MCQs for Punjab Exams | 375 | BreadcrumbList, FAQPage, WebPage |
+| 21 | `/category-quant-07-problems-on-ages` | category | Problems On Ages MCQs Chapter Wise for Punjab Exams (51) | 144 | Problems On Ages MCQs for Punjab Exams | 396 | BreadcrumbList, FAQPage, WebPage |
+| 22 | `/category-reasoning-01-number-series` | category | Number Series MCQs Chapter Wise for Punjab Exams (48) | 160 | Number Series MCQs for Punjab Exams | 376 | BreadcrumbList, FAQPage, WebPage |
+| 23 | `/category-reasoning-02-analogy` | category | Analogy MCQs Chapter Wise for Punjab Exams (42) | 154 | Analogy MCQs for Punjab Exams | 356 | BreadcrumbList, FAQPage, WebPage |
+| 24 | `/category-reasoning-03-verbal-classifications` | category | Verbal Classifications MCQs Chapter Wise for Punjab Exams (57) | 152 | Verbal Classifications MCQs for Punjab Exams | 380 | BreadcrumbList, FAQPage, WebPage |
+| 25 | `/category-reasoning-04-coding-and-decoding` | category | Coding And Decoding MCQs Chapter Wise for Punjab Exams (54) | 149 | Coding And Decoding MCQs for Punjab Exams | 382 | BreadcrumbList, FAQPage, WebPage |
+| 26 | `/category-reasoning-05-ranking-and-time-sequence-test` | category | Ranking And Time Sequence Test MCQs Chapter Wise (48) | 146 | Ranking And Time Sequence Test MCQs for Punjab Exams | 385 | BreadcrumbList, FAQPage, WebPage |
+| 27 | `/category-reasoning-06-blood-relations` | category | Blood Relations MCQs Chapter Wise for Punjab Exams (50) | 158 | Blood Relations MCQs for Punjab Exams | 427 | BreadcrumbList, FAQPage, WebPage |
+| 28 | `/category-reasoning-07-directions` | category | Directions MCQs Chapter Wise for Punjab Exams (45) | 157 | Directions MCQs for Punjab Exams | 399 | BreadcrumbList, FAQPage, WebPage |
+| 29 | `/category-reasoning-08-sequencing` | category | Sequencing MCQs Chapter Wise for Punjab Exams (45) | 157 | Sequencing MCQs for Punjab Exams | 385 | BreadcrumbList, FAQPage, WebPage |
+| 30 | `/category-punjabi-01-punjabi-bhasha-language` | category | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs Chapter Wise (49) | 144 | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs for Punjab Exams | 339 | BreadcrumbList, FAQPage, WebPage |
+| 31 | `/category-punjabi-02-gurmukhi-lipi-bodh` | category | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs Chapter Wise (48) | 143 | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs for Punjab Exams | 254 | BreadcrumbList, FAQPage, WebPage |
+| 32 | `/category-punjabi-03-shabad-bodh` | category | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs Chapter Wise for Punjab Exams (60) | 152 | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs for Punjab Exams | 305 | BreadcrumbList, FAQPage, WebPage |
+| 33 | `/category-punjabi-04-naanv-noun` | category | ਨਾਂਵ (Noun) MCQs Chapter Wise for Punjab Exams (46) | 155 | ਨਾਂਵ (Noun) MCQs for Punjab Exams | 309 | BreadcrumbList, FAQPage, WebPage |
+| 34 | `/category-punjabi-05-ling-gender` | category | ਲਿੰਗ (Gender) MCQs Chapter Wise for Punjab Exams (48) | 157 | ਲਿੰਗ (Gender) MCQs for Punjab Exams | 223 | BreadcrumbList, FAQPage, WebPage |
+| 35 | `/category-punjabi-06-vachan-number` | category | ਵਚਨ (Number) MCQs Chapter Wise for Punjab Exams (47) | 156 | ਵਚਨ (Number) MCQs for Punjab Exams | 265 | BreadcrumbList, FAQPage, WebPage |
+| 36 | `/category-punjabi-07-case` | category | ਕਾਰਕ (Case) MCQs Chapter Wise for Punjab Exams (46) | 155 | ਕਾਰਕ (Case) MCQs for Punjab Exams | 286 | BreadcrumbList, FAQPage, WebPage |
+| 37 | `/category-punjabi-08-pronoun` | category | ਪੜਨਾਂਵ (Pronoun) MCQs Chapter Wise for Punjab Exams (51) | 160 | ਪੜਨਾਂਵ (Pronoun) MCQs for Punjab Exams | 257 | BreadcrumbList, FAQPage, WebPage |
+| 38 | `/category-english-01-subject-and-predicate` | category | Subject And Predicate MCQs Chapter Wise for Punjab Exams (56) | 148 | Subject And Predicate MCQs for Punjab Exams | 391 | BreadcrumbList, FAQPage, WebPage |
+| 39 | `/category-english-02-clauses-and-phrases` | category | Clauses And Phrases MCQs Chapter Wise for Punjab Exams (54) | 159 | Clauses And Phrases MCQs for Punjab Exams | 423 | BreadcrumbList, FAQPage, WebPage |
+| 40 | `/category-english-03-types-of-sentences` | category | Types Of Sentences MCQs Chapter Wise for Punjab Exams (53) | 158 | Types Of Sentences MCQs for Punjab Exams | 375 | BreadcrumbList, FAQPage, WebPage |
+| 41 | `/category-english-04-simple-compound-and-complex-sentences` | category | Simple Compound And Complex Sentences MCQs Chapter Wise (55) | 150 | Simple Compound And Complex Sentences MCQs for Punjab Exams | 409 | BreadcrumbList, FAQPage, WebPage |
+| 42 | `/category-english-06-subject-verb-agreement` | category | Subject Verb Agreement MCQs Chapter Wise for Punjab Exams (57) | 149 | Subject Verb Agreement MCQs for Punjab Exams | 424 | BreadcrumbList, FAQPage, WebPage |
+| 43 | `/category-english-07-parts-of-speech-nouns-and-pronouns` | category | Parts Of Speech Nouns And Pronouns MCQs Chapter Wise (52) | 147 | Parts Of Speech Nouns And Pronouns MCQs for Punjab Exams | 461 | BreadcrumbList, FAQPage, WebPage |
+| 44 | `/category-english-08-verbs` | category | Verbs MCQs Chapter Wise for Punjab Exams (40) | 149 | Verbs MCQs for Punjab Exams | 461 | BreadcrumbList, FAQPage, WebPage |
+| 45 | `/category-english-09-adjectives` | category | Adjectives MCQs Chapter Wise for Punjab Exams (45) | 154 | Adjectives MCQs for Punjab Exams | 433 | BreadcrumbList, FAQPage, WebPage |
+| 46 | `/category-computer-01-fundamentals-of-computers` | category | Fundamentals Of Computers MCQs Chapter Wise for Punjab Exams (60) | 153 | Fundamentals Of Computers MCQs for Punjab Exams | 352 | BreadcrumbList, FAQPage, WebPage |
+| 47 | `/category-computer-02-evolution-of-computers` | category | Evolution Of Computers MCQs Chapter Wise for Punjab Exams (57) | 150 | Evolution Of Computers MCQs for Punjab Exams | 418 | BreadcrumbList, FAQPage, WebPage |
+| 48 | `/category-computer-03-generations-of-computers` | category | Generations Of Computers MCQs Chapter Wise for Punjab Exams (59) | 152 | Generations Of Computers MCQs for Punjab Exams | 392 | BreadcrumbList, FAQPage, WebPage |
+| 49 | `/category-computer-04-input-devices` | category | Input Devices MCQs Chapter Wise for Punjab Exams (48) | 158 | Input Devices MCQs for Punjab Exams | 395 | BreadcrumbList, FAQPage, WebPage |
+| 50 | `/category-computer-05-output-devices` | category | Output Devices MCQs Chapter Wise for Punjab Exams (49) | 159 | Output Devices MCQs for Punjab Exams | 352 | BreadcrumbList, FAQPage, WebPage |
+| 51 | `/category-computer-06-central-processing-unit` | category | Central Processing Unit MCQs Chapter Wise for Punjab Exams (58) | 151 | Central Processing Unit MCQs for Punjab Exams | 395 | BreadcrumbList, FAQPage, WebPage |
+| 52 | `/category-computer-07-computer-system` | category | Computer System MCQs Chapter Wise for Punjab Exams (50) | 160 | Computer System MCQs for Punjab Exams | 407 | BreadcrumbList, FAQPage, WebPage |
+| 53 | `/category-computer-08-software` | category | Software MCQs Chapter Wise for Punjab Exams (43) | 153 | Software MCQs for Punjab Exams | 414 | BreadcrumbList, FAQPage, WebPage |
+| 54 | `/category-computer-09-computer-memory` | category | Computer Memory MCQs Chapter Wise for Punjab Exams (50) | 160 | Computer Memory MCQs for Punjab Exams | 375 | BreadcrumbList, FAQPage, WebPage |
+| 55 | `/category-computer-09a-primary-memory` | category | Primary Memory MCQs Chapter Wise for Punjab Exams (49) | 159 | Primary Memory MCQs for Punjab Exams | 377 | BreadcrumbList, FAQPage, WebPage |
+| 56 | `/category-computer-09b-secondary-memory` | category | Secondary Memory MCQs Chapter Wise for Punjab Exams (51) | 157 | Secondary Memory MCQs for Punjab Exams | 447 | BreadcrumbList, FAQPage, WebPage |
+| 57 | `/category-current-affairs-november` | category | Current Affairs November 2026 MCQs for Punjab Exams (51) | 149 | November 2026 MCQs for Punjab Exams | 469 | BreadcrumbList, FAQPage, WebPage |
+| 58 | `/category-current-affairs-october` | category | Current Affairs October 2026 MCQs for Punjab Exams (50) | 148 | October 2026 MCQs for Punjab Exams | 454 | BreadcrumbList, FAQPage, WebPage |
+| 59 | `/category-current-affairs-september` | category | Current Affairs September 2026 MCQs for Punjab Exams (52) | 150 | September 2026 MCQs for Punjab Exams | 417 | BreadcrumbList, FAQPage, WebPage |
+| 60 | `/category-current-affairs-august` | category | Current Affairs August 2026 MCQs for Punjab Exams (49) | 160 | August 2026 MCQs for Punjab Exams | 419 | BreadcrumbList, FAQPage, WebPage |
+| 61 | `/category-current-affairs-july` | category | Current Affairs July 2026 MCQs for Punjab Exams (47) | 158 | July 2026 MCQs for Punjab Exams | 391 | BreadcrumbList, FAQPage, WebPage |
 | 62 | `/topic-gk-1857-revolt-part-1` | topic | 1857 Revolt - Part 1 MCQ Questions and Answers (46) | 158 | 1857 Revolt - Part 1 - MCQ Questions and Answers | 80 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 63 | `/topic-gk-1857-revolt-part-2` | topic | 1857 Revolt - Part 2 MCQ Questions and Answers (46) | 158 | 1857 Revolt - Part 2 - MCQ Questions and Answers | 80 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 64 | `/topic-gk-arrival-of-european-in-india-part-1` | topic | Arrival of Europeans - Part 1 MCQ Questions and Answers (55) | 140 | Arrival of Europeans - Part 1 - MCQ Questions and Answers | 81 | BreadcrumbList, FAQPage, Quiz, WebPage |
@@ -1096,7 +1096,7 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 1072 | `/pa/subject-computer` | subject-pa | ਕੰਪਿਊਟਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Computer MCQ in Punjabi (49) | 143 | ਕੰਪਿਊਟਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
 | 1073 | `/pa/subject-current-affairs` | subject-pa | ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ (28) | 148 | ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
 
-Intro word counts: min 3, max 327. Every subject page clears the 250-word intro target.
+Intro word counts: min 3, max 505. Every subject page clears the 250-word intro target.
 
 ## 2. Metadata generated
 
@@ -1120,10 +1120,10 @@ Title templates (entity name + real site data only, no invented facts):
 
 All landing metadata is **static HTML** - it is present before JavaScript runs, so crawlers never have to render the page to see the title, description, canonical or JSON-LD.
 
-## 3. Internal links created (19714)
+## 3. Internal links created (19538)
 
-- Links between generated entities: **19714**
-- Every internal anchor on the 1073 generated pages: **37743** (includes links to site guides, `/faq`, `/mock` and the app views)
+- Links between generated entities: **19538**
+- Every internal anchor on the 1073 generated pages: **37715** (includes links to site guides, `/faq`, `/mock` and the app views)
 - Counts are re-read from the shipped HTML, not from the generator's log, so this table cannot drift from the pages themselves.
 - Every link is a plain `<a href>` in static HTML (no JS-dependent navigation).
 
@@ -1146,7 +1146,6 @@ Additional routes generated automatically:
 | Quiz-pa → Category-pa | 430 |
 | Category-pa → Topic-pa | 261 |
 | Category → Topic | 230 |
-| Category → Quiz | 230 |
 | Topic → Category | 230 |
 | Quiz → Category | 230 |
 | Quiz → Topic | 230 |
@@ -1163,6 +1162,7 @@ Additional routes generated automatically:
 | Chapter → Category | 70 |
 | Chapter-pa → Category-pa | 70 |
 | Subject → Category | 54 |
+| Category → Quiz | 54 |
 | Category → Category-pa | 46 |
 | Category-pa → Subject-pa | 46 |
 | Category-pa → Category | 46 |
