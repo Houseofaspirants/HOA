@@ -969,8 +969,8 @@ const HOA = (() => {
                    the de-duplication below never sees them. -->
               <template data-study-material-col>
                 <!-- HOA-NAV:menu -->
-                <a data-nav="ca" href="current-affairs.html"><span data-i18n="Monthly Current Affairs">Monthly Current Affairs</span></a>
-                <a data-nav="blogs" href="blogs.html"><span data-i18n="Topper's Diary">Topper's Diary</span></a>
+                <a data-nav="ca" href="current-affairs"><span data-i18n="Monthly Current Affairs">Monthly Current Affairs</span></a>
+                <a data-nav="blogs" href="blogs"><span data-i18n="Topper's Diary">Topper's Diary</span></a>
                 <!-- /HOA-NAV:menu -->
               </template>
             </div>
@@ -1153,7 +1153,7 @@ const HOA = (() => {
     </div>
     <div data-mm-study>
       <!-- HOA-NAV:drawer -->
-      <a class="mm-link" data-nav="ca" href="current-affairs.html"><span class="mm-emoji">🗞️</span> <span data-i18n="Monthly Current Affairs">Monthly Current Affairs</span></a>
+      <a class="mm-link" data-nav="ca" href="current-affairs"><span class="mm-emoji">🗞️</span> <span data-i18n="Monthly Current Affairs">Monthly Current Affairs</span></a>
       <!-- /HOA-NAV:drawer -->
     </div>
 
@@ -1255,12 +1255,12 @@ const HOA = (() => {
           <h2 data-i18n="Study">Study</h2>
           <a href="study" data-i18n="Study Notes">Study Notes</a>
           <!-- HOA-NAV:footer -->
-          <a href="current-affairs.html" data-i18n="Monthly Current Affairs">Monthly Current Affairs</a>
-          <a href="exams.html" data-i18n="Exams">Exams</a>
-          <a href="recruitment.html" data-i18n="Recruitment">Recruitment</a>
-          <a href="blogs.html" data-i18n="Topper's Diary">Topper's Diary</a>
-          <a href="search.html" data-i18n="Search">Search</a>
-          <a href="author-gurpreet-singh.html" data-i18n="Gurpreet Singh">Gurpreet Singh</a>
+          <a href="current-affairs" data-i18n="Monthly Current Affairs">Monthly Current Affairs</a>
+          <a href="exams" data-i18n="Exams">Exams</a>
+          <a href="recruitment" data-i18n="Recruitment">Recruitment</a>
+          <a href="blogs" data-i18n="Topper's Diary">Topper's Diary</a>
+          <a href="search" data-i18n="Search">Search</a>
+          <a href="author-gurpreet-singh" data-i18n="Gurpreet Singh">Gurpreet Singh</a>
           <!-- /HOA-NAV:footer -->
           <a href="rank-2-blueprint" data-i18n="Rank 2 Blueprint">Rank 2 Blueprint</a>
         </div>
