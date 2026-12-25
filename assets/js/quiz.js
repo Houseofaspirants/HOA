@@ -1430,7 +1430,7 @@
      sitemap lists it. A URL that resolves to nothing → noindex. */
   if (mode === "topic") {
     if (QUIZ && QUIZ.canonical) {
-      HOA.seo({ canonical: QUIZ.canonical, robots: "index, follow" });
+      HOA.seo({ canonical: QUIZ.canonical }); // robots stay as the page says: noindex
     } else {
       HOA.seo({ robots: "noindex, nofollow" });
       document.querySelector('link[rel="canonical"]')?.remove();

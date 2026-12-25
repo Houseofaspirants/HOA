@@ -6465,12 +6465,12 @@ def study_section_plan(manifest, records):
                if row["pages"][lang] == study_page_file(row["id"], lang)]
         if row.get("hierarchy"):
             for lang in own:
-                # Subject hubs are link lists (50-350 words of their own):
-                # crawlable, but noindex - the notes they list are what
-                # Google should rank (AdSense "low-value content", Dec 2026).
+                # Same rule as a plain subject below: indexed only with an
+                # introduction of its own (gk.subject.json -> about).
                 pages.append({"kind": "gk", "row": row, "lang": lang,
                               "file": row["pages"][lang], "count": row["counts"][lang],
-                              "indexable": False})
+                              "indexable": bool(((study_subject_config(row["id"], hub=True) or {})
+                                                 .get(lang) or {}).get("about"))})
             continue
         langs = {l["id"]: l for l in row.get("languages", [])}
         for lang in ("en", "pa"):
@@ -9382,6 +9382,12 @@ def main():
                      "description": _pages[0]["description"]}
         _html = (pyq_analysis_html(_pages[0], _exam) if _pages
                  else pyq_exam_page(_exam))
+        # An exam folder with no paper has nothing to rank for: noindex until
+        # the first paper (or analysis) lands, then indexed by itself.
+        _bare = '<h3>No paper published yet</h3>' in _html
+        if _bare:
+            _html = _html.replace('<meta name="robots" content="index, follow">',
+                                  '<meta name="robots" content="noindex, follow">', 1)
         _path = ROOT / _exam["file"]
         _path.parent.mkdir(parents=True, exist_ok=True)
         _path.write_text(_html, encoding="utf-8")
@@ -9391,6 +9397,7 @@ def main():
             "url": _exam["url"],
             "title": _exam["title"],
             "description": _exam["description"],
+            **({"noindex": True} if _bare else {}),
         })
         ctx["pages"].append((_exam["file"], page_main(_html), {
             "id": _exam["file"], "url": f'/{_exam["file"]}', "type": "page",

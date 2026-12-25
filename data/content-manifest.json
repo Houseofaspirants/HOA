@@ -95,7 +95,8 @@
       "file": "pyq/ppsc-punjab-civil-services/index.html",
       "url": "https://houseofaspirants.in/pyq/ppsc-punjab-civil-services",
       "title": "PPSC Punjab Civil Services (PCS) Papers & Syllabus",
-      "description": "PPSC Punjab Civil Services (PCS) previous year question papers with correct answers, sorted year by year - download every PPSC paper as a PDF."
+      "description": "PPSC Punjab Civil Services (PCS) previous year question papers with correct answers, sorted year by year - download every PPSC paper as a PDF.",
+      "noindex": true
     },
     {
       "file": "pyq/psssb-anganwadi-supervisor/index.html",
@@ -725,15 +726,13 @@
       "file": "study-gk.html",
       "url": "https://houseofaspirants.in/study-gk",
       "title": "General Knowledge Study Notes - India GK and Punjab GK",
-      "description": "Free chapter-wise GK notes on Punjab GK, Indian History, Polity and Economy for Punjab Police, PSSSB and other government exams. Read online or download.",
-      "noindex": true
+      "description": "Free chapter-wise GK notes on Punjab GK, Indian History, Polity and Economy for Punjab Police, PSSSB and other government exams. Read online or download."
     },
     {
       "file": "pa/study-gk.html",
       "url": "https://houseofaspirants.in/pa/study-gk",
       "title": "ਜਨਰਲ ਨਾਲਿਜ (GK) ਦੇ ਨੋਟਸ - ਭਾਰਤ GK ਅਤੇ ਪੰਜਾਬ GK",
-      "description": "ਪੰਜਾਬ GK, ਭਾਰਤੀ ਇਤਿਹਾਸ, ਰਾਜ-ਵਿਵਸਥਾ ਅਤੇ ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ। ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।",
-      "noindex": true
+      "description": "ਪੰਜਾਬ GK, ਭਾਰਤੀ ਇਤਿਹਾਸ, ਰਾਜ-ਵਿਵਸਥਾ ਅਤੇ ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ। ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।"
     },
     {
       "file": "study-quant.html",

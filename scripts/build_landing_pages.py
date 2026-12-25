@@ -1110,11 +1110,11 @@ def chapter_topic_grid(sid, topics):
     return "\n".join(out)
 
 
-def load_category_copy():
-    """config/category-copy/<subject>.md -> {(subject, category): block}. The
-    format is described in that folder's README.md."""
+def load_copy(folder):
+    """config/<folder>/<file>.md -> {(file, id): block}. The format is
+    described in that folder's README.md."""
     out = {}
-    base = os.path.join(ROOT, "config", "category-copy")
+    base = os.path.join(ROOT, "config", folder)
     for fn in sorted(os.listdir(base) if os.path.isdir(base) else []):
         if not fn.endswith(".md") or fn == "README.md":
             continue
@@ -1122,9 +1122,10 @@ def load_category_copy():
         with open(os.path.join(base, fn), encoding="utf-8") as fh:
             parts = re.split(r"(?m)^=== +(\S+)\s*$", fh.read())
         for cid, text in zip(parts[1::2], parts[2::2]):
-            block = {"papers": "", "lead": "", "answer": "", "body": [], "faq": []}
+            block = {"papers": "", "lead": "", "answer": "", "body": [], "faq": [],
+                     "h1": "", "title": "", "asked": "", "rows": []}
             for line in (x.strip() for x in text.split("\n")):
-                m = re.match(r"(papers|lead|answer|q|a): +(.*)$", line)
+                m = re.match(r"(papers|lead|answer|h1|title|asked|row|q|a): +(.*)$", line)
                 if not line:
                     continue
                 if not m:
@@ -1133,16 +1134,19 @@ def load_category_copy():
                     block["faq"].append((m[2], ""))
                 elif m[1] == "a":
                     block["faq"][-1] = (block["faq"][-1][0], m[2])
+                elif m[1] == "row":
+                    block["rows"].append(tuple(x.strip() for x in m[2].split("=", 1)))
                 else:
                     block[m[1]] = m[2]
             if not (block["lead"] and block["answer"] and block["body"]
                     and len(block["faq"]) >= 3 and all(a for _q, a in block["faq"])):
-                raise SystemExit(f"config/category-copy/{fn}: {cid} is incomplete")
+                raise SystemExit(f"config/{folder}/{fn}: {cid} is incomplete")
             out[(sid, cid)] = block
     return out
 
 
-CATEGORY_COPY = load_category_copy()
+CATEGORY_COPY = load_copy("category-copy")
+SUBJECT_COPY = load_copy("subject-copy")
 
 
 def copy_inline(text):
@@ -1887,6 +1891,19 @@ CATEGORY_PA = {
     "03-generations-of-computers": "ਕੰਪਿਊਟਰ ਦੀਆਂ ਪੀੜ੍ਹੀਆਂ",
     "04-input-devices": "ਇਨਪੁੱਟ ਡਿਵਾਈਸਾਂ", "05-output-devices": "ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ",
     "06-central-processing-unit": "ਸੈਂਟਰਲ ਪ੍ਰੋਸੈਸਿੰਗ ਯੂਨਿਟ (CPU)",
+    "07-computer-system": "ਕੰਪਿਊਟਰ ਸਿਸਟਮ", "08-software": "ਸਾਫਟਵੇਅਰ",
+    "09-computer-memory": "ਕੰਪਿਊਟਰ ਮੈਮਰੀ", "09a-primary-memory": "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ",
+    "09b-secondary-memory": "ਸੈਕੰਡਰੀ ਮੈਮਰੀ",
+    "august": "ਅਗਸਤ ਕਰੰਟ ਅਫੇਅਰਜ਼", "october": "ਅਕਤੂਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼",
+    "november": "ਨਵੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼",
+    "01-number-system": "ਸੰਖਿਆ ਪ੍ਰਣਾਲੀ", "02-hcf-and-lcm-of-numbers": "ਮ.ਸ.ਵ. ਅਤੇ ਲ.ਸ.ਵ. (HCF, LCM)",
+    "03-decimal-fractions": "ਦਸ਼ਮਲਵ ਭਿੰਨਾਂ", "04-simplification": "ਸਰਲੀਕਰਨ", "05-average": "ਔਸਤ",
+    "06-problems-on-numbers": "ਸੰਖਿਆਵਾਂ ਦੇ ਸਵਾਲ", "07-problems-on-ages": "ਉਮਰਾਂ ਦੇ ਸਵਾਲ",
+    "01-number-series": "ਨੰਬਰ ਲੜੀ", "02-analogy": "ਸਮਾਨਤਾ",
+    "03-verbal-classifications": "ਵੱਖਰਾ ਚੁਣੋ (ਵਰਗੀਕਰਨ)", "04-coding-and-decoding": "ਕੋਡਿੰਗ-ਡੀਕੋਡਿੰਗ",
+    "05-ranking-and-time-sequence-test": "ਰੈਂਕਿੰਗ ਅਤੇ ਸਮਾਂ ਕ੍ਰਮ", "06-blood-relations": "ਖ਼ੂਨ ਦੇ ਰਿਸ਼ਤੇ",
+    "07-directions": "ਦਿਸ਼ਾ ਗਿਆਨ", "08-sequencing": "ਕ੍ਰਮਬੱਧਤਾ",
+    "07-case": "ਕਾਰਕ", "08-pronoun": "ਪੜਨਾਂਵ",
     # Punjabi grammar chapters (questions/punjabi/<id>/)
     "01-punjabi-bhasha-language": "ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ",
     "02-gurmukhi-lipi-bodh": "ਲਿਪੀ ਬੋਧ",
@@ -1921,6 +1938,21 @@ CATEGORY_SEARCH_EN = {"history-of-punjab": "Punjab History",
                       "04-input-devices": "Computer Input Devices",
                       "05-output-devices": "Computer Output Devices",
                       "06-central-processing-unit": "CPU (Central Processing Unit)",
+                      "07-computer-system": "Computer System", "08-software": "Computer Software",
+                      "09-computer-memory": "Computer Memory", "09a-primary-memory": "Primary Memory",
+                      "09b-secondary-memory": "Secondary Memory",
+                      "august": "Current Affairs August", "october": "Current Affairs October",
+                      "november": "Current Affairs November",
+                      "01-number-system": "Number System", "02-hcf-and-lcm-of-numbers": "HCF and LCM",
+                      "03-decimal-fractions": "Decimal Fractions", "04-simplification": "Simplification",
+                      "05-average": "Average", "06-problems-on-numbers": "Problems on Numbers",
+                      "07-problems-on-ages": "Problems on Ages", "01-number-series": "Number Series",
+                      "02-analogy": "Analogy", "03-verbal-classifications": "Odd One Out",
+                      "04-coding-and-decoding": "Coding Decoding",
+                      "05-ranking-and-time-sequence-test": "Ranking and Time Sequence",
+                      "06-blood-relations": "Blood Relations", "07-directions": "Direction Sense",
+                      "08-sequencing": "Sequencing",
+                      "07-case": "Punjabi Case (Karak)", "08-pronoun": "Punjabi Pronoun (Parnaanv)",
                       "july": "Current Affairs July", "september": "Current Affairs September",
                       "01-punjabi-bhasha-language": "Punjabi Bhasha (Language)",
                       "02-gurmukhi-lipi-bodh": "Gurmukhi Lipi (Script)",
@@ -3244,6 +3276,51 @@ def build_cat_chapter(s, c, ch, lang):
 
 
 # ------------------------------------------------------ PUNJABI SUBJECT ----
+def subject_papers_pa(s, own):
+    """What the counted papers asked from this subject: one row per chapter of
+    ours (its `papers` line in config/category-copy), or the rows the subject's
+    own block names. Nothing counted, nothing printed."""
+    if not own:
+        return ""
+    specs = [(n, x) for n, x in own["rows"]] or [
+        (CATEGORY_PA.get(c["id"], c["name"]), CATEGORY_COPY[(s["id"], c["id"])]["papers"])
+        for c in s.get("categories", [])
+        if category_pa_topics(c) and (s["id"], c["id"]) in CATEGORY_COPY]
+    rows = [(n, e) for n, e in ((n, paper_evidence(x)) for n, x in specs) if e]
+    if not rows:
+        return ""
+    rows.sort(key=lambda r: -r[1][0])
+    hint = (f"ਅਸੀਂ ਹੁਣ ਤੱਕ {len(PAPER_COUNTS)} ਅਸਲੀ ਪੇਪਰਾਂ ਦੇ ਸਵਾਲ ਅਧਿਆਇ ਅਨੁਸਾਰ ਗਿਣੇ ਹਨ। "
+            "ਇਹ ਗਿਣਤੀ ਉੱਥੋਂ ਹੈ।")
+    table = ('        <div class="fact-table-wrap"><table class="fact-table"><thead><tr>'
+             "<th>ਵਿਸ਼ਾ</th><th>ਸਵਾਲ</th><th>ਕਿੰਨੇ ਪੇਪਰਾਂ ਵਿੱਚ</th></tr></thead><tbody>"
+             + "".join(f"<tr><td>{esc(n)}</td><td>{e[0]}</td><td>{e[1]}</td></tr>" for n, e in rows)
+             + "</tbody></table></div>")
+    asked = {x.strip() for x in own["asked"].split(";") if x.strip()}
+    tally = {}
+    for _n, _u, _y, prows in PAPER_COUNTS:
+        for subj, _g, ch, k in prows:
+            if subj in asked:
+                tally[ch] = tally.get(ch, 0) + k
+    if asked and not tally:
+        raise SystemExit(f"config/subject-copy: no paper analysis has the subject {sorted(asked)}")
+    top = sorted(tally.items(), key=lambda x: (-x[1], x[0]))[:6]
+    more = ('\n        <p class="muted" style="margin-top:14px">ਪੂਰੇ ਵਿਸ਼ੇ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਵੱਧ ਪੁੱਛੇ ਗਏ: '
+            + ", ".join(f"{esc(c)} ({k})" for c, k in top)
+            + ". ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਜਿਸ ਦਾ ਸੈੱਟ ਇੱਥੇ ਨਹੀਂ, ਉਹ ਆਪਣੀ ਕਿਤਾਬ ਵਿੱਚੋਂ ਕਰੋ।</p>") if top else ""
+    more = more.replace("). ਇਨ੍ਹਾਂ", ")। ਇਨ੍ਹਾਂ")
+    notes = ("current-affairs.html" if s["id"] == "current-affairs"
+             else f"pa/study-{s['id']}.html")
+    links = [("ਪੇਪਰ ਵਿਸ਼ਲੇਸ਼ਣ ਵੇਖੋ", "pyq.html")]
+    if os.path.exists(os.path.join(ROOT, notes)):
+        links.insert(0, ("ਮਹੀਨੇ ਦੀ ਮੈਗਜ਼ੀਨ ਪੜ੍ਹੋ" if s["id"] == "current-affairs"
+                         else "ਪਹਿਲਾਂ ਨੋਟਸ ਪੜ੍ਹੋ", notes))
+    btns = ('\n        <p class="btn-row">' + "".join(
+        f'<a class="btn btn-soft" href="{esc(h)}">{esc(n)}</a>' for n, h in links) + "</p>")
+    return section_wrap(section_head("ਅਸਲੀ ਪੇਪਰ", "ਪਿਛਲੇ ਪੇਪਰਾਂ ਵਿੱਚ ਕੀ ਪੁੱਛਿਆ ਗਿਆ", hint)
+                        + "\n" + table + more + btns)
+
+
 def build_subject_pa(s):
     """pa/subject-<id>.html - the Punjabi edition of a subject page."""
     sid = s["id"]
@@ -3254,33 +3331,35 @@ def build_subject_pa(s):
     pa_sets = subject_pa_sets(s)
     q_total = sum(int(t.get("count") or 0) for _c, t in pa_sets)
 
-    title = fit_title(f"{subj_pa} MCQ ਪੰਜਾਬੀ ਵਿੱਚ | {s['name']} MCQ in Punjabi",
+    own = SUBJECT_COPY.get(("pa", sid)) or {}
+    title = own.get("title") or fit_title(f"{subj_pa} MCQ ਪੰਜਾਬੀ ਵਿੱਚ | {s['name']} MCQ in Punjabi",
                       f"{subj_pa} MCQ ਪੰਜਾਬੀ ਵਿੱਚ")
     description = pa_desc(f"{subj_pa} ਦੇ {len(pa_sets)} MCQ ਸੈੱਟ ਪੰਜਾਬੀ ਵਿੱਚ, ਕੁੱਲ {q_total} "
                           f"ਸਵਾਲ, ਹਰ ਉੱਤਰ ਦੀ ਵਿਆਖਿਆ ਨਾਲ।")
     kw = keywords(f"{subj_pa} MCQ", f"{s['name']} MCQ in Punjabi", f"{subj_pa} ਸਵਾਲ",
                   "ਪੰਜਾਬੀ ਵਿੱਚ MCQ")
-    h1 = f"{subj_pa} MCQ ਪੰਜਾਬੀ ਵਿੱਚ"
-    lead = f"{subj_pa} ਦੇ ਸਾਰੇ ਪੰਜਾਬੀ ਸੈੱਟ ਇੱਕੋ ਥਾਂ - {len(pa_sets)} ਸੈੱਟ, {q_total} ਸਵਾਲ।"
-    answer = (f"ਹੇਠਾਂ {subj_pa} ਦੇ ਅਧਿਆਇ ਅਤੇ ਸੈੱਟ ਹਨ। ਹਰ ਸੈੱਟ ਬਿਨਾਂ ਟਾਈਮਰ ਹੈ, ਹਰ ਸਵਾਲ "
+    h1 = own.get("h1") or f"{subj_pa} MCQ ਪੰਜਾਬੀ ਵਿੱਚ"
+    lead = own.get("lead") or f"{subj_pa} ਦੇ ਸਾਰੇ ਪੰਜਾਬੀ ਸੈੱਟ ਇੱਕੋ ਥਾਂ - {len(pa_sets)} ਸੈੱਟ, {q_total} ਸਵਾਲ।"
+    answer = own.get("answer") or (f"ਹੇਠਾਂ {subj_pa} ਦੇ ਅਧਿਆਇ ਅਤੇ ਸੈੱਟ ਹਨ। ਹਰ ਸੈੱਟ ਬਿਨਾਂ ਟਾਈਮਰ ਹੈ, ਹਰ ਸਵਾਲ "
               f"ਦੇ ਚਾਰ ਵਿਕਲਪ ਹਨ ਅਤੇ ਉੱਤਰ ਚੁਣਦੇ ਹੀ ਵਿਆਖਿਆ ਦਿਸਦੀ ਹੈ।")
     intro = [f"ਇਸ ਪੰਨੇ ਉੱਤੇ {subj_pa} ਦੇ ਸਾਰੇ ਪ੍ਰਕਾਸ਼ਿਤ MCQ ਸੈੱਟ ਪੰਜਾਬੀ ਵਿੱਚ ਹਨ। ਹਰ ਸੈੱਟ "
              f"ਦਾ ਅੰਗਰੇਜ਼ੀ ਰੂਪ ਵੀ ਹੈ - ਉਹੀ ਸਵਾਲ, ਉਹੀ ਕ੍ਰਮ - ਅਤੇ ਹਰ ਸਵਾਲ ਹੇਠਾਂ \"Show in "
              f"English\" ਨਾਲ ਉਸਦਾ ਅੰਗਰੇਜ਼ੀ ਰੂਪ ਵੇਖ ਸਕਦੇ ਹੋ।",
              f"ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਕੋਈ ਅਧਿਆਇ ਖੋਲ੍ਹੋ, ਪਹਿਲਾ ਭਾਗ ਹੱਲ ਕਰੋ ਅਤੇ {SITE_PASS}% ਤੋਂ ਘੱਟ "
              f"ਅੰਕ ਆਉਣ ਉੱਤੇ ਵਿਆਖਿਆਵਾਂ ਪੜ੍ਹ ਕੇ ਸੈੱਟ ਦੁਬਾਰਾ ਕਰੋ।"]
-    intro_html = (f'        <div class="landing-intro" data-landing="intro" lang="pa">\n'
-                  f'{join_paras(intro)}\n        </div>')
+    intro_html = (f'        <div class="prose">\n        <div class="landing-intro" data-landing="intro" lang="pa">\n'
+                  f'{copy_body_html(own["body"]) if own else join_paras(intro)}\n        </div>\n        </div>')
     facts = facts_grid([("ਸੈੱਟ", str(len(pa_sets))), ("ਸਵਾਲ", str(q_total)),
                         ("ਭਾਸ਼ਾ", "ਪੰਜਾਬੀ + English")])
 
-    intro_sec = section_wrap(section_head("ਜਾਣ-ਪਛਾਣ", f"{subj_pa} ਬਾਰੇ", "ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।")
-                             + "\n" + intro_html)
+    intro_sec = section_wrap(("" if own else section_head(
+        "ਜਾਣ-ਪਛਾਣ", f"{subj_pa} ਬਾਰੇ", "ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।") + "\n") + intro_html)
     browser = chapter_browser(s, "pa", filename)
     body = [section_wrap(lang_choice(subject_file(sid), filename), pad_top=False)]
     if browser:
         body.append(browser)
     body.append(intro_sec)
+    body.append(subject_papers_pa(s, own))
     # Chapters: the category lanes, or the derived chapters of a flat subject.
     ch_items = []
     for c in s.get("categories", []):
@@ -3311,7 +3390,7 @@ def build_subject_pa(s):
         link_record(filename, "subject-pa", href, "quiz", _n)
     body.append(curator_box("pa"))
 
-    faqs = [(f"{subj_pa} ਦੇ ਕਿੰਨੇ ਪੰਜਾਬੀ ਸੈੱਟ ਹਨ?",
+    faqs = list(own.get("faq", [])) + [(f"{subj_pa} ਦੇ ਕਿੰਨੇ ਪੰਜਾਬੀ ਸੈੱਟ ਹਨ?",
              f"ਇਸ ਵੇਲੇ {len(pa_sets)} ਸੈੱਟ ਅਤੇ ਕੁੱਲ {q_total} ਸਵਾਲ ਪੰਜਾਬੀ ਵਿੱਚ ਹਨ। ਨਵਾਂ ਸੈੱਟ "
              f"ਛਪਦੇ ਹੀ ਇੱਥੇ ਜੁੜ ਜਾਂਦਾ ਹੈ।"),
             ("ਕੀ ਇਹ ਸੈੱਟ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਹਨ?",
@@ -3333,7 +3412,7 @@ def build_subject_pa(s):
         answer_label="ਛੋਟਾ ਜਵਾਬ")
     write_page(filename, html)
     register(filename, url, "subject-pa", sid, title, description, h1,
-             words(" ".join(intro)), {"WebPage", "BreadcrumbList", "FAQPage"})
+             words(" ".join(own["body"] if own else intro)), {"WebPage", "BreadcrumbList", "FAQPage"})
     info(f"subject-pa {filename}  {len(pa_sets)} sets")
     return filename
 

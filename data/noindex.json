@@ -5,13 +5,8 @@
     "progress.html",
     "bookmarks.html",
     "search.html",
+    "quiz.html",
     "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-    "pa/subject-quant.html",
-    "pa/subject-computer.html",
-    "pa/subject-reasoning.html",
-    "pa/subject-current-affairs.html",
-    "pa/subject-gk.html",
-    "pa/subject-punjabi.html",
     "book-arihant-computer-awareness.html",
     "book-arihant-new-approach-reasoning.html",
     "book-laxmikanth-indian-polity.html",
@@ -42,7 +37,7 @@
     },
     {
       "glob": "current-affairs/*/*/index.html",
-      "reason": "month pages list a handful of documents; the language hub is indexed"
+      "reason": "month pages list a handful of documents; /current-affairs is indexed"
     },
     {
       "glob": "quiz-*.html",
@@ -53,8 +48,8 @@
       "reason": "Punjabi quiz shells; pa/topic-* is indexed"
     },
     {
-      "glob": "pa/subject-*.html",
-      "reason": "Punjabi subject hubs: kept out of the index (see pages); the English subject-* page is the indexed one"
+      "glob": "current-affairs/*/index.html",
+      "reason": "the language hubs repeat most of /current-affairs, which is the indexed page"
     }
   ]
 }

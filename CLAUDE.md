@@ -80,6 +80,8 @@ Gurpreet set these rules on 4 Dec 2026. Follow them whenever anything is added o
 
 The writing on each English `category-*.html` page comes from its own block in `config/category-copy/<subject>.md` (format in that folder's README). Never reuse a block with the topic name swapped. "Asked in real papers" is counted from the paper analyses at build time by the block's `papers:` line; a chapter name that no analysis has stops the build. A category without a block gets a short data-driven fallback, so write its block when you add the category.
 
+The Punjabi subject pages (`pa/subject-<subject>.html`) take their writing from `config/subject-copy/pa.md` (format in that folder's README); a new Punjabi subject needs its block there. Its name for each chapter comes from `CATEGORY_PA` in `build_landing_pages.py`. A PYQ exam folder with no paper is noindex by itself until its first paper lands.
+
 ### Front end
 
 - Every page has `<div data-site-header>` / `<div data-site-footer>`; `assets/js/core.js` injects the shared chrome, search, storage and offline handling, and exposes `window.HOA` (the API other page scripts call). Page-specific logic goes in `assets/js/<page>.js`.
