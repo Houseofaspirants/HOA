@@ -193,6 +193,14 @@ def fit_title(base, fallback, trim_suffix=""):
     if len(t) <= 60:
         return t
     if len(t) > 60:  # last resort: trim, preserving the page's purpose
+        # "... - Part 2" is all that tells one part's title from the next, so
+        # the trim comes out of the middle of the name, never off that tail.
+        body = t[:-len(trim_suffix)] if trim_suffix and t.endswith(trim_suffix) else t
+        part = re.search(r"\s*-\s*(Part \d+)\s*$", body)
+        if part:
+            tail = f" - {part.group(1)}{trim_suffix}"
+            head = body[:part.start()][:60 - len(tail) + 1].rsplit(" ", 1)[0]
+            return re.sub(r"(\s+(and|of|the|in|to|for|with))+$", "", head).rstrip(" ,-") + tail
         t = t[:60 - len(trim_suffix)].rsplit(" ", 1)[0] + trim_suffix
     return t
 
@@ -4540,10 +4548,13 @@ def main():
 
 
 if __name__ == "__main__":
-    _rc = main()
-    if _rc == 0:
-        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        import index_policy          # thin page families -> noindex, follow
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import index_policy          # thin page families -> noindex, follow
+    try:
+        _rc = main()
+    finally:
+        # Also after a failed build: its pages are already on disk, and one
+        # committed by hand must not open the thin families to Google.
         index_policy.apply()
     sys.exit(_rc)
 

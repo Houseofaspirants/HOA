@@ -12,6 +12,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { adsAllowed } from "./ad_policy.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 // Google AdSense site code (publisher ID is public; it appears on every page that shows ads).
@@ -43,9 +44,13 @@ export function cleanLinks({ quiet = false } = {}) {
   for (const f of files(ROOT)) {
     const src = fs.readFileSync(f, "utf8");
     let out = src;
-    // Every HTML page gets the AdSense code once, just before </head>.
-    if (f.endsWith(".html") && !out.includes("adsbygoogle.js") && out.includes("</head>"))
-      out = out.replace("</head>", `  ${ADSENSE}\n</head>`);
+    // Content pages get the AdSense code once, just before </head>; thin and
+    // tool pages never keep it (scripts/ad_policy.mjs).
+    if (f.endsWith(".html") && out.includes("</head>")) {
+      const rel = path.relative(ROOT, f).split(path.sep).join("/");
+      if (!adsAllowed(rel, out)) out = out.replaceAll(`  ${ADSENSE}\n`, "").replaceAll(ADSENSE, "");
+      else if (!out.includes("adsbygoogle.js")) out = out.replace("</head>", `  ${ADSENSE}\n</head>`);
+    }
     if (f.endsWith(".html")) out = out.replace(ASSET_RE, `$1$2?v=${SW_VERSION}"`);
     out = out.replace(RE, (m, attr, q, prefix, name) => {
       // Resolve against the site root (Punjabi pages use <base href="/">).

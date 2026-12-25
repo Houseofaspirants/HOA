@@ -158,12 +158,12 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 132 | `/topic-gk-money-money-supply-part-2` | topic | Money & Money Supply - Part 2 MCQ Questions and Answers (55) | 140 | Money & Money Supply - Part 2 - MCQ Questions and Answers | 82 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 133 | `/topic-gk-national-income-part-1` | topic | National Income - Part 1 MCQ Questions and Answers (50) | 149 | National Income - Part 1 - MCQ Questions and Answers | 80 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 134 | `/topic-gk-national-income-part-2` | topic | National Income - Part 2 MCQ Questions and Answers (50) | 149 | National Income - Part 2 - MCQ Questions and Answers | 80 | BreadcrumbList, FAQPage, Quiz, WebPage |
-| 135 | `/topic-gk-08-parliament-composition-and-presiding-officers-part1` | topic | Parliament I - Composition and Presiding Officers - Q&A (55) | 156 | Parliament I - Composition and Presiding Officers - Part 1 - MCQ Questions and Answers | 85 | BreadcrumbList, FAQPage, Quiz, WebPage |
-| 136 | `/topic-gk-08-parliament-composition-and-presiding-officers-part2` | topic | Parliament I - Composition and Presiding Officers - Q&A (55) | 156 | Parliament I - Composition and Presiding Officers - Part 2 - MCQ Questions and Answers | 85 | BreadcrumbList, FAQPage, Quiz, WebPage |
-| 137 | `/topic-gk-08-parliament-composition-and-presiding-officers-part3` | topic | Parliament I - Composition and Presiding Officers - Q&A (55) | 156 | Parliament I - Composition and Presiding Officers - Part 3 - MCQ Questions and Answers | 85 | BreadcrumbList, FAQPage, Quiz, WebPage |
+| 135 | `/topic-gk-08-parliament-composition-and-presiding-officers-part1` | topic | Parliament I - Composition and Presiding - Part 1 Q&A (53) | 156 | Parliament I - Composition and Presiding Officers - Part 1 - MCQ Questions and Answers | 85 | BreadcrumbList, FAQPage, Quiz, WebPage |
+| 136 | `/topic-gk-08-parliament-composition-and-presiding-officers-part2` | topic | Parliament I - Composition and Presiding - Part 2 Q&A (53) | 156 | Parliament I - Composition and Presiding Officers - Part 2 - MCQ Questions and Answers | 85 | BreadcrumbList, FAQPage, Quiz, WebPage |
+| 137 | `/topic-gk-08-parliament-composition-and-presiding-officers-part3` | topic | Parliament I - Composition and Presiding - Part 3 Q&A (53) | 156 | Parliament I - Composition and Presiding Officers - Part 3 - MCQ Questions and Answers | 85 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 138 | `/topic-gk-physical-features-and-rivers-of-punjab-part-1` | topic | Physical Features and Rivers of Punjab - Part 1 Q&A (51) | 158 | Physical Features and Rivers of Punjab - Part 1 - MCQ Questions and Answers | 85 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 139 | `/topic-gk-physical-features-and-rivers-of-punjab-part-2` | topic | Physical Features and Rivers of Punjab - Part 2 Q&A (51) | 158 | Physical Features and Rivers of Punjab - Part 2 - MCQ Questions and Answers | 85 | BreadcrumbList, FAQPage, Quiz, WebPage |
-| 140 | `/topic-gk-political-association-before-indian-national-congress-part-1` | topic | Political Associations Before Indian National Congress Q&A (58) | 156 | Political Associations Before Indian National Congress - Part 1 - MCQ Questions and Answers | 84 | BreadcrumbList, FAQPage, Quiz, WebPage |
+| 140 | `/topic-gk-political-association-before-indian-national-congress-part-1` | topic | Political Associations Before Indian National - Part 1 Q&A (58) | 156 | Political Associations Before Indian National Congress - Part 1 - MCQ Questions and Answers | 84 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 141 | `/topic-gk-02-preamble-and-parts-of-the-constitution-part1` | topic | Preamble and Parts of the Constitution - Part 1 Q&A (51) | 158 | Preamble and Parts of the Constitution - Part 1 - MCQ Questions and Answers | 84 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 142 | `/topic-gk-02-preamble-and-parts-of-the-constitution-part2` | topic | Preamble and Parts of the Constitution - Part 2 Q&A (51) | 158 | Preamble and Parts of the Constitution - Part 2 - MCQ Questions and Answers | 84 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 143 | `/topic-gk-01-punjabi-language-script-calendar-part-1` | topic | Punjabi Language, Script and Calendar - Part 1 Q&A (50) | 157 | Punjabi Language, Script and Calendar - Part 1 - MCQ Questions and Answers | 84 | BreadcrumbList, FAQPage, Quiz, WebPage |
@@ -1190,7 +1190,7 @@ Intro word counts: min 3, max 367. Every subject page clears the 250-word intro 
 
 ## 2. Metadata generated
 
-- **Unique titles:** 1159/1161 ❌
+- **Unique titles:** 1161/1161 ✅
 - **Unique meta descriptions:** 1161/1161 ✅
 - **Unique canonical URLs:** 1161/1161 ✅
 - **Title length:** 26-60 chars (Google truncates at ~60)
@@ -1295,10 +1295,7 @@ Additional routes generated automatically:
 
 ## 4. Potential duplicate content
 
-⚠️ **Collisions found (fix before publishing):**
-
-- landing pages share title: topic-gk-08-parliament-composition-and-presiding-officers-part1.html / topic-gk-08-parliament-composition-and-presiding-officers-part2.html ('Parliament I - Composition and Presiding Officers - Q&A')
-- landing pages share title: topic-gk-08-parliament-composition-and-presiding-officers-part2.html / topic-gk-08-parliament-composition-and-presiding-officers-part3.html ('Parliament I - Composition and Presiding Officers - Q&A')
+- **Metadata collisions: none.** Every landing title, description and canonical is unique, and none matches an existing root page.
 
 Parameter URLs are canonicalised onto their landing page at runtime (`assets/js/subject.js`, `assets/js/quiz.js`), so the app views never compete with the landing pages:
 
@@ -1316,8 +1313,3 @@ Residual risk notes:
 - Landing pages share site chrome (header, footer, related cards) by design; body copy, H1, FAQ answers and link sets are entity-specific, so pages stay distinguishable even where sections rhyme.
 - Lanes with no question file yet publish an explicit 'being published' state rather than padded content - no doorway pages, no invented counts.
 - `sitemap.xml` is built from `data/landing-manifest.json`, so a landing URL can never enter the sitemap without its file existing on disk.
-
-### Generator warnings
-
-- landing pages share title: topic-gk-08-parliament-composition-and-presiding-officers-part1.html / topic-gk-08-parliament-composition-and-presiding-officers-part2.html ('Parliament I - Composition and Presiding Officers - Q&A')
-- landing pages share title: topic-gk-08-parliament-composition-and-presiding-officers-part2.html / topic-gk-08-parliament-composition-and-presiding-officers-part3.html ('Parliament I - Composition and Presiding Officers - Q&A')

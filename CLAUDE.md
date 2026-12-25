@@ -129,6 +129,10 @@ What runs by itself when a PDF is dropped: `pdf_to_page.py` writes the page from
 
 ### Publishing flow
 
+**Deploy gate.** `scripts/deploy_gate.mjs` runs at the start of `build_cf.mjs`, so it guards both `publish.sh` and Cloudflare's own build after a push. If it fails nothing is deployed and the live site stays as it was. It checks that every page in `data/noindex.json` says noindex, that the AdSense code is only where it may be, the sitemap, duplicate titles, and runs `seo_check.py` and `site_check.py`. If a publish fails, fix the cause; never commit the half-built tree from GitHub Desktop.
+
+**Ad placement.** `clean-links.mjs` puts the AdSense code on indexed content pages only (`scripts/ad_policy.mjs`): never on a noindex page, nor on the tool pages listed in `config/ad-policy.json`.
+
 `publish.sh` builds, gates and commits as `publish content`. `scripts/watch_content.mjs` watches `content/` for PDF changes (3 s debounce, batched), runs publish, and pushes `main` over SSH.
 
 After a push to `main`, `.github/workflows/notify.yml` runs `scripts/notify_new_content.py`: it diffs `data/index.json`, `data/content-manifest.json` and `data/books.json` against the previous commit and posts a Punjabi announcement with the page link for each new item to the Telegram channel (secret `TELEGRAM_BOT_TOKEN`; vars `TELEGRAM_CHANNEL`, `TELEGRAM_OWNER_CHAT_ID`). Run it locally with `--before <sha> --dry-run` to preview the messages.

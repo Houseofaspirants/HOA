@@ -32,6 +32,15 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = path.join(ROOT, "dist");
 const vercel = JSON.parse(fs.readFileSync(path.join(ROOT, "vercel.json"), "utf8"));
 
+/* ------------------------------------------------------------ gate ------ */
+// Before dist/ is touched: a broken commit stops here and is never deployed.
+try {
+  execFileSync(process.execPath, [path.join(ROOT, "scripts", "deploy_gate.mjs")],
+    { cwd: ROOT, stdio: "inherit" });
+} catch {
+  process.exit(1);   // the gate has printed why
+}
+
 /* ------------------------------------------------------------ files ----- */
 const EXCLUDE_DIRS = [".github/", ".claude/", "scripts/", "templates/", "config/",
   "content/", "cloudflare/", "node_modules/", "dist/", ".wrangler/"];

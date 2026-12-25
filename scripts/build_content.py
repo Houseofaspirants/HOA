@@ -10087,8 +10087,9 @@ def main():
 
 
 if __name__ == "__main__":
-    _rc = main()
-    if _rc == 0:
-        import index_policy          # thin page families -> noindex, follow
-        index_policy.apply()
+    import index_policy          # thin page families -> noindex, follow
+    try:
+        _rc = main()
+    finally:
+        index_policy.apply()     # also after a failed build (see build_landing_pages.py)
     sys.exit(_rc)

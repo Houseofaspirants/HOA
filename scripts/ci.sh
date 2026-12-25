@@ -119,9 +119,10 @@ python3 scripts/build_landing_pages.py
 node scripts/clean-links.mjs
 
 step "6/7 gates"
-python3 scripts/seo_check.py
+# noindex, ad placement, sitemap, titles + seo_check.py and site_check.py (404 links,
+# empty study editions, Devanagari in Gurmukhi) side by side; build_cf.mjs runs it too
+node scripts/deploy_gate.mjs
 python3 scripts/rich_results_check.py
-python3 scripts/site_check.py           # no 404 link, no empty study edition, no Devanagari in Gurmukhi
 python3 scripts/chapter_page_check.py   # lists weak study pages; fails only on a finished page gone weak
 python3 scripts/url_ledger.py --check   # no published URL ever stops answering (config/published-urls.txt)
 

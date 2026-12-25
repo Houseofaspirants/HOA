@@ -481,6 +481,7 @@
 /chapter-gk-polity-dpsp-and-fundamental-duties
 /chapter-gk-polity-fundamental-rights-and-writs
 /chapter-gk-polity-making-of-the-indian-constitution
+/chapter-gk-polity-parliament-i-composition-and-presiding-officers
 /chapter-gk-polity-preamble-and-parts-of-the-constitution
 /chapter-gk-polity-system-of-government-in-india
 /chapter-gk-polity-union-and-its-territory
@@ -1242,6 +1243,7 @@
 /material-number-series
 /material-number-series-en
 /material-parliament-composition-and-presiding-officers-notes-english
+/material-parliament-composition-and-presiding-officers-notes-punjabi
 /material-part-1-en
 /material-part-1-pa
 /material-part-2-en
@@ -1466,6 +1468,7 @@
 /pa/chapter-gk-polity-dpsp-and-fundamental-duties
 /pa/chapter-gk-polity-fundamental-rights-and-writs
 /pa/chapter-gk-polity-making-of-the-indian-constitution
+/pa/chapter-gk-polity-parliament-i-composition-and-presiding-officers
 /pa/chapter-gk-polity-preamble-and-parts-of-the-constitution
 /pa/chapter-gk-polity-system-of-government-in-india
 /pa/chapter-gk-polity-union-and-its-territory
@@ -1962,6 +1965,9 @@
 /pa/quiz-gk-07-union-executive-part2
 /pa/quiz-gk-07-union-executive-part3
 /pa/quiz-gk-07-union-executive-part4
+/pa/quiz-gk-08-parliament-composition-and-presiding-officers-part1
+/pa/quiz-gk-08-parliament-composition-and-presiding-officers-part2
+/pa/quiz-gk-08-parliament-composition-and-presiding-officers-part3
 /pa/quiz-gk-1857-revolt-part-1
 /pa/quiz-gk-1857-revolt-part-2
 /pa/quiz-gk-arrival-of-european-in-india-part-1
@@ -2436,6 +2442,9 @@
 /pa/topic-gk-07-union-executive-part2
 /pa/topic-gk-07-union-executive-part3
 /pa/topic-gk-07-union-executive-part4
+/pa/topic-gk-08-parliament-composition-and-presiding-officers-part1
+/pa/topic-gk-08-parliament-composition-and-presiding-officers-part2
+/pa/topic-gk-08-parliament-composition-and-presiding-officers-part3
 /pa/topic-gk-1857-revolt-part-1
 /pa/topic-gk-1857-revolt-part-2
 /pa/topic-gk-arrival-of-european-in-india-part-1
@@ -3079,6 +3088,9 @@
 /quiz-gk-07-union-executive-part2
 /quiz-gk-07-union-executive-part3
 /quiz-gk-07-union-executive-part4
+/quiz-gk-08-parliament-composition-and-presiding-officers-part1
+/quiz-gk-08-parliament-composition-and-presiding-officers-part2
+/quiz-gk-08-parliament-composition-and-presiding-officers-part3
 /quiz-gk-1857-revolt-part-1
 /quiz-gk-1857-revolt-part-2
 /quiz-gk-arrival-of-european-in-india-part-1
@@ -3613,6 +3625,9 @@
 /topic-gk-07-union-executive-part2
 /topic-gk-07-union-executive-part3
 /topic-gk-07-union-executive-part4
+/topic-gk-08-parliament-composition-and-presiding-officers-part1
+/topic-gk-08-parliament-composition-and-presiding-officers-part2
+/topic-gk-08-parliament-composition-and-presiding-officers-part3
 /topic-gk-1857-revolt-part-1
 /topic-gk-1857-revolt-part-2
 /topic-gk-arrival-of-european-in-india-part-1
