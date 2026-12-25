@@ -1323,6 +1323,23 @@ const HOA = (() => {
     // Click still opens it for touch and keyboard; a click outside closes,
     // Escape closes - one handler each, so every dropdown behaves the same.
     const canHover = window.matchMedia("(hover: hover) and (pointer: fine)");
+    // Keep a wide panel inside the window: shift it left by its overflow. The
+    // closed panels are fitted too, because an invisible box past the edge still
+    // makes the page wider than the screen. offsetWidth ignores the closed
+    // state's scale(), so both states give the same answer.
+    const fitPanel = (/** @type {Element} */ drop) => {
+      const panel = /** @type {HTMLElement | null} */ (drop.querySelector(".nav-drop-menu"));
+      if (!panel) return;
+      const over = drop.getBoundingClientRect().left + panel.offsetWidth
+        - (document.documentElement.clientWidth - 12);
+      panel.style.left = over > 0 ? `${-Math.ceil(over)}px` : "";
+    };
+    const fitPanels = () => document.querySelectorAll("[data-nav-drop]").forEach(fitPanel);
+    fitPanels();
+    window.addEventListener("resize", fitPanels, { passive: true });
+    // The buttons also move when the web font arrives or the language changes.
+    const navList = document.querySelector(".nav-list");
+    if (navList && "ResizeObserver" in window) new ResizeObserver(fitPanels).observe(navList);
     document.querySelectorAll("[data-nav-drop]").forEach((drop) => {
       const btn = drop.querySelector(".nav-drop-btn");
       if (!btn) return;
@@ -1333,13 +1350,7 @@ const HOA = (() => {
         drop.classList.toggle("open", open);
         btn.setAttribute("aria-expanded", String(open));
         if (!open) return;
-        // Keep a wide panel inside the window: shift it left by its overflow.
-        const panel = /** @type {HTMLElement | null} */ (drop.querySelector(".nav-drop-menu"));
-        if (panel) {
-          panel.style.left = "";
-          const over = panel.getBoundingClientRect().right - (window.innerWidth - 12);
-          if (over > 0) panel.style.left = `${-Math.ceil(over)}px`;
-        }
+        fitPanel(drop);
         // never leave a sibling menu open behind this one
         document.querySelectorAll("[data-nav-drop]").forEach((other) => {
           if (other !== drop) {
