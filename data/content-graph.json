@@ -21,7 +21,7 @@
  },
  "counts": {
   "nodes": 1071,
-  "edges": 8404,
+  "edges": 8392,
   "silos": 35,
   "clusters": 288,
   "pillars": 0
@@ -42517,12 +42517,6 @@
   },
   {
    "from": "material-punjabi-grammar-english-to-punjabi-translation-notes.html",
-   "to": "material-punjabi-grammar-muhavre-idioms-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-english-to-punjabi-translation-notes.html",
    "to": "material-punjabi-grammar-sambandhak-preposition-notes",
    "rel": "contextual",
    "weight": 1
@@ -42530,12 +42524,6 @@
   {
    "from": "material-punjabi-grammar-english-to-punjabi-translation-notes.html",
    "to": "material-punjabi-grammar-shabad-badal-one-word-substitution-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-english-to-punjabi-translation-notes.html",
-   "to": "material-punjabi-grammar-vak-bodh-sentence-notes",
    "rel": "contextual",
    "weight": 1
   },
@@ -42782,12 +42770,6 @@
   {
    "from": "material-punjabi-grammar-karak-case-notes.html",
    "to": "material-punjabi-grammar-vachan-number-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-karak-case-notes.html",
-   "to": "material-punjabi-grammar-vismik-interjection-notes",
    "rel": "contextual",
    "weight": 1
   },
@@ -43243,12 +43225,6 @@
   },
   {
    "from": "material-punjabi-grammar-nanv-noun-notes.html",
-   "to": "material-punjabi-grammar-karak-case-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-nanv-noun-notes.html",
    "to": "material-punjabi-grammar-ling-gender-notes",
    "rel": "contextual",
    "weight": 1
@@ -43262,12 +43238,6 @@
   {
    "from": "material-punjabi-grammar-nanv-noun-notes.html",
    "to": "material-punjabi-grammar-shabad-bodh-words-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-nanv-noun-notes.html",
-   "to": "material-punjabi-grammar-vachan-number-notes",
    "rel": "contextual",
    "weight": 1
   },
@@ -44059,49 +44029,13 @@
   },
   {
    "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
-   "to": "material-punjabi-grammar-kiriya-visheshan-adverb-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
    "to": "material-punjabi-grammar-nanv-noun-notes",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
-   "to": "material-punjabi-grammar-parnanv-pronoun-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
-   "to": "material-punjabi-grammar-sambandhak-preposition-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
    "to": "material-punjabi-grammar-shabad-bodh-words-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
-   "to": "material-punjabi-grammar-visheshan-adjective-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
-   "to": "material-punjabi-grammar-vismik-interjection-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
-   "to": "material-punjabi-grammar-yojak-conjunction-notes",
    "rel": "contextual",
    "weight": 1
   },
@@ -44780,12 +44714,6 @@
   {
    "from": "material-punjabi-grammar-yojak-conjunction-notes.html",
    "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-yojak-conjunction-notes.html",
-   "to": "material-punjabi-grammar-kiriya-visheshan-adverb-notes",
    "rel": "contextual",
    "weight": 1
   },
