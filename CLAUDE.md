@@ -23,6 +23,7 @@ python3 scripts/rich_results_check.py      # structured-data gate
 python3 scripts/site_check.py              # no 404 internal link, no empty study edition behind a link, no Devanagari in Gurmukhi
 python3 scripts/new_content.py --list      # scaffold a content draft (--type <t> --slug <s> [--pa])
 python3 scripts/mcq_import.py set.txt     # plain-text MCQs (EN or Gurmukhi, .txt/.docx) → questions/…json [--dry-run]
+python3 scripts/content_todo.py [--all]    # uploads not finished yet: current affairs, MCQs, study notes
 python3 scripts/pdf_to_page.py             # write <stem>.page.md beside every study / current-affairs PDF that lacks one [--check]
 npm run dev                                # build index + serve . (fetch() needs http, not file://)
 npm run watch                              # auto-publish watcher (scripts/watch_service.sh runs it under launchd)
@@ -75,6 +76,27 @@ Gurpreet set these rules on 4 Dec 2026. Follow them whenever anything is added o
 7. **No scraped content.** Never copy text from other websites, books or PDFs. Write it in our own words; quote at most a line, with credit.
 8. **No duplicate content.** Before adding, search the repo for the same topic (`grep -ril`, `data/search-index.json`). If it exists, improve that page.
 9. **Check before you publish.** For every new page, ask: is it unique, is it enough, is there already a page for this? If any answer fails, fix it first.
+
+### Finishing every upload (the owner's rule)
+
+Set on 26 Dec 2026. A file dropped into `content/` or `questions/` publishes by itself, but it is not finished until it reads like the pages rewritten in December 2026. When the owner says a chapter, an MCQ set or a current-affairs issue was added (or asks what is left), run `python3 scripts/content_todo.py`, finish what it lists for that upload in both languages without being asked again, and report in Punjabi. Never change a question, an option or an answer while doing it; if an answer looks wrong, tell the owner.
+
+- **Study note:** "Study chapter pages" below. The models are the eight Punjabi grammar notes 08-11, 13 and 16-18.
+- **MCQ set:** every question has an explanation; English and Punjabi copies agree. A new category gets its own block in `config/category-copy/<subject>.md` and, when it has Punjabi sets, in `config/category-copy-pa/<subject>.md` (see "MCQ category pages"). A new set in an existing category: check that the block still describes the category.
+- **Current affairs:** "Current-affairs issues" below. The models are July to November 2026.
+
+**How to work:** the watcher publishes `content/` the moment it changes, so write in a scratch clone, build and run `bash scripts/ci.sh` there, then copy everything over at once. Afterwards open the live pages and compare. Tell the owner not to commit in GitHub Desktop meanwhile, and to press Push origin at the end.
+
+### Current-affairs issues: what the page holds (the owner's rule)
+
+`pdf_to_page.py` writes a machine summary when the PDF lands; replace it in the `<stem>.page.md` of both languages:
+
+1. Two short sentences: what the page is, and that the whole month is in the PDF. No count of items.
+2. `## Punjab in the news` (PA `## ਪੰਜਾਬ ਦੀਆਂ ਖ਼ਬਰਾਂ`) first, then about ten subject sections: governance and law, India and the world, economy and banking, defence, science and environment, awards and people, sport, rankings, days to remember. Leave out a section with no news.
+3. One line per item, in our own words: `- **Name:** what happened. **Remember:** the one fact an exam would ask.` (PA `**ਯਾਦ ਰੱਖੋ:**`). The remembered fact must add something; never repeat the first half.
+4. Tables for what is alike: military exercises, scheme decisions, rankings, days.
+5. Choose the 50-60 items with exam value, about 1,200-1,450 words. Leave out ads, contents, practice questions and minor news.
+6. Every fact comes from the PDF. Check doubtful names, dates and figures against an official source, correct the page, and list the PDF's slips for the owner. Both languages hold the same items, facts and order.
 
 ### MCQ category pages
 
