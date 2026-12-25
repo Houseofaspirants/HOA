@@ -21,7 +21,7 @@
  },
  "counts": {
   "nodes": 1071,
-  "edges": 8412,
+  "edges": 8404,
   "silos": 35,
   "clusters": 288,
   "pillars": 0
@@ -42901,12 +42901,6 @@
   },
   {
    "from": "material-punjabi-grammar-kiriya-visheshan-adverb-notes.html",
-   "to": "material-punjabi-grammar-yojak-conjunction-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-kiriya-visheshan-adverb-notes.html",
    "to": "pa/study-punjabi.html",
    "rel": "contextual",
    "weight": 1
@@ -44209,19 +44203,7 @@
   },
   {
    "from": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
-   "to": "material-punjabi-grammar-ling-gender-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
    "to": "material-punjabi-grammar-muhavre-idioms-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
-   "to": "material-punjabi-grammar-parnanv-pronoun-notes",
    "rel": "contextual",
    "weight": 1
   },
@@ -44233,19 +44215,7 @@
   },
   {
    "from": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
-   "to": "material-punjabi-grammar-vachan-number-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
    "to": "material-punjabi-grammar-vak-bodh-sentence-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
-   "to": "material-punjabi-grammar-yojak-conjunction-notes",
    "rel": "contextual",
    "weight": 1
   },
@@ -44587,25 +44557,7 @@
   },
   {
    "from": "material-punjabi-grammar-visheshan-adjective-notes.html",
-   "to": "material-punjabi-grammar-ling-gender-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-visheshan-adjective-notes.html",
-   "to": "material-punjabi-grammar-nanv-noun-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-visheshan-adjective-notes.html",
    "to": "material-punjabi-grammar-parnanv-pronoun-notes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-visheshan-adjective-notes.html",
-   "to": "material-punjabi-grammar-vachan-number-notes",
    "rel": "contextual",
    "weight": 1
   },
