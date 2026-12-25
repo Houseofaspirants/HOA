@@ -17,7 +17,8 @@ import { adsAllowed } from "./ad_policy.mjs";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 // Google AdSense site code (publisher ID is public; it appears on every page that shows ads).
 const ADSENSE = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7889829175568995" crossorigin="anonymous"></script>`;
-const SKIP = new Set(["node_modules", ".git", "content", "scripts", "templates", "data", "config", "Claude outputs"]);
+// dist/ is build_cf.mjs's finished copy: rewriting it would change what is deployed after the gate.
+const SKIP = new Set(["node_modules", ".git", "content", "scripts", "templates", "data", "config", "Claude outputs", "dist"]);
 /* Asset versioning: every page asks for assets/js/*.js and assets/css/*.css as
    "?v=<n>", n being the number in sw.js's VERSION (hoa-v93 -> 93). A release
    bumps VERSION, so every page's script and style URLs change with it and a
