@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1062,
-  "edges": 8400,
+  "nodes": 1058,
+  "edges": 8376,
   "silos": 35,
   "clusters": 288,
   "pillars": 0
@@ -11318,54 +11318,6 @@
    "exams": [],
    "tags": [],
    "hub": ""
-  },
-  {
-   "id": "pyq-ppsc-naib-tehsildar-syllabus-and-information",
-   "url": "/pyq-ppsc-naib-tehsildar-syllabus-and-information",
-   "type": "document",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "url": "/pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "type": "previous-year-questions",
-   "template": "previous-year-question",
-   "title": "PPSC Naib Tehsildar Syllabus and Information",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": "pyq.html"
-  },
-  {
-   "id": "pyq-ppsc-pcs-2020-syllabus-and-information",
-   "url": "/pyq-ppsc-pcs-2020-syllabus-and-information",
-   "type": "document",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "url": "/pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "type": "previous-year-questions",
-   "template": "previous-year-question",
-   "title": "PPSC PCS 2020 Syllabus and Information",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": "pyq.html"
   },
   {
    "id": "pyq-psssb-forest-guard-lab-attendant-combined-paper",
@@ -62184,138 +62136,6 @@
    "weight": 1
   },
   {
-   "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "practice.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "pyq-ppsc-naib-tehsildar-syllabus-and-information",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "pyq.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "practice.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "pyq-ppsc-pcs-2020-syllabus-and-information",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "pyq.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
    "from": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -62365,19 +62185,19 @@
   },
   {
    "from": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "to": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "to": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
+   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -62557,12 +62377,6 @@
   },
   {
    "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-naib-tehsildar/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
@@ -62612,12 +62426,6 @@
   {
    "from": "pyq/ppsc-punjab-civil-services/index.html",
    "to": "practice.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-punjab-civil-services/index.html",
-   "to": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
    "rel": "contextual",
    "weight": 1
   },

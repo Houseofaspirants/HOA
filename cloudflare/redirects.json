@@ -8,8 +8,20 @@
    "/study-english",
    301
   ],
+  "/pa/study-geography": [
+   "/pa/study-gk",
+   301
+  ],
   "/pa/study-history-modern-history-02-expansion-of-english-east-india-company-in-india": [
    "/material-east-india-company-expansion-notes-punjabi",
+   301
+  ],
+  "/pa/study-miscellaneous": [
+   "/pa/study-gk",
+   301
+  ],
+  "/pa/study-punjab-gk": [
+   "/pa/study-gk",
    301
   ],
   "/pa/study-quant": [
@@ -24,8 +36,20 @@
    "/current-affairs",
    301
   ],
+  "/study-geography": [
+   "/study-gk",
+   301
+  ],
   "/study-history-modern-history-02-expansion-of-english-east-india-company-in-india": [
    "/material-east-india-company-expansion-notes-english",
+   301
+  ],
+  "/study-miscellaneous": [
+   "/study-gk",
+   301
+  ],
+  "/study-punjab-gk": [
+   "/study-gk",
    301
   ],
   "/study-punjabi": [
@@ -1101,7 +1125,7 @@
    308
   ],
   "/book-punjab-gk-study-material": [
-   "/study-punjab-gk",
+   "/study-gk",
    308
   ],
   "/book-rs-aggarwal-reasoning": [
@@ -8106,6 +8130,14 @@
   ],
   "/punjab-police-exam-preparation": [
    "/exams/punjab-police-constable",
+   301
+  ],
+  "/pyq-ppsc-naib-tehsildar-syllabus-and-information": [
+   "/pyq/ppsc-naib-tehsildar",
+   301
+  ],
+  "/pyq-ppsc-pcs-2020-syllabus-and-information": [
+   "/pyq/ppsc-punjab-civil-services",
    301
   ],
   "/reasoning-quant-preparation": [

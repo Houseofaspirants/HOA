@@ -47,6 +47,8 @@ const titles = new Map();
 for (const f of pages) {
   const html = fs.readFileSync(path.join(ROOT, f), "utf8");
   if (!html.includes("</head>")) continue;             // Search Console's token file
+  if (/^(pa\/)?study-/.test(f) && html.includes('<div class="empty-state">'))
+    errors.push(`${f}: study page with no note on it`);
   const noindex = hasNoindex(html);
   if (noindex) noindexed.add(f);
   if (mustNoindex(f) && !noindex) errors.push(`${f}: listed in data/noindex.json but open to Google`);

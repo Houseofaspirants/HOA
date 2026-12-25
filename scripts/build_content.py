@@ -5786,6 +5786,14 @@ def pyq_analysis_html(page, exam):
         "</body>", '  <script src="assets/js/pyq-paper.js" defer></script>\n</body>', 1)
 
 
+def pyq_doc_href(o):
+    """A document that is neither paper nor key: its own page, or the PDF
+    itself when it earns no page (a syllabus notice)."""
+    if pyq_collection.is_notice(o["filename"]):
+        return pdf_href(o["path"])
+    return f'pyq-{pdf_slug_from_name(Path(o["filename"]).stem)}.html'
+
+
 def pyq_search_pages(exam):
     """What an exam contributes to the search index: one row per page."""
     pages = pyq_analysis.build(exam, pdf_href, lambda o: "")
@@ -5926,7 +5934,7 @@ def pyq_exam_page(exam):
     others = ""
     if exam["others"]:
         items = "".join(
-            f'<li><a href="pyq-{pdf_slug_from_name(Path(o["filename"]).stem)}.html">'
+            f'<li><a href="{esc(pyq_doc_href(o))}">'
             f'{esc(o["title"])}</a><span class="part-meta">'
             f'{esc(o["sizeLabel"])}</span></li>'
             for o in exam["others"])
@@ -6442,6 +6450,16 @@ def study_section_plan(manifest, records):
             if not row["counts"][lang] and row["counts"][other]:
                 moved[row["pages"][lang]] = row["pages"][other]
                 row["pages"][lang] = row["pages"][other]
+        # A subject folder with no note at all has no page: its hub (the GK
+        # page that lists it, else Study) answers until the first note lands.
+        if not any(row["counts"].values()):
+            hub = next((r["id"] for r in rows if r.get("hierarchy") and any(
+                row["id"] in (c.get("folders") or [])
+                for reg in r["hierarchy"]["regions"] for c in reg["categories"])), "gk")
+            for lang in ("en", "pa"):
+                target = study_page_file(hub, lang) if hub != row["id"] else "study.html"
+                moved[row["pages"][lang]] = target
+                row["pages"][lang] = target
         row["page"] = row["pages"]["en"]
         own = [lang for lang in ("en", "pa")
                if row["pages"][lang] == study_page_file(row["id"], lang)]
@@ -7085,6 +7103,10 @@ def study_redirects(redirects, moved=None):
                      and not r.get("has")
                      # a retired hub's 301 (/study-notes) is hand-kept
                      and str(r.get("source"))[1:] + ".html" not in RETIRED_FILE)]
+    # an older rule that pointed at a page moved here goes straight to the end
+    ends = {"/" + src[:-5]: "/" + dst[:-5] for src, dst in (moved or {}).items()}
+    kept = [{**r, "destination": ends.get(r.get("destination"), r.get("destination"))}
+            for r in kept]
     kept = [{"source": "/" + src[:-5], "destination": "/" + dst[:-5],
              "statusCode": 301}
             for src, dst in sorted((moved or {}).items())] + kept
@@ -9346,7 +9368,7 @@ def main():
         # table is the page only while there is none (scripts/pyq_analysis.py).
         _pages = pyq_analysis.build(
             _exam, pdf_href,
-            lambda o: f'pyq-{pdf_slug_from_name(Path(o["filename"]).stem)}.html')
+            pyq_doc_href)
         for _p in _pages[1:]:
             _h = pyq_analysis_html(_p, _exam)
             (ROOT / _p["file"]).parent.mkdir(parents=True, exist_ok=True)

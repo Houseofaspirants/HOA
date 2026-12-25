@@ -16,8 +16,23 @@
       "statusCode": 301
     },
     {
+      "source": "/pa/study-geography",
+      "destination": "/pa/study-gk",
+      "statusCode": 301
+    },
+    {
       "source": "/pa/study-history-modern-history-02-expansion-of-english-east-india-company-in-india",
       "destination": "/material-east-india-company-expansion-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/study-miscellaneous",
+      "destination": "/pa/study-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/study-punjab-gk",
+      "destination": "/pa/study-gk",
       "statusCode": 301
     },
     {
@@ -36,8 +51,23 @@
       "statusCode": 301
     },
     {
+      "source": "/study-geography",
+      "destination": "/study-gk",
+      "statusCode": 301
+    },
+    {
       "source": "/study-history-modern-history-02-expansion-of-english-east-india-company-in-india",
       "destination": "/material-east-india-company-expansion-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/study-miscellaneous",
+      "destination": "/study-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/study-punjab-gk",
+      "destination": "/study-gk",
       "statusCode": 301
     },
     {
@@ -1392,7 +1422,7 @@
     },
     {
       "source": "/book-punjab-gk-study-material",
-      "destination": "/study-punjab-gk",
+      "destination": "/study-gk",
       "permanent": true
     },
     {
@@ -11743,6 +11773,16 @@
     {
       "source": "/punjab-police-exam-preparation",
       "destination": "/exams/punjab-police-constable",
+      "statusCode": 301
+    },
+    {
+      "source": "/pyq-ppsc-naib-tehsildar-syllabus-and-information",
+      "destination": "/pyq/ppsc-naib-tehsildar",
+      "statusCode": 301
+    },
+    {
+      "source": "/pyq-ppsc-pcs-2020-syllabus-and-information",
+      "destination": "/pyq/ppsc-punjab-civil-services",
       "statusCode": 301
     },
     {

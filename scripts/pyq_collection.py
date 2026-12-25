@@ -118,7 +118,14 @@ def claims(drop):
     is named the way the collection names a paper or an answer key."""
     return (str(drop.get("folder") or "") == COLL
             and bool(str(drop.get("category") or "").strip())
-            and bool(year_of(drop.get("filename"))))
+            and (bool(year_of(drop.get("filename")))
+                 or is_notice(drop.get("filename"))))
+
+
+def is_notice(name):
+    """A syllabus / information notice: a download on its exam's page, never a
+    page that is only a title and a button (content rule 3)."""
+    return "syllabus" in str(name or "").lower()
 
 
 def file_row(drop):

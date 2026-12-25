@@ -2825,10 +2825,10 @@
         "pa": 0
       },
       "pages": {
-        "en": "study-geography.html",
-        "pa": "pa/study-geography.html"
+        "en": "study-gk.html",
+        "pa": "pa/study-gk.html"
       },
-      "page": "study-geography.html"
+      "page": "study-gk.html"
     },
     {
       "id": "economy",
@@ -3061,10 +3061,10 @@
         "pa": 0
       },
       "pages": {
-        "en": "study-miscellaneous.html",
-        "pa": "pa/study-miscellaneous.html"
+        "en": "study-gk.html",
+        "pa": "pa/study-gk.html"
       },
-      "page": "study-miscellaneous.html"
+      "page": "study-gk.html"
     },
     {
       "id": "history-of-punjab",
@@ -3577,10 +3577,10 @@
         "pa": 0
       },
       "pages": {
-        "en": "study-punjab-gk.html",
-        "pa": "pa/study-punjab-gk.html"
+        "en": "study-gk.html",
+        "pa": "pa/study-gk.html"
       },
-      "page": "study-punjab-gk.html"
+      "page": "study-gk.html"
     }
   ],
   "total": 137,

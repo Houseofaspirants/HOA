@@ -96,6 +96,8 @@
       "why": "five long articles the owner no longer keeps; the study and exam sections cover them",
       "redirects": {
         "/articles": "/study",
+        "/pyq-ppsc-naib-tehsildar-syllabus-and-information": "/pyq/ppsc-naib-tehsildar",
+        "/pyq-ppsc-pcs-2020-syllabus-and-information": "/pyq/ppsc-punjab-civil-services",
         "/punjab-gk-study-guide": "/study-gk",
         "/punjab-police-exam-preparation": "/exams/punjab-police-constable",
         "/current-affairs-preparation": "/current-affairs",
