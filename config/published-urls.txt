@@ -477,6 +477,7 @@
 /chapter-gk-modern-history-expansion-of-english-east-india-company
 /chapter-gk-modern-history-extension-of-british-paramountcy
 /chapter-gk-modern-history-government-administration-after-1857
+/chapter-gk-modern-history-indian-national-congress
 /chapter-gk-modern-history-political-associations-before-indian-national-congress
 /chapter-gk-polity-dpsp-and-fundamental-duties
 /chapter-gk-polity-fundamental-rights-and-writs
@@ -1215,6 +1216,7 @@
 /material-important-articles-of-indian-constitution-notes-english
 /material-indian-economy-basic-concepts-notes-english
 /material-indian-economy-basic-concepts-notes-punjabi
+/material-indian-national-congress-notes-english
 /material-jainreshnj-aph-kanpiutrs
 /material-kark
 /material-kiria-visheshn
@@ -1464,6 +1466,7 @@
 /pa/chapter-gk-modern-history-expansion-of-english-east-india-company
 /pa/chapter-gk-modern-history-extension-of-british-paramountcy
 /pa/chapter-gk-modern-history-government-administration-after-1857
+/pa/chapter-gk-modern-history-indian-national-congress
 /pa/chapter-gk-modern-history-political-associations-before-indian-national-congress
 /pa/chapter-gk-polity-dpsp-and-fundamental-duties
 /pa/chapter-gk-polity-fundamental-rights-and-writs
@@ -1995,6 +1998,8 @@
 /pa/quiz-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1
 /pa/quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1
 /pa/quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-2
+/pa/quiz-gk-indian-national-congress-part-1
+/pa/quiz-gk-indian-national-congress-part-2
 /pa/quiz-gk-literary-awards-and-gharanas-of-punjab-part-1
 /pa/quiz-gk-literary-awards-and-gharanas-of-punjab-part-2
 /pa/quiz-gk-maharaja-ranjit-singh-part-1
@@ -2489,6 +2494,8 @@
 /pa/topic-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-2
 /pa/topic-gk-guru-ram-das-ji
 /pa/topic-gk-guru-teg-bahadur-ji
+/pa/topic-gk-indian-national-congress-part-1
+/pa/topic-gk-indian-national-congress-part-2
 /pa/topic-gk-literary-awards-and-gharanas-of-punjab-part-1
 /pa/topic-gk-literary-awards-and-gharanas-of-punjab-part-2
 /pa/topic-gk-maharaja-ranjit-singh-part-1
@@ -3136,6 +3143,8 @@
 /quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1
 /quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-2
 /quiz-gk-guru-ram-das-ji
+/quiz-gk-indian-national-congress-part-1
+/quiz-gk-indian-national-congress-part-2
 /quiz-gk-literary-awards-and-gharanas-of-punjab-part-1
 /quiz-gk-literary-awards-and-gharanas-of-punjab-part-2
 /quiz-gk-maharaja-ranjit-singh-part-1
@@ -3670,6 +3679,8 @@
 /topic-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-2
 /topic-gk-guru-ram-das-ji
 /topic-gk-guru-teg-bahadur-ji
+/topic-gk-indian-national-congress-part-1
+/topic-gk-indian-national-congress-part-2
 /topic-gk-literary-awards-and-gharanas-of-punjab-part-1
 /topic-gk-literary-awards-and-gharanas-of-punjab-part-2
 /topic-gk-maharaja-ranjit-singh-part-1

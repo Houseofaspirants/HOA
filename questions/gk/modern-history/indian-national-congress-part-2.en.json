@@ -1,0 +1,317 @@
+[
+  {
+    "id": 16,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements about the Indian National Conference:\n1. It held two sessions.\n2. Its second session was held in 1884.\nWhich of the statements is/are correct?",
+    "options": [
+      "Neither 1 nor 2",
+      "2 only",
+      "Both 1 and 2",
+      "1 only"
+    ],
+    "answer": 3,
+    "explanation": "Statement 1 is correct because standard accounts mention two sessions of the Indian National Conference. Statement 2 is incorrect because the second session was held in 1885, not 1884. Therefore only statement 1 is correct, ruling out the other three combinations. The Conference brought together representatives from major towns of India.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 17,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements about the venue of the first INC session:\n1. It was held at Gokuldas Tejpal Sanskrit College.\n2. The host city was Bombay.\nWhich of the statements is/are correct?",
+    "options": [
+      "2 only",
+      "1 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "answer": 2,
+    "explanation": "Statement 1 is correct: Gokuldas Tejpal Sanskrit College was the venue of the first INC session. Statement 2 is also correct: the session was held in Bombay. Both statements must therefore be included, so each of the other combinations is incomplete or incorrect. The session was presided over by W.C. Bonnerjee.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 18,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Who put forward the Drain Theory to explain British exploitation of India?",
+    "options": [
+      "R.P. Dutt",
+      "Dadabhai Naoroji",
+      "G.K. Gokhale",
+      "Lala Lajpat Rai"
+    ],
+    "answer": 1,
+    "explanation": "Dadabhai Naoroji put forward the Drain Theory to explain British exploitation of India. R.P. Dutt is associated with the Conspiracy Theory of the origin of Congress. G.K. Gokhale is linked with the Lightning Conductor Theory, while Lala Lajpat Rai is linked with the Safety Valve Theory. The early nationalists also demanded reduced land revenue and abolition of the salt tax.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 19,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which policy towards the salt tax was demanded by the early nationalists?",
+    "options": [
+      "Retention of the salt tax",
+      "Reduction of the salt tax",
+      "Abolition of the salt tax",
+      "Increase in the salt tax"
+    ],
+    "answer": 2,
+    "explanation": "Standard accounts specify abolition of the salt tax as an early nationalist demand. A reduction would leave part of the tax in place and is not the demand stated here. Retention and an increase would both keep the tax, contrary to its proposed abolition. A separate fiscal demand was a reduction in military expenditure.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 20,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which of the following did the early nationalists specifically seek to encourage?",
+    "options": [
+      "Land revenue",
+      "Modern industry",
+      "The salt tax",
+      "Military expenditure"
+    ],
+    "answer": 1,
+    "explanation": "The early nationalists demanded encouragement to modern industry. For land revenue, their demand was a reduction, rather than encouragement or expansion. They sought abolition of the salt tax and reduction in military expenditure, so neither answers this question. Their programme also addressed working conditions for plantation labour.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 21,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements about leaders of the Moderate Phase:\n1. Surendranath Banerjee was a Moderate leader.\n2. Romesh Chandra Dutt and Ananda Mohan Bose were not Moderate leaders.\nWhich of the statements is/are correct?",
+    "options": [
+      "2 only",
+      "1 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "answer": 1,
+    "explanation": "Statement 1 is correct: Surendranath Banerjee was a leading Moderate. Statement 2 is incorrect because Romesh Chandra Dutt and Ananda Mohan Bose were also Moderate leaders. So only statement 1 is correct.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 22,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Who is associated with the Conspiracy Theory of Congress’s origin?",
+    "options": [
+      "R.P. Dutt",
+      "Romesh Chandra Dutt",
+      "Ananda Mohan Bose",
+      "Rash Behari Ghosh"
+    ],
+    "answer": 0,
+    "explanation": "Standard accounts attribute the Conspiracy Theory to R.P. Dutt, not Romesh Chandra Dutt. Romesh Chandra Dutt is separately named as R.C. Dutt in the Moderate leadership list. Ananda Mohan Bose and Rash Behari Ghosh appear in the Moderate leadership list, not against this theory. Distinguishing R.P. Dutt from R.C. Dutt prevents a common confusion between the two names in these standard accounts.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 23,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "assertion-reason",
+    "question": "Assertion (A): The venue of the first INC session was shifted from Poona to Bombay.\nReason (R): There was a cholera outbreak in Poona.\nChoose the correct answer.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Assertion A is true: the planned venue was shifted from Poona to Bombay. Reason R is true because standard accounts explicitly mention a cholera outbreak in Poona. The outbreak caused the change of venue, so R correctly explains A and the other three alternatives do not fit. The session was ultimately held at Gokuldas Tejpal Sanskrit College.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 24,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "difficult",
+    "type": "statement",
+    "question": "Which of the following were Moderate leaders?\n1. G.K. Gokhale\n2. Rash Behari Ghosh\n3. Subramaniya Aiyer\nSelect the correct answer.",
+    "options": [
+      "1 and 3 only",
+      "1 and 2 only",
+      "2 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 3,
+    "explanation": "G.K. Gokhale is explicitly included in the Moderate leadership list, so item 1 must be selected. Rash Behari Ghosh is included too, so item 2 must also be selected. Subramaniya Aiyer is likewise listed, making item 3 correct and every option omitting one of the three incomplete. The list appears under the Moderate Phase of the INC, dated 1885–1905.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 25,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Who is associated with the Lightning Conductor Theory of Congress’s origin?",
+    "options": [
+      "G.K. Gokhale",
+      "Dadabhai Naoroji",
+      "A.O. Hume",
+      "W.C. Bonnerjee"
+    ],
+    "answer": 0,
+    "explanation": "The Lightning Conductor Theory is attributed to G.K. Gokhale. Dadabhai Naoroji is associated with the Drain Theory, which addresses British exploitation of India. A.O. Hume formed the Indian National Union, while W.C. Bonnerjee presided over the first INC session. The Lightning Conductor Theory is listed as one of the theories concerning the origin of Congress.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 26,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "difficult",
+    "type": "assertion-reason",
+    "question": "Assertion (A): The Extremists believed that the British had a strong interest in the welfare of Indians.\nReason (R): The British response during plague and famine was poor.\nChoose the correct answer.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 3,
+    "explanation": "Assertion A is false: the Extremists believed the British had no interest in Indian welfare. Reason R is also true: standard accounts point to the poor British response during plague and famine. Therefore A is false but R is true, excluding all options that treat A as true or R as false. This outlook differs from the Moderates’ belief that British rulers were merely unaware of Indian suffering.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 27,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "not-correct",
+    "question": "Which of the following is NOT one of the Moderates’ four methods remembered as the “4 Ps”?",
+    "options": [
+      "Petition",
+      "Prayer",
+      "Extra-constitutional action",
+      "Persuasion"
+    ],
+    "answer": 2,
+    "explanation": "Extra-constitutional action is outside the Moderates’ four constitutional methods and is therefore the correct choice for this NOT question. Prayer and Petition are both explicitly included in the “4 Ps”, so neither can be selected. Persuasion is also included, while the fourth P not listed among the options is Philanthropy. Standard accounts present the Moderates as relying only on constitutional means.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 28,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which description of participation in the Indian National Conference is correct?",
+    "options": [
+      "Representatives from Bombay and Poona alone",
+      "Representatives from Bombay alone",
+      "Representatives from Poona alone",
+      "Representatives from all major towns of India"
+    ],
+    "answer": 3,
+    "explanation": "Representatives came from all major towns of India. Restricting participation to Bombay alone or Poona alone contradicts that wider geographical description. Limiting it to Bombay and Poona together is also narrower than the coverage. Surendranath Banerjee and Ananda Mohan Bose were the Conference’s main architects.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 29,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "difficult",
+    "type": "match",
+    "question": "Match the leaders in List I with their classification in List II.\nList I\nA. Dadabhai Naoroji\nB. A.O. Hume\nList II\n1. Moderate\n2. Extremist\nA classification may be used more than once.",
+    "options": [
+      "A-1, B-1",
+      "A-1, B-2",
+      "A-2, B-1",
+      "A-2, B-2"
+    ],
+    "answer": 0,
+    "explanation": "Dadabhai Naoroji is listed in the Moderate column of the comparison list, making A-1 correct. A.O. Hume is also listed in the Moderate column, making B-1 correct. A-1, B-2 misclassifies Hume, A-2, B-1 misclassifies Naoroji, and A-2, B-2 misclassifies both. The comparison list uses these two leaders as examples of the Moderate tendency.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 30,
+    "part": 2,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which pair consists of Extremist leaders?",
+    "options": [
+      "Lala Lajpat Rai and Dadabhai Naoroji",
+      "Lala Lajpat Rai and Bal Gangadhar Tilak",
+      "Bal Gangadhar Tilak and A.O. Hume",
+      "Dadabhai Naoroji and A.O. Hume"
+    ],
+    "answer": 1,
+    "explanation": "The Extremist column names Lala Lajpat Rai and Bal Gangadhar Tilak. Pairing Lajpat Rai with Dadabhai Naoroji mixes the two columns because Naoroji is listed as a Moderate. Pairing Tilak with A.O. Hume also mixes the columns, while Naoroji and Hume together belong to the Moderate column. The list compares the two tendencies through leaders as well as outlook, support base, goals and methods.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  }
+]

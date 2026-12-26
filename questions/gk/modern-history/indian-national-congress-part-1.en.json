@@ -1,0 +1,317 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "difficult",
+    "type": "chronology",
+    "question": "Arrange the following in chronological order, from earliest to latest:\n1. First session of the Indian National Congress\n2. Formation of the Indian National Union\n3. First session of the Indian National Conference",
+    "options": [
+      "3-2-1",
+      "2-3-1",
+      "3-1-2",
+      "1-2-3"
+    ],
+    "answer": 0,
+    "explanation": "The first Indian National Conference session was held in 1883, so event 3 comes first. The Indian National Union was formed in 1884, placing event 2 next. The first Indian National Congress session took place in December 1885, making event 1 last. Thus 3-2-1 is correct; each alternative reverses at least one of these dated events.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Who presided over the first session of the Indian National Congress?",
+    "options": [
+      "A.O. Hume",
+      "W.C. Bonnerjee",
+      "Dadabhai Naoroji",
+      "Lala Lajpat Rai"
+    ],
+    "answer": 1,
+    "explanation": "W.C. Bonnerjee presided over the first session of the Indian National Congress. A.O. Hume is associated with forming the Indian National Union, rather than presiding over this session. Dadabhai Naoroji put forward the Drain Theory, while Lala Lajpat Rai is associated with the Safety Valve Theory. The first Congress session was held in Bombay in December 1885.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "What did the early nationalists demand regarding land revenue?",
+    "options": [
+      "Doubling of land revenue",
+      "Increase in land revenue",
+      "Reduction in land revenue",
+      "Unchanged land revenue"
+    ],
+    "answer": 2,
+    "explanation": "The early nationalists demanded a reduction in land revenue. An increase and a doubling would raise the burden, reversing the direction of the demand. Leaving land revenue unchanged would also fail to meet the demand for a reduction. Their economic demands also included encouragement to modern industry.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "With whom is the Safety Valve Theory of the origin of Congress associated?",
+    "options": [
+      "Dadabhai Naoroji",
+      "R.P. Dutt",
+      "G.K. Gokhale",
+      "Lala Lajpat Rai"
+    ],
+    "answer": 3,
+    "explanation": "Standard accounts attribute the Safety Valve Theory to Lala Lajpat Rai. R.P. Dutt is paired with the Conspiracy Theory instead. G.K. Gokhale is paired with the Lightning Conductor Theory, while Dadabhai Naoroji is associated with the Drain Theory. The Safety Valve, Conspiracy and Lightning Conductor theories are grouped under theories of Congress’s origin.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements about the labour-related demand of the early nationalists:\n1. They sought better working conditions for plantation labour.\n2. The stated demand concerned plantation owners’ working conditions rather than those of labourers.\nWhich of the statements is/are correct?",
+    "options": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "answer": 0,
+    "explanation": "Statement 1 is correct: standard accounts specify better working conditions for plantation labour. Statement 2 is incorrect because it substitutes plantation owners for the labourers named in that demand. Only statement 1 is therefore correct, excluding each of the other combinations. This demand formed part of the early nationalists’ programme alongside encouragement to modern industry.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which period was the Moderate Phase of the Indian National Congress?",
+    "options": [
+      "1883–1885",
+      "1884–1905",
+      "1885–1905",
+      "1885–1947"
+    ],
+    "answer": 2,
+    "explanation": "Standard accounts identify 1885–1905 as the Moderate Phase of the INC. The years 1883 and 1885 are the years of the two Indian National Conference sessions, not the limits of this phase. The year 1884 marks formation of the Indian National Union, while standard accounts do not extend the Moderate Phase to 1947. During the specified phase, Congress leadership was characterised by moderate thinking.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 7,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Who were the main architects of the Indian National Conference?",
+    "options": [
+      "Dadabhai Naoroji and Pherozshah Mehta",
+      "Surendranath Banerjee and Ananda Mohan Bose",
+      "Badruddin Tyabji and P. Ananda Charlu",
+      "Rash Behari Ghosh and Subramaniya Aiyer"
+    ],
+    "answer": 1,
+    "explanation": "Standard accounts identify Surendranath Banerjee and Ananda Mohan Bose as the main architects of the Indian National Conference. Dadabhai Naoroji and Pherozshah Mehta are included among the Moderate leaders, rather than named as this pair of architects. Badruddin Tyabji, P. Ananda Charlu, Rash Behari Ghosh and Subramaniya Aiyer also appear in the Moderate leadership list, so the remaining pairs do not answer the question. The Conference held two sessions, in 1883 and 1885.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 8,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "assertion-reason",
+    "question": "Assertion (A): The Moderates expected British rulers to try to improve Indians’ lives once their suffering was brought to the rulers’ attention.\nReason (R): The Moderates believed that British rulers were already fully aware of Indians’ suffering.\nChoose the correct answer.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 2,
+    "explanation": "Assertion A correctly states the Moderates’ expectation that informed British rulers would try to improve people’s lives. Reason R is false: the Moderates believed the rulers were unaware of Indians’ suffering, not already fully aware of it. Thus A is true but R is false; alternatives treating A as false or R as true must be rejected. Standard accounts contrast this outlook with the Extremists’ distrust of British concern for Indian welfare.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 9,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "not-correct",
+    "question": "Consider the following leader–classification pairs:\n1. Badruddin Tyabji — Moderate\n2. Pherozshah Mehta — Moderate\n3. P. Ananda Charlu — Extremist\nWhich pair/pairs is/are NOT correctly matched?",
+    "options": [
+      "2 only",
+      "1 only",
+      "3 only",
+      "1 and 2 only"
+    ],
+    "answer": 2,
+    "explanation": "P. Ananda Charlu is included in the Moderate leadership list, so describing him as an Extremist is the incorrect pair. Badruddin Tyabji is also listed as a Moderate, making that pair correct. Pherozshah Mehta is likewise listed as a Moderate, making pair 2 correct and leaving only pair 3 incorrectly matched. These leaders belong to the list given under the Moderate Phase of 1885–1905.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 10,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "difficult",
+    "type": "match",
+    "question": "Match the groups in List I with their support bases in List II.\nList I\nA. Moderates\nB. Extremists\nList II\n1. Educated middle class and lower classes\n2. Zamindars and upper-middle class\nSelect the correct matching.",
+    "options": [
+      "A-2, B-1",
+      "A-1, B-2",
+      "A-1, B-1",
+      "A-2, B-2"
+    ],
+    "answer": 0,
+    "explanation": "The Moderates drew support from zamindars and the upper-middle class, making A-2 correct. The Extremists’ support base is given as the educated middle class and lower classes, making B-1 correct. The reversed option exchanges the bases, while the other two options incorrectly assign the same base to both groups. Standard accounts distinguish the two tendencies by support base as well as outlook, goals and methods.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 11,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which organisation was later renamed the Indian National Congress?",
+    "options": [
+      "East India Company",
+      "Indian National Conference",
+      "Indian National Congress",
+      "Indian National Union"
+    ],
+    "answer": 3,
+    "explanation": "The Indian National Union was later renamed the Indian National Congress. The Indian National Conference is a separately named organisation, not the former name given for Congress. Indian National Congress is the later name itself, while the East India Company is not identified as its predecessor. Standard accounts associate the formation of the Union with A.O. Hume.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 12,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "What change in military expenditure did the early nationalists demand?",
+    "options": [
+      "It should remain unchanged.",
+      "It should be reduced.",
+      "It should be increased.",
+      "It should be doubled."
+    ],
+    "answer": 1,
+    "explanation": "The early nationalists demanded a reduction in military expenditure. Leaving it unchanged would not fulfil their stated demand for a reduction. An increase or a doubling would move expenditure in the opposite direction, so both are incorrect. The same programme also called for abolition of the salt tax.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 13,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "How are the Extremists’ methods best characterised?",
+    "options": [
+      "A radical approach, often using extra-constitutional methods",
+      "A radical approach, always confined to constitutional methods",
+      "A radical approach, never using extra-constitutional methods",
+      "A radical approach, using only prayer and petitions"
+    ],
+    "answer": 0,
+    "explanation": "The Extremists are described as adopting a radical approach and often using extra-constitutional methods. Saying they were always confined to constitutional methods contradicts the word “often” and the extra-constitutional element. Both “never using extra-constitutional methods” and “using only prayer and petitions” wrongly remove that element. Standard accounts distinguish methods as a separate point in their comparison of Moderates and Extremists.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 14,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Who formed the Indian National Union?",
+    "options": [
+      "Bal Gangadhar Tilak",
+      "W.C. Bonnerjee",
+      "R.P. Dutt",
+      "A.O. Hume"
+    ],
+    "answer": 3,
+    "explanation": "A.O. Hume formed the Indian National Union. W.C. Bonnerjee presided over the first Congress session; he is not identified as the Union’s founder. R.P. Dutt is associated with the Conspiracy Theory, while Bal Gangadhar Tilak is listed as an Extremist leader. The Union was subsequently renamed the Indian National Congress.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  },
+  {
+    "id": 15,
+    "part": 1,
+    "subject": "History of India",
+    "topic": "Indian National Congress",
+    "difficulty": "difficult",
+    "type": "match",
+    "question": "Match the groups with their goals.\nList I\nA. Moderates\nB. Extremists\nList II\n1. Complete independence from British rule\n2. Greater autonomy and self-rule under the nominal rule of the British Crown\nSelect the correct matching.",
+    "options": [
+      "A-1, B-2",
+      "A-2, B-1",
+      "A-1, B-1",
+      "A-2, B-2"
+    ],
+    "answer": 1,
+    "explanation": "The Moderate goal is described as greater autonomy and self-rule while remaining under nominal British Crown rule, so A-2 is correct. The Extremist goal is stated as complete independence from British rule, so B-1 is correct. Reversing the matches misattributes both goals, while assigning one goal to both groups ignores the distinction. This difference in objectives forms part of the standard comparison of the two Congress tendencies.",
+    "tags": [
+      "History of India",
+      "Indian National Congress"
+    ]
+  }
+]

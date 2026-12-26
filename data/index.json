@@ -4,9 +4,9 @@
   "stats": {
     "subjects": 7,
     "categories": 75,
-    "topics": 230,
-    "quizzes": 230,
-    "questions": 5485,
+    "topics": 232,
+    "quizzes": 232,
+    "questions": 5515,
     "studentsPracticed": 12500
   },
   "site": {
@@ -1232,6 +1232,66 @@
             "pa": 12
           },
           "landing": "/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-3"
+        },
+        {
+          "id": "indian-national-congress-part-1",
+          "name": "Indian National Congress - Part 1",
+          "description": "",
+          "file": "questions/gk/modern-history/indian-national-congress-part-1.en.json",
+          "count": 15,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798269800585,
+          "category": "modern-history",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/modern-history/indian-national-congress-part-1.en.json",
+            "pa": "questions/gk/modern-history/indian-national-congress-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Indian National Congress - Part 1",
+            "pa": "ਭਾਰਤੀ ਰਾਸ਼ਟਰੀ ਕਾਂਗਰਸ - Part 1"
+          },
+          "counts": {
+            "en": 15,
+            "pa": 15
+          },
+          "landing": "/quiz-gk-indian-national-congress-part-1"
+        },
+        {
+          "id": "indian-national-congress-part-2",
+          "name": "Indian National Congress - Part 2",
+          "description": "",
+          "file": "questions/gk/modern-history/indian-national-congress-part-2.en.json",
+          "count": 15,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798269800585,
+          "category": "modern-history",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/modern-history/indian-national-congress-part-2.en.json",
+            "pa": "questions/gk/modern-history/indian-national-congress-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Indian National Congress - Part 2",
+            "pa": "ਭਾਰਤੀ ਰਾਸ਼ਟਰੀ ਕਾਂਗਰਸ - Part 2"
+          },
+          "counts": {
+            "en": 15,
+            "pa": 15
+          },
+          "landing": "/quiz-gk-indian-national-congress-part-2"
         },
         {
           "id": "literary-awards-and-gharanas-of-punjab-part-1",
@@ -2851,6 +2911,66 @@
                 "pa": 25
               },
               "landing": "/quiz-gk-government-administration-after-1857-part-1"
+            },
+            {
+              "id": "indian-national-congress-part-1",
+              "name": "Indian National Congress - Part 1",
+              "description": "",
+              "file": "questions/gk/modern-history/indian-national-congress-part-1.en.json",
+              "count": 15,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798269800585,
+              "category": "modern-history",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/modern-history/indian-national-congress-part-1.en.json",
+                "pa": "questions/gk/modern-history/indian-national-congress-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Indian National Congress - Part 1",
+                "pa": "ਭਾਰਤੀ ਰਾਸ਼ਟਰੀ ਕਾਂਗਰਸ - Part 1"
+              },
+              "counts": {
+                "en": 15,
+                "pa": 15
+              },
+              "landing": "/quiz-gk-indian-national-congress-part-1"
+            },
+            {
+              "id": "indian-national-congress-part-2",
+              "name": "Indian National Congress - Part 2",
+              "description": "",
+              "file": "questions/gk/modern-history/indian-national-congress-part-2.en.json",
+              "count": 15,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798269800585,
+              "category": "modern-history",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/modern-history/indian-national-congress-part-2.en.json",
+                "pa": "questions/gk/modern-history/indian-national-congress-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Indian National Congress - Part 2",
+                "pa": "ਭਾਰਤੀ ਰਾਸ਼ਟਰੀ ਕਾਂਗਰਸ - Part 2"
+              },
+              "counts": {
+                "en": 15,
+                "pa": 15
+              },
+              "landing": "/quiz-gk-indian-national-congress-part-2"
             },
             {
               "id": "political-association-before-indian-national-congress-part-1",
@@ -14786,6 +14906,14 @@
     "questions/gk/modern-history/government-administration-after-1857-part-1.en.json": [
       "a7944bef90d293c6",
       1795407099859
+    ],
+    "questions/gk/modern-history/indian-national-congress-part-1.en.json": [
+      "4eca95b4ce1596a6",
+      1798269800585
+    ],
+    "questions/gk/modern-history/indian-national-congress-part-2.en.json": [
+      "d2e76b987c08096c",
+      1798269800585
     ],
     "questions/gk/modern-history/political-association-before-indian-national-congress-part-1.en.json": [
       "72ef408660180602",

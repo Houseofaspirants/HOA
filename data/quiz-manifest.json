@@ -860,6 +860,50 @@
       }
     },
     {
+      "id": "indian-national-congress-part-1",
+      "subject": "gk",
+      "category": "modern-history",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 15,
+      "counts": {
+        "en": 15,
+        "pa": 15
+      },
+      "titles": {
+        "en": "Indian National Congress - Part 1",
+        "pa": "ਭਾਰਤੀ ਰਾਸ਼ਟਰੀ ਕਾਂਗਰਸ - Part 1"
+      },
+      "variants": {
+        "en": "questions/gk/modern-history/indian-national-congress-part-1.en.json",
+        "pa": "questions/gk/modern-history/indian-national-congress-part-1.pa.json"
+      }
+    },
+    {
+      "id": "indian-national-congress-part-2",
+      "subject": "gk",
+      "category": "modern-history",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 15,
+      "counts": {
+        "en": 15,
+        "pa": 15
+      },
+      "titles": {
+        "en": "Indian National Congress - Part 2",
+        "pa": "ਭਾਰਤੀ ਰਾਸ਼ਟਰੀ ਕਾਂਗਰਸ - Part 2"
+      },
+      "variants": {
+        "en": "questions/gk/modern-history/indian-national-congress-part-2.en.json",
+        "pa": "questions/gk/modern-history/indian-national-congress-part-2.pa.json"
+      }
+    },
+    {
       "id": "literary-awards-and-gharanas-of-punjab-part-1",
       "subject": "gk",
       "category": "culture-of-punjab",
