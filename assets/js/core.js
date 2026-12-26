@@ -239,6 +239,22 @@ const HOA = (() => {
   const LANG_KEY = "lang";
 
   const I18N = {
+    /* --- home page: top section ------------------------------------------ */
+    "Punjab exam preparation in Punjabi & English": "ਪੰਜਾਬੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪੰਜਾਬ ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਤਿਆਰੀ",
+    "Learn from Punjab Police SI Rank 2": "ਪੰਜਾਬ ਪੁਲਿਸ SI ਰੈਂਕ 2 ਤੋਂ ਸਿੱਖੋ",
+    "713/800 Marks": "713/800 ਅੰਕ",
+    "Preparation strategy, expected MCQs, study notes, current affairs and mock tests in Punjabi and English. Prepare Smarter from your very first day.": "ਤਿਆਰੀ ਦੀ ਰਣਨੀਤੀ, ਸੰਭਾਵਿਤ MCQs, ਸਟੱਡੀ ਨੋਟਸ, ਕਰੰਟ ਅਫੇਅਰਜ਼ ਅਤੇ ਮੌਕ ਟੈਸਟ, ਪੰਜਾਬੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ। ਪਹਿਲੇ ਦਿਨ ਤੋਂ ਹੀ ਸਹੀ ਤਰੀਕੇ ਨਾਲ ਤਿਆਰੀ ਕਰੋ।",
+    "Start Learning": "ਪੜ੍ਹਾਈ ਸ਼ੁਰੂ ਕਰੋ",
+    "Explore Exams": "ਪ੍ਰੀਖਿਆਵਾਂ ਦੇਖੋ",
+    "Read and practise in either": "ਕਿਸੇ ਵੀ ਭਾਸ਼ਾ ਵਿੱਚ ਪੜ੍ਹੋ ਤੇ ਅਭਿਆਸ ਕਰੋ",
+    "Want the daily drill instead?": "ਰੋਜ਼ਾਨਾ ਅਭਿਆਸ ਕਰਨਾ ਹੈ?",
+    "Founder & Mentor": "ਸੰਸਥਾਪਕ ਅਤੇ ਮੈਂਟਰ",
+    "🏆 Rank 2": "🏆 ਰੈਂਕ 2",
+    "Marks": "ਅੰਕ",
+    "Both languages": "ਦੋਵੇਂ ਭਾਸ਼ਾਵਾਂ",
+    "Live guidance": "ਲਾਈਵ ਗਾਈਡੈਂਸ",
+    "every Sunday 8 PM": "ਹਰ ਐਤਵਾਰ ਰਾਤ 8 ਵਜੇ",
+    "Join Now": "ਹੁਣੇ ਜੁੜੋ",
     /* --- header / drawer navigation ------------------------------------- */
     "Home": "ਹੋਮ",
     "Subjects": "ਵਿਸ਼ੇ",
@@ -697,6 +713,9 @@ const HOA = (() => {
       if (!scope) return;
       const seen = Object.create(null);
       scope.querySelectorAll("a[href]").forEach((a) => {
+        // "More" repeats the last three items on purpose: only one of the two
+        // is ever shown (fitNav).
+        if (a.closest(".nav-overflow")) return;
         // Local pages fold to their bare filename so a query string cannot
         // smuggle a second copy past the key; external URLs key on themselves.
         const raw = a.getAttribute("href") || "";
@@ -930,13 +949,10 @@ const HOA = (() => {
         <span class="brand-name"><span class="brand-top">House of</span> <span class="brand-main">Aspirants</span></span>
       </a>
 
-      <!-- TWO-TIER ON DESKTOP. The .header-inner row wraps, so row 1 is the
-           brand and the actions and row 2 is the full ten-item navigation.
-           The row can never exceed --container (1200px), so a single row had
-           no room for the brand wordmark and nine items at once — wrapping
-           keeps every item literal and visible with nothing truncated and
-           nothing to scroll. Below 900px the nav is hidden entirely and the
-           drawer carries it. -->
+      <!-- ONE ROW ON DESKTOP (owner's request, 26 Dec 2026): logo, menu,
+           then the buttons on the right. When the full menu does not fit,
+           fitNav() folds the last three items (.nav-tail) into "More".
+           Below 1200px the drawer carries the whole menu. -->
       <nav class="main-nav" aria-label="Primary">
         <ul class="nav-list">
           <li><a class="nav-link" data-nav="home" href="./"><span data-i18n="Home">Home</span></a></li>
@@ -1058,7 +1074,7 @@ const HOA = (() => {
           </li>
           <!-- Topper's Diary: first-hand SI Rank 2 preparation posts (content/blogs),
                promoted out of the Study menu to its own top-level door. -->
-          <li class="nav-drop" data-nav-drop>
+          <li class="nav-drop nav-tail" data-nav-drop>
             <button class="nav-link nav-drop-btn" data-nav="blogs" aria-haspopup="true" aria-expanded="false">
               <span data-i18n="Topper's Diary">Topper's Diary</span>
               <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
@@ -1083,12 +1099,29 @@ const HOA = (() => {
               <a class="nav-mega-foot" data-nav="blogs" href="blogs"><span data-i18n="All diary posts">All diary posts</span> →</a>
             </div>
           </li>
-          <li><a class="nav-link" data-nav="rank-2-blueprint" href="rank-2-blueprint"><span data-i18n="Rank 2 Blueprint">Rank 2 Blueprint</span></a></li>
-          <li><a class="nav-link" data-nav="about" href="about"><span data-i18n="About">About</span></a></li>
+          <li class="nav-tail"><a class="nav-link" data-nav="rank-2-blueprint" href="rank-2-blueprint"><span data-i18n="Rank 2 Blueprint">Rank 2 Blueprint</span></a></li>
+          <li class="nav-tail"><a class="nav-link" data-nav="about" href="about"><span data-i18n="About">About</span></a></li>
+          <li class="nav-drop nav-overflow" data-nav-drop>
+            <button class="nav-link nav-drop-btn" aria-haspopup="true" aria-expanded="false">
+              <span data-i18n="More">More</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-drop-menu">
+              <a data-nav="blogs" href="blogs"><span class="nav-ico" aria-hidden="true">📔</span> <span data-i18n="Topper's Diary">Topper's Diary</span></a>
+              <a data-nav="rank-2-blueprint" href="rank-2-blueprint"><span class="nav-ico" aria-hidden="true">🏅</span> <span data-i18n="Rank 2 Blueprint">Rank 2 Blueprint</span></a>
+              <a data-nav="about" href="about"><span class="nav-ico" aria-hidden="true">ℹ️</span> <span data-i18n="About">About</span></a>
+            </div>
+          </li>
         </ul>
       </nav>
 
       <div class="header-actions">
+        <button class="icon-btn" data-action="open-search" aria-label="Search (Ctrl+K)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5 16 16"/></svg></button>
+        <button class="icon-btn" data-action="toggle-theme" aria-label="Toggle dark mode">
+          <svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+          <svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.800 1.800M17.300 17.300l1.800 1.800M4.9 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg>
+        </button>
         <!-- PUNJABI FIRST. ENGLISH ALWAYS AVAILABLE. Both languages are always
              one tap away and neither is ever presented as the fallback. -->
         <div class="lang-switch" role="group" aria-label="Interface language / ਇੰਟਰਫੇਸ ਭਾਸ਼ਾ">
@@ -1101,16 +1134,12 @@ const HOA = (() => {
             <span class="lang-full">English</span><span class="lang-short" aria-hidden="true">EN</span>
           </button>
         </div>
-        <button class="icon-btn" data-action="open-search" aria-label="Search (Ctrl+K)">🔍</button>
-        <button class="icon-btn" data-action="toggle-theme" aria-label="Toggle dark mode">
-          <span data-theme-icon>🌙</span>
-        </button>
+        <!-- Phones carry Telegram in the bottom bar + drawer instead. -->
+        <a class="btn btn-sm btn-telegram hide-sm" href="https://t.me/HouseOfAspirant" target="_blank" rel="noopener" aria-label="Telegram"><span aria-hidden="true">✈</span> <span class="tg-word">Telegram</span></a>
         <a class="icon-btn auth-chip hidden" id="authChip" href="progress" title="Your account" aria-label="Your account">
           <span class="auth-chip-face" id="authChipFace">?</span>
         </a>
-        <!-- Phones carry Telegram in the bottom bar + drawer instead. -->
-        <a class="btn btn-sm btn-telegram hide-sm" href="https://t.me/HouseOfAspirant" target="_blank" rel="noopener">✈ Telegram</a>
-        <button class="icon-btn menu-toggle" data-action="open-menu" aria-label="Open menu" aria-expanded="false">☰</button>
+        <button class="icon-btn menu-toggle" data-action="open-menu" aria-label="Open menu" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       </div>
     </div>
   </header>
@@ -1335,11 +1364,28 @@ const HOA = (() => {
       panel.style.left = over > 0 ? `${-Math.ceil(over)}px` : "";
     };
     const fitPanels = () => document.querySelectorAll("[data-nav-drop]").forEach(fitPanel);
-    fitPanels();
-    window.addEventListener("resize", fitPanels, { passive: true });
+    // One row only: when the full menu runs past its space, its last three
+    // items fold into "More". Measured, because the widths change with the
+    // language, the web font and the account button.
+    const nav = /** @type {HTMLElement | null} */ (document.querySelector(".main-nav"));
+    const list = /** @type {HTMLElement | null} */ (document.querySelector(".nav-list"));
+    const fitNav = () => {
+      if (nav && list && nav.offsetWidth) {
+        nav.classList.remove("is-folded");
+        nav.classList.toggle("is-folded", list.offsetWidth > nav.clientWidth);
+      }
+      fitPanels();
+    };
+    fitNav();
+    window.addEventListener("resize", fitNav, { passive: true });
     // The buttons also move when the web font arrives or the language changes.
     const navList = document.querySelector(".nav-list");
-    if (navList && "ResizeObserver" in window) new ResizeObserver(fitPanels).observe(navList);
+    if (navList && "ResizeObserver" in window) {
+      const ro = new ResizeObserver(fitNav);
+      ro.observe(navList);
+      const actions = document.querySelector(".header-actions");
+      if (actions) ro.observe(actions);
+    }
     document.querySelectorAll("[data-nav-drop]").forEach((drop) => {
       const btn = drop.querySelector(".nav-drop-btn");
       if (!btn) return;

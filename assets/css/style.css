@@ -1072,6 +1072,7 @@ html[data-theme="dark"] .mm-link.mm-tg { color: #4db6e8; }
   font-size: 0.72rem; color: var(--muted); font-weight: 600;
   text-align: center;
 }
+.mentor-stats em { font-style: normal; }
 .mentor-stats b { font-size: 0.95rem; color: var(--text); font-weight: 800; }
 /* Phones: a shorter frame keeps the card a supporting act, not the headline. */
 @media (max-width: 899px) {
@@ -1565,8 +1566,7 @@ a.quiz-card:hover .qc-go { transform: translateX(4px); }
 
 @media (min-width: 900px) {
   .container { padding-inline: 26px; }
-  .main-nav { display: block; }
-  .menu-toggle, .mobile-nav { display: none; }
+  .mobile-nav { display: none; }
   .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); }
   .hero-visual { min-height: 340px; }
   .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -1575,39 +1575,45 @@ a.quiz-card:hover .qc-go { transform: translateX(4px); }
   .footer-grid { grid-template-columns: 1.35fr 1fr 1fr 1fr 1.1fr; }
 }
 
-/* -------------------------------------------------------- TWO-TIER HEADER
-   Measured constraint: .container is hard-capped at 1200px, so the header row
-   has exactly 1148px of content width at ANY viewport — a 2560px monitor gets
-   no more room than a 1200px laptop. In English the brand (logo + wordmark),
-   the gaps and the action cluster (language, search, theme, Telegram) consume
-   640px of that, leaving 508px, and the nine desktop items measure 799px. The
-   ten-item top nav and the wordmark therefore cannot share one line: the gap
-   was 291px, not something padding could close.
-
-   So .header-inner wraps instead of shrinking. Row 1 is the brand and the
-   actions; row 2 is the whole navigation at its natural 799px — which also
-   fits at the 900px breakpoint (848px of budget), so no item is ever
-   truncated, dropped into a submenu or scrolled sideways. Because the brand
-   no longer competes for the first row, the wordmark can stay at every
-   desktop width and the old rule that hid it between 900–1199px goes away.
-
-   Mobile (<900px) is untouched: one 66px row, drawer for everything, which is
-   what 95% of readers see. */
+/* -------------------------------------------------------- ONE-ROW HEADER
+   Owner's request, 26 Dec 2026: logo, menu, buttons, all on one line. The bar
+   may grow wider than the 1200px page so the ten items get their room. When
+   they still do not fit (English on a laptop), core.js fitNav() adds
+   .is-folded and the last three move into "More". Below 1200px the menu is
+   the drawer, the same as on a phone. */
+.header-inner { max-width: 1640px; }
+.ico {
+  width: 20px; height: 20px; display: block; fill: none; stroke: currentColor;
+  stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+html:not([data-theme="dark"]) .ico-sun, html[data-theme="dark"] .ico-moon { display: none; }
 @media (min-width: 900px) {
-  :root { --header-h: 88px; }
-  .header-inner { flex-wrap: wrap; align-content: center; row-gap: 0; }
-  .brand { order: 1; }
-  .header-actions { order: 2; }
-  .main-nav { order: 3; flex: 1 0 100%; }
-
-  /* Nav links stay at tightened padding: the second row still has to fit
-     inside 848px at the 900px floor. Measured in English the nine items plus
-     their two carets span 846px at 8px side padding — 2px of slack, which is
-     no slack at all once a locale or a fallback font shifts a glyph. 6px
-     brings it to ~810 and leaves ~38px, enough that the row can never be
-     squeezed into wrapping its caret again. */
-  .nav-link { padding: 9px 6px; font-size: 0.87rem; }
-  .nav-list { gap: 1px; }
+  .header-actions .icon-btn { width: 40px; height: 40px; border-radius: 999px; }
+  .header-actions .lang-switch, .header-actions .btn-telegram { height: 40px; min-height: 0; }
+  .header-actions .lang-btn { min-height: 0; height: 100%; padding-block: 0; }
+}
+@media (min-width: 1200px) {
+  .menu-toggle { display: none; }
+  .header-inner { gap: 20px; }
+  .brand, .header-actions { flex: none; }
+  .main-nav { display: block; flex: 1 1 0; min-width: 0; }
+  .nav-list { gap: 2px; width: max-content; }
+  .nav-link { padding: 9px 7px; font-size: 0.87rem; white-space: nowrap; }
+  .nav-overflow, .is-folded .nav-tail { display: none; }
+  .is-folded .nav-overflow { display: block; }
+  .nav-overflow:has(.nav-drop-menu .is-active) > .nav-drop-btn {
+    color: var(--brand); background: color-mix(in srgb, var(--brand) 11%, transparent);
+  }
+}
+/* Laptops: short language names and a round Telegram button leave the room
+   to the menu. */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .header-actions .lang-full { display: none; }
+  .header-actions .lang-short { display: inline; }
+}
+@media (min-width: 1200px) and (max-width: 1339px) {
+  .header-actions .tg-word { display: none; }
+  .header-actions .btn-telegram { width: 40px; padding: 0; justify-content: center; }
 }
 
 /* Column headings inside the Study and Practice dropdowns. Each one now
@@ -2907,13 +2913,6 @@ a.chain-step:hover { border-color: var(--brand); color: var(--brand); }
   .nav-feature-title { font-weight: 800; color: var(--text); }
   .nav-feature-text { font-weight: 500; font-size: 0.8rem; color: var(--muted); white-space: normal; }
 }
-/* Three more dropdowns put three more carets on the second header row; it
-   keeps its 848px budget at the 900px floor by dropping the carets until the
-   window is wide enough for them (the menus still open on hover and click). */
-@media (min-width: 900px) and (max-width: 1099px) {
-  .nav-caret { display: none; }
-}
-
 /* search.html - the same tokens as the Ctrl+K field, on a page of its own. */
 .search-page-form { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
 .search-page-form input[type="search"] {
