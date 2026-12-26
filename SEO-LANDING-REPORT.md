@@ -29,7 +29,7 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 5 | `/subject-english` | subject | English MCQs Chapter Wise with Answers | Punjab Exams (53) | 145 | English MCQs for Punjab Exams | 315 | BreadcrumbList, FAQPage, WebPage |
 | 6 | `/subject-computer` | subject | Computer MCQs Chapter Wise with Answers | Punjab Exams (54) | 146 | Computer MCQs for Punjab Exams | 319 | BreadcrumbList, FAQPage, WebPage |
 | 7 | `/subject-current-affairs` | subject | Current Affairs MCQs Chapter Wise for Punjab Exams (50) | 153 | Current Affairs MCQs for Punjab Exams | 289 | BreadcrumbList, FAQPage, WebPage |
-| 8 | `/category-gk-modern-history` | category | Modern History MCQs Chapter Wise for Punjab Exams (49) | 153 | Modern History MCQs for Punjab Exams | 471 | BreadcrumbList, FAQPage, WebPage |
+| 8 | `/category-gk-modern-history` | category | Modern History MCQs Chapter Wise for Punjab Exams (49) | 153 | Modern History MCQs for Punjab Exams | 538 | BreadcrumbList, FAQPage, WebPage |
 | 9 | `/category-gk-polity` | category | Indian Polity MCQs Chapter Wise for Punjab Exams (48) | 152 | Indian Polity MCQs for Punjab Exams | 430 | BreadcrumbList, FAQPage, WebPage |
 | 10 | `/category-gk-economy` | category | Indian Economy MCQs Chapter Wise for Punjab Exams (49) | 153 | Indian Economy MCQs for Punjab Exams | 418 | BreadcrumbList, FAQPage, WebPage |
 | 11 | `/category-gk-history-of-punjab` | category | History of Punjab MCQs Chapter Wise for Punjab Exams (52) | 142 | History of Punjab MCQs for Punjab Exams | 505 | BreadcrumbList, FAQPage, WebPage |
@@ -981,28 +981,28 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 957 | `/pa/quiz-current-affairs-current-affairs-july-2026-part3-defence-science-environment` | quiz-pa | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 3 MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ (47) | 150 | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 3 MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ | 6 | BreadcrumbList, FAQPage, WebPage |
 | 958 | `/pa/topic-current-affairs-current-affairs-july-2026-part4-awards-sports-rankings-static-gk` | topic-pa | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 4 | MCQ ਪੰਜਾਬੀ ਵਿੱਚ (49) | 145 | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 4 - MCQ ਸਵਾਲ ਅਤੇ ਉੱਤਰ | 13 | BreadcrumbList, FAQPage, WebPage |
 | 959 | `/pa/quiz-current-affairs-current-affairs-july-2026-part4-awards-sports-rankings-static-gk` | quiz-pa | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 4 MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ (47) | 150 | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 4 MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ | 6 | BreadcrumbList, FAQPage, WebPage |
-| 960 | `/pa/category-gk-modern-history` | category-pa | Modern History MCQ in Punjabi | ਆਧੁਨਿਕ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ (53) | 142 | ਆਧੁਨਿਕ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 30 | BreadcrumbList, FAQPage, WebPage |
-| 961 | `/pa/category-gk-polity` | category-pa | Indian Polity MCQ in Punjabi | ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਅਤੇ ਸੰਵਿਧਾਨ (56) | 145 | ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਅਤੇ ਸੰਵਿਧਾਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 962 | `/pa/category-gk-economy` | category-pa | Indian Economy MCQ in Punjabi | ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ (47) | 150 | ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 963 | `/pa/category-gk-history-of-punjab` | category-pa | Punjab History MCQ in Punjabi | ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ (47) | 150 | ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 964 | `/pa/category-gk-culture-of-punjab` | category-pa | Punjab Culture MCQ in Punjabi | ਪੰਜਾਬ ਦਾ ਸੱਭਿਆਚਾਰ (49) | 151 | ਪੰਜਾਬ ਦਾ ਸੱਭਿਆਚਾਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 965 | `/pa/category-gk-geography-of-punjab` | category-pa | Punjab Geography MCQ in Punjabi | ਪੰਜਾਬ ਦਾ ਭੂਗੋਲ (48) | 149 | ਪੰਜਾਬ ਦਾ ਭੂਗੋਲ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 22 | BreadcrumbList, FAQPage, WebPage |
-| 966 | `/pa/category-gk-economy-of-punjab` | category-pa | Punjab Economy MCQ in Punjabi | ਪੰਜਾਬ ਦੀ ਅਰਥਵਿਵਸਥਾ (50) | 151 | ਪੰਜਾਬ ਦੀ ਅਰਥਵਿਵਸਥਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 20 | BreadcrumbList, FAQPage, WebPage |
-| 967 | `/pa/category-quant-01-number-system` | category-pa | ਸੰਖਿਆ ਪ੍ਰਣਾਲੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Number System MCQ in Punjabi (60) | 159 | ਸੰਖਿਆ ਪ੍ਰਣਾਲੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
-| 968 | `/pa/category-quant-02-hcf-and-lcm-of-numbers` | category-pa | HCF and LCM MCQ in Punjabi | ਮ.ਸ.ਵ. ਅਤੇ ਲ.ਸ.ਵ. (HCF, LCM) (57) | 145 | ਮ.ਸ.ਵ. ਅਤੇ ਲ.ਸ.ਵ. (HCF, LCM) MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 26 | BreadcrumbList, FAQPage, WebPage |
-| 969 | `/pa/category-quant-03-decimal-fractions` | category-pa | Decimal Fractions MCQ in Punjabi | ਦਸ਼ਮਲਵ ਭਿੰਨਾਂ (48) | 150 | ਦਸ਼ਮਲਵ ਭਿੰਨਾਂ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
-| 970 | `/pa/category-quant-04-simplification` | category-pa | ਸਰਲੀਕਰਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Simplification MCQ in Punjabi (55) | 158 | ਸਰਲੀਕਰਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 971 | `/pa/category-quant-05-average` | category-pa | ਔਸਤ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Average MCQ in Punjabi (44) | 147 | ਔਸਤ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 972 | `/pa/category-quant-06-problems-on-numbers` | category-pa | Problems on Numbers MCQ in Punjabi | ਸੰਖਿਆਵਾਂ ਦੇ ਸਵਾਲ (53) | 141 | ਸੰਖਿਆਵਾਂ ਦੇ ਸਵਾਲ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 973 | `/pa/category-quant-07-problems-on-ages` | category-pa | Problems on Ages MCQ in Punjabi | ਉਮਰਾਂ ਦੇ ਸਵਾਲ (47) | 149 | ਉਮਰਾਂ ਦੇ ਸਵਾਲ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 26 | BreadcrumbList, FAQPage, WebPage |
-| 974 | `/pa/category-reasoning-01-number-series` | category-pa | ਨੰਬਰ ਲੜੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Number Series MCQ in Punjabi (55) | 158 | ਨੰਬਰ ਲੜੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
-| 975 | `/pa/category-reasoning-02-analogy` | category-pa | ਸਮਾਨਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Analogy MCQ in Punjabi (47) | 150 | ਸਮਾਨਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
-| 976 | `/pa/category-reasoning-03-verbal-classifications` | category-pa | Odd One Out MCQ in Punjabi | ਵੱਖਰਾ ਚੁਣੋ (ਵਰਗੀਕਰਨ) (49) | 151 | ਵੱਖਰਾ ਚੁਣੋ (ਵਰਗੀਕਰਨ) MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
-| 977 | `/pa/category-reasoning-04-coding-and-decoding` | category-pa | Coding Decoding MCQ in Punjabi | ਕੋਡਿੰਗ-ਡੀਕੋਡਿੰਗ (48) | 150 | ਕੋਡਿੰਗ-ਡੀਕੋਡਿੰਗ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 29 | BreadcrumbList, FAQPage, WebPage |
-| 978 | `/pa/category-reasoning-05-ranking-and-time-sequence-test` | category-pa | Ranking and Time Sequence MCQ in Punjabi | ਰੈਂਕਿੰਗ ਅਤੇ ਸਮਾਂ (59) | 152 | ਰੈਂਕਿੰਗ ਅਤੇ ਸਮਾਂ ਕ੍ਰਮ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 34 | BreadcrumbList, FAQPage, WebPage |
-| 979 | `/pa/category-reasoning-06-blood-relations` | category-pa | Blood Relations MCQ in Punjabi | ਖ਼ੂਨ ਦੇ ਰਿਸ਼ਤੇ (47) | 149 | ਖ਼ੂਨ ਦੇ ਰਿਸ਼ਤੇ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 980 | `/pa/category-reasoning-07-directions` | category-pa | ਦਿਸ਼ਾ ਗਿਆਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Direction Sense MCQ in Punjabi (59) | 158 | ਦਿਸ਼ਾ ਗਿਆਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 981 | `/pa/category-reasoning-08-sequencing` | category-pa | ਕ੍ਰਮਬੱਧਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Sequencing MCQ in Punjabi (53) | 156 | ਕ੍ਰਮਬੱਧਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
+| 960 | `/pa/category-gk-modern-history` | category-pa | Modern History MCQ in Punjabi | ਆਧੁਨਿਕ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ (53) | 142 | ਆਧੁਨਿਕ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 198 | BreadcrumbList, FAQPage, WebPage |
+| 961 | `/pa/category-gk-polity` | category-pa | Indian Polity MCQ in Punjabi | ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਅਤੇ ਸੰਵਿਧਾਨ (56) | 145 | ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਅਤੇ ਸੰਵਿਧਾਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 173 | BreadcrumbList, FAQPage, WebPage |
+| 962 | `/pa/category-gk-economy` | category-pa | Indian Economy MCQ in Punjabi | ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ (47) | 150 | ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 172 | BreadcrumbList, FAQPage, WebPage |
+| 963 | `/pa/category-gk-history-of-punjab` | category-pa | Punjab History MCQ in Punjabi | ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ (47) | 150 | ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 197 | BreadcrumbList, FAQPage, WebPage |
+| 964 | `/pa/category-gk-culture-of-punjab` | category-pa | Punjab Culture MCQ in Punjabi | ਪੰਜਾਬ ਦਾ ਸੱਭਿਆਚਾਰ (49) | 151 | ਪੰਜਾਬ ਦਾ ਸੱਭਿਆਚਾਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 148 | BreadcrumbList, FAQPage, WebPage |
+| 965 | `/pa/category-gk-geography-of-punjab` | category-pa | Punjab Geography MCQ in Punjabi | ਪੰਜਾਬ ਦਾ ਭੂਗੋਲ (48) | 149 | ਪੰਜਾਬ ਦਾ ਭੂਗੋਲ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 188 | BreadcrumbList, FAQPage, WebPage |
+| 966 | `/pa/category-gk-economy-of-punjab` | category-pa | Punjab Economy MCQ in Punjabi | ਪੰਜਾਬ ਦੀ ਅਰਥਵਿਵਸਥਾ (50) | 151 | ਪੰਜਾਬ ਦੀ ਅਰਥਵਿਵਸਥਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 204 | BreadcrumbList, FAQPage, WebPage |
+| 967 | `/pa/category-quant-01-number-system` | category-pa | ਸੰਖਿਆ ਪ੍ਰਣਾਲੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Number System MCQ in Punjabi (60) | 159 | ਸੰਖਿਆ ਪ੍ਰਣਾਲੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 181 | BreadcrumbList, FAQPage, WebPage |
+| 968 | `/pa/category-quant-02-hcf-and-lcm-of-numbers` | category-pa | HCF and LCM MCQ in Punjabi | ਮ.ਸ.ਵ. ਅਤੇ ਲ.ਸ.ਵ. (HCF, LCM) (57) | 145 | ਮ.ਸ.ਵ. ਅਤੇ ਲ.ਸ.ਵ. (HCF, LCM) MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 160 | BreadcrumbList, FAQPage, WebPage |
+| 969 | `/pa/category-quant-03-decimal-fractions` | category-pa | Decimal Fractions MCQ in Punjabi | ਦਸ਼ਮਲਵ ਭਿੰਨਾਂ (48) | 150 | ਦਸ਼ਮਲਵ ਭਿੰਨਾਂ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 214 | BreadcrumbList, FAQPage, WebPage |
+| 970 | `/pa/category-quant-04-simplification` | category-pa | ਸਰਲੀਕਰਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Simplification MCQ in Punjabi (55) | 158 | ਸਰਲੀਕਰਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 215 | BreadcrumbList, FAQPage, WebPage |
+| 971 | `/pa/category-quant-05-average` | category-pa | ਔਸਤ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Average MCQ in Punjabi (44) | 147 | ਔਸਤ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 150 | BreadcrumbList, FAQPage, WebPage |
+| 972 | `/pa/category-quant-06-problems-on-numbers` | category-pa | Problems on Numbers MCQ in Punjabi | ਸੰਖਿਆਵਾਂ ਦੇ ਸਵਾਲ (53) | 141 | ਸੰਖਿਆਵਾਂ ਦੇ ਸਵਾਲ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 163 | BreadcrumbList, FAQPage, WebPage |
+| 973 | `/pa/category-quant-07-problems-on-ages` | category-pa | Problems on Ages MCQ in Punjabi | ਉਮਰਾਂ ਦੇ ਸਵਾਲ (47) | 149 | ਉਮਰਾਂ ਦੇ ਸਵਾਲ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 152 | BreadcrumbList, FAQPage, WebPage |
+| 974 | `/pa/category-reasoning-01-number-series` | category-pa | ਨੰਬਰ ਲੜੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Number Series MCQ in Punjabi (55) | 158 | ਨੰਬਰ ਲੜੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 178 | BreadcrumbList, FAQPage, WebPage |
+| 975 | `/pa/category-reasoning-02-analogy` | category-pa | ਸਮਾਨਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Analogy MCQ in Punjabi (47) | 150 | ਸਮਾਨਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 135 | BreadcrumbList, FAQPage, WebPage |
+| 976 | `/pa/category-reasoning-03-verbal-classifications` | category-pa | Odd One Out MCQ in Punjabi | ਵੱਖਰਾ ਚੁਣੋ (ਵਰਗੀਕਰਨ) (49) | 151 | ਵੱਖਰਾ ਚੁਣੋ (ਵਰਗੀਕਰਨ) MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 127 | BreadcrumbList, FAQPage, WebPage |
+| 977 | `/pa/category-reasoning-04-coding-and-decoding` | category-pa | Coding Decoding MCQ in Punjabi | ਕੋਡਿੰਗ-ਡੀਕੋਡਿੰਗ (48) | 150 | ਕੋਡਿੰਗ-ਡੀਕੋਡਿੰਗ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 167 | BreadcrumbList, FAQPage, WebPage |
+| 978 | `/pa/category-reasoning-05-ranking-and-time-sequence-test` | category-pa | Ranking and Time Sequence MCQ in Punjabi | ਰੈਂਕਿੰਗ ਅਤੇ ਸਮਾਂ (59) | 152 | ਰੈਂਕਿੰਗ ਅਤੇ ਸਮਾਂ ਕ੍ਰਮ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 131 | BreadcrumbList, FAQPage, WebPage |
+| 979 | `/pa/category-reasoning-06-blood-relations` | category-pa | Blood Relations MCQ in Punjabi | ਖ਼ੂਨ ਦੇ ਰਿਸ਼ਤੇ (47) | 149 | ਖ਼ੂਨ ਦੇ ਰਿਸ਼ਤੇ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 167 | BreadcrumbList, FAQPage, WebPage |
+| 980 | `/pa/category-reasoning-07-directions` | category-pa | ਦਿਸ਼ਾ ਗਿਆਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Direction Sense MCQ in Punjabi (59) | 158 | ਦਿਸ਼ਾ ਗਿਆਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 142 | BreadcrumbList, FAQPage, WebPage |
+| 981 | `/pa/category-reasoning-08-sequencing` | category-pa | ਕ੍ਰਮਬੱਧਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Sequencing MCQ in Punjabi (53) | 156 | ਕ੍ਰਮਬੱਧਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 143 | BreadcrumbList, FAQPage, WebPage |
 | 982 | `/pa/category-punjabi-01-punjabi-bhasha-language` | category-pa | Punjabi Bhasha (Language) MCQ in Punjabi | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ (59) | 152 | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 134 | BreadcrumbList, FAQPage, WebPage |
 | 983 | `/pa/category-punjabi-02-gurmukhi-lipi-bodh` | category-pa | Gurmukhi Lipi (Script) MCQ in Punjabi | ਲਿਪੀ ਬੋਧ (48) | 149 | ਲਿਪੀ ਬੋਧ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 105 | BreadcrumbList, FAQPage, WebPage |
 | 984 | `/pa/category-punjabi-03-shabad-bodh` | category-pa | Shabad Bodh (Word Knowledge) MCQ in Punjabi | ਸ਼ਬਦ ਬੋਧ (54) | 141 | ਸ਼ਬਦ ਬੋਧ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 174 | BreadcrumbList, FAQPage, WebPage |
@@ -1022,11 +1022,11 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 998 | `/pa/category-computer-09-computer-memory` | category-pa | Computer Memory MCQ in Punjabi | ਕੰਪਿਊਟਰ ਮੈਮਰੀ (46) | 160 | ਕੰਪਿਊਟਰ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 174 | BreadcrumbList, FAQPage, WebPage |
 | 999 | `/pa/category-computer-09a-primary-memory` | category-pa | Primary Memory MCQ in Punjabi | ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ (46) | 160 | ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 151 | BreadcrumbList, FAQPage, WebPage |
 | 1000 | `/pa/category-computer-09b-secondary-memory` | category-pa | Secondary Memory MCQ in Punjabi | ਸੈਕੰਡਰੀ ਮੈਮਰੀ (47) | 148 | ਸੈਕੰਡਰੀ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 171 | BreadcrumbList, FAQPage, WebPage |
-| 1001 | `/pa/category-current-affairs-november` | category-pa | Current Affairs November MCQ in Punjabi | ਨਵੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ (60) | 148 | ਨਵੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 1002 | `/pa/category-current-affairs-october` | category-pa | Current Affairs October MCQ in Punjabi | ਅਕਤੂਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ (60) | 148 | ਅਕਤੂਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 1003 | `/pa/category-current-affairs-september` | category-pa | Current Affairs September MCQ in Punjabi | ਸਤੰਬਰ ਕਰੰਟ (53) | 149 | ਸਤੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 1004 | `/pa/category-current-affairs-august` | category-pa | Current Affairs August MCQ in Punjabi | ਅਗਸਤ ਕਰੰਟ ਅਫੇਅਰਜ਼ (57) | 145 | ਅਗਸਤ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
-| 1005 | `/pa/category-current-affairs-july` | category-pa | Current Affairs July MCQ in Punjabi | ਜੁਲਾਈ ਕਰੰਟ ਅਫੇਅਰਜ਼ (56) | 144 | ਜੁਲਾਈ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
+| 1001 | `/pa/category-current-affairs-november` | category-pa | Current Affairs November MCQ in Punjabi | ਨਵੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ (60) | 148 | ਨਵੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 159 | BreadcrumbList, FAQPage, WebPage |
+| 1002 | `/pa/category-current-affairs-october` | category-pa | Current Affairs October MCQ in Punjabi | ਅਕਤੂਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ (60) | 148 | ਅਕਤੂਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 159 | BreadcrumbList, FAQPage, WebPage |
+| 1003 | `/pa/category-current-affairs-september` | category-pa | Current Affairs September MCQ in Punjabi | ਸਤੰਬਰ ਕਰੰਟ (53) | 149 | ਸਤੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 132 | BreadcrumbList, FAQPage, WebPage |
+| 1004 | `/pa/category-current-affairs-august` | category-pa | Current Affairs August MCQ in Punjabi | ਅਗਸਤ ਕਰੰਟ ਅਫੇਅਰਜ਼ (57) | 145 | ਅਗਸਤ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 124 | BreadcrumbList, FAQPage, WebPage |
+| 1005 | `/pa/category-current-affairs-july` | category-pa | Current Affairs July MCQ in Punjabi | ਜੁਲਾਈ ਕਰੰਟ ਅਫੇਅਰਜ਼ (56) | 144 | ਜੁਲਾਈ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 144 | BreadcrumbList, FAQPage, WebPage |
 | 1006 | `/pa/subject-gk` | subject-pa | ਜਨਰਲ ਨਾਲੇਜ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | GK MCQ in Punjabi (46) | 147 | ਜਨਰਲ ਨਾਲੇਜ (GK) MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 26 | BreadcrumbList, FAQPage, WebPage |
 | 1007 | `/chapter-gk-modern-history-arrival-of-europeans` | chapter | Arrival of Europeans MCQs | Modern History Chapter 1 (52) | 149 | Arrival of Europeans MCQs | 42 | BreadcrumbList, FAQPage, WebPage |
 | 1008 | `/pa/chapter-gk-modern-history-arrival-of-europeans` | chapter-pa | ਭਾਰਤ ਵਿੱਚ ਯੂਰਪੀਅਨਾਂ ਦਾ ਆਗਮਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ (43) | 149 | ਭਾਰਤ ਵਿੱਚ ਯੂਰਪੀਅਨਾਂ ਦਾ ਆਗਮਨ MCQ | 3 | BreadcrumbList, FAQPage, WebPage |
@@ -1106,7 +1106,7 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 1082 | `/pa/subject-computer` | subject-pa | ਕੰਪਿਊਟਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Computer MCQ in Punjabi (49) | 143 | ਕੰਪਿਊਟਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 52 | BreadcrumbList, FAQPage, WebPage |
 | 1083 | `/pa/subject-current-affairs` | subject-pa | ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Current Affairs in Punjabi (57) | 148 | ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 9 | BreadcrumbList, FAQPage, WebPage |
 
-Intro word counts: min 3, max 505. Every subject page clears the 250-word intro target.
+Intro word counts: min 3, max 538. Every subject page clears the 250-word intro target.
 
 ## 2. Metadata generated
 
@@ -1133,7 +1133,7 @@ All landing metadata is **static HTML** - it is present before JavaScript runs, 
 ## 3. Internal links created (19948)
 
 - Links between generated entities: **19948**
-- Every internal anchor on the 1083 generated pages: **38371** (includes links to site guides, `/faq`, `/mock` and the app views)
+- Every internal anchor on the 1083 generated pages: **38501** (includes links to site guides, `/faq`, `/mock` and the app views)
 - Counts are re-read from the shipped HTML, not from the generator's log, so this table cannot drift from the pages themselves.
 - Every link is a plain `<a href>` in static HTML (no JS-dependent navigation).
 

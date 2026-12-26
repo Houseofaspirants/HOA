@@ -33,8 +33,8 @@ a: No. The 44th Amendment of 1978 removed it from Part III. It is now a legal ri
 
 === modern-history
 papers: Modern India
-lead: From the first Portuguese ships to the Crown's rule after 1857: companies, wars, treaties and revolt.
-answer: These Modern History sets cover the arrival of the European companies, the battles that gave the British control of Bengal, their wars with Mysore, the Marathas and the Sikhs, the Revolt of 1857, the administration after it, and the political associations before the Congress. Dates, treaties and names of persons decide most answers.
+lead: From the first Portuguese ships to the first Congress session of 1885: companies, wars, treaties and revolt.
+answer: These Modern History sets cover the arrival of the European companies, the battles that gave the British control of Bengal, their wars with Mysore, the Marathas and the Sikhs, the Revolt of 1857, the administration after it, the early political associations and the founding of the Indian National Congress in 1885. Dates, treaties and names of persons decide most answers.
 ## Who came, and in what order
 Portuguese in 1498, Dutch, English, Danes and then the French. The English company got its charter from Queen Elizabeth I on 31 December 1600. The French company was formed only in 1664, and Francois Caron opened its first factory at Surat in 1668. Albuquerque, who took Goa in 1510, is taken as the real founder of Portuguese power; Vasco da Gama only found the route.
 ## Wars and the treaties that closed them
@@ -55,6 +55,8 @@ Plassey (1757) was won more by Mir Jafar's betrayal than by fighting. Buxar (176
 | Jhansi | Rani Lakshmibai | Hugh Rose |
 | Bihar (Jagdishpur) | Kunwar Singh | William Taylor |
 Mangal Pandey belonged to the 34th Native Infantry at Barrackpore. After the revolt, the Act of 1858 ended the company's rule, and the Governor-General also became the Viceroy.
+## The Congress begins, 1885
+The first session met at Gokuldas Tejpal Sanskrit College, Bombay, with W. C. Bonnerjee as president. It was planned for Poona and moved because of cholera there. A. O. Hume was the organiser behind it. Three views of why it was founded are asked by name: safety valve (Lala Lajpat Rai), lightning conductor (Gokhale) and conspiracy (R. P. Dutt).
 q: Why is Buxar considered more important than Plassey?
 a: Plassey put a friendly Nawab in Bengal. Buxar beat the Mughal emperor and the Nawab of Awadh as well, and brought the right to collect revenue.
 q: Who was the first Viceroy of India?
