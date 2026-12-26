@@ -1217,6 +1217,7 @@
 /material-indian-economy-basic-concepts-notes-english
 /material-indian-economy-basic-concepts-notes-punjabi
 /material-indian-national-congress-notes-english
+/material-indian-national-congress-notes-punjabi
 /material-jainreshnj-aph-kanpiutrs
 /material-kark
 /material-kiria-visheshn
