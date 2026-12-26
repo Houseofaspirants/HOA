@@ -296,3 +296,36 @@ q: What is the difference between a track and a cylinder?
 a: A track is one circle on one surface. A cylinder is the set of tracks at the same distance from the centre on every surface.
 q: What is cloud storage?
 a: Storage on a company's servers that you reach through the internet, such as Google Drive. The files are still on hard disks and SSDs, only not on yours.
+
+=== 10-programming-language
+papers: Software & Flow Charts; C Programming
+lead: From flowchart to machine code: who made which language, which translator it needs, and how letters become bits.
+answer: A programming language is a set of words, symbols and rules for giving instructions to a computer. The two sets cover flowcharts and pseudocode, machine, assembly and high-level languages, compiler and interpreter, the makers of FORTRAN, C and C++, and the codes BCD, ASCII and EBCDIC. Most questions ask for one name, year or full form.
+## Three levels of language
+| Level | Written in | Translator | Tied to one machine? |
+| Machine language | 0 and 1 | None | Yes |
+| Assembly language | Mnemonics such as ADD, SUB, MOV | Assembler | Yes |
+| High-level language | English-like words | Compiler or interpreter | No |
+Go down the table and the language becomes easier for a person and further from the CPU. **Low-level** covers the first two rows. One machine instruction has two parts: the **opcode** says what to do and the **operand** says on which data.
+## Plan first, code later
+- **Algorithm:** the steps of the solution, in order.
+- **Flowchart:** the same steps drawn as a picture.
+- **Pseudocode:** the same steps in plain English-like lines. Its other name is PDL, Program Design Language.
+- **DFD:** not the steps at all, but the path the data takes through a system.
+The set likes to swap the last one with a flowchart. Logic is the flowchart; movement of data is the DFD.
+## Match the language with its maker and use
+| Language | Remember |
+| FORTRAN | John Backus, IBM 704, 1956; scientific formulas |
+| ALGOL | Algorithms and mathematics; a model for later languages |
+| COBOL | Business work such as banking and payroll |
+| C | Dennis Ritchie, Bell Labs, 1972; written for UNIX |
+| C++ | Bjarne Stroustrup; object-oriented |
+The names carry the clue: *formula* in FORTRAN, *business* in COBOL.
+## The coding questions
+BCD writes each decimal digit separately in 4 bits. For 59, write 5 as 0101 and 9 as 1001, and join them: 0101 1001. ASCII has 7 bits and 128 characters; EBCDIC, from IBM, has 8 bits and 256. For any code, the number of characters is 2 raised to the number of bits.
+q: Is C a high-level or a middle-level language?
+a: C is a high-level language that also lets the programmer work close to the hardware, so many books call it middle-level. In these sets the term middle-level is used for C++.
+q: Why does machine language run fastest?
+a: The CPU understands it directly, so no time goes into translation. Every other language has to be turned into machine code before it can run.
+q: Which language should I revise first for Punjab exams?
+a: Start with the maker, year and use of FORTRAN, COBOL, C and C++. Then learn which computer generation each belongs to, because Punjab Police papers have asked that several times.

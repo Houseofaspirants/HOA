@@ -78,7 +78,7 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 54 | `/category-computer-09-computer-memory` | category | Computer Memory MCQs Chapter Wise for Punjab Exams (50) | 160 | Computer Memory MCQs for Punjab Exams | 375 | BreadcrumbList, FAQPage, WebPage |
 | 55 | `/category-computer-09a-primary-memory` | category | Primary Memory MCQs Chapter Wise for Punjab Exams (49) | 159 | Primary Memory MCQs for Punjab Exams | 377 | BreadcrumbList, FAQPage, WebPage |
 | 56 | `/category-computer-09b-secondary-memory` | category | Secondary Memory MCQs Chapter Wise for Punjab Exams (51) | 157 | Secondary Memory MCQs for Punjab Exams | 447 | BreadcrumbList, FAQPage, WebPage |
-| 57 | `/category-computer-10-programming-language` | category | Programming Language MCQs Chapter Wise for Punjab Exams (55) | 148 | Programming Language MCQs for Punjab Exams | 158 | BreadcrumbList, FAQPage, WebPage |
+| 57 | `/category-computer-10-programming-language` | category | Programming Language MCQs Chapter Wise for Punjab Exams (55) | 148 | Programming Language MCQs for Punjab Exams | 431 | BreadcrumbList, FAQPage, WebPage |
 | 58 | `/category-current-affairs-november` | category | Current Affairs November 2026 MCQs for Punjab Exams (51) | 149 | November 2026 MCQs for Punjab Exams | 469 | BreadcrumbList, FAQPage, WebPage |
 | 59 | `/category-current-affairs-october` | category | Current Affairs October 2026 MCQs for Punjab Exams (50) | 148 | October 2026 MCQs for Punjab Exams | 454 | BreadcrumbList, FAQPage, WebPage |
 | 60 | `/category-current-affairs-september` | category | Current Affairs September 2026 MCQs for Punjab Exams (52) | 150 | September 2026 MCQs for Punjab Exams | 417 | BreadcrumbList, FAQPage, WebPage |
@@ -1031,7 +1031,7 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 1007 | `/pa/category-computer-09-computer-memory` | category-pa | Computer Memory MCQ in Punjabi | ਕੰਪਿਊਟਰ ਮੈਮਰੀ (46) | 160 | ਕੰਪਿਊਟਰ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 174 | BreadcrumbList, FAQPage, WebPage |
 | 1008 | `/pa/category-computer-09a-primary-memory` | category-pa | Primary Memory MCQ in Punjabi | ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ (46) | 160 | ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 151 | BreadcrumbList, FAQPage, WebPage |
 | 1009 | `/pa/category-computer-09b-secondary-memory` | category-pa | Secondary Memory MCQ in Punjabi | ਸੈਕੰਡਰੀ ਮੈਮਰੀ (47) | 148 | ਸੈਕੰਡਰੀ ਮੈਮਰੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 171 | BreadcrumbList, FAQPage, WebPage |
-| 1010 | `/pa/category-computer-10-programming-language` | category-pa | 10 Programming Language MCQ in Punjabi | 10 Programming (55) | 151 | 10   Programming Language MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 26 | BreadcrumbList, FAQPage, WebPage |
+| 1010 | `/pa/category-computer-10-programming-language` | category-pa | Programming Language MCQ in Punjabi | ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ (55) | 142 | ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 213 | BreadcrumbList, FAQPage, WebPage |
 | 1011 | `/pa/category-current-affairs-november` | category-pa | Current Affairs November MCQ in Punjabi | ਨਵੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ (60) | 148 | ਨਵੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 159 | BreadcrumbList, FAQPage, WebPage |
 | 1012 | `/pa/category-current-affairs-october` | category-pa | Current Affairs October MCQ in Punjabi | ਅਕਤੂਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ (60) | 148 | ਅਕਤੂਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 159 | BreadcrumbList, FAQPage, WebPage |
 | 1013 | `/pa/category-current-affairs-september` | category-pa | Current Affairs September MCQ in Punjabi | ਸਤੰਬਰ ਕਰੰਟ (53) | 149 | ਸਤੰਬਰ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 132 | BreadcrumbList, FAQPage, WebPage |
@@ -1143,7 +1143,7 @@ All landing metadata is **static HTML** - it is present before JavaScript runs, 
 ## 3. Internal links created (20107)
 
 - Links between generated entities: **20107**
-- Every internal anchor on the 1093 generated pages: **38823** (includes links to site guides, `/faq`, `/mock` and the app views)
+- Every internal anchor on the 1093 generated pages: **38835** (includes links to site guides, `/faq`, `/mock` and the app views)
 - Counts are re-read from the shipped HTML, not from the generator's log, so this table cannot drift from the pages themselves.
 - Every link is a plain `<a href>` in static HTML (no JS-dependent navigation).
 

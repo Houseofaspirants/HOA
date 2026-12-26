@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1086,
-  "edges": 8442,
+  "nodes": 1088,
+  "edges": 8452,
   "silos": 35,
   "clusters": 293,
   "pillars": 0
@@ -5060,7 +5060,7 @@
    "url": "/material-computer-programming-language-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਪ੍ਰੋਗ੍ਰਾਮਿੰਗ ਭਾਸ਼ਾ (Programming Language)",
+   "title": "ਅਧਿਆਇ 10: ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ (Programming Language)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -13498,8 +13498,32 @@
    "hub": ""
   },
   {
+   "id": "quiz-computer-10-programming-language-part1",
+   "url": "/quiz-computer-10-programming-language-part1",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-computer-10-programming-language-part1.html",
    "url": "/quiz-computer-10-programming-language-part1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-computer-10-programming-language-part2",
+   "url": "/quiz-computer-10-programming-language-part2",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -35005,7 +35029,25 @@
   },
   {
    "from": "material-computer-programming-language-notes-english.html",
+   "to": "material-computer-memory-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
    "to": "material-computer-programming-language-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "material-computer-software-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "material-generations-of-computer-notes-english",
    "rel": "contextual",
    "weight": 1
   },
@@ -35017,7 +35059,19 @@
   },
   {
    "from": "material-computer-programming-language-notes-english.html",
+   "to": "quiz-computer-10-programming-language-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
    "to": "quiz-computer-10-programming-language-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "quiz-computer-10-programming-language-part2",
    "rel": "contextual",
    "weight": 1
   },
@@ -35101,7 +35155,25 @@
   },
   {
    "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
    "to": "material-computer-programming-language-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "material-computer-software-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "material-generations-of-computer-notes-punjabi",
    "rel": "contextual",
    "weight": 1
   },
@@ -35119,7 +35191,19 @@
   },
   {
    "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "quiz-computer-10-programming-language-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
    "to": "quiz-computer-10-programming-language-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "quiz-computer-10-programming-language-part2",
    "rel": "contextual",
    "weight": 1
   },

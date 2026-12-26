@@ -1,0 +1,37 @@
+{
+  "computer-programming-language-notes-english.pdf": {
+    "title": "Chapter 10: Programming Language (English)",
+    "seoTitle": "Programming Language Notes: Types, FORTRAN, C & ASCII",
+    "description": "Programming language notes: machine, assembly and high-level languages, flowchart and DFD, who made FORTRAN, C and C++, BCD and ASCII, with real exam questions.",
+    "keywords": [
+      "types of programming languages",
+      "machine language and assembly language",
+      "flowchart and DFD",
+      "who developed C language",
+      "ASCII and EBCDIC",
+      "Punjab Police computer notes"
+    ],
+    "faq": [
+      {
+        "q": "Which is the first high-level programming language?",
+        "a": "FORTRAN is the answer exams expect. It was the first high-level language to be widely used, made by John Backus and his team at IBM for scientific calculations."
+      },
+      {
+        "q": "Is HTML a programming language?",
+        "a": "No. HTML is a markup language: it tells the browser how to arrange a page but cannot make calculations or decisions. The Intelligence Assistant 2021 paper asked this."
+      },
+      {
+        "q": "What is the difference between an algorithm and a program?",
+        "a": "An algorithm is the method, written in steps that any person can follow. A program is that method written in a programming language so that a computer can run it."
+      },
+      {
+        "q": "What is an object-oriented language?",
+        "a": "A language that builds a program from objects, each holding data together with the actions that work on it. C++, Java and Python are common examples. C is not one."
+      },
+      {
+        "q": "Why do we not write programs in machine language today?",
+        "a": "Long rows of 0 and 1 are slow to write, easy to get wrong and work on only one type of processor. A high-level program is quicker to write and can be moved to other machines."
+      }
+    ]
+  }
+}
