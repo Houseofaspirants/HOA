@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1076,
-  "edges": 8424,
+  "nodes": 1081,
+  "edges": 8432,
   "silos": 35,
   "clusters": 290,
   "pillars": 0
@@ -8711,6 +8711,18 @@
    "hub": "blogs.html"
   },
   {
+   "id": "pa/category-gk-modern-history",
+   "url": "/pa/category-gk-modern-history",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "pa/exams/chandigarh-police-constable",
    "url": "/pa/exams/chandigarh-police-constable",
    "type": "page",
@@ -10970,6 +10982,30 @@
     "eligibility"
    ],
    "hub": "exams.html"
+  },
+  {
+   "id": "pa/quiz-gk-indian-national-congress-part-1",
+   "url": "/pa/quiz-gk-indian-national-congress-part-1",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/quiz-gk-indian-national-congress-part-2",
+   "url": "/pa/quiz-gk-indian-national-congress-part-2",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
   },
   {
    "id": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27",
@@ -14158,8 +14194,32 @@
    "hub": ""
   },
   {
+   "id": "quiz-gk-indian-national-congress-part-1",
+   "url": "/quiz-gk-indian-national-congress-part-1",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-gk-indian-national-congress-part-1.html",
    "url": "/quiz-gk-indian-national-congress-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-indian-national-congress-part-2",
+   "url": "/quiz-gk-indian-national-congress-part-2",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -39739,6 +39799,12 @@
   },
   {
    "from": "material-indian-national-congress-notes-english.html",
+   "to": "category-gk-modern-history",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-english.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -39751,13 +39817,31 @@
   },
   {
    "from": "material-indian-national-congress-notes-english.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-eng",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-english.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-indian-national-congress-notes-english.html",
+   "to": "quiz-gk-indian-national-congress-part-1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-english.html",
    "to": "quiz-gk-indian-national-congress-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-english.html",
+   "to": "quiz-gk-indian-national-congress-part-2",
    "rel": "contextual",
    "weight": 1
   },
@@ -39842,6 +39926,30 @@
   {
    "from": "material-indian-national-congress-notes-punjabi.html",
    "to": "material-indian-national-congress-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-punjabi.html",
+   "to": "material-political-associations-before-indian-national-congress-notes-pun",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-punjabi.html",
+   "to": "pa/category-gk-modern-history",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-punjabi.html",
+   "to": "pa/quiz-gk-indian-national-congress-part-1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-punjabi.html",
+   "to": "pa/quiz-gk-indian-national-congress-part-2",
    "rel": "contextual",
    "weight": 1
   },

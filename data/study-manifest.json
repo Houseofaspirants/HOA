@@ -35,7 +35,7 @@
         "stats": {
           "files": 72,
           "chapters": 65,
-          "pages": 451,
+          "pages": 456,
           "totalSize": 142150152,
           "newest": "2026-12-26",
           "categories": 10,
@@ -49,7 +49,7 @@
             "stats": {
               "files": 44,
               "chapters": 37,
-              "pages": 319,
+              "pages": 324,
               "totalSize": 92658559,
               "newest": "2026-12-26",
               "categories": 5
@@ -65,7 +65,7 @@
                 "stats": {
                   "files": 14,
                   "chapters": 7,
-                  "pages": 90,
+                  "pages": 95,
                   "totalSize": 36447848,
                   "newest": "2026-12-26"
                 },
@@ -152,7 +152,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 4
+                        "pages": 6
                       }
                     ]
                   },
@@ -238,7 +238,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 3
+                        "pages": 6
                       }
                     ]
                   }
@@ -322,7 +322,7 @@
                     "stats": {
                       "files": 14,
                       "chapters": 7,
-                      "pages": 90,
+                      "pages": 95,
                       "totalSize": 36447848,
                       "newest": "2026-12-26"
                     },
@@ -409,7 +409,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 4
+                            "pages": 6
                           }
                         ]
                       },
@@ -495,7 +495,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 3
+                            "pages": 6
                           }
                         ]
                       }
@@ -2537,7 +2537,7 @@
                   "n": 1
                 }
               ],
-              "pages": 4
+              "pages": 6
             }
           ]
         },
@@ -2623,7 +2623,7 @@
                   "n": 1
                 }
               ],
-              "pages": 3
+              "pages": 6
             }
           ]
         }
