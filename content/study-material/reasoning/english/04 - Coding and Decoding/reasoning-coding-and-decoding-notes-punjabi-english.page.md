@@ -124,6 +124,22 @@ A1 + P16 + P16 + L12 + E5 = 50 ✓. MANGO = 13 + 1 + 14 + 7 + 15 = **50**.
 4. In sentence coding, assuming word order matches code order.
 5. Counting letter positions wrongly; use EJOTY to check.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| POWDER is NMUBCP. Code GAME. | EYKC | Sub Inspector 2021 (official) | Each letter − 2; A becomes Y |
+| MAGNET is AMNGTE. Code FRIEND. | RFEIDN | Sub Inspector 2021 (official) | Letters change places in pairs |
+| TOMATO is OTMAOT. Code POTATO. | OPTAOT | Sub Inspector 2021 (official) | Only the first and last pairs are swapped |
+| CUT is 88 and NUT is 110. Code BUT. | 86 | Sub Inspector 2021 (official) | Sum of positions × 2: 43 × 2 |
+| MOBILE is 216 and COMPUTER is 512. Code TELEPHONE. | 729 | Sub Inspector 2021 (official) | Number of letters cubed: 9³ |
+| LION is 50 and BEAR is 26. Find GOAT. | 43 | Punjab Police Intelligence and Investigation 2021 (official) | 7 + 15 + 1 + 20 |
+| FROG is 8-20-17-9. Code TRAP. | 22-20-3-18 | Punjab Police Intelligence and Investigation 2021 (official) | Position + 2 |
+| ORGANISE is BHSPDRHM. Code DESTINED. | UTFECDMH | PPSC Cooperative Inspector 2022 (our answer) | First half reversed + 1, second half reversed − 1 |
+| "bis tim nak" is "always seek knowledge", "tim tems sik" is "knowledge is truth", "lik bis zap" is "never seek violence". Code for "always"? | nak | PSSSB Patwari 2016 (key in the paper) | tim is knowledge and bis is seek |
+
 ## Quick revision
 
 - A = 1 … Z = 26; EJOTY = 5, 10, 15, 20, 25.

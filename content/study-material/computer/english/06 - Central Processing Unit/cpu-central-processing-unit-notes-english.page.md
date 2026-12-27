@@ -103,6 +103,29 @@ A **core** is an individual processing unit inside the CPU. More cores let the C
 | **Intel** | Core i3, i5, i7, i9 |
 | **AMD** | Ryzen 3, 5, 7, 9 |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which part of the computer is called its brain? | CPU | Sub Inspector 2021 (official) | The ALU, an option, is only one part of it |
+| Which part of the CPU does both arithmetic and logical operations? | Only the ALU | Punjab Police Constable 2023 (official) | The control unit only directs |
+| Which of these is a logical operation: multiplication, addition, division or "less than"? | Less than | Punjab Police Head Constable 2021 (official) | Logic means comparing |
+| Which unit manages and coordinates all the other parts? | Control Unit (CU) | Sub Inspector 2021 (official) | It works like a traffic officer |
+| Which register holds the address of the next instruction? | Program Counter | Punjab Police Head Constable 2021 (official) | The instruction register holds the present one; SI 2021 asks the same |
+| Which is true about a register: it is a part of main memory, or it holds data temporarily? | It holds data temporarily | Sub Inspector 2021 (official) | Registers are inside the CPU, not in main memory |
+| Cycles per second, in GHz, measure which speed? | Clock speed | Punjab Police Head Constable 2021 (official) | One GHz is 100 crore cycles in a second |
+| The size of the registers is sometimes called what? | Word size | Punjab Police Head Constable 2021 (official) | A 64-bit CPU works on 64 bits at a time |
+| The built-in list of machine instructions a CPU can carry out is called what? | Instruction set | Punjab Police Intelligence and Investigation 2021 (official) | Intel and ARM chips have different ones |
+
+## Common mistakes
+
+- **Who controls everything?** Inside the CPU it is the control unit. For the whole computer, Head Constable 2021 marked "operating system" when both were options.
+- **Program Counter does not count programs.** It holds an address.
+- **Order of speed.** Registers, then cache, then RAM, then disk.
+- **Opcode and operand.** Opcode is the work, operand is the data.
+
 ## Quick revision
 
 - CPU = Central Processing Unit = **brain of the computer**.

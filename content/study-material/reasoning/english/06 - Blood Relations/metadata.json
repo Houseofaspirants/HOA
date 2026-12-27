@@ -1,0 +1,22 @@
+{
+  "reasoning-blood-relations-notes-punjabi-english.pdf": {
+    "faq": [
+      {
+        "q": "What is a cousin in these questions?",
+        "a": "The child of your uncle or aunt, on your father's or mother's side. English uses one word for boys and girls."
+      },
+      {
+        "q": "Is a cousin's son a nephew?",
+        "a": "In exam options, yes. In exact terms he is a \"first cousin once removed\"."
+      },
+      {
+        "q": "Who is a sibling and who is a spouse?",
+        "a": "A sibling is a brother or a sister. A spouse is a husband or a wife."
+      },
+      {
+        "q": "How do I know whether a person is male or female in a code question?",
+        "a": "Read the sign. \"Brother of\", \"father of\" and \"husband of\" fix the first person as male. The second person stays open."
+      }
+    ]
+  }
+}

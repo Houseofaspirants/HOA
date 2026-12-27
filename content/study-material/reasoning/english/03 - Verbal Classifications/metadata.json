@@ -1,6 +1,24 @@
 {
   "reasoning-verbal-classification-notes-punjabi-english.pdf": {
     "title": "Verbal Classification - ਸ਼ਬਦੀ ਵਰਗੀਕਰਨ (Punjabi + English)",
-    "description": "Verbal Classification (ਸ਼ਬਦੀ ਵਰਗੀਕਰਨ) reasoning notes in Punjabi and English: rules, short tricks and solved examples for Punjab Police, PSSSB and PPSC exams."
+    "description": "Verbal Classification (ਸ਼ਬਦੀ ਵਰਗੀਕਰਨ) reasoning notes in Punjabi and English: rules, short tricks and solved examples for Punjab Police, PSSSB and PPSC exams.",
+    "faq": [
+      {
+        "q": "What if two items look odd?",
+        "a": "Find the property that exactly three items share. The one left out is the answer, even if another item looks special."
+      },
+      {
+        "q": "How do I start with letter groups?",
+        "a": "Write the positions and check the gaps. If the gaps fail, count the letters and look for vowels."
+      },
+      {
+        "q": "Which checks work for number groups?",
+        "a": "Prime or not, square or cube, a common multiple, the digit sum, and the gap inside a pair."
+      },
+      {
+        "q": "Is general knowledge needed here?",
+        "a": "A little. Capitals, rivers, metals, animals and sports words are used often."
+      }
+    ]
   }
 }

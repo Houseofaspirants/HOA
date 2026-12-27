@@ -1,0 +1,22 @@
+{
+  "english-grammar-simple-compound-complex-sentences-notes.pdf": {
+    "faq": [
+      {
+        "q": "What are FANBOYS?",
+        "a": "For, and, nor, but, or, yet, so: the seven words that join two independent clauses."
+      },
+      {
+        "q": "Can a sentence be both compound and complex?",
+        "a": "Yes. With two independent clauses and a dependent one it is called compound-complex: \"When the bell rang, the guard opened the gate and we went in.\""
+      },
+      {
+        "q": "How do I turn a compound sentence into a complex one?",
+        "a": "Change \"and\" or \"so\" into because, when or although. \"He was ill, so he stayed home\" becomes \"He stayed home because he was ill.\""
+      },
+      {
+        "q": "Does \"that\" begin a dependent clause?",
+        "a": "Yes, in sentences such as \"I know that he is honest.\" The clause is the object of \"know\"."
+      }
+    ]
+  }
+}

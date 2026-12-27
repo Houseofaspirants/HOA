@@ -1,0 +1,22 @@
+{
+  "types-of-banks-in-india-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "Can a payments bank become a small finance bank?",
+        "a": "Yes. It can apply to the RBI after five years of work. After that change it can also give loans."
+      },
+      {
+        "q": "What is the difference between a bank and an NBFC?",
+        "a": "An NBFC can lend, but it cannot take savings or current accounts and cannot issue cheques on itself."
+      },
+      {
+        "q": "Which was the first Regional Rural Bank?",
+        "a": "Prathama Bank, at Moradabad in Uttar Pradesh. It opened on 2 October 1975."
+      },
+      {
+        "q": "Is SIDBI for farmers?",
+        "a": "No. SIDBI works for small industry. For farming and villages the bank is NABARD."
+      }
+    ]
+  }
+}

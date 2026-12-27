@@ -1,0 +1,22 @@
+{
+  "cpu-central-processing-unit-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "What is the difference between a CPU and a GPU?",
+        "a": "A CPU does all kinds of work with a few strong cores. A GPU has thousands of small cores and is best for pictures, games and AI."
+      },
+      {
+        "q": "Is a CPU with more GHz always faster?",
+        "a": "No. Cores, cache and design matter too. A new 3 GHz chip can beat an old 4 GHz one."
+      },
+      {
+        "q": "What is cache memory and where is it?",
+        "a": "A small, very fast memory in or near the CPU. It keeps the data the CPU is likely to need again, at levels L1, L2 and L3."
+      },
+      {
+        "q": "What is the difference between a CPU and a microprocessor?",
+        "a": "A microprocessor is a CPU made on one chip. Early CPUs filled many circuit boards; today the two words mean almost the same."
+      }
+    ]
+  }
+}

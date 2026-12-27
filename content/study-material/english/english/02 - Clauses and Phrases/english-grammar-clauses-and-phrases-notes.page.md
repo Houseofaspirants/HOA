@@ -28,7 +28,7 @@ A **clause** is a group of words that **has a subject and a finite verb**.
 Clause ਸ਼ਬਦਾਂ ਦਾ ਉਹ ਸਮੂਹ ਹੈ ਜਿਸ ਵਿੱਚ Subject ਅਤੇ finite verb ਹੁੰਦੇ ਹਨ।
 
 - *The boy was wearing a blue shirt when I saw him.*
-- Clause: ***The boy was wearing a blue shirt*** has a subject (*the boy*) and a verb (*was wearing*).
+- Clause: **The boy was wearing a blue shirt** has a subject (*the boy*) and a verb (*was wearing*).
 
 ## Two kinds of clauses
 
@@ -43,7 +43,7 @@ An **independent clause** expresses a **complete thought** and can **stand alone
 A **dependent clause** has a subject and a verb but does **not** give a complete thought by itself. It usually begins with a word like *because, when, if, although, since, while, after, before* or *whenever*.
 
 - *Because the team played well* leaves the reader asking, "What happened because the team played well?"
-- Complete sentence: ***Because the team played well***, *it won the match.*
+- Complete sentence: **Because the team played well**, *it won the match.*
 
 | Part of the sentence | Type |
 |---|---|
@@ -100,6 +100,24 @@ Identify the marked part as a Phrase, Independent Clause or Dependent Clause.
 | 30 | The dog barked whenever the phone rang. | The dog barked | Independent clause |
 
 Compare 22 and 27: *before the guests arrived* has a subject and verb (clause), but *after the long practice session* does not (phrase). The PDF below gives the Punjabi meaning of every sentence.
+
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which is correct: "Dr. Pandey wants to see you who is sitting in the library" or "Dr. Pandey, who is sitting in the library, wants to see you"? | The second | Sub Inspector 2021 (official) | A clause with "who" stays beside the noun it describes |
+| Which is correct: "This is the reason why he didn't attend the meeting" or "Why he didn't attend the meeting is the reason"? | The first | Sub Inspector 2021 (official) | "why he didn't attend" describes "the reason" |
+| "The car broke down while we ____ to Mysore." (have been going, has gone, were on the way, are going) | were on the way | PSSSB Forest Guard paper (our answer) | "broke" is past, so the "while" clause is past too |
+| "You should practice until you ____ perfection." (gained, will be gaining, gain, should gain) | gain | PSSSB Forest Guard paper (our answer) | After "until" use the present for the future, not "will" |
+
+## Common mistakes
+
+- **Using "will" after "if, when, until".** Write *when he comes*, not *when he will come*, for the future.
+- **Putting a "who" clause far from its noun.** The meaning changes or becomes funny.
+- **Calling "running fast" a clause.** It has no subject and no finite verb, so it is a phrase.
+- **Leaving a dependent clause alone.** *Because it rained.* is not a full sentence.
 
 ## Quick revision
 

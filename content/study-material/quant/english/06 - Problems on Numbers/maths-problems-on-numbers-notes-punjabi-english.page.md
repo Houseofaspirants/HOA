@@ -123,6 +123,20 @@ When an equation looks messy, substitute each option into the original sentence.
 4. Answering the smaller number when the question asks for the larger.
 5. In working backwards, undoing the steps in the original order instead of reverse order.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| One number is 5 more than 3 times another and their sum is 53. Find the greater. | 41 | Sub Inspector 2021 (official) | 4x + 5 = 53 gives x = 12 |
+| 12.5% of a number is 64. Find it. | 512 | Sub Inspector 2021 (official) | 12.5% = 1/8, and 64 × 8 = 512 |
+| A number is increased by 75¾% and the increase is 50. Find the number to the nearest integer. | 66 | Sub Inspector 2021 (official) | 50 ÷ 0.7575 = 66.007 |
+| The sum of two numbers is 100 and the difference of their squares is 6000. Find the larger. | 80 | Sub Inspector 2023 (official) | 6000 ÷ 100 = 60 is the difference |
+| A number is split in the ratio 5 : 3 and one part is 10 more than the other. Find the number. | 40 | Sub Inspector 2023 (official) | 2 parts = 10, so 8 parts = 40 |
+| Two numbers are in the ratio 37 : 40. If 7 is taken from each, the ratio is 67 : 73. Find the smaller. | 74 | Sub Inspector 2022 (our answer) | With k = 2: (74 − 7) : (80 − 7) = 67 : 73 |
+| The sum of two numbers is 30 and their product is 216. One of them is 16, 22, 12 or 24? | 12 | PPSC Building Inspector 2022 (our answer) | 12 + 18 = 30 and 12 × 18 = 216 |
+
 ## Quick revision
 
 - Translate carefully: "less than" reverses the order.

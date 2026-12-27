@@ -1,0 +1,22 @@
+{
+  "computer-secondary-memory-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "Is an SSD better than a hard disk for a student's laptop?",
+        "a": "Yes, for speed. The laptop starts and opens files much faster. A hard disk makes sense only when you need a lot of space cheaply."
+      },
+      {
+        "q": "Is cloud storage a kind of secondary memory?",
+        "a": "Yes, in a way. Your files lie on hard disks and SSDs in a company's data centre, and you reach them by the internet."
+      },
+      {
+        "q": "Why does a 64 GB pen drive show only about 59 GB?",
+        "a": "The maker counts 1 GB as 100 crore bytes, while Windows counts 1024 × 1024 × 1024 bytes. The data space is the same; the counting differs."
+      },
+      {
+        "q": "Does formatting remove all data for ever?",
+        "a": "A quick format mostly clears the list of files, so software may still bring some back. Always take a backup before you format."
+      }
+    ]
+  }
+}

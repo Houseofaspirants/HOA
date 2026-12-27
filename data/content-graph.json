@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1113,
-  "edges": 8458,
+  "nodes": 1115,
+  "edges": 8482,
   "silos": 35,
   "clusters": 293,
   "pillars": 0
@@ -1381,6 +1381,18 @@
   {
    "id": "category-computer-07-computer-system",
    "url": "/category-computer-07-computer-system",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-computer-09b-secondary-memory",
+   "url": "/category-computer-09b-secondary-memory",
    "type": "landing",
    "template": "",
    "title": "",
@@ -4460,7 +4472,7 @@
    "url": "/material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 05 ਰਾਜ ਦੀ ਨੀਤੀ ਦੇ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ",
+   "title": "ਅਧਿਆਇ 5: ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਕਰਤੱਵ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -4604,7 +4616,7 @@
    "url": "/material-banking-system-in-india-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 05 ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਿੰਗ ਪ੍ਰਣਾਲੀ Banking System",
+   "title": "ਅਧਿਆਇ 5: ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਿੰਗ ਪ੍ਰਣਾਲੀ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -4676,7 +4688,7 @@
    "url": "/material-chapter-05-dpsp-and-fundamental-duties.html",
    "type": "study-material",
    "template": "",
-   "title": "Chapter 05: Dpsp and Fundamental Duties (English)",
+   "title": "Chapter 5: DPSP and Fundamental Duties (English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -5276,7 +5288,7 @@
    "url": "/material-economic-planning-and-five-year-plans-notes-english.html",
    "type": "study-material",
    "template": "",
-   "title": "Chapter 02: Economic Planning Five Year Plans (English)",
+   "title": "Chapter 2: Economic Planning and Five Year Plans (English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -5300,7 +5312,7 @@
    "url": "/material-economic-planning-and-five-year-plans-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 02 ਆਰਥਿਕ ਯੋਜਨਾਬੰਦੀ ਅਤੇ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ",
+   "title": "ਅਧਿਆਇ 2: ਆਰਥਿਕ ਯੋਜਨਾਬੰਦੀ ਅਤੇ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -5612,7 +5624,7 @@
    "url": "/material-fundamental-rights-and-writs-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 04 ਮੌਲਿਕ ਅਧਿਕਾਰ ਅਤੇ ਰਿੱਟਾਂ",
+   "title": "ਅਧਿਆਇ 4: ਮੌਲਿਕ ਅਧਿਕਾਰ ਅਤੇ ਰਿੱਟਾਂ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -6212,7 +6224,7 @@
    "url": "/material-maths-hcf-and-lcm-notes-punjabi-english.html",
    "type": "study-material",
    "template": "",
-   "title": "Chapter 2: Hcf and Lcm of Numbers (English)",
+   "title": "Chapter 2: HCF and LCM of Numbers (Punjabi + English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -6332,7 +6344,7 @@
    "url": "/material-money-and-money-supply-notes-english.html",
    "type": "study-material",
    "template": "",
-   "title": "Chapter 04: Money Money Supply (English)",
+   "title": "Chapter 4: Money and Money Supply (English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -6356,7 +6368,7 @@
    "url": "/material-money-and-money-supply-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 04 ਪੈਸਾ ਅਤੇ ਮੁਦਰਾ ਪੂਰਤੀ Money Money Supply",
+   "title": "ਅਧਿਆਇ 4: ਪੈਸਾ ਅਤੇ ਮੁਦਰਾ ਪੂਰਤੀ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -6404,7 +6416,7 @@
    "url": "/material-national-income-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 03 ਰਾਸ਼ਟਰੀ ਆਮਦਨ National Income",
+   "title": "ਅਧਿਆਇ 3: ਰਾਸ਼ਟਰੀ ਆਮਦਨ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -6596,7 +6608,7 @@
    "url": "/material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 02 ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਅਤੇ ਭਾਗ",
+   "title": "ਅਧਿਆਇ 2: ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਅਤੇ ਭਾਗ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -7436,7 +7448,7 @@
    "url": "/material-reserve-bank-of-india-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 06 ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ Reserve Bank of India",
+   "title": "ਅਧਿਆਇ 6: ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -7484,7 +7496,7 @@
    "url": "/material-system-of-government-in-india-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 06 ਭਾਰਤ ਵਿੱਚ ਸਰਕਾਰ ਦੀ ਪ੍ਰਣਾਲੀ",
+   "title": "ਅਧਿਆਇ 6: ਭਾਰਤ ਵਿੱਚ ਸਰਕਾਰ ਦੀ ਪ੍ਰਣਾਲੀ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -7532,7 +7544,7 @@
    "url": "/material-types-of-banks-in-india-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 07 ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ Types",
+   "title": "ਅਧਿਆਇ 7: ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -7580,7 +7592,7 @@
    "url": "/material-union-and-its-territory-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 03 ਸੰਘ ਅਤੇ ਇਸ ਦਾ ਰਾਜਖੇਤਰ",
+   "title": "ਅਧਿਆਇ 3: ਸੰਘ ਅਤੇ ਇਸ ਦਾ ਰਾਜਖੇਤਰ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -7628,7 +7640,7 @@
    "url": "/material-union-executive-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "ਅਧਿਆਇ 07 ਸੰਘ ਦੀ ਕਾਰਜਪਾਲਿਕਾ",
+   "title": "ਅਧਿਆਇ 7: ਸੰਘ ਦੀ ਕਾਰਜਪਾਲਿਕਾ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -8737,6 +8749,18 @@
   {
    "id": "pa/category-computer-07-computer-system",
    "url": "/pa/category-computer-07-computer-system",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-computer-09b-secondary-memory",
+   "url": "/pa/category-computer-09b-secondary-memory",
    "type": "page",
    "template": "",
    "title": "",
@@ -35575,7 +35599,25 @@
   },
   {
    "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "category-computer-09b-secondary-memory",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
    "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "material-computer-primary-memory-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-english",
    "rel": "contextual",
    "weight": 1
   },
@@ -35671,7 +35713,25 @@
   },
   {
    "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "material-computer-primary-memory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
    "to": "material-computer-secondary-memory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-secondary-memory-notes-punjabi.html",
+   "to": "pa/category-computer-09b-secondary-memory",
    "rel": "contextual",
    "weight": 1
   },
@@ -35983,7 +36043,7 @@
   },
   {
    "from": "material-computer-system-notes-english.html",
-   "to": "material-computer-fundamentals-notes-english",
+   "to": "material-computer-software-notes-english",
    "rel": "contextual",
    "weight": 1
   },
@@ -36079,7 +36139,7 @@
   },
   {
    "from": "material-computer-system-notes-punjabi.html",
-   "to": "material-computer-fundamentals-notes-punjabi",
+   "to": "material-computer-software-notes-punjabi",
    "rel": "contextual",
    "weight": 1
   },
@@ -42679,7 +42739,25 @@
   },
   {
    "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "category-gk-modern-history",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-government-administration-after-1857-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-indian-national-congress-notes-english",
    "rel": "contextual",
    "weight": 1
   },
@@ -42781,7 +42859,25 @@
   },
   {
    "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-government-administration-after-1857-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-indian-national-congress-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "to": "material-political-associations-before-indian-national-congress-notes-pun",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "pa/category-gk-modern-history",
    "rel": "contextual",
    "weight": 1
   },
@@ -46861,13 +46957,13 @@
   },
   {
    "from": "material-reserve-bank-of-india-notes-english.html",
-   "to": "material-indian-economy-basic-concepts-notes-english",
+   "to": "material-reserve-bank-of-india-notes-english",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-reserve-bank-of-india-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-english",
+   "to": "material-types-of-banks-in-india-notes-english",
    "rel": "contextual",
    "weight": 1
   },
@@ -46969,13 +47065,13 @@
   },
   {
    "from": "material-reserve-bank-of-india-notes-punjabi.html",
-   "to": "material-indian-economy-basic-concepts-notes-punjabi",
+   "to": "material-reserve-bank-of-india-notes-punjabi",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-reserve-bank-of-india-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi",
+   "to": "material-types-of-banks-in-india-notes-punjabi",
    "rel": "contextual",
    "weight": 1
   },
@@ -47089,13 +47185,13 @@
   },
   {
    "from": "material-system-of-government-in-india-notes-english.html",
-   "to": "material-making-of-indian-constitution-notes-english",
+   "to": "material-system-of-government-in-india-notes-english",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-system-of-government-in-india-notes-english.html",
-   "to": "material-system-of-government-in-india-notes-english",
+   "to": "material-union-executive-notes-english",
    "rel": "contextual",
    "weight": 1
   },
@@ -47197,13 +47293,13 @@
   },
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
-   "to": "material-making-of-indian-constitution-notes-punjabi",
+   "to": "material-system-of-government-in-india-notes-punjabi",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
-   "to": "material-system-of-government-in-india-notes-punjabi",
+   "to": "material-union-executive-notes-punjabi",
    "rel": "contextual",
    "weight": 1
   },
@@ -47299,7 +47395,25 @@
   },
   {
    "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "category-gk-economy",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
    "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-banking-system-in-india-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english",
    "rel": "contextual",
    "weight": 1
   },
@@ -47401,7 +47515,25 @@
   },
   {
    "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "material-banking-system-in-india-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
    "to": "material-types-of-banks-in-india-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-types-of-banks-in-india-notes-punjabi.html",
+   "to": "pa/category-gk-economy",
    "rel": "contextual",
    "weight": 1
   },
@@ -47719,7 +47851,25 @@
   },
   {
    "from": "material-union-executive-notes-english.html",
+   "to": "category-gk-polity",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-english.html",
    "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-english.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-english.html",
+   "to": "material-system-of-government-in-india-notes-english",
    "rel": "contextual",
    "weight": 1
   },
@@ -47821,7 +47971,25 @@
   },
   {
    "from": "material-union-executive-notes-punjabi.html",
+   "to": "material-parliament-composition-and-presiding-officers-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "material-system-of-government-in-india-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
    "to": "material-union-executive-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-executive-notes-punjabi.html",
+   "to": "pa/category-gk-polity",
    "rel": "contextual",
    "weight": 1
   },

@@ -89,6 +89,24 @@ Banks also keep part of their deposits as **reserves with the RBI**, which limit
 | **Government influence** | Government spending and fiscal policy, especially when financed by borrowing |
 | **Financial innovation** | New financial products and payment instruments |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| What does it mean when the RBI raises the Cash Reserve Ratio? | Commercial banks have less money to lend | PPSC Cooperative Inspector 2022 (our answer) | Less lending means a smaller money supply |
+| Which is not a quantitative instrument: open market operations, moral suasion, CRR or liquidity adjustment facility? | Moral suasion | Sub Inspector 2021 (official) | It is only advice to banks, with no number |
+| Who frames the fiscal policy of India? | Union Finance Ministry | Punjab Police Intelligence and Investigation 2022 (our answer) | The RBI handles monetary policy |
+| Which 24-hour helpline for digital payments began in March 2022? | DigiSaathi | Sub Inspector 2022 (our answer) | The RBI and the National Payments Corporation started it |
+
+## Common mistakes
+
+- **M1 and M3.** M1 is narrow money, M3 is broad money.
+- **The ₹1 note.** The Finance Ministry issues it, though the RBI puts it into use.
+- **M0 is not a part of the M1 to M4 steps.** It is the base money on which banks build deposits.
+- **Monetary and fiscal policy.** Money is the RBI's work; tax and spending are the government's.
+
 ## Quick revision
 
 1. **Money** = anything commonly accepted as a medium of exchange.

@@ -1,0 +1,22 @@
+{
+  "computer-input-devices-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "What is the difference between OMR and OCR?",
+        "a": "OMR only sees whether a circle is filled or empty. OCR recognises letters and turns them into text you can edit."
+      },
+      {
+        "q": "Is a QR code scanner an input device?",
+        "a": "Yes. A phone camera or scanner reads the code and sends the data in, for example when you pay by UPI."
+      },
+      {
+        "q": "How many function keys does a keyboard have?",
+        "a": "Twelve on most keyboards, F1 to F12. F1 usually opens help and F5 refreshes a page."
+      },
+      {
+        "q": "Which input device is used at a supermarket counter?",
+        "a": "A barcode reader. It reads the black lines on the packet and the computer finds the price."
+      }
+    ]
+  }
+}

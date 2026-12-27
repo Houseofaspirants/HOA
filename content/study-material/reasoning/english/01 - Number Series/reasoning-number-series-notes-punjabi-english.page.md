@@ -125,6 +125,21 @@ Find the rule using most of the terms; the one that breaks it is the wrong term.
 4. In wrong-term questions, building the rule from the wrong term itself.
 5. Arithmetic slips in large multiplications: verify with the last given term.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| 137, 131, 143, 125, ?, 119 | 149 | Punjab Police Constable 2023 (official) | −6, +12, −18, +24, −30 |
+| 13, 28, 59, 123, ? | 253 | Punjab Police Constable 2023 (official) | × 2 and add the primes 2, 3, 5, 7 |
+| 71, 143, 287, 575, ? | 1151 | Punjab Police Constable 2023 (official) | × 2 + 1 |
+| 26, 28, 30, 35, 40, 42, 44, ?, 54 | 49 | Punjab Police Constable 2023 (official) | +2, +2, +5, +5, and again |
+| 75, 82, 76, 83, 77, 84, ? | 78 | Punjab Police Intelligence and Investigation 2021 (official) | +7, −6; or two series, 75, 76, 77 and 82, 83, 84 |
+| 78, 109, ?, 171, 202 | 140 | Punjab Police Intelligence and Investigation 2021 (official) | +31 every time |
+| Which is wrong: 31, 33, 37, 43, 51, 61, 71, 87, 103, 121, 141? | 71 | Punjab Police Intelligence and Investigation 2021 (official) | Differences are 2, 4, 6, 8, 10, 12, so it should be 73 |
+| Which is wrong: 1, −3, 9, −27, 81, −243, 729, −2183? | −2183 | Sub Inspector 2021 (official) | Each term is × (−3), so it should be −2187 |
+
 ## Quick revision
 
 - Order of checks: differences → second differences → × ÷ → squares/cubes/primes → mixed → alternate.

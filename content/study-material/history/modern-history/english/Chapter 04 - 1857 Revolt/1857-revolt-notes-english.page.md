@@ -158,6 +158,25 @@ These grievances led to many revolts long before 1857.
 | 1861 | Indian Civil Services Act |
 | 1862 | Bahadur Shah II dies in Rangoon |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which ruler of Nepal sent his army to help the Company in 1857? | Jung Bahadur Rana | Sub Inspector 2023 (official) | Nepal had been at peace with the Company since Sagauli, 1816 |
+| Is it correct that Maulavi Ahmadullah Shah was a central figure of the revolt in Awadh and Rohilkhand? | Yes | PPSC Naib Tehsildar 2022 (our answer) | He is known as the Maulavi of Faizabad |
+| In which year was Delhi moved from the North-Western Provinces to Punjab? | 1858 | Punjab Police Intelligence and Investigation 2021 (official) | It was a result of the revolt; SI 2021 asked it too |
+| Who founded the Namdhari movement at Bhaini Sahib in 1857? | Ram Singh | Sub Inspector 2021 (official) | Same year as the revolt, but a separate movement in Punjab |
+| Janjatiya Gaurav Divas marks whose birth anniversary? | Birsa Munda | PPSC Naib Tehsildar 2022 (our answer) | The Munda leader was born on 15 November 1875 |
+
+## Common mistakes
+
+- **Barrackpore and Meerut.** Mangal Pandey acted at Barrackpore in March; the revolt itself began at Meerut on 10 May.
+- **Symbol and commander at Delhi.** Bahadur Shah II gave the name; Bakht Khan led the soldiers.
+- **Birsa Munda was not in the 1857 revolt.** His rising came at the end of the century, around 1899–1900.
+- **Who said what.** "War of Independence" is Savarkar's phrase; Majumdar rejected it.
+
 ## Quick revision
 
 1. Heavy land revenue, middlemen, decline of Indian industry and foreign rule caused many revolts before 1857.

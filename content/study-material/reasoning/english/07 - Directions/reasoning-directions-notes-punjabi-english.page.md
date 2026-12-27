@@ -111,6 +111,21 @@ If a signboard is turned, every arm turns by the same angle. When the North arm 
 5. Reading "A from B" the wrong way round.
 6. Mixing kilometres and metres in one sum.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Naman walks 20 m West, turns right 30 m, right again 40 m, then left 50 m. Which way does he face? | North | Punjab Police Constable 2023 (official) | West, North, East, North |
+| A man goes 40 km East, left 20 km, right 20 km, right 20 km. How far is he from the start? | 60 km | Punjab Police Constable 2023 (official) | The two 20 km legs, North and South, cancel |
+| Raj walks 20 km North, left 45 km, left 40 km, left 60 km, left 20 km. How far is he from the start? | 15 km | Sub Inspector 2021 (official) | North–South is zero; 60 − 45 East |
+| Rahul walks 18 m South, left 18 m, left 28 m, left 30 m, left 10 m. How far is he? | 12 m | Sub Inspector 2021 (official) | North–South is zero; 30 − 18 West |
+| Abhishek goes 60 m East, 20 m North, 20 m East, 100 m South, 20 m West. Find the shortest distance. | 100 m | Sub Inspector 2021 (official) | 60 East and 80 South: 60, 80, 100 |
+| Ram walks 20 m North, right 15 m, right 30 m, right 15 m, right 3 m. How far is he? | 7 m | Punjab Police Intelligence and Investigation 2021 (official) | East and West cancel; 30 − 20 − 3 |
+| A person goes 8 km South, right 5 km, then 3 km South and 5 km North. In which direction is he? | South-West | Punjab Police Intelligence and Investigation 2021 (official) | 6 South and 5 West |
+| A man walks 3 km North, left 2 km, left 3 km, then turns right. Which way is he walking? | West | PSSSB Patwari 2016 (key in the paper) | West, South, then West |
+
 ## Quick revision · ਛੇਤੀ ਦੁਹਰਾਈ
 
 - Facing: count right − left, drop groups of four.

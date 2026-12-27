@@ -149,6 +149,27 @@ The RBI uses **monetary policy tools** to raise or cut money supply as the econo
 - The difference between its income and expenditure is the **RBI surplus**.
 - The RBI keeps part of it as reserves (to stay financially strong) and pays the rest to the government as a **dividend**.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| What does CRR stand for? | Cash Reserve Ratio | Sub Inspector 2021 (official) | "Current" and "Rate" were the wrong words in the options |
+| At which rate does the central bank borrow from commercial banks? | Reverse repo rate | Punjab Police Intelligence and Investigation 2021 (official) | At the repo rate it lends |
+| If the RBI raises the CRR, what happens to commercial banks? | They have less money to lend | PPSC Cooperative Inspector 2022 (our answer) | More cash must lie with the RBI |
+| Which is not a quantitative instrument: OMO, moral suasion, CRR or LAF? | Moral suasion | Sub Inspector 2021 (official) | It is a qualitative tool: the RBI only persuades |
+| Who was the Governor when the RBI was nationalised? | Sir C.D. Deshmukh | Sub Inspector 2021 (official) | Benegal Rama Rau, an option, came after him |
+| Who released the Financial Stability Report of January 2021? | Reserve Bank of India | Punjab Police Intelligence and Investigation 2021 (official) | NITI Aayog, SEBI and IRDAI were the other options |
+| In 1945 the RBI was managing the currency of which country? | Burma | Sub Inspector 2023 (official) | Burma had been a part of British India till 1937 |
+
+## Common mistakes
+
+- **Repo and reverse repo.** Repo: the RBI lends. Reverse repo: the RBI borrows.
+- **CRR and SLR.** CRR lies with the RBI in cash; SLR stays with the bank itself.
+- **1935 and 1949.** Work began in 1935; the government took it over in 1949.
+- **First Governor.** Osborne Smith was first; Deshmukh was the first Indian.
+
 ## Quick revision
 
 1. RBI is India's **central bank**, a **statutory body** set up under the **RBI Act 1934** (Hilton Young Commission).
@@ -162,4 +183,4 @@ The RBI uses **monetary policy tools** to raise or cut money supply as the econo
 9. Coins up to **₹1,000**; notes up to **₹10,000**; ₹1 note signed by the **Finance Secretary**.
 10. **MPC** (2016, six members) sets the repo rate; inflation target **4% ± 2%**.
 
-Test yourself on this chapter with the [Economy MCQs](/category-gk-economy). Previous: [Banking System in India](/material-banking-system-in-india-notes-english). Back to the start: [Basic Concepts of Economy](/material-indian-economy-basic-concepts-notes-english).
+Test yourself on this chapter with the [Economy MCQs](/category-gk-economy). Previous: [Banking System in India](/material-banking-system-in-india-notes-english). Next: [Types of Banks in India](/material-types-of-banks-in-india-notes-english).

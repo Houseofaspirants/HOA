@@ -117,6 +117,26 @@ A powerful **single-user** computer for professional and technical work, with a 
 | Cost | Low | Medium | Very high | Extremely high | High |
 | Example | Laptop | Department server | Bank system | PARAM | CAD system |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| PARAM supercomputers belong to which generation? | Fifth | Punjab Police Intelligence and Investigation 2021 (official) | PARAM 8000 came in 1991 |
+| Which unit does not measure the processing speed of a microcomputer: nanosecond, aqua second, picosecond or microsecond? | Aqua second | Punjab Police Intelligence and Investigation 2021 (official) | There is no such unit |
+| Which are the main classes of computers: microcomputers, minicomputers, mainframes? | All three | Punjab Police Intelligence and Investigation 2021 (official) | The question counted three classes, not five |
+| Which statements on supercomputers are correct: speed is in FLOPS; speed is in MIPS; PARAM 8000 is one? | FLOPS and PARAM 8000 | PPSC Cooperative Inspector 2022 (our answer) | MIPS is for ordinary computers |
+| The parts of a computer that can be touched and felt are called what? | Hardware | Punjab Police Head Constable 2021 (official) | Programs and instructions are software |
+| Another name for the computer case is what? | System Unit | Punjab Police Head Constable 2021 (official) | The control unit is a part of the CPU |
+
+## Common mistakes
+
+- **Calling the cabinet "the CPU".** The box is the system unit; the CPU is one chip inside it.
+- **Mainframe and supercomputer.** A mainframe serves many users; a supercomputer does one huge calculation very fast.
+- **Order of small units.** Milli, micro, nano, pico: each is a thousand times smaller.
+- **Data and information.** Marks of each student are data; the average is information.
+
 ## Quick revision
 
 - Computer = electronic machine that turns **data into information**.

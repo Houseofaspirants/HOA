@@ -193,6 +193,27 @@ After a long popular movement, and the death of **Potti Sriramulu** after a **56
 
 > **Exam tip:** an Article 3 bill needs the **President's prior recommendation**, but the President and Parliament are **not bound** by the state legislature's views. Also remember: Hyderabad = police action; Junagarh = referendum; Kashmir = Instrument of Accession.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| "India, that is Bharat, shall be a Union of States" is written where? | Article 1 | Sub Inspector 2021 (official) | The Preamble, an option, does not use this line |
+| Under which article can Parliament form a new state by separating territory from a state? | Article 3 | Sub Inspector 2022 (our answer) | Article 2 is for territory from outside India |
+| Which Schedule must be amended to create a new state? | First Schedule | Sub Inspector 2021 (official) | It lists the names and areas of states and UTs |
+| Which amendment brought in the division of states on the basis of language? | 7th Amendment | Punjab Police Intelligence and Investigation 2021 (official) | It came with the States Reorganisation Act, 1956 |
+| Which state became the 29th state on 2 June 2014? | Telangana | Sub Inspector 2021 (official) | J&K stopped being a state in 2019, so the count is 28 now |
+| The President appoints the administrators of union territories under which article? | Article 239 | Punjab Police Constable 2023 (official) | It is the first article of Part VIII |
+| Which state has a 32-member assembly under Article 371F? | Sikkim | Punjab Police Constable 2023 (official) | The article was added when Sikkim joined in 1975 |
+
+## Common mistakes
+
+- **Article 2 or Article 3.** Article 2 is for land from outside India; Article 3 changes the states inside.
+- **The state's view is asked, not obeyed.** Parliament can go ahead even if the state assembly says no.
+- **First linguistic state.** It is Andhra (1953), not Andhra Pradesh (1956) or Gujarat.
+- **14 and 6.** The Fazl Ali Commission suggested 16 states and 3 territories; the 1956 Act made 14 and 6.
+
 ## Quick revision
 
 1. **Article 1:** India, that is Bharat, is a "Union of States"; states and UTs are listed in the **First Schedule**.

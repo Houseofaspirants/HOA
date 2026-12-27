@@ -132,6 +132,25 @@ These are the points this chapter's practice questions test most often. Each row
 | *Honesty earns respect.* | two nouns, both abstract: *honesty, respect* |
 | *When Simran arrived, Neha called her.* | clear pronoun reference |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| "The children are playing with utensils. I hope none of ____ get hurt." (they, them, we, us) | them | Punjab Police Constable 2023 (official) | After "of" use the object form |
+| "Dad has brought these toys for you and ____." (me, us, I, them) | me | Punjab Police Constable 2023 (official) | After "for" say "for me", never "for I" |
+| "The regiment revolted and killed ____ commander." (our, ours, its, their) | its | Punjab Police Constable 2023 (official) | "Regiment" is taken as one body |
+| Find the error: "The new student who challenged Rancho and I has been winning the wrestling championship every year." | I | Sub Inspector 2021 (official) | Object of "challenged": "Rancho and me" |
+| In "a major catalytic role", which part of speech is "catalytic"? | Adjective | Punjab Police Intelligence and Investigation 2021 (official) | It describes the noun "role" |
+
+## Common mistakes
+
+- **Between you and I.** After a preposition use *me*: *between you and me*.
+- **Its and it's.** *Its* shows ownership; *it's* means *it is*.
+- **Informations, advices, furnitures.** These nouns are uncountable: *some information, a piece of advice*.
+- **Who and whom.** *Who* is the subject, *whom* the object: *Whom did you meet?*
+
 ## Quick revision
 
 1. A **noun** names a person, place, thing or idea; a **pronoun** replaces a noun.

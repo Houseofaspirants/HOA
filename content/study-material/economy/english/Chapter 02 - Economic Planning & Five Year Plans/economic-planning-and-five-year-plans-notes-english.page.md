@@ -82,6 +82,27 @@
 
 > **Exam tip:** Three plan holidays: **1966–69** (three annual plans), **1978–80** (Rolling Plan), **1990–92** (two annual plans).
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| In which year did NITI Aayog replace the Planning Commission? | 2015 | PPSC Building Inspector 2022 (our answer) | It began on 1 January 2015 |
+| Which state came first in NITI Aayog's SDG India Index 2020-21? | Kerala | Punjab Police Constable 2023 (official) | Tamil Nadu and Goa were among the options |
+| What divided industries into three groups: public only, private helping public, and private? | Industrial Policy Resolution, 1956 | Sub Inspector 2023 (official) | It belongs to the Second Plan |
+| How did industry's share in GDP change from 1950-51 to 1990-91? | Rose from 11.8% to 24.6% | Sub Inspector 2023 (official) | The early plans put money into heavy industry |
+| What did the Green Revolution bring to Punjab: surface irrigation, solar energy, HYV seeds or watersheds? | HYV seeds | Punjab Police Intelligence and Investigation 2021 (official) | High-yielding variety seeds of wheat and rice |
+| In which state did the first phase of the Green Revolution succeed more: Punjab, Rajasthan, Tamil Nadu or Karnataka? | Punjab | Sub Inspector 2023 (official) | It had canals and tube wells ready |
+| When was the second phase, in which HYV seeds reached more states? | Mid-1970s to mid-1980s | Sub Inspector 2023 (official) | The first phase began in the mid-1960s |
+
+## Common mistakes
+
+- **1st Plan farming, 2nd Plan heavy industry.** The two are swapped in many options.
+- **Three steel plants, three countries.** Bhilai USSR, Durgapur Britain, Rourkela West Germany.
+- **People's Plan and Gandhian Plan.** M.N. Roy and Shriman Narayan, not the other way round.
+- **Planning Commission was not a constitutional body.** A cabinet decision made it, and NITI Aayog is the same.
+
 ## Quick revision
 
 1. **M. Visvesvaraya's** book "Planned Economy for India" (1934) first proposed planning.

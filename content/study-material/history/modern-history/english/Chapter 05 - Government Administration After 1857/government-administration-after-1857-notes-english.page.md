@@ -76,6 +76,24 @@ Lord Ripon's government asked provincial governments to apply the **same princip
 
 > **Exam tip:** Frequently asked: **Father of Local Self-Government = Lord Ripon (1882)**. The first step towards it was **Mayo's Resolution (1870)**.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Under whose leadership was the Statistical Survey of India organised? | Lord Mayo | Punjab Police Intelligence and Investigation 2021 (official) | The same Mayo whose 1870 resolution gave local bodies a start |
+| Which Viceroy divided Bengal in 1905? | Lord Curzon | Sub Inspector 2023 (official) | The Forest Guard paper asks only the year, 1905 |
+| What did the Morley-Minto reforms aim at? | More council members and separate electorates for Muslims | PPSC Naib Tehsildar 2023 (our answer) | Reserved seats for Dalits was a wrong statement |
+| The Montagu-Chelmsford proposals were about what kind of reform? | Constitutional reforms | PPSC Naib Tehsildar 2022 (our answer) | They led to the Government of India Act, 1919 |
+| Which Act created the Federal Court in India? | Government of India Act, 1935 | PPSC Naib Tehsildar 2022 (our answer) | The court began work in 1937 |
+
+## Common mistakes
+
+- **Secretary of State and Viceroy.** The first sat in London in the British cabinet; the second ruled in India.
+- **1858 and 1861.** The first Act moved power to the Crown; the second dealt with the councils in India.
+- **Mayo or Ripon.** Mayo (1870) began with money matters; Ripon (1882) asked for elected local boards and is called the Father of Local Self-Government.
+
 ## Quick revision
 
 1. After 1857, India was governed through the **Secretary of State**, a British cabinet member, with a **council of 15** (advisory only).

@@ -122,6 +122,18 @@ a² − b² = (a + b)(a − b), so the result is a + b = **5**.
 4. Forgetting to convert both numbers when the divisor is a decimal.
 5. Assuming a larger denominator always means a smaller fraction.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which fraction does not lie between 3/5 and 11/13: 1/2, 3/4, 2/3 or 5/7? | 1/2 | Sub Inspector 2021 (official) | 3/5 = 0.6 and 1/2 = 0.5 |
+| Which fraction does not lie between 5/6 and 11/12: 7/8, 8/9, 9/11 or 11/13? | 9/11 | Punjab Police Intelligence and Investigation 2022 (our answer) | 9/11 = 0.818, just below 5/6 = 0.833 |
+| Which is the smallest: 14/17, 13/21, 5/9 or 11/17? | 5/9 | Sub Inspector 2022 (our answer) | 0.556; the next is 13/21 = 0.619 |
+| Put in ascending order: 3/5, 6/9, 4/7, 7/8, 5/7. | 4/7, 3/5, 6/9, 5/7, 7/8 | Punjab Police Intelligence and Investigation 2022 (our answer) | 0.571, 0.6, 0.667, 0.714, 0.875 |
+| If √(0.09 × 0.9 × a) = 0.009 × 0.9 × √b, find b/a. | 1234.5679 | Punjab Police Intelligence and Investigation 2021 (official) | Square both sides: 0.081a = 0.00006561b |
+
 ## Quick revision
 
 - Terminating decimal ⇔ denominator (lowest terms) has only 2s and 5s.

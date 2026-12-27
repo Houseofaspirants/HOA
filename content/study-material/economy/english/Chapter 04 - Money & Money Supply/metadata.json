@@ -1,0 +1,23 @@
+{
+  "money-and-money-supply-notes-english.pdf": {
+    "title": "Chapter 4: Money and Money Supply (English)",
+    "faq": [
+      {
+        "q": "Is UPI a form of money?",
+        "a": "No. UPI is a way to move the money already in your bank account. The digital rupee (e₹) of the RBI, however, is money itself."
+      },
+      {
+        "q": "What was the main problem of the barter system?",
+        "a": "Both people had to want each other's goods at the same time. If you had wheat and needed shoes, you had to find a cobbler who wanted wheat."
+      },
+      {
+        "q": "What are the four functions of money?",
+        "a": "A medium of exchange, a measure of value, a store of value and a standard for paying later."
+      },
+      {
+        "q": "What happens if too much money is printed?",
+        "a": "More money runs after the same goods, so prices rise. This is inflation."
+      }
+    ]
+  }
+}

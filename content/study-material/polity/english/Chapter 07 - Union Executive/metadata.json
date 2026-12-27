@@ -1,0 +1,26 @@
+{
+  "union-executive-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "Who acts as President if both the President and the Vice-President are absent?",
+        "a": "The Chief Justice of India, and after that the senior-most available judge of the Supreme Court. Justice Hidayatullah did so in 1969."
+      },
+      {
+        "q": "Can the President refuse the advice of the Prime Minister?",
+        "a": "The President can send the advice back once. If the Council of Ministers gives the same advice again, it has to be accepted."
+      },
+      {
+        "q": "How many ministers can there be with a Lok Sabha of 543?",
+        "a": "Fifteen per cent of 543 is 81.45, so at most 81, including the Prime Minister."
+      },
+      {
+        "q": "Is the Attorney General a member of the Cabinet?",
+        "a": "No. The Attorney General is a law officer, not a minister and not a full-time government servant."
+      },
+      {
+        "q": "What is the difference between the Attorney General and the Advocate General?",
+        "a": "The Attorney General is the law officer of the Union, appointed by the President. The Advocate General is the law officer of a state, appointed by the Governor."
+      }
+    ]
+  }
+}

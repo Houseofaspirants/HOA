@@ -78,6 +78,25 @@ At Independence, all major banks were privately owned, and people in villages st
 
 The RBI's own role and tools are covered in the next chapter.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| In which year did the Imperial Bank of India become the State Bank of India? | 1955 | Sub Inspector 2021 (official) | The Gorwala Committee had advised it |
+| Who was the Governor when the Reserve Bank was nationalised? | Sir C.D. Deshmukh | Sub Inspector 2021 (official) | He was also its first Indian Governor |
+| After Oriental Bank of Commerce and United Bank joined it, which bank became the second largest public sector bank? | Punjab National Bank | Sub Inspector 2021 (official) | SBI stayed first |
+| With which bank did Bharatiya Mahila Bank merge in April 2017? | State Bank of India | Sub Inspector 2021 (official) | It had opened only in 2013 |
+| Are scheduled cooperative banks free from RBI regulation, as one statement in the paper said? | No, the statement is wrong | PPSC Cooperative Inspector 2022 (our answer) | The 2020 amendment gave the RBI more power over them |
+
+## Common mistakes
+
+- **14 and 6.** Fourteen banks in 1969, six in 1980.
+- **SBI was not in the 1969 list.** It had been taken over in 1955.
+- **First bank and oldest bank.** Bank of Hindustan was the first; SBI is the oldest still at work, through the Bank of Calcutta of 1806.
+- **FERA and FEMA.** FERA is 1973 and strict; FEMA is 1999 and only manages.
+
 ## Quick revision
 
 1. **Bank of Hindustan** (1770, Calcutta) was the first bank of India.

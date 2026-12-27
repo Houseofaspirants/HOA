@@ -133,6 +133,27 @@ The articles of the Constitution are grouped into **Parts**, each dealing with o
 - **Part XVIII (352–360):** Emergency
 - **Part XX (368):** Amendment of the Constitution
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| The word "Sovereign" in the Preamble was taken from what? | Objectives Resolution | Punjab Police Intelligence and Investigation 2021 (official) | The Resolution of 1946 is the base of the Preamble |
+| Which amendment changed "sovereign democratic republic" to "sovereign socialist secular democratic republic"? | 42nd Amendment | Sub Inspector 2021 (official) | The 44th, also an option, dealt with property and emergency |
+| Which Part of the Constitution covers citizenship? | Part II | Punjab Police Constable 2023 (official) | Its articles, 5 to 11, were asked in other shifts |
+| Which Part deals with Fundamental Rights? | Part III | Sub Inspector 2021 (official) | Articles 12 to 35 |
+| Part IV, Articles 36 to 51, is about what? | Directive Principles of State Policy | Punjab Police Constable 2023 (official) | Fundamental Duties sit just after it, in Part IVA |
+| Which article gives the procedure to amend the Constitution? | Article 368 | Punjab Police Intelligence and Investigation 2021 (official) | It is the only article of Part XX |
+| What does the Seventh Schedule deal with? | Division of powers between the Centre and the States | Punjab Police Intelligence and Investigation 2021 (official) | It has the Union, State and Concurrent Lists |
+
+## Common mistakes
+
+- **Three words, not two.** The 42nd Amendment added Socialist, Secular and also Integrity.
+- **Part IV and Part IVA.** Directive Principles and Fundamental Duties are two separate parts.
+- **Schedules then and now.** There were 8 in 1950; there are 12 today.
+- **Date in the Preamble.** It is 26 November 1949, not 26 January 1950.
+
 ## Quick revision
 
 1. Original Constitution: **22 Parts, 395 Articles, 8 Schedules** and a Preamble.

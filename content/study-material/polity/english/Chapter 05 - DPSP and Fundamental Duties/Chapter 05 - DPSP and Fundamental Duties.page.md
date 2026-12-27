@@ -140,6 +140,31 @@ Every citizen of India shall:
 
 > **Exam tip:** DPSP idea from **Ireland**; Fundamental Duties added on the **Swaran Singh Committee**'s advice by the **42nd Amendment (1976)**. Both are non-justiciable. Also remember: Uniform Civil Code = **Art. 44**; village panchayats = **Art. 40**; separation of judiciary from executive = **Art. 50**.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| From which country's constitution were the Directive Principles taken? | Ireland | Punjab Police Constable 2023 (official) | The same paper asked it in more than one shift |
+| Which article tells how the Directive Principles apply? | Article 37 | Punjab Police Constable 2023 (official) | It says courts cannot enforce them, but the State must apply them |
+| Which statement about Directive Principles is not true: ideals for government, or justiciable guidelines? | "Justiciable guidelines" | Sub Inspector 2023 (official) | They are non-justiciable |
+| Which article asks the State to organise village panchayats? | Article 40 | Punjab Police Constable 2023 (official) | The 73rd Amendment, 1992 put it into practice |
+| Which article provides for just work conditions and maternity relief? | Article 42 | Punjab Police Constable 2023 (official) | Article 41, also an option, is the right to work |
+| What is Article 44 about? | Uniform Civil Code | Punjab Police Constable 2023 (official) | Free legal aid is Article 39A |
+| Which article is about protecting and improving the environment? | Article 48A | Punjab Police Constable 2023 (official) | For citizens the same duty is in Article 51A |
+| Article 43B was added by which amendment? | 97th | Punjab Police Constable 2023 (official) | It is about co-operative societies |
+| Which amendment added the Fundamental Duties? | 42nd | Punjab Police Constable 2023 (official) | It added ten in 1976; there are eleven now |
+| The idea of Fundamental Duties came from which country? | Soviet Union (USSR) | Sub Inspector 2021 (official) | Japan was also among the options |
+| Children are told not to write on the walls of the Red Fort. Which duty is this? | Article 51A(f) | Punjab Police Constable 2023 (official) | Duty 6: value the heritage of our composite culture |
+
+## Common mistakes
+
+- **39A, 43A, 48A.** Legal aid, workers in management, environment. All three came with the 42nd Amendment.
+- **Ireland, USSR, USA.** Directive Principles, Fundamental Duties, Fundamental Rights, in that order.
+- **Education in three places.** Article 21A is a right, Article 45 a directive for children below six, 51A(k) a duty of parents.
+- **Ten or eleven.** Ten duties in 1976, eleven since 2002.
+
 ## Quick revision
 
 1. DPSPs are **non-justiciable**; Fundamental Rights are **justiciable**.

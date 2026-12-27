@@ -1,0 +1,22 @@
+{
+  "maths-average-notes-punjabi-english.pdf": {
+    "faq": [
+      {
+        "q": "Can an average be a number that is not in the list?",
+        "a": "Yes. The average of 2 and 5 is 3.5, and an average of 2.4 children is also normal."
+      },
+      {
+        "q": "Can the average be bigger than the largest number?",
+        "a": "Never. It always lies between the smallest and the largest value."
+      },
+      {
+        "q": "What happens to the average when a zero is added to the list?",
+        "a": "It falls (if the average was above 0), because the total is the same but the count is one more."
+      },
+      {
+        "q": "What is the difference between average, median and mode?",
+        "a": "The average is the total divided by the count. The median is the middle value in order, and the mode is the value that comes most often."
+      }
+    ]
+  }
+}

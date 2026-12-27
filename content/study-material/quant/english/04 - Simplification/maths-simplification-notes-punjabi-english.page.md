@@ -126,6 +126,19 @@ Left: 63 × 15 ÷ 5 = 189. Right: 61 × 7 = 427. ? = 427 − 189 = **238**.
 4. Solving continued fractions from the top.
 5. Approximating when the options differ by very little.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Find 72 − 24 ÷ 4 of 2 + 6 × 5. | 99 | Punjab Police Constable 2023 (official) | "Of" first: 4 of 2 = 8, then 24 ÷ 8 = 3, so 72 − 3 + 30 |
+| Simplify (18 + (13 − 8 ÷ 4) × 8 ÷ 2). | 62 | Punjab Police Constable 2023 (official) | 8 ÷ 4 = 2, then 11 × 8 ÷ 2 = 44, and 18 + 44 |
+| Simplify 122 − [−40 ÷ (−8) + {15 ÷ (−5)}]. | 120 | Punjab Police Constable 2023 (official) | Inside the bracket 5 − 3 = 2 |
+| Find 7[24 ÷ 2{8 + 9 − (12 ÷ 3 + 7)}] + 9. | 513 | Punjab Police Constable 2023 (official) | The inner bracket is 6; 24 ÷ 2 × 6 = 72, then 7 × 72 + 9 |
+| If + means ×, − means ÷, × means − and ÷ means +, find 26 + 74 − 4 × 5 ÷ 2. | 478 | PSSSB Patwari 2016 (key in the paper) | 26 × 74 ÷ 4 − 5 + 2 = 481 − 3 |
+| What is the last digit of 2171⁷ + 2172⁹ + 2173¹¹ + 2174¹³? | 4 | PPSC Functional Manager 2022 (our answer) | Last digits 1 + 2 + 7 + 4 = 14 |
+
 ## Quick revision
 
 - VBODMAS: Vinculum → Brackets → Of → D/M (left to right) → A/S (left to right).

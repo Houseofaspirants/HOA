@@ -113,6 +113,25 @@ The British feared that **Russia** might reach India through Afghanistan. Their 
 | **Burma** annexed after three Anglo-Burmese Wars | 1885–86 | Burma; separated from India by the Government of India Act, 1935 (effective 1937) |
 | **Treaty of Lhasa** | 1904 | Tibet |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Match: Subsidiary Alliance, Doctrine of Lapse, Indian Universities Commission | Wellesley, Dalhousie, Curzon | PPSC Cooperative Inspector 2022 (our answer) | Two are policies of this chapter; the Commission came in 1902 |
+| Which statement about Awadh is wrong: alliance in 1801, Dalhousie's "cherry" remark in 1851, annexed in 1876? | "Annexed in 1876" | PPSC Naib Tehsildar 2023 (our answer) | It was annexed in 1856, a year before the revolt |
+| Which Viceroy began the Second Anglo-Afghan War in November 1878? | Lord Lytton | Sub Inspector 2023 (official) | Ripon, also an option, came after him in 1880 |
+| Under which Viceroy did the British army enter Tibet in 1903? | Lord Curzon | Sub Inspector 2023 (official) | The Treaty of Lhasa followed in 1904 |
+| William Bentinck became the first Governor-General of India through which Act? | Charter Act, 1833 | PPSC Naib Tehsildar 2022 (our answer) | Before it, the post was Governor-General of Bengal |
+
+## Common mistakes
+
+- **Awadh and lapse.** Awadh had an heir. It was taken for misgovernment, not under the Doctrine of Lapse.
+- **First to accept and first to lapse.** Hyderabad was the first under the Subsidiary Alliance; Satara was the first taken by lapse.
+- **Which Afghan war, which ruler.** Auckland is linked with the first war, Lytton with the second.
+- **Durand Line.** The agreement is of 1893, after the second war, not a part of the Treaty of Gandamak.
+
 ## Quick revision
 
 1. The British expanded by **war** and by **diplomacy and administrative policy**.

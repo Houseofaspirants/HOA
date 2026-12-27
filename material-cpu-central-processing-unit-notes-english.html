@@ -135,6 +135,44 @@
           "item": "https://houseofaspirants.in/material-cpu-central-processing-unit-notes-english"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://houseofaspirants.in/material-cpu-central-processing-unit-notes-english#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between a CPU and a GPU?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A CPU does all kinds of work with a few strong cores. A GPU has thousands of small cores and is best for pictures, games and AI."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a CPU with more GHz always faster?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Cores, cache and design matter too. A new 3 GHz chip can beat an old 4 GHz one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is cache memory and where is it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A small, very fast memory in or near the CPU. It keeps the data the CPU is likely to need again, at levels L1, L2 and L3."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a CPU and a microprocessor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A microprocessor is a CPU made on one chip. Early CPUs filled many circuit boards; today the two words mean almost the same."
+          }
+        }
+      ]
     }
     ]
   }
@@ -180,7 +218,7 @@
 
     <section class="section" style="padding-top:0" id="read">
       <div class="container doc-layout">
-        <aside class="doc-toc" aria-label="Table of contents"><h2>In this page</h2><ol><li><a href="#chapter-at-a-glance">Chapter at a glance</a></li><li><a href="#what-the-cpu-does">What the CPU does</a></li><li><a href="#parts-of-the-cpu">Parts of the CPU</a></li><li><a href="#the-instruction-cycle-fetch-decode-execute">The instruction cycle (fetch–decode–execute)</a></li><li><a href="#clock-speed">Clock speed</a></li><li><a href="#cores">Cores</a></li><li><a href="#cpu-manufacturers">CPU manufacturers</a></li><li><a href="#quick-revision">Quick revision</a></li><li><a href="#full-notes-as-pdf">Full notes as PDF</a></li></ol><p class="toc-meta">≈ 9 min to finish</p></aside>
+        <aside class="doc-toc" aria-label="Table of contents"><h2>In this page</h2><ol><li><a href="#chapter-at-a-glance">Chapter at a glance</a></li><li><a href="#what-the-cpu-does">What the CPU does</a></li><li><a href="#parts-of-the-cpu">Parts of the CPU</a></li><li><a href="#the-instruction-cycle-fetch-decode-execute">The instruction cycle (fetch–decode–execute)</a></li><li><a href="#clock-speed">Clock speed</a></li><li><a href="#cores">Cores</a></li><li><a href="#cpu-manufacturers">CPU manufacturers</a></li><li><a href="#asked-in-real-papers">Asked in real papers</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#quick-revision">Quick revision</a></li><li><a href="#full-notes-as-pdf">Full notes as PDF</a></li></ol><p class="toc-meta">≈ 9 min to finish</p></aside>
         <article class="doc-body prose">
 <h2 id="chapter-at-a-glance">Chapter at a glance</h2>
 <p>The <strong>Central Processing Unit (CPU)</strong> is the most important part of a computer and is called the <strong>brain of the computer</strong>. It is also called the processor, central processor or microprocessor. Without it, a computer cannot run programs, process data or talk to its input and output devices. This chapter covers:</p>
@@ -216,6 +254,11 @@
 <div class="md-table"><table><thead><tr><th>CPU type</th><th>Cores</th></tr></thead><tbody><tr><td>Single-core</td><td>1</td></tr><tr><td>Dual-core</td><td>2</td></tr><tr><td>Quad-core</td><td>4</td></tr><tr><td>Hexa-core</td><td>6</td></tr><tr><td>Octa-core</td><td>8</td></tr><tr><td>Multi-core</td><td>More than 2</td></tr></tbody></table></div>
 <h2 id="cpu-manufacturers">CPU manufacturers</h2>
 <div class="md-table"><table><thead><tr><th>Company</th><th>Example processors</th></tr></thead><tbody><tr><td><strong>Intel</strong></td><td>Core i3, i5, i7, i9</td></tr><tr><td><strong>AMD</strong></td><td>Ryzen 3, 5, 7, 9</td></tr></tbody></table></div>
+<h2 id="asked-in-real-papers">Asked in real papers</h2>
+<p>These questions come from papers kept on this site. &quot;Official&quot; marks the recruitment board&#x27;s own answer.</p>
+<div class="md-table"><table><thead><tr><th>Question, in short</th><th>Answer</th><th>Paper</th><th>Why</th></tr></thead><tbody><tr><td>Which part of the computer is called its brain?</td><td>CPU</td><td>Sub Inspector 2021 (official)</td><td>The ALU, an option, is only one part of it</td></tr><tr><td>Which part of the CPU does both arithmetic and logical operations?</td><td>Only the ALU</td><td>Punjab Police Constable 2023 (official)</td><td>The control unit only directs</td></tr><tr><td>Which of these is a logical operation: multiplication, addition, division or &quot;less than&quot;?</td><td>Less than</td><td>Punjab Police Head Constable 2021 (official)</td><td>Logic means comparing</td></tr><tr><td>Which unit manages and coordinates all the other parts?</td><td>Control Unit (CU)</td><td>Sub Inspector 2021 (official)</td><td>It works like a traffic officer</td></tr><tr><td>Which register holds the address of the next instruction?</td><td>Program Counter</td><td>Punjab Police Head Constable 2021 (official)</td><td>The instruction register holds the present one; SI 2021 asks the same</td></tr><tr><td>Which is true about a register: it is a part of main memory, or it holds data temporarily?</td><td>It holds data temporarily</td><td>Sub Inspector 2021 (official)</td><td>Registers are inside the CPU, not in main memory</td></tr><tr><td>Cycles per second, in GHz, measure which speed?</td><td>Clock speed</td><td>Punjab Police Head Constable 2021 (official)</td><td>One GHz is 100 crore cycles in a second</td></tr><tr><td>The size of the registers is sometimes called what?</td><td>Word size</td><td>Punjab Police Head Constable 2021 (official)</td><td>A 64-bit CPU works on 64 bits at a time</td></tr><tr><td>The built-in list of machine instructions a CPU can carry out is called what?</td><td>Instruction set</td><td>Punjab Police Intelligence and Investigation 2021 (official)</td><td>Intel and ARM chips have different ones</td></tr></tbody></table></div>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Who controls everything?</strong> Inside the CPU it is the control unit. For the whole computer, Head Constable 2021 marked &quot;operating system&quot; when both were options.</li><li><strong>Program Counter does not count programs.</strong> It holds an address.</li><li><strong>Order of speed.</strong> Registers, then cache, then RAM, then disk.</li><li><strong>Opcode and operand.</strong> Opcode is the work, operand is the data.</li></ul>
 <h2 id="quick-revision">Quick revision</h2>
 <ul><li>CPU = Central Processing Unit = <strong>brain of the computer</strong>.</li><li>First microprocessor: <strong>Intel 4004 (1971)</strong>.</li><li>CPU = <strong>CU + ALU + registers</strong>. CU controls; ALU does arithmetic and logic.</li><li>Registers are the <strong>fastest memory</strong>; the <strong>Program Counter</strong> stores the address of the next instruction.</li><li>Instruction cycle: <strong>Fetch → Decode → Execute → Store</strong>. Opcode = what to do; operand = on what.</li><li>Clock speed is measured in <strong>GHz</strong>.</li><li>Main makers: <strong>Intel and AMD</strong>.</li></ul>
 <p>Practise this chapter in the <a href="/category-computer-06-central-processing-unit">Computer MCQs</a>. Next, see how the CPU fits with the rest of the machine in <a href="/material-computer-system-notes-english">Computer System</a>.</p>
@@ -227,6 +270,14 @@
       </div>
     </section>
 <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal"><div>
+          <span class="eyebrow">Straight answers</span>
+          <h2>Frequently asked questions</h2>
+        </div></div>
+        <div class="faq-list"><div class="faq-item"><h3>What is the difference between a CPU and a GPU?</h3><p>A CPU does all kinds of work with a few strong cores. A GPU has thousands of small cores and is best for pictures, games and AI.</p></div><div class="faq-item"><h3>Is a CPU with more GHz always faster?</h3><p>No. Cores, cache and design matter too. A new 3 GHz chip can beat an old 4 GHz one.</p></div><div class="faq-item"><h3>What is cache memory and where is it?</h3><p>A small, very fast memory in or near the CPU. It keeps the data the CPU is likely to need again, at levels L1, L2 and L3.</p></div><div class="faq-item"><h3>What is the difference between a CPU and a microprocessor?</h3><p>A microprocessor is a CPU made on one chip. Early CPUs filled many circuit boards; today the two words mean almost the same.</p></div></div>
+      </div>
+    </section><section class="section" style="padding-top:0">
       <div class="container">
         <div class="section-head reveal"><div>
           <span class="eyebrow">Recommended</span>

@@ -85,6 +85,29 @@ Ports are the **connection points** where external devices plug in, the "gates" 
 | **Ethernet** | Also called the **LAN port** | Internet and local networks |
 | **AGP** | Accelerated Graphics Port | Graphics cards |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which part holds the ROM, CPU, RAM and expansion cards? | Motherboard | Punjab Police Intelligence and Investigation 2021 (official) | A bus only carries signals |
+| The motherboard is also known as what? | Planar board | Punjab Police Head Constable 2021 (official) | An older name, less common than system board |
+| The shape and layout of a motherboard is called what? | Form factor | Punjab Police Head Constable 2021 (official) | ATX is a common one |
+| What is the northbridge also called? | Memory Controller Hub | Punjab Police Head Constable 2021 (official) | It links the CPU with RAM and graphics |
+| What is the full form of VGA? | Video Graphics Array | Punjab Police Head Constable 2021 (official) | "Arrangement" and "Graph" were the wrong options |
+| What is the other name of IEEE 1394? | FireWire | Punjab Police Head Constable 2021 (official) | USB, also an option, is a different standard |
+| Which port was used to join a printer to the system unit? | Parallel port | Punjab Police Head Constable 2021 (official) | The standard connector has 25 pins; that was asked too |
+| Which gives the graphics card its own direct link to the CPU? | Accelerated Graphics Port (AGP) | Punjab Police Head Constable 2021 (official) | SATA, an option, is for disks |
+| In "USB Type-C", what does the B stand for? | Bus | Punjab Police Constable 2023 (official) | Universal Serial Bus |
+
+## Common mistakes
+
+- **CMOS battery and SMPS.** The battery only keeps the time and settings; the SMPS powers the machine.
+- **VGA and HDMI.** VGA carries only analog video; HDMI carries digital video with sound.
+- **Serial and parallel.** Serial sends one bit at a time, parallel many.
+- **SMPS turns AC into DC.** Not the other way round.
+
 ## Quick revision
 
 - Hardware = physical parts; software = programs.
@@ -95,4 +118,4 @@ Ports are the **connection points** where external devices plug in, the "gates" 
 - **USB** = Universal Serial Bus; **HDMI** = audio + video; **VGA** = monitor; **PS/2** = keyboard and mouse.
 - **Ethernet** = LAN port; **SATA** replaced **PATA**; **FireWire** = IEEE 1394; **AGP** = graphics card.
 
-Practise this chapter in the [Computer MCQs](/category-computer-07-computer-system). Start of the subject: [Fundamentals of Computers](/material-computer-fundamentals-notes-english).
+Practise this chapter in the [Computer MCQs](/category-computer-07-computer-system). Next: [Software](/material-computer-software-notes-english).

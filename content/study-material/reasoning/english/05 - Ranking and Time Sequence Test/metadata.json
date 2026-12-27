@@ -1,0 +1,22 @@
+{
+  "reasoning-ranking-and-time-sequence-test-notes-punjabi-english.pdf": {
+    "faq": [
+      {
+        "q": "How do I find the angle between the hands of a clock?",
+        "a": "Hour hand = 30 × hours + half the minutes. Minute hand = 6 × minutes. Subtract, and if the result is above 180, take it from 360."
+      },
+      {
+        "q": "What are odd days?",
+        "a": "The days left after taking out full weeks. An ordinary year has 1 odd day and a leap year 2."
+      },
+      {
+        "q": "Which years are leap years?",
+        "a": "Years that divide by 4. A century year must divide by 400, so 2000 was a leap year and 1900 was not."
+      },
+      {
+        "q": "What does \"exactly between\" tell me?",
+        "a": "The gaps on both sides are equal. If one side has 4 places to go, the other side has 4 also."
+      }
+    ]
+  }
+}

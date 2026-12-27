@@ -1,6 +1,24 @@
 {
   "reasoning-number-series-notes-punjabi-english.pdf": {
     "title": "Number Series Notes PDF - ਸੰਖਿਆ ਲੜੀ (Punjabi + English)",
-    "description": "Number Series (ਸੰਖਿਆ ਲੜੀ) reasoning notes in Punjabi and English: rules, short tricks and solved examples for Punjab Police, PSSSB and PPSC exams. PDF."
+    "description": "Number Series (ਸੰਖਿਆ ਲੜੀ) reasoning notes in Punjabi and English: rules, short tricks and solved examples for Punjab Police, PSSSB and PPSC exams. PDF.",
+    "faq": [
+      {
+        "q": "Can a series have two correct answers?",
+        "a": "In theory more than one rule may fit a few terms. In the exam, take the simplest rule that fits every given term."
+      },
+      {
+        "q": "How many seconds should I give to one series?",
+        "a": "About 30 to 40. If differences, ratios and alternate terms all fail, mark it and move on."
+      },
+      {
+        "q": "How do I solve a series that has letters and numbers together?",
+        "a": "Treat it as two series. Change letters to positions (A = 1) and solve them apart from the numbers."
+      },
+      {
+        "q": "What should I learn by heart for this chapter?",
+        "a": "Squares to 30, cubes to 15 and primes to 100. They let you see the rule at a glance."
+      }
+    ]
   }
 }

@@ -1,0 +1,22 @@
+{
+  "maths-problems-on-numbers-notes-punjabi-english.pdf": {
+    "faq": [
+      {
+        "q": "What should I take as x?",
+        "a": "The number the question asks for, or the smallest one. Then the answer comes without an extra step."
+      },
+      {
+        "q": "How do I find two numbers from their sum and product?",
+        "a": "Look for a factor pair of the product that adds up to the sum. For sum 30 and product 216 the pair is 12 and 18."
+      },
+      {
+        "q": "When is it quicker to test the options?",
+        "a": "When the question has squares, ratios or digits. Put each option into the sentence and stop when it fits."
+      },
+      {
+        "q": "Why is a number minus its reverse always a multiple of 9?",
+        "a": "Because (10a + b) − (10b + a) = 9a − 9b = 9(a − b)."
+      }
+    ]
+  }
+}

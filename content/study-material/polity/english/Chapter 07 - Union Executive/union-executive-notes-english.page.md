@@ -1,150 +1,156 @@
-## The President
+## Chapter at a glance
 
-The President is the head of the Indian State and holds the highest position in the country. The President is called the nominal executive.
+The Union Executive is the part of the central government that carries out the laws. Articles 52 to 78 in Part V of the Constitution describe it. It has five parts: the President, the Vice-President, the Prime Minister, the Council of Ministers and the Attorney General of India. The President is the formal head; the Prime Minister holds the real power.
 
-### Election of the President
+| Office | Article | Chosen by | Oath given by | Resigns to | Term |
+|---|---|---|---|---|---|
+| President | 52 | Elected MPs and elected MLAs | Chief Justice of India | Vice-President | 5 years |
+| Vice-President | 63 | All MPs, elected and nominated | President | President | 5 years |
+| Prime Minister | 74, 75 | Appointed by the President | President | President | Not fixed |
+| Council of Ministers | 74, 75 | President, on the Prime Minister's advice | President | President | Not fixed |
+| Attorney General | 76 | Appointed by the President | – | President | Not fixed |
 
-the elected members of the Legislative Assemblies of the Union Territories of Delhi and Puducherry. Nominated members of Parliament, state assemblies and UT assemblies do not participate in the election.
+## How is the President of India elected?
 
-### Qualifications
+People do not vote for the President directly. An **electoral college** does (Article 54). It has:
 
-He should be a citizen of India. He should have completed 35 years of age.
+- the elected members of both Houses of Parliament
+- the elected members of the state legislative assemblies
+- the elected members of the assemblies of Delhi and Puducherry
 
-### Oath
+Nominated members do not vote, and members of the legislative councils do not vote either. The method is proportional representation by a single transferable vote, with a secret ballot (Article 55). An MP's vote has a higher value than an MLA's. Any dispute about the election goes only to the Supreme Court.
 
-The oath is administered by the Chief Justice of India, and in his absence, by the senior-most judge of the Supreme Court.
+## Who can become President?
 
-### Term of Office
+A candidate must be a citizen of India, at least **35 years** old, qualified to be a member of the **Lok Sabha**, and not hold an office of profit.
 
-The President holds office for five years and is eligible for re-election any number of times. He can resign at any time by writing to the Vice-President.
+The President serves five years and can be elected again any number of times. The salary cannot be cut during the term.
 
-### Process of Impeachment
+## Impeachment of the President
 
-The only ground for impeachment is "violation of the Constitution". Impeachment charges can be initiated by either House of Parliament.
+Impeachment means removing the President before the term ends. Article 61 gives one ground only: **violation of the Constitution**.
 
-## Types of Majorities
+1. Either House can start it. At least **one-fourth** of its members sign the charges.
+2. The President gets **14 days' notice**.
+3. That House passes the resolution by **two-thirds of its total membership**.
+4. The other House investigates, and the President may appear and answer.
+5. If the second House also passes it by two-thirds of its total membership, the President is removed.
 
-| Majority | Meaning | Example (Lok Sabha) |
+No President of India has been impeached so far.
+
+## Kinds of majority
+
+| Majority | What is counted | Example in a Lok Sabha of 543 |
 |---|---|---|
-| Simple (Ordinary) Majority | Majority of members present and voting | 543 members, 324 present and voting → 324/2 + 1 = 163 |
-| Absolute Majority | Majority of the total membership of the House | Total 543 (even if only 400 present) → 543/2 + 1 = 272 |
-| Special Majority | Majority of the total membership AND two-thirds of members present and voting | Total 543, 400 present → 272 (absolute) and two-thirds of 400 = 267; both conditions must be met, so the higher figure applies |
-| Special Majority for impeachment | Two-thirds of the total membership of the House | Total 543 → two-thirds of 543 = 362 |
+| Simple | More than half of those present and voting | 324 voting: 163 needed |
+| Absolute | More than half of the total membership | 272 needed, however many attend |
+| Special | More than half of the total membership **and** two-thirds of those present and voting | 400 voting: two-thirds is 267, but 272 is needed |
+| For impeachment | Two-thirds of the total membership | 362 needed |
 
-## Vacancy in the Office of President
+## Powers of the President asked most often
 
-5. otherwise — e.g., when he becomes disqualified or his election is declared void. If the office falls vacant by resignation, removal, death or otherwise, an election must be held within six months.
+- **Executive power of the Union** is vested in the President (Article 53).
+- **Ordinance (Article 123):** the President can make a temporary law when Parliament is not in session. It ends six weeks after Parliament meets again, unless Parliament passes it.
+- **Emergencies:** national (Article 352), President's Rule in a state (Article 356) and financial (Article 360).
+- **Veto on bills:**
 
-### Acting presidents and presidents WHO died in office
+| Veto | What the President does |
+|---|---|
+| Absolute | Refuses assent, so the bill ends |
+| Suspensive | Returns the bill to Parliament once; assent must follow if it is passed again |
+| Pocket | Takes no action and simply keeps the bill |
 
-Acting Presidents: V.V. Giri; Justice M. Hidayatullah (the first Chief Justice of India to act as President); B.D. Jatti. Died in office: Dr. Zakir Hussain; Fakhruddin Ali Ahmed.
+## When the President's office falls vacant
 
-### Remember
+It falls vacant when the term ends, or by resignation, removal, death, or a court declaring the election void. The Vice-President acts as President, and a new President must be elected within **six months**.
 
-Dr. Rajendra Prasad had the longest term as President. Dr. Zakir Hussain was the first Muslim President.
+- Acted as President: V.V. Giri, Justice M. Hidayatullah (then Chief Justice of India) and B.D. Jatti.
+- Died in office: Dr. Zakir Hussain and Fakhruddin Ali Ahmed.
+- Longest in office: Dr. Rajendra Prasad.
 
-## Vice-President
+## Vice-President of India
 
-Holds the second-highest office in the country. The office is modelled on the American Constitution.
+The Vice-President holds the second-highest office. All members of both Houses vote, nominated ones too, but MLAs do not. A candidate must be 35 and qualified to be a member of the **Rajya Sabha**.
 
-### Election
+The Vice-President has two jobs: *ex-officio* Chairman of the Rajya Sabha (Article 64) and acting President when that office is vacant. The first Vice-President was Dr. S. Radhakrishnan.
 
-The manner of election is the same as the President's, with one difference: both elected and nominated members of both Houses of Parliament vote, and only members of Parliament take part (state legislators do not). Disputes are decided only by the Supreme Court. If his election is declared void, acts done before that declaration remain valid.
+**Removal:** only the Rajya Sabha can start it, with 14 days' notice. It needs a majority of all its members at that time, and then the Lok Sabha must agree. The Constitution gives no ground. A vacancy is filled "as soon as possible"; no six-month limit is written.
 
-### Functions
+## President and Vice-President compared
 
-Acts as the ex-officio Chairman of the Rajya Sabha. Acts as President when that office is vacant.
-
-### Oath, Qualifications and Term
-
-Oath: administered by the President or a person appointed by him. Qualifications: citizen of India; completed 35 years of age; qualified for election as a member of the Rajya Sabha; should not hold any office of profit under any public authority.
-
-### Removal
-
-He can be removed by a resolution of the Rajya Sabha passed by an absolute majority (more than 50% of its total members) and agreed to by the Lok Sabha. Such a resolution can be moved only after at least 14 days' advance notice.
-
-### Vacancy
-
-A vacancy occurs on expiry of the five-year term, by resignation, on removal or by death. An election to fill the vacancy must be held within six months.
-
-### Remember
-
-Dr. S. Radhakrishnan was the first Vice-President of India, and also the first Vice-President to act as President.
+| Point | President | Vice-President |
+|---|---|---|
+| Voters | Elected MPs and elected MLAs | Every MP, no MLA |
+| Must be qualified for | Lok Sabha | Rajya Sabha |
+| Removal starts in | Either House | Rajya Sabha only |
+| Majority to remove | Two-thirds of total members, both Houses | Majority of all Rajya Sabha members, then Lok Sabha agrees |
+| Ground | Violation of the Constitution | None given |
 
 ## The Prime Minister
 
-The Prime Minister is the real executive (head of government); the President is the nominal executive (head of state). All government work is done in the President's name, but the President acts only on the Prime Minister's advice, which is binding.
+The President appoints the leader of the majority in the Lok Sabha as Prime Minister. If no party has a majority, the President uses personal judgement and asks the person chosen to prove support in the Lok Sabha.
 
-### Appointment (Article 75)
+The Prime Minister can come from either House. Indira Gandhi, H.D. Deve Gowda, I.K. Gujral and Manmohan Singh did not belong to the Lok Sabha when they first took office.
 
-The leader of the majority party in the Lok Sabha is appointed Prime Minister by the President. He can be a member of either the Lok Sabha or the Rajya Sabha. If no party has a clear majority, the President may use personal discretion to appoint the Prime Minister and ask him to seek a vote of confidence in the Lok Sabha within a month.
+The term is not fixed. In law the Prime Minister holds office during the pleasure of the President; in practice, as long as the Lok Sabha gives its support. V.P. Singh (1990), H.D. Deve Gowda (1997) and Atal Bihari Vajpayee (1999) lost a confidence vote there.
 
-### Term
+## Council of Ministers and Cabinet
 
-The term of the Prime Minister is not fixed. He holds office during the pleasure of the President. the Prime Minister asks the President to dismiss him.
+**Article 74** says there shall be a Council of Ministers, with the Prime Minister at its head, to aid and advise the President. The President may ask it to think again once, but must then follow the advice.
 
-### Facts about Prime Ministers
+- The Council is **collectively responsible to the Lok Sabha**, so it stays or falls together.
+- A person who is not an MP can be a minister for **six months** only.
+- The **91st Amendment, 2003** limits the Council, with the Prime Minister, to **15%** of the Lok Sabha.
 
-Indira Gandhi, H.D. Deve Gowda, I.K. Gujral and Manmohan Singh were members of the Rajya Sabha when they became Prime Minister. Prime Ministers defeated by a vote of no confidence: V.P. Singh (1990), Atal Bihari Vajpayee (1996), H.D. Deve Gowda (1997).
-
-## Council of Ministers
-
-Article 74: There shall be a Council of Ministers with the Prime Minister at its head to aid and advise the President, who shall act in accordance with such advice. The President may ask the Council to reconsider its advice, but must act on the advice given after reconsideration.
-
-### Appointment (Article 75)
-
-The Prime Minister is appointed by the President; other ministers are appointed by the President on the advice of the Prime Minister. Usually ministers are members of Parliament (Lok Sabha or Rajya Sabha). A non-member can also be appointed, but must become a member of either House within six months, otherwise he ceases to be a minister.
-
-### Other Facts
-
-The Council of Ministers is collectively responsible to the Lok Sabha. The total number of ministers, including the Prime Minister, shall not exceed 15% of the total strength of the Lok Sabha — added by the 91st Amendment Act, 2003.
-
-## The Cabinet
-
-The Cabinet is the group of Cabinet Ministers within the Council of Ministers. It is the highest decision-making authority in our politico-administrative system.
-
-### Cabinet Committees
-
-The most powerful is the Political Affairs Committee, often called the "Super-Cabinet".
-
-| Committee | Function | Chaired by |
+| Point | Council of Ministers | Cabinet |
 |---|---|---|
-| Political Affairs Committee | All policy matters relating to domestic and foreign affairs | Prime Minister |
-| Economic Affairs Committee | Directs and coordinates government activities in the economic sphere | Prime Minister |
-| Appointments Committee | Decides all higher-level appointments in the Central Secretariat | Prime Minister |
-| Parliamentary Affairs Committee | Looks after the progress of government business in Parliament | Home Minister |
+| Who is in it | All ministers | Only the senior ministers |
+| Size | Large | Small |
+| Work | Rarely meets as a whole | Meets often and takes the main decisions |
+
+**Cabinet committees** do detailed work. The Prime Minister heads the committees on political affairs (called the "Super-Cabinet"), economic affairs and appointments.
 
 ## Attorney General of India
 
-Article 76 provides for the office of the Attorney General (AG). He is the highest law officer in the country.
+The Attorney General (Article 76) is the highest law officer of the country. The person must be qualified to be a judge of the **Supreme Court**, that is, five years as a High Court judge, ten years as a High Court advocate, or an eminent jurist.
 
-### Qualifications
+The Attorney General advises the government on law and appears for it in court. The office gives the right to speak in both Houses and in any committee of which he or she is a member, **but not to vote**. Private practice is allowed, but not against the government.
 
-must have been a judge of a High Court for five years, or an advocate of a High Court for ten years, or an eminent jurist in the opinion of the President.
+## Asked in real papers
 
-### Functions
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
 
-To advise the Government of India on legal matters referred to him by the President. To perform other duties of a legal character assigned by the President.
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which article vests the executive power of the Union in the President? | Article 53 | Punjab Police Constable 2023 (official) | Article 52 only says there shall be a President |
+| Which article deals with the manner of the President's election? | Article 55 | Punjab Police Constable 2023 (official) | Article 54 names who votes |
+| On what ground can the President be impeached? | Violation of the Constitution | Punjab Police Constable 2023 (official) | "Misbehaviour", an option, applies to judges |
+| How many members must sign the impeachment notice? | One-fourth | Punjab Police Constable 2023 (official) | Two-thirds is needed later, to pass it |
+| What is Article 61 about? | Impeachment of the President | Punjab Police Intelligence and Investigation 2021 (official) | It is the only article with the procedure |
+| Which article allows an ordinance when Parliament is not in session? | Article 123 | Punjab Police Constable 2023 (official) | Article 213 is the Governor's |
+| Which article asks the Council of Ministers to aid and advise the President? | Article 74 | Sub Inspector 2021 (official) | Constable 2023 asks the same |
+| Which article makes the Vice-President Chairman of the Council of States? | Article 64 | Punjab Police Constable 2023 (official) | Article 63 creates the office |
+| Who was never Vice-President: Venkataraman, Zakir Hussain, G.S. Pathak or Fakhruddin Ali Ahmed? | Fakhruddin Ali Ahmed | Punjab Police Constable 2023 (official) | He was President, 1974 to 1977 |
+| What is the Prime Minister's term? | Not fixed; during the President's pleasure | Punjab Police Constable 2023 (official) | Five years is the trap |
+| The Attorney General must be qualified to be a judge of which court? | Supreme Court | Punjab Police Constable 2023 (official) | For the state's Advocate General it is the High Court |
+| Which veto is wrongly matched with "taking no action"? | Suspensive veto | PPSC Naib Tehsildar 2023 (our answer) | Taking no action is the pocket veto |
 
-### Rights
+## Common mistakes
 
-Right of audience in all courts in the territory of India. Right to speak and take part in the proceedings of both Houses of Parliament, their joint sitting and any parliamentary committee of which he is a member, but without the right to vote.
-
-### Restrictions
-
-Should not advise or hold a brief against the Government of India. Should not advise or hold a brief in cases in which he is called upon to advise or appear for the Government of India.
-
-### Remember
-
-The Attorney General is not a full-time counsel for the Government and not a government servant. He is not debarred from private legal practice.
-
-> **Exam tip:** President — oath by CJI, resignation to Vice-President, impeachment needs ⅔ of total membership in each House. Vice-President — oath by President, resignation to President, removal initiated only in Rajya Sabha. Council of Ministers capped at 15% of Lok Sabha (91st Amendment, 2003).
+- **Nominated MPs.** They cannot vote for the President but can vote for the Vice-President.
+- **Two resignations.** The President writes to the Vice-President; the Vice-President writes to the President.
+- **One-fourth, 14 days, two-thirds.** One-fourth sign, 14 days' notice, two-thirds of total members pass.
+- **Attorney General in Parliament.** He or she can speak, but cannot vote.
+- **"The Cabinet and the Council of Ministers are the same."** The Cabinet is the small inner group.
 
 ## Quick revision
 
-- 1. Union Executive: Part V, Articles 52–78.
-- nominated members do not vote.
-- membership in both Houses.
-- 6. Vacancy must be filled within six months.
-- responsible to Lok Sabha.
-- 9. Ministers capped at 15% of Lok Sabha strength (91st Amendment, 2003).
+- Union Executive: Part V, Articles 52–78.
+- President: 35 years, qualified for the Lok Sabha, 5-year term.
+- Impeachment: Article 61, violation of the Constitution, two-thirds of total members in both Houses.
+- Ordinance: Article 123. Aid and advice: Article 74. Appointment of ministers: Article 75.
+- Vice-President: Chairman of the Rajya Sabha; removal starts there.
+- Ministers: at most 15% of the Lok Sabha (91st Amendment, 2003).
+- Attorney General: Article 76, speaks but does not vote.
+
+Practise now: [Indian Polity MCQs](/category-gk-polity). Read before this: [System of Government in India](/material-system-of-government-in-india-notes-english). Next: [Parliament: composition and presiding officers](/material-parliament-composition-and-presiding-officers-notes-english).

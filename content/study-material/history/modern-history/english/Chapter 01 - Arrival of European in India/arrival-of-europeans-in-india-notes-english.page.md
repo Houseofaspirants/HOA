@@ -140,6 +140,23 @@ Europe had made big advances in shipbuilding and navigation. Finding a sea route
 
 > **Exam tip:** the **Battle of Wandiwash** (Third Carnatic War) decided the fate of the French in India. Match each war to its treaty: 1st = Aix-la-Chapelle, 2nd = Pondicherry, 3rd = Paris.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which European trading company followed the "Blue Water Policy" in India? | The Portuguese company | PPSC Cooperative Inspector 2022 (our answer) | Almeida wanted control of the sea before land |
+| Put in order: First Anglo-Sikh War, Second Carnatic War, First Anglo-Mysore War, Battle of St. Thome | St. Thome, Second Carnatic, First Mysore, First Anglo-Sikh | PPSC Naib Tehsildar 2023 (our answer) | 1746, 1749, 1767 and 1845 |
+| Which Charter Act ended the Company's monopoly of the tea trade and of trade with China? | 1833 | Sub Inspector 2023 (official) | The 1813 Act had opened the rest of the India trade |
+
+## Common mistakes
+
+- **Order of arrival and order of leaving.** The Portuguese came first and left last, in 1961.
+- **Almeida or Albuquerque.** Almeida was the first governor and trusted the navy; Albuquerque took Goa and built the empire.
+- **1662 and 1668.** Bombay went to Charles II in the first year and to the Company in the second.
+- **Bedara and Wandiwash.** The Dutch lost to the English at Bedara in 1759; the French lost at Wandiwash in 1760.
+
 ## Quick revision
 
 1. Vasco da Gama reached **Calicut in May 1498**; the **Zamorin** welcomed him.

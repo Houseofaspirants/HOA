@@ -1,0 +1,22 @@
+{
+  "computer-fundamentals-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "What does GIGO mean?",
+        "a": "Garbage in, garbage out. A computer cannot tell that your data is wrong, so wrong input gives wrong output."
+      },
+      {
+        "q": "Is a smartphone a computer?",
+        "a": "Yes. It takes input by touch, processes it with a microprocessor and shows output on the screen, so it counts as a microcomputer."
+      },
+      {
+        "q": "What is the difference between analog and digital computers?",
+        "a": "An analog computer works on quantities that change smoothly, such as speed or temperature. A digital computer works on numbers made of 0 and 1."
+      },
+      {
+        "q": "What are the main limits of a computer?",
+        "a": "It cannot think or feel for itself, it does only what it is told, and it stops without power."
+      }
+    ]
+  }
+}

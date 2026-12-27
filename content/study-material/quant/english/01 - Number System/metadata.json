@@ -1,0 +1,22 @@
+{
+  "maths-number-system-notes-punjabi-english.pdf": {
+    "faq": [
+      {
+        "q": "What is the difference between natural and whole numbers?",
+        "a": "Whole numbers include 0; natural numbers start from 1."
+      },
+      {
+        "q": "Is 0 an even number?",
+        "a": "Yes. Zero divided by 2 leaves no remainder, so it is even."
+      },
+      {
+        "q": "Is every whole number a rational number?",
+        "a": "Yes. Any whole number n can be written as n/1, for example 7 = 7/1."
+      },
+      {
+        "q": "How do I find the unit digit of a large power quickly?",
+        "a": "Divide the power by 4. The remainder tells you which term of the last digit's cycle to take; remainder 0 means the fourth term."
+      }
+    ]
+  }
+}

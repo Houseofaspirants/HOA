@@ -201,6 +201,26 @@ The British entered Lahore on 20 February 1846. The Treaty of Lahore said:
 | 1845–46 | First Anglo-Sikh War; Treaty of Lahore |
 | 1848–49 | Second Anglo-Sikh War; Punjab annexed (March 1849) |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Siraj-ud-daula lost at Plassey because of the treachery of which commander-in-chief? | Mir Jafar | PPSC Cooperative Inspector 2022 (our answer) | Mir Qasim, another option, fought later at Buxar |
+| Which Act set up the Supreme Court at Calcutta? | Regulating Act, 1773 | Sub Inspector 2023 (official) | It came while Warren Hastings governed Bengal |
+| Who introduced the Permanent Settlement? | Cornwallis | Sub Inspector 2021 (official) | It fixed the land revenue of Bengal's zamindars in 1793 |
+| With which ruler did the Company sign the Treaty of Amritsar, 1846? | Raja Gulab Singh | PSSSB Jail Warder 2021 (our answer) | The 1809 treaty of the same name was with Ranjit Singh |
+| Who led the Board of Administration set up after Punjab was annexed? | Henry Montgomery Lawrence | Punjab Police Intelligence and Investigation 2021 (official) | His brother John was a member of the board |
+| Who was the first Chief Commissioner of Punjab? | John Lawrence | Punjab Police Constable 2023 (official) | The board was abolished in 1853 and he took charge |
+
+## Common mistakes
+
+- **Mir Jafar and Mir Kasim.** Mir Jafar helped the English at Plassey; Mir Kasim fought them at Buxar.
+- **Two treaties of Amritsar.** 1809 was with Ranjit Singh, 1846 with Gulab Singh.
+- **Two Lawrence brothers.** Henry headed the board from 1849; John became Chief Commissioner in 1853.
+- **Plassey was not the bigger battle.** Plassey opened the door; Buxar gave the Company the diwani, the right to collect revenue.
+
 ## Quick revision
 
 1. Bengal gave nearly **60%** of British imports from Asia; **Siraj-ud-daula** became Nawab in 1756.

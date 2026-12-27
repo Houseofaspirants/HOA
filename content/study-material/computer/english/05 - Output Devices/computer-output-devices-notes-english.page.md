@@ -121,6 +121,29 @@ A special output device for **high-quality, precise graphics and large drawings*
 | Can be edited | Usually cannot be edited |
 | Example: a PDF on screen | Example: a printed PDF |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which hardware output device gives hard copies of documents? | Printer | Punjab Police Constable 2023 (official) | A projector and a monitor give soft copy |
+| Which is a soft copy output device: printer or monitor? | Only the monitor | Punjab Police Intelligence and Investigation 2021 (official) | You cannot hold what is on the screen |
+| What separates impact printers from non-impact printers? | Ribbon | Punjab Police Head Constable 2021 (official) | Impact printers strike an inked ribbon |
+| Which is correct: dot matrix is impact, inkjet is non-impact? | Both | Punjab Police Intelligence and Investigation 2021 (official) | Inkjet only sprays ink |
+| Which is a character printer: daisy wheel, laser, inkjet or drum? | Daisy wheel | Punjab Police Head Constable 2021 (official) | A drum printer prints a whole line |
+| Which is a line printer: inkjet, chain, dot matrix or laser? | Chain printer | Sub Inspector 2021 (official) | Another shift asked about the drum printer |
+| How is the resolution of a printer measured? | Dots per inch (DPI) | Punjab Police Head Constable 2021 (official) | More dots give a sharper print |
+| Which projector has a tiny mirror for each pixel? | Digital Light Processing (DLP) | Punjab Police Head Constable 2021 (official) | An LCD projector uses liquid crystals |
+| Which monitor shows two colours, one for the background and one for the foreground? | Monochrome monitor | Punjab Police Head Constable 2021 (official) | "Mono" means one: one colour on a plain ground |
+
+## Common mistakes
+
+- **CPS, LPM, PPM.** Characters, lines and pages: character, line and page printers.
+- **Toner and ink.** Laser uses toner powder, inkjet uses liquid ink.
+- **LED monitor is not a new screen type.** It is an LCD lit by LEDs.
+- **Carbon copies.** Only impact printers can make them, because they strike the paper.
+
 ## Quick revision
 
 - Monitor = most common output device, gives **soft copy**.

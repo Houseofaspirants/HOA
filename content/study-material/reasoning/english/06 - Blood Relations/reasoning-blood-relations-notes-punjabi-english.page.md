@@ -119,6 +119,20 @@ P is the daughter of Q; Q is the wife of R → R is P's father → P is R's **da
 4. Reading "only son" without checking whether it refers to the speaker.
 5. Reading coded expressions in the wrong direction.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| K is the son of L; L is married to R; R is the son of P; P is the wife of M; F is the sister of M; D is the father of F. How is D related to R? | Father's father | Punjab Police Constable 2023 (official) | M is R's father, and D is M's father |
+| @ is mother of, + is husband of. In D @ Y + E @ M, how is D related to M? | Father's mother | Punjab Police Constable 2023 (official) | Y is M's father, and D is Y's mother |
+| $ is mother of, − is father of, + is brother of. In D $ H − B + V, how is B related to D? | Son's son | Punjab Police Constable 2023 (official) | H is D's son, and B, a brother, is male |
+| @ is daughter of, + is husband of, − is mother of. In O @ A + K − C, how is K related to O? | Mother | Punjab Police Constable 2023 (official) | A is O's father and K is his wife |
+| A man says to a woman, "His mother is the only daughter of your father." How is the woman related to that person? | Mother | PSSSB Patwari 2016 (key in the paper) | The only daughter of her father is the woman herself |
+| A lady says, "He is the grandson of the elder brother of my father." How is he related to her? | Nephew | PPSC Cooperative Inspector 2022 (our answer) | He is her cousin's son |
+| P is the husband of Q and the father of R; S is the daughter of R. How is Q related to S? | Grandmother | PPSC Draftsman 2022 (our answer) | Q is R's mother |
+
 ## Quick revision
 
 - Draw the tree: generations on separate levels, siblings on one line, couples with a double line.

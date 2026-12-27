@@ -145,6 +145,31 @@ A **writ** is a written order from the Supreme Court or a High Court that gives 
 
 > **Remember:** in *purpose*, the High Court's writ jurisdiction is **wider** than the Supreme Court's, because it also covers "any other purpose". In *territory*, the Supreme Court's is wider.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| How many broad groups of Fundamental Rights does the Constitution have? | 6 | Punjab Police Constable 2023 (official) | It was seven before the right to property went out |
+| Which of these is not a ground of discrimination in Article 15: religion, age, sex or caste? | Age | Punjab Police Constable 2023 (official) | The five grounds are religion, race, caste, sex and place of birth |
+| The right to move freely throughout India is in which article? | Article 19 | Punjab Police Intelligence and Investigation 2021 (official) | Movement is one of its six freedoms |
+| The ban on employing children in factories belongs to which right? | Right against Exploitation | Punjab Police Constable 2023 (official) | It is Article 24 |
+| Articles 29 and 30 deal with which rights? | Cultural and educational rights | Punjab Police Constable 2023 (official) | Both protect minorities |
+| Who called Article 32 the "heart and soul" of the Constitution? | B.R. Ambedkar | Punjab Police Intelligence and Investigation 2021 (official) | Without it the other rights could not be enforced |
+| Which writ makes the arresting authority produce the person in court? | Habeas Corpus | Sub Inspector 2023 (official) | It protects life and liberty; Constable 2023 asked that side |
+| Which writ orders a public officer to do his or her duty? | Mandamus | Punjab Police Constable 2023 (official) | Its meaning is "we command" |
+| What does Quo Warranto mean? | "What is your authority?" | Sub Inspector 2023 (official) | It is used against a person holding a public office wrongly |
+| Which amendment removed the right to property from the Fundamental Rights? | 44th | Sub Inspector 2022 (our answer) | The year, 1978, was given in the question |
+| The 86th Amendment added which article for the right to education? | Article 21A | Sub Inspector 2022 (our answer) | It covers children of 6 to 14 years |
+
+## Common mistakes
+
+- **Article 15 or 16.** Article 15 is about discrimination in general; Article 16 only about public jobs.
+- **Article 17 or 18.** Untouchability is 17, titles are 18.
+- **Article 32 or 226.** The Supreme Court uses 32, the High Courts 226.
+- **42nd or 44th.** The 42nd added duties and Preamble words; the 44th removed the right to property.
+
 ## Quick revision
 
 1. Six Fundamental Rights today; originally seven.

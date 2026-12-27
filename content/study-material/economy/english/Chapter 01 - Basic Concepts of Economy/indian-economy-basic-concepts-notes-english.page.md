@@ -109,6 +109,24 @@ Households are also:
 - It covers all economic dealings between the country's residents (private and public) and the **rest of the world**.
 - Examples: exports, imports, international investment, external debt, current account, capital account and **balance of payments**.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| What does opportunity cost mean? | Loss of an alternative income because of the action you chose | PPSC Junior Auditor 2024 (our answer) | If you farm your own land, the rent you gave up is the cost |
+| What do we call a rise in a country's capacity to produce goods and services? | Growth | Sub Inspector 2023 (official) | Equity and modernisation were the other choices |
+| India's service sector had 53.41% of GVA in 2022-23. What was the figure for Punjab? | 45.91% | Punjab Police Constable 2023 (official) | Farming has a bigger share in Punjab than in India |
+| Small-scale industry was developed to promote which two aims? | Employment and equity | Sub Inspector 2023 (official) | It gives work with little capital |
+
+## Common mistakes
+
+- **Inferior and Giffen goods.** Every Giffen good is inferior, but not every inferior good is Giffen.
+- **Monopoly, monopolistic, oligopoly.** One seller, many sellers with small differences, a few sellers.
+- **Construction is secondary, transport is tertiary.** One makes, the other serves.
+- **Mining.** Some tables put it with industry, but by the nature of the work it is primary.
+
 ## Quick revision
 
 1. An **economic system** plans and allocates resources, services and commodities in a country.

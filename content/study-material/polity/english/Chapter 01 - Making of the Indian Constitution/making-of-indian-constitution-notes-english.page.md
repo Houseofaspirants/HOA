@@ -100,6 +100,27 @@ As Chairman of the Drafting Committee, **Dr. B.R. Ambedkar** is called the **Fat
 
 > **Exam tip:** the most asked facts are: who first gave the idea (**M.N. Roy, 1934**), first meeting (**9 Dec 1946**), adoption (**26 Nov 1949**), commencement (**26 Jan 1950**), constitutional advisor (**B.N. Rau**) and the chairmen of committees.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| The Constituent Assembly was set up under the proposals of which plan? | Cabinet Mission | Punjab Police Intelligence and Investigation 2021 (official) | The same paper asks its year in another shift: 1946 |
+| Who moved the Objectives Resolution in the Constituent Assembly? | Jawaharlal Nehru | Punjab Police Constable 2023 (official) | He moved it on 13 December 1946 |
+| How many members did the Drafting Committee have? | Seven | Sub Inspector 2021 (official) | The chairman is counted in the seven |
+| On which date did Ambedkar formally introduce the Draft Constitution? The paper's false statement said 5 November 1948. | 4 November 1948 | Punjab Police Intelligence and Investigation 2021 (official) | The board marked the 5 November statement as "not true" |
+| Who was the adviser to the Constituent Assembly's Drafting Committee? | B.N. Rau | PSSSB Jail Warder 2021 (our answer) | Ambedkar was the chairman, not the adviser |
+| Sachchidananda Sinha chaired the first meeting. Who was then elected President of the Assembly? | Dr. Rajendra Prasad | Sub Inspector 2022 (our answer) | Sinha was only temporary, as the oldest member |
+| Who chaired the Finance and Staff Committee of the Assembly? | Dr. Rajendra Prasad | Punjab Police Intelligence and Investigation 2022 (our answer) | He also headed the procedure and steering committees |
+
+## Common mistakes
+
+- **Two dates in one story.** Adopted on 26 November 1949, in force from 26 January 1950.
+- **Sinha and Prasad.** Sinha was temporary President for two days; Prasad was the elected one.
+- **President of the Assembly and chairman of drafting.** The first is Prasad, the second Ambedkar.
+- **Flag and anthem.** The flag was adopted in July 1947, the anthem only in January 1950.
+
 ## Quick revision
 
 1. A constitution is a rule book to run a society; the first was made by the USA in 1789.

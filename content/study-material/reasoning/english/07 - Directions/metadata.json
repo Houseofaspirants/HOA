@@ -1,0 +1,22 @@
+{
+  "reasoning-directions-notes-punjabi-english.pdf": {
+    "faq": [
+      {
+        "q": "Does the distance matter when only the facing direction is asked?",
+        "a": "No. Read only the turns and leave the metres."
+      },
+      {
+        "q": "What if the question says \"turned 45°\"?",
+        "a": "Move to the next of the eight directions. From North, 45° to the right is North-East."
+      },
+      {
+        "q": "Which way do I face at sunrise if my shadow is in front of me?",
+        "a": "West. The Sun is behind you in the East."
+      },
+      {
+        "q": "How do I avoid mistakes in long walks?",
+        "a": "Make two lists, North–South and East–West. Write each leg with its sign, then add each list once."
+      }
+    ]
+  }
+}

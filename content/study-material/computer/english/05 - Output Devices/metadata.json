@@ -1,0 +1,22 @@
+{
+  "computer-output-devices-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "Are headphones input or output?",
+        "a": "Output, because they give sound. A headset with a microphone is both."
+      },
+      {
+        "q": "What is a pixel?",
+        "a": "The smallest dot on a screen. A Full HD screen has 1920 × 1080 of them, which is about 20 lakh."
+      },
+      {
+        "q": "Which printer should an office buy, laser or inkjet?",
+        "a": "Laser for many black-and-white pages, as each page costs less. Inkjet for a few colour pages or photos."
+      },
+      {
+        "q": "Is a 3D printer an output device?",
+        "a": "Yes. It builds a solid object layer by layer from a digital design."
+      }
+    ]
+  }
+}

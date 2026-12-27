@@ -1,0 +1,22 @@
+{
+  "national-income-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "Who calculates India's national income?",
+        "a": "The National Statistical Office (NSO), under the Ministry of Statistics and Programme Implementation."
+      },
+      {
+        "q": "Who first estimated India's national income?",
+        "a": "Dadabhai Naoroji, for the year 1867-68. V.K.R.V. Rao made the first scientific estimate, for 1931-32."
+      },
+      {
+        "q": "What is per capita income?",
+        "a": "National income divided by the population. It is an average, so it does not show how income is shared between rich and poor."
+      },
+      {
+        "q": "Is a housewife's work counted in GDP?",
+        "a": "No, because no money is paid for it. The same work done by a paid cook is counted."
+      }
+    ]
+  }
+}

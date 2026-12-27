@@ -113,6 +113,22 @@ Bells that ring at different intervals ring together after the LCM of the interv
 4. Adding instead of subtracting for a fast clock.
 5. Losing a day when the time crosses midnight.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Akash is 17th from the top and 14th from the bottom. How many students are there? | 30 | Punjab Police Constable 2023 (official) | 17 + 14 − 1 |
+| In a row of 80, Radhika is 19th from the left. Find her place from the right. | 62nd | Punjab Police Constable 2023 (official) | 80 − 19 + 1 |
+| In a row of 108, Parul is 21st from the left. Find her place from the right. | 88th | Punjab Police Constable 2023 (official) | 108 − 21 + 1 |
+| Sudeep is 17th from the right, Dileep 6th from the left, and Sudheer, exactly between them, is 10th from the left. How many are in the row? | 30 | Punjab Police Constable 2023 (official) | Sudeep is 14th from the left; 14 + 17 − 1 |
+| Raghav is 5th and Rahul 18th from the right; Rahul is exactly between Raghav and Rashmi, who is 4th from the left. How many? | 34 | Punjab Police Constable 2023 (official) | Rashmi is 31st from the right; 31 + 4 − 1 |
+| 7 December 2007 was a Friday. What day was 9 March 2008? | Sunday | PPSC Cooperative Inspector 2022 (our answer) | 93 days later (leap year); 93 leaves 2 |
+| A watch gains 5 seconds in 3 minutes and is set right at 7 am. When it shows 4:15 pm, what is the true time? | 4 pm | PPSC Cooperative Inspector 2022 (our answer) | It gains 15 minutes in 9 hours |
+| A watch loses 3 seconds in 4 minutes and is right at 8 am. What does it show at 11 pm? | 10:48:45 | PPSC Naib Tehsildar 2022 (our answer) | 900 minutes ÷ 4 × 3 = 675 seconds |
+| What is the angle between the hands at 8:20? | 130° | PPSC Naib Tehsildar 2022 (our answer) | Hour hand 250°, minute hand 120° |
+
 ## Quick revision
 
 - Total = L + R − 1; other-end position = N − L + 1.

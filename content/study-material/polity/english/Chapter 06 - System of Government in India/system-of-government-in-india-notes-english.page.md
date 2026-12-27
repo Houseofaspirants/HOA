@@ -103,6 +103,28 @@ India is a **blend of both**, often called **quasi-federal**. India's form of fe
 | **Executive** | Carries out (implements) the laws made by the legislature |
 | **Judiciary** | Interprets the law, and checks whether laws and actions follow the Constitution; anything against the Constitution is declared invalid |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| How did K.C. Wheare describe Indian federalism? | Quasi-federal | Punjab Police Constable 2023 (official) | Half federal, half unitary |
+| What kind of democracy does India have? | Representative parliamentary democracy | Sub Inspector 2023 (official) | The presidential system was one of the wrong options |
+| On which principle does the presidential form of government work? | Separation of powers | PSSSB Jail Warder 2021 (our answer) | Cooperation of executive and legislature marks the parliamentary form |
+| Who is not a part of the Executive: Council of Ministers, Prime Minister, President or Chief Justice? | Chief Justice | Sub Inspector 2021 (official) | The Chief Justice belongs to the Judiciary |
+| Who can make laws on the subjects of the Concurrent List? | Parliament and the State Legislatures | Punjab Police Constable 2023 (official) | If the two clash, the law of Parliament normally wins |
+| Which system was adopted to decentralise democracy in India? | Panchayati Raj | Punjab Police Constable 2023 (official) | It takes power down to the village |
+| Which feature was taken from the British Constitution: single citizenship, Concurrent List, independent judiciary or election of the President? | Single citizenship | Punjab Police Intelligence and Investigation 2022 (our answer) | The Concurrent List came from Australia |
+| In which year did Nehru suggest the idea of Zonal Councils? | 1956 | Punjab Police Intelligence and Investigation 2021 (official) | They came with the States Reorganisation Act of that year |
+
+## Common mistakes
+
+- **Head of State and Head of Government.** President and Prime Minister; in a state, Governor and Chief Minister.
+- **The word "federation" is not in the Constitution.** Article 1 says "Union of States".
+- **Parliamentary system from Britain, federation from Canada.** Do not swap the two sources.
+- **Single citizenship is a unitary feature.** So is the integrated judiciary.
+
 ## Quick revision
 
 1. **Centre:** President (head of state), Prime Minister (head of government), Parliament.
@@ -116,4 +138,4 @@ India is a **blend of both**, often called **quasi-federal**. India's form of fe
 9. Unitary features include **single citizenship, integrated judiciary, All-India Services**.
 10. Three organs: **Legislature** (makes laws), **Executive** (implements), **Judiciary** (interprets).
 
-Test yourself on this chapter with the [Indian Polity MCQs](/category-gk-polity). Previous: [DPSP and Fundamental Duties](/material-chapter-05-dpsp-and-fundamental-duties). This is the last chapter of Indian Polity; start again from [Making of the Indian Constitution](/material-making-of-indian-constitution-notes-english).
+Test yourself on this chapter with the [Indian Polity MCQs](/category-gk-polity). Previous: [DPSP and Fundamental Duties](/material-chapter-05-dpsp-and-fundamental-duties). Next: [Union Executive](/material-union-executive-notes-english).

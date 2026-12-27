@@ -116,6 +116,23 @@ Identify each sentence as Declarative (D), Interrogative (Q), Imperative (Imp) o
 | 29 | The farmer grows wheat and rice. | D | Gives information |
 | 30 | Which book would you like to borrow? | Q | Asks a question |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Choose the correct sentence: "Stop complaining and get into / above / on with / around your work!" | Stop complaining and get on with your work! | Punjab Police Constable 2023 (official) | An imperative sentence; "get on with" means continue |
+| Change to indirect speech: She said, "Could you bring my book tonight?" | She asked me to bring her book that night. | PSSSB Senior Technical Assistant 2022 (our answer) | It has a question mark but is a request, so "asked … to" |
+| Change to indirect speech: Vipul said, "Alas! How thoughtless I have been!" | Vipul confessed with regret that he had been thoughtless. | PSSSB Panchayat Secretary 2016 (our answer) | An exclamation becomes a statement and the feeling goes into words |
+
+## Common mistakes
+
+- **Every sentence with "How" is a question.** *How clever she is!* has the subject before the verb, so it is exclamatory.
+- **Every sentence with an exclamation mark is exclamatory.** *Stop!* is a command, so it is imperative.
+- **Changing word order in a reported question.** Write *He asked where I lived*, not *He asked where did I live*.
+- **Keeping "tonight" or "today" in reported speech.** They become *that night* and *that day*.
+
 ## Quick revision
 
 1. **Declarative** = statement, ends with a full stop.

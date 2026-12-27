@@ -122,6 +122,28 @@ These identify a person by unique body features: fingerprint, face, retina, iris
 | Touch screen | Touch (also output) |
 | Fingerprint scanner | Biometric |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which keyboard is used in a smartphone: AZERTY, DVORAK, QWERTY or ASDFGH? | QWERTY | Punjab Police Constable 2023 (official) | It is the standard layout |
+| Which device turns your voice into digital form? | Microphone | Punjab Police Constable 2023 (official) | A speaker does the opposite |
+| Which device is used to digitise pictures, maps and drawings? | Digitizer | Punjab Police Intelligence and Investigation 2021 (official) | Head Constable 2021 asks the same |
+| Which device checks objective-type answer sheets? | OMR | Punjab Police Intelligence and Investigation 2021 (official) | Optical Mark Reader: it reads the filled circles |
+| What is the full form of MICR? | Magnetic Ink Character Recognition | Punjab Police Head Constable 2021 (official) | "Reader" and "Input" were the wrong options |
+| Which method is used for cheques in banks? | MICR | Punjab Police Head Constable 2021 (official) | OMR reads marks and OCR reads print |
+| Which device moves the cursor with a lever? | Joystick | Punjab Police Head Constable 2021 (official) | A mouse has buttons and a wheel |
+| Which is not an input device: projector, keyboard, digitizer or point-and-draw device? | Projector | Punjab Police Intelligence and Investigation 2021 (official) | It shows output |
+
+## Common mistakes
+
+- **MICR, OCR and OMR.** Magnetic ink on cheques, printed letters, filled circles.
+- **Scanner is input, printer is output.** One takes paper in, the other gives paper out.
+- **Toggle and modifier keys.** Caps Lock stays on; Shift works only while you hold it.
+- **Touch screen.** It is input and output both, so read the question's wording.
+
 ## Quick revision
 
 - **QWERTY** = most common keyboard; **AZERTY** = French; **DVORAK** = fast typing.

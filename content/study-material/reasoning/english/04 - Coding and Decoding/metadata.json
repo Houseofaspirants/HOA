@@ -1,0 +1,22 @@
+{
+  "reasoning-coding-and-decoding-notes-punjabi-english.pdf": {
+    "faq": [
+      {
+        "q": "How do I start when the code is a number?",
+        "a": "Add the letter positions. Then try the sum × 2, the count of letters, and its square or cube."
+      },
+      {
+        "q": "What if no fixed shift works?",
+        "a": "Check for pairs that have changed places, a reversed word, or one shift for vowels and another for consonants."
+      },
+      {
+        "q": "What is A minus 1?",
+        "a": "Z. The alphabet is a circle here, so A − 1 = Z and A − 2 = Y."
+      },
+      {
+        "q": "Can I solve a sentence code without finding every word?",
+        "a": "Yes. Find only the words common to two sentences and stop when the word asked is left alone."
+      }
+    ]
+  }
+}

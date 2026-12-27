@@ -177,6 +177,22 @@ Middle = 126 ÷ 3 = 42, so the numbers are 40, 42, 44 → **44**.
 4. Forgetting ⌊n/25⌋ when counting trailing zeros.
 5. Putting 0 as the first digit when forming the smallest number.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which digits replace @ and # if 54264@# is divisible by both 8 and 5: (5, 0), (2, 0), (4, 0) or (6, 0)? | 4 and 0 | Sub Inspector 2021 (official) | It must end in 0, and only 440 of 450, 420, 440, 460 divides by 8 |
+| What is the sum of the digits that a perfect square can never have at its units place? | 20 | Sub Inspector 2021 (official) | Squares never end in 2, 3, 7 or 8, and 2 + 3 + 7 + 8 = 20 |
+| A number divided by 483 leaves 19. What does it leave when divided by 23? | 19 | Sub Inspector 2023 (official) | 483 = 23 × 21, and 19 is already less than 23 |
+| What is the largest 4-digit number exactly divisible by 77? | 9933 | Punjab Police Intelligence and Investigation 2021 (official) | 9999 ÷ 77 leaves 66, and 9999 − 66 = 9933 |
+| How many numbers below 500 are divisible by 5 and 7 but not by 3? | 10 | Punjab Police Intelligence and Investigation 2021 (official) | 14 multiples of 35, less 4 multiples of 105 |
+| Which pair is co-prime: (95, 133), (121, 132), (242, 279) or (104, 182)? | (242, 279) | Punjab Police Intelligence and Investigation 2021 (official) | The others share 19, 11 and 26 |
+| How many primes are there between 1 and 100? | 25 | Punjab Police Intelligence and Investigation 2021 (official) | Learn the list; it is asked just like this |
+| What least number must be added to 1056 to make it divisible by 23? | 2 | PPSC Cooperative Inspector 2022 (our answer) | 1056 = 23 × 45 + 21, and 23 − 21 = 2 |
+| How many positive integers up to 100 are divisible by 3 or 5? | 47 | PPSC Naib Tehsildar 2022 (our answer) | 33 + 20 − 6, since multiples of 15 are counted twice |
+
 ## Quick revision
 
 - Natural ⊂ Whole ⊂ Integer ⊂ Rational; √2, π are irrational.

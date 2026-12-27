@@ -136,6 +136,24 @@ Each sentence below shows the correct verb and the reason.
 | 29 | There **are** three mistakes in this paragraph. | Real subject *three mistakes* is plural |
 | 30 | There **is** a mistake in this paragraph. | Real subject *a mistake* is singular |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Find the error: "The rich / is not / always happy / in their lives." | is not | Punjab Police Intelligence and Investigation 2021 (official) | "The rich" means rich people: "are not" |
+| Find the error: "I don't / think / we has / met before." | we has | Punjab Police Intelligence and Investigation 2021 (official) | We have |
+| Find the error: "Either John Milton / or his contemporaries / has written the poem / in this classical way." | has written the poem | Punjab Police Intelligence and Investigation 2021 (official) | The nearer subject "contemporaries" is plural: "have written" |
+| "The garbage truck ____ regularly." (didn't came, doesn't come, doesn't comes, didn't comes) | doesn't come | PSSSB Forest Guard paper (our answer) | After "does" the verb has no -s |
+
+## Common mistakes
+
+- **Doesn't comes.** The -s is already in *does*: write *doesn't come*.
+- **The poor is.** *The poor, the rich, the young* mean a group of people and take *are*.
+- **One of the boy.** After *one of* use a plural noun and a singular verb: *One of the boys is absent.*
+- **Everyone have.** *Everyone, everybody, someone, nobody* are singular: *Everyone has*.
+
 ## Quick revision
 
 1. **Singular subject → singular verb; plural subject → plural verb.**

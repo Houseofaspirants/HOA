@@ -114,6 +114,21 @@ Numbers 3H and 4H, LCM = 12H = 180 → H = 15 → **45 and 60**.
 4. For fractions, using HCF of denominators when the formula needs LCM (and the other way round).
 5. Choosing an option where the HCF does not divide the LCM.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| The HCF of 92 and 510 is 2. What is their LCM? | 23460 | Sub Inspector 2021 (official) | 92 × 510 ÷ 2 |
+| The LCM of two numbers in the ratio 3 : 5 is 60. What is their sum? | 32 | Sub Inspector 2021 (official) | 15H = 60, so H = 4 and the numbers are 12 and 20 |
+| What is the HCF of 2200 and 1450? | 50 | Sub Inspector 2021 (official) | 2200 − 1450 = 750, and the HCF must divide 750 |
+| Two numbers are in the ratio 4 : 5 and their HCF is 8. Find HCF + LCM. | 168 | Punjab Police Intelligence and Investigation 2021 (official) | LCM = 8 × 4 × 5 = 160 |
+| Find the LCM of 4/63, 8/9 and 12/81. | 8/9 | Punjab Police Intelligence and Investigation 2021 (official) | First reduce 12/81 to 4/27; without that you get the wrong option 24/9 |
+| The HCF is 7340 less than the LCM and their sum is 7380. Find the product of the numbers. | 147200 | Punjab Police Intelligence and Investigation 2021 (official) | LCM 7360, HCF 20; product = HCF × LCM |
+| The HCF is 14. Which can never be the LCM: 238, 336, 432 or 392? | 432 | Punjab Police Intelligence and Investigation 2022 (our answer) | The LCM must be a multiple of the HCF |
+| x is the greatest number dividing 53, 101 and 193 with the same remainder; y is the least number divisible by 5, 6, 4 and 3. Find (y + 3x)/x. | 18 | Punjab Police Intelligence and Investigation 2022 (our answer) | x = 4 and y = 60, so 72 ÷ 4 |
+
 ## Quick revision
 
 - Divide / cut / greatest → **HCF**; together / again / least → **LCM**.

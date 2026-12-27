@@ -1,6 +1,24 @@
 {
   "reasoning-analogy-notes-punjabi-english.pdf": {
     "title": "Analogy Notes PDF - ਸਮਾਨਤਾ (Punjabi + English)",
-    "description": "Analogy (ਸਮਾਨਤਾ) reasoning notes in Punjabi and English: rules, short tricks and solved examples for Punjab Police, PSSSB and PPSC exams. PDF."
+    "description": "Analogy (ਸਮਾਨਤਾ) reasoning notes in Punjabi and English: rules, short tricks and solved examples for Punjab Police, PSSSB and PPSC exams. PDF.",
+    "faq": [
+      {
+        "q": "What is the difference between analogy and classification?",
+        "a": "In analogy you find a pair with the same relation. In classification you find the one item that breaks the relation."
+      },
+      {
+        "q": "What if I do not know the meaning of a word in the pair?",
+        "a": "Use the pair you know to make the relation, then strike out options that cannot fit. Often two go at once."
+      },
+      {
+        "q": "Should I read the options first?",
+        "a": "No. Say the relation in one sentence first; the options are made to look alike."
+      },
+      {
+        "q": "Does the order in a pair matter?",
+        "a": "Yes. \"Calf : Cow\" is young to adult, and \"Cow : Calf\" is the reverse."
+      }
+    ]
   }
 }

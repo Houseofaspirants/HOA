@@ -1,0 +1,22 @@
+{
+  "english-grammar-types-of-sentences-notes.pdf": {
+    "faq": [
+      {
+        "q": "What is an assertive sentence?",
+        "a": "Another name for a declarative sentence. It makes a statement and may be positive or negative."
+      },
+      {
+        "q": "Is \"Let us go\" imperative?",
+        "a": "Yes. It gives a suggestion, which counts as an imperative."
+      },
+      {
+        "q": "How do I change an exclamatory sentence into a statement?",
+        "a": "Drop \"What\" or \"How\" and use \"very\" or \"a great\". \"What a fine day!\" becomes \"It is a very fine day.\""
+      },
+      {
+        "q": "What is a question tag?",
+        "a": "A short question at the end of a statement: \"She is ready, isn't she?\" The whole sentence takes a question mark."
+      }
+    ]
+  }
+}

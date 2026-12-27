@@ -1,0 +1,22 @@
+{
+  "evolution-of-computers-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "What is the difference between the Difference Engine and the Analytical Engine?",
+        "a": "Both were designed by Charles Babbage. The Difference Engine, from 1822, was only to prepare number tables. The Analytical Engine was meant for any calculation."
+      },
+      {
+        "q": "Was the Analytical Engine ever built?",
+        "a": "Not in Babbage's lifetime. He had too little money, and the parts were very hard to make at that time."
+      },
+      {
+        "q": "Why is the stored-program idea so important?",
+        "a": "Earlier machines had to be rewired for each new job. With the program kept in memory, one machine can do any job."
+      },
+      {
+        "q": "What was the first computer used in India?",
+        "a": "An HEC-2M machine, set up at the Indian Statistical Institute in Calcutta in 1955."
+      }
+    ]
+  }
+}

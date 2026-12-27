@@ -98,6 +98,23 @@ For each sentence: complete subject (CS), simple subject (SS), complete predicat
 
 The PDF below also gives the Punjabi meaning of every practice sentence and its four parts.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Find the error: "The quality / of the apples / that he was selling / were not good." | were not good | Punjab Police Intelligence and Investigation 2021 (official) | The simple subject is "quality", so "was" |
+| Find the error: "The real problem / India would facing / is corruption / in its public sector." | India would facing | Punjab Police Intelligence and Investigation 2021 (official) | A helping verb and main verb must match: "is facing" |
+| Find the error: "This box / is too heavy / to be lift / by one person." | to be lift | Punjab Police Intelligence and Investigation 2021 (official) | After "to be" use the third form: "lifted" |
+
+## Common mistakes
+
+- **Taking the noun nearest the verb as the simple subject.** In *The colour of the walls is white*, it is *colour*.
+- **Leaving out the helping verb.** In *has been working*, all three words are the simple predicate.
+- **Counting "not" or an adverb as part of the verb.** In *has not come*, the simple predicate is *has come*.
+- **Cutting the complete subject short.** *The girl who won the prize* is one complete subject.
+
 ## Quick revision
 
 1. **Complete subject** = the main subject + words that describe or identify it.

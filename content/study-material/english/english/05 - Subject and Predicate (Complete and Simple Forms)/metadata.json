@@ -1,0 +1,22 @@
+{
+  "english-grammar-subject-predicate-complete-simple-forms-notes.pdf": {
+    "faq": [
+      {
+        "q": "What is the difference between a simple subject and a complete subject?",
+        "a": "The simple subject is the one main noun. The complete subject is that noun with all the words that describe it."
+      },
+      {
+        "q": "Can the simple and the complete subject be the same?",
+        "a": "Yes. In \"Simran sings\", both are \"Simran\"."
+      },
+      {
+        "q": "Can a sentence have two simple subjects?",
+        "a": "Yes. In \"Aman and Ravi study\", the simple subjects are Aman and Ravi. This is called a compound subject."
+      },
+      {
+        "q": "Why should I learn this for the exam?",
+        "a": "Error questions hide the main noun behind a phrase. Once you find the simple subject, the right verb is clear."
+      }
+    ]
+  }
+}

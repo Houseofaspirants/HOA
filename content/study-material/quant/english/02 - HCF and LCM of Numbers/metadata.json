@@ -1,0 +1,23 @@
+{
+  "maths-hcf-and-lcm-notes-punjabi-english.pdf": {
+    "title": "Chapter 2: HCF and LCM of Numbers (Punjabi + English)",
+    "faq": [
+      {
+        "q": "Can the HCF of two numbers be bigger than the smaller number?",
+        "a": "No. The HCF divides both numbers, so at most it equals the smaller one."
+      },
+      {
+        "q": "What is the LCM of two prime numbers?",
+        "a": "Their product. For 13 and 17 it is 221, and their HCF is 1."
+      },
+      {
+        "q": "When are the HCF and LCM equal?",
+        "a": "Only when the numbers themselves are equal."
+      },
+      {
+        "q": "How do I know whether a word problem needs HCF or LCM?",
+        "a": "If something is cut or shared into the largest equal parts, use HCF. If things meet or repeat together, use LCM."
+      }
+    ]
+  }
+}

@@ -1,149 +1,134 @@
-## Secondary memory (Auxiliary storage)
+## Chapter at a glance
 
-Secondary Memory refers to storage devices that store data permanently. These devices may be built into the computer or connected externally. Unlike Primary Memory (RAM), Secondary Memory retains data even when the power is switched off.
+Secondary memory is storage that keeps data after the power is off. It is also called auxiliary, external or permanent storage. Hard disks, SSDs, pen drives, memory cards, CDs, DVDs and magnetic tapes all belong to it. The CPU cannot work on it directly: data is first copied to RAM.
 
-### Features of Secondary Memory
+| Device | How it stores data | Access | Best use |
+|---|---|---|---|
+| Hard disk (HDD) | Magnetic platters | Direct | Large, cheap storage |
+| SSD | Flash memory chips | Direct | Fast laptops and phones |
+| Pen drive, memory card | Flash memory chips | Direct | Carrying files |
+| CD, DVD, Blu-ray | Laser light on an optical disc | Direct | Films, music, old software |
+| Magnetic tape | Magnetic coating on a ribbon | **Sequential** | Backup |
+| Floppy disk | Magnetic coating on a thin disc | Direct | Out of use now |
 
-Non-Volatile Memory, Large Storage Capacity, Permanent Data Storage, Lower Cost Per GB, Slower than Primary Memory, CPU Cannot Access Directly, Important Exam Point. The CPU cannot directly access secondary memory. Data must first be transferred to RAM and then processed by the CPU.
+## Primary vs secondary memory
+
+| Point | Primary memory | Secondary memory |
+|---|---|---|
+| Example | RAM, ROM, cache | Hard disk, SSD, pen drive |
+| Power off | RAM and cache lose data | Data stays (non-volatile) |
+| Speed | Faster | Slower |
+| Size | Small, in GB | Large, up to many TB |
+| Cost per GB | High | Low |
+| CPU access | Direct | Only through RAM |
+
+Think of a study table and a cupboard. The table (RAM) is quick to reach but small. The cupboard (hard disk) holds everything, but you must bring a book to the table to read it.
 
 ## Hard disk drive (HDD)
 
-Hard Disk Drive (HDD) is a magnetic storage device used to store large amounts of data permanently.
+A hard disk stores data on spinning magnetic plates called **platters**. A small arm carries the **read/write head** over them. The first one was the **IBM Model 350 Disk File** of 1956.
 
-### Structure of hard disk
+- **Track:** a circular path on the surface of a platter.
+- **Sector:** a small part of a track.
+- **Cylinder:** tracks of the same radius on all the platters, taken together.
+- **Formatting:** dividing the disk into tracks and sectors so that the operating system can keep files on it.
 
-A hard disk consists of several circular magnetic plates called Platters. Data is stored on both sides of platters.
+| Term | Meaning |
+|---|---|
+| Seek time | Time for the head to reach the right **track** |
+| Rotational latency | Time for the right **sector** to turn under the head |
+| Data transfer time | Time to move the data from the disk to memory |
 
-### Track
+Two interfaces matter: **SATA** is common in home computers, and **SCSI** or SAS is used in servers. The old way to locate data was **CHS** (cylinder, head, sector). Today's systems use **LBA** (logical block addressing), which simply numbers the blocks.
 
-Circular paths on the disk surface where data is stored.
+## SSD vs HDD
 
-### Sector
+An SSD (solid state drive) uses **flash memory** and has no moving part.
 
-Small subdivision of a track.
-
-### Cylinder
-
-Tracks having the same radius on all platters together form a Cylinder.
-
-### Formatting
-
-The process of dividing a disk into tracks and sectors is called Formatting. Formatting helps the operating system locate and manage files efficiently.
-
-### Hard disk performance terms
-
-- **Seek Time:** Time taken by the read/write head to reach the required track.
-- **Rotational Latency:** Time taken by the disk to rotate the required sector under the read/write head.
-- **Data Transfer Time:** Time taken to transfer data from the disk to memory.
-
-### Hard disk interfaces
-
-Most commonly used interface. Used in servers and high-performance systems.
-
-### Hard disk addressing
-
-Addressing refers to locating data on a disk. Also known as Disk Geometry. Modern method used by operating systems. LBA has largely replaced CHS addressing.
-
-## SSD (Solid state drive)
-
-It is a non-volatile storage device that uses Flash Memory instead of magnetic platters.
-
-### Advantages of SSD
-
-Faster than HDD, No Moving Parts, Silent Operation, Lower Power Consumption, More Reliable, Shock Resistant, Important Exam Point. SSD is significantly faster than HDD because it has no moving mechanical parts.
-
-### HDD vs SSD
-
-| Feature | HDD | SSD |
+| Point | HDD | SSD |
 |---|---|---|
-| Technology | Magnetic | Flash Memory |
-| Speed | Slower | Faster |
-| Moving Parts | Yes | No |
-| Noise | Present | Silent |
-| Power Usage | Higher | Lower |
-| Cost | Cheaper | Costlier |
+| Technology | Magnetic platters | Flash memory |
+| Moving parts | Yes | No |
+| Speed | Slower | Much faster |
+| Noise | Some | Silent |
+| Power use | Higher | Lower |
+| If it falls | Easily damaged | Safer |
+| Price per GB | Cheaper | Costlier |
+
+> **Memory trick:** **S**SD: **s**ilent, **s**peedy, **s**till. An HDD has a **h**ead that moves.
+
+## Flash memory: pen drive and memory card
+
+Flash memory is a non-volatile chip that can be erased and written again. It is used in pen drives, SSDs, SD cards, phones and cameras.
+
+- **Pen drive:** its other name is USB flash drive. You plug it in and it works; this is called *plug and play*.
+- **Memory card:** comes as standard SD, miniSD and microSD.
+
+## Optical discs: CD, DVD and Blu-ray
+
+A laser reads tiny marks on an optical disc.
+
+| Disc | Year | Usual capacity | Laser |
+|---|---|---|---|
+| CD (Compact Disc) | 1982 | About 700 MB | Infrared |
+| DVD (Digital Versatile Disc) | 1995 | 4.7 GB on one layer | Red |
+| Blu-ray (BD) | 2006 | 25 GB on one layer | Blue-violet |
+
+**WORM** means *write once, read many*: a disc you can write only one time, such as a CD-R.
 
 ## Magnetic tape
 
-The concept was developed by Fritz Pfleumer in 1928 in Germany. Tape is made up of a plastic ribbon, usually half an inch or a quarter inch wide and 50 to 2400 feet long. The surface of the tape is coated with iron oxide or chromium dioxide. It records data by magnetization, can store and erase data, and can read the data several times.
+Magnetic tape is a long plastic ribbon with a magnetic coating. **Fritz Pfleumer** developed it in **Germany** in 1928. To reach a file in the middle, the tape must pass over everything before it. That is **sequential access**, so it is slow, but it is cheap and holds a lot. Large offices still use it for backup.
 
-### Features of magnetic tape
+- Older computer tape has nine tracks: eight for data and one for the **parity bit**, which helps find errors.
+- The gap between two blocks of data is the **inter-block gap (IBG)**.
+- Capacity of a tape = recording density × length of the tape.
 
-Sequential Access, Low Cost, Large Capacity, Used for Backup, Non-Volatile.
+## Ways to reach data in memory
 
-### Structure of magnetic tape
+| Method | How it works | Example |
+|---|---|---|
+| Sequential | One after another, from the start | Magnetic tape |
+| Random | Straight to any address, in equal time | RAM |
+| Direct | Straight to the area, then a short search | Hard disk, CD |
+| Associative | By the content, not the address | Cache memory |
 
-Data in magnetic tape is recorded serially and has no addressing of storage. There are parallel tracks on the tape called tracks, and the number of parallel tracks present on the tape is where data is stored. Modern magnetic tape has nine tracks and uses an 8-bit EBCDIC code format. In magnetic tape, data is called records. The character bit is stored as a pattern of magnetic spots across the width of the tape, and the magnetic spots are recorded on 8 tracks. An extra bit called a parity bit is stored on the 9th track, called the parity track. Data on the tape is stored in groups called data blocks, each data block has a gap between them called an inter-block gap (IBG). A vertical column in the tape is called a frame.
+## Virtual memory
 
-### Important exam fact
+Virtual memory is a part of the hard disk or SSD used as if it were RAM. When RAM is full, the operating system moves data you are not using to the disk. More programs can stay open, but the computer becomes slower.
 
-Magnetic Tape uses Sequential Access only.
+## Asked in real papers
 
-## PEN drive
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
 
-Pen Drive is a portable flash memory device.
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which is secondary memory: cache, hard disk drive, registers or RAM? | Hard disk drive | Punjab Police Constable 2023 (official) | The other three lose data without power |
+| Which statement about a USB flash drive is wrong? | "It is a volatile device" | Punjab Police Constable 2023 (official) | Flash memory keeps its data |
+| What kind of storage device is magnetic tape? | Sequential access | Head Constable 2021 (official) | It is read from the start onwards |
+| In which country was magnetic tape developed? | Germany | Head Constable 2021 (official) | Fritz Pfleumer, 1928 |
+| Which was the first hard disk drive? | IBM Model 350 Disk File | Head Constable 2021 (official) | It came in 1956 |
+| How is the storage capacity of a magnetic tape found? | Recording density × length | Punjab Police Intelligence and Investigation 2021 (official) | More data on each inch and more inches |
+| Which holds 1.44 MB in a thin plastic jacket: pen drive, floppy, CD or DVD? | Floppy disk | Punjab Police Intelligence and Investigation 2021 (official) | A CD holds about 700 MB |
+| Is an optical disk drive secondary memory, or is cache? | Only the optical disk drive | Head Constable 2021 (official) | Cache is a primary memory |
+| Which is not a part of a USB flash drive: flash chip, spindle motor, crystal oscillator or USB plug? | Drive spindle motor | Head Constable 2021 (official) | A pen drive has nothing that turns |
 
-**Features:** Plug and Play, Portable, Reusable, Non-Volatile, USB Interface, Common Capacity, 2 GB to 1 TB and above.
+## Common mistakes
 
-## Memory card (SD card)
-
-**Types:** Standard SD, Mini SD, Micro SD.
-
-## CD (Compact disc)
-
-Developed by Philips and Sony in 1982.
-
-## DVD (Digital versatile disc)
-
-DVD stores much more data than a CD. DVD was co-developed by Sony, Panasonic, Philips, and Toshiba in 1995.
-
-### Blu-ray disc (BD)
-
-Uses Blue Laser Technology. Blu-ray capacity is much larger than 2.5 GB. Used for very high-capacity storage.
-
-## Flash memory
-
-Flash Memory is a non-volatile semiconductor memory. Data remains stored even after power is switched off.
-
-### Uses of flash memory
-
-SSD, Pen Drive, Memory Cards, Smartphones, Digital Cameras, Set Top Boxes.
-
-**Advantages:** Fast Access, Reliable, Portable, Low Power Consumption.
-
-### Virtual memory
-
-Virtual Memory is a technique that uses part of the hard disk/SSD as temporary RAM. When RAM becomes full, the operating system moves less-used data from RAM to storage. Virtual Memory increases apparent memory but is slower than RAM.
-
-## Memory access methods
-
-1. Read: Fetching data or instructions from memory. 2. Write : Storing data or results into memory.
-
-### Sequential access
-
-Data is accessed in linear sequential manner order.
-
-### Random access
-
-Any memory location can be accessed directly.
-
-### Direct access
-
-Combination of sequential and random access.
-
-**Examples:** Hard Disk, Optical Disk, Flash Drive.
-
-### Associative access
-
-Data is accessed by content rather than address.
+- **"ROM is secondary memory because it is permanent."** ROM is primary memory. Non-volatile does not mean secondary.
+- **Seek time and latency.** Seek is for the track, latency is for the sector.
+- **Track, sector, cylinder.** A sector is a part of a track; a cylinder is many tracks.
+- **SSD and hard disk.** An SSD has no disk inside, in spite of the word "drive".
+- **Virtual memory is not extra RAM.** It is space on the disk.
 
 ## Quick revision
 
-- Secondary Memory is non-volatile.
-- HDD is magnetic storage.
-- SSD uses flash memory.
-- HDD contains tracks and sectors.
-- Cylinder = Tracks of same radius.
-- Formatting divides disk into tracks and sectors.
-- Magnetic Tape uses sequential access.
-- Pen Drive uses flash memory.
+- Secondary memory: non-volatile, large, cheap, slower, reached through RAM.
+- HDD: magnetic platters, tracks, sectors, cylinders.
+- SSD, pen drive and SD card: flash memory.
+- CD about 700 MB, DVD 4.7 GB, Blu-ray 25 GB.
+- Magnetic tape: Germany, sequential access, backup.
+- Cache uses associative access.
+- Virtual memory: part of the disk used like RAM.
+
+Practise now: [Secondary Memory MCQs](/category-computer-09b-secondary-memory). Read before this: [Primary Memory: RAM and ROM](/material-computer-primary-memory-notes-english). Next: [Programming Language](/material-computer-programming-language-notes-english).

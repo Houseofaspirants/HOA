@@ -1,0 +1,22 @@
+{
+  "computer-system-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "Why does a computer show the wrong date again and again?",
+        "a": "The CMOS battery on the motherboard is usually weak. A new coin cell, mostly CR2032, solves it."
+      },
+      {
+        "q": "What is a bus in a computer?",
+        "a": "A set of lines that carries signals between the parts. The data bus carries data, the address bus addresses, and the control bus commands."
+      },
+      {
+        "q": "What is firmware?",
+        "a": "Software stored in a chip of the device itself. BIOS is the best example: it starts the computer before the operating system loads."
+      },
+      {
+        "q": "Which port charges most new phones?",
+        "a": "USB Type-C. Its plug goes in either way up, and it carries power, data and even video."
+      }
+    ]
+  }
+}

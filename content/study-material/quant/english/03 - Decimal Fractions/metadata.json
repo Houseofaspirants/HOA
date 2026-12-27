@@ -1,0 +1,22 @@
+{
+  "maths-decimal-fractions-notes-punjabi-english.pdf": {
+    "faq": [
+      {
+        "q": "What is 0.999… as a fraction?",
+        "a": "It is exactly 1, because 9/9 = 1."
+      },
+      {
+        "q": "Which fractions never give a terminating decimal?",
+        "a": "Those whose denominator, in lowest terms, has a prime factor other than 2 and 5, such as 1/3, 1/6 or 1/7."
+      },
+      {
+        "q": "How many decimal places should I find when I compare fractions?",
+        "a": "Usually two or three. Go further only when two values are equal up to that place."
+      },
+      {
+        "q": "Is 0.5 the same as 0.50?",
+        "a": "Yes in value. The extra zero only shows that the hundredths place was measured too."
+      }
+    ]
+  }
+}

@@ -1,5 +1,23 @@
 {
   "east-india-company-expansion-notes-english.pdf": {
-    "title": "Expansion of English East India Company - Full PDF (English)"
+    "title": "Expansion of English East India Company - Full PDF (English)",
+    "faq": [
+      {
+        "q": "Why is the Battle of Buxar more important than Plassey?",
+        "a": "At Plassey a plot decided the result. At Buxar the Company beat the armies of three rulers in open battle and then got the diwani of Bengal, Bihar and Orissa in 1765."
+      },
+      {
+        "q": "What was the Dual Government in simple words?",
+        "a": "The Company collected the money and the Nawab was left with the duty of running the province. Power and responsibility were split, and the people suffered."
+      },
+      {
+        "q": "Which was the last big Indian state taken by the Company in war?",
+        "a": "Punjab, in March 1849, after the Second Anglo-Sikh War. Awadh, taken in 1856, was annexed without a war."
+      },
+      {
+        "q": "How many Anglo-Mysore and Anglo-Maratha wars were there?",
+        "a": "Four Anglo-Mysore wars between 1767 and 1799, and three Anglo-Maratha wars between 1775 and 1819."
+      }
+    ]
   }
 }

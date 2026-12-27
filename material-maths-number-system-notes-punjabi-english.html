@@ -132,6 +132,44 @@
           "item": "https://houseofaspirants.in/material-maths-number-system-notes-punjabi-english"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://houseofaspirants.in/material-maths-number-system-notes-punjabi-english#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between natural and whole numbers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Whole numbers include 0; natural numbers start from 1."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is 0 an even number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Zero divided by 2 leaves no remainder, so it is even."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is every whole number a rational number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Any whole number n can be written as n/1, for example 7 = 7/1."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I find the unit digit of a large power quickly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Divide the power by 4. The remainder tells you which term of the last digit's cycle to take; remainder 0 means the fourth term."
+          }
+        }
+      ]
     }
     ]
   }
@@ -177,7 +215,7 @@
 
     <section class="section" style="padding-top:0" id="read">
       <div class="container doc-layout">
-        <aside class="doc-toc" aria-label="Table of contents"><h2>In this page</h2><ol><li><a href="#chapter-at-a-glance">Chapter at a glance</a></li><li><a href="#types-of-numbers">Types of numbers · ਸੰਖਿਆਵਾਂ ਦੀਆਂ ਕਿਸਮਾਂ</a></li><li><a href="#face-value-and-place-value">Face value and place value · ਅੰਕ ਦਾ ਮੁੱਲ</a></li><li><a href="#divisibility-rules">Divisibility rules · ਭਾਗਯੋਗਤਾ ਦੇ ਨਿਯਮ</a></li><li><a href="#factors">Factors · ਗੁਣਨਖੰਡ</a></li><li><a href="#unit-digit-of-powers">Unit digit of powers · ਇਕਾਈ ਅੰਕ</a></li><li><a href="#remainders">Remainders · ਬਾਕੀ</a></li><li><a href="#useful-sums">Useful sums · ਜੋੜ ਦੇ ਫ਼ਾਰਮੂਲੇ</a></li><li><a href="#trailing-zeros-in-n">Trailing zeros in n! · ਅੰਤ ਵਾਲੀਆਂ ਸਿਫ਼ਰਾਂ</a></li><li><a href="#fast-identities">Fast identities · ਫ਼ਾਰਮੂਲੇ</a></li><li><a href="#worked-examples">Worked examples</a></li><li><a href="#common-traps">Common traps</a></li><li><a href="#quick-revision">Quick revision</a></li><li><a href="#full-notes-as-pdf">Full notes as PDF</a></li></ol><p class="toc-meta">≈ 67 min to finish</p></aside>
+        <aside class="doc-toc" aria-label="Table of contents"><h2>In this page</h2><ol><li><a href="#chapter-at-a-glance">Chapter at a glance</a></li><li><a href="#types-of-numbers">Types of numbers · ਸੰਖਿਆਵਾਂ ਦੀਆਂ ਕਿਸਮਾਂ</a></li><li><a href="#face-value-and-place-value">Face value and place value · ਅੰਕ ਦਾ ਮੁੱਲ</a></li><li><a href="#divisibility-rules">Divisibility rules · ਭਾਗਯੋਗਤਾ ਦੇ ਨਿਯਮ</a></li><li><a href="#factors">Factors · ਗੁਣਨਖੰਡ</a></li><li><a href="#unit-digit-of-powers">Unit digit of powers · ਇਕਾਈ ਅੰਕ</a></li><li><a href="#remainders">Remainders · ਬਾਕੀ</a></li><li><a href="#useful-sums">Useful sums · ਜੋੜ ਦੇ ਫ਼ਾਰਮੂਲੇ</a></li><li><a href="#trailing-zeros-in-n">Trailing zeros in n! · ਅੰਤ ਵਾਲੀਆਂ ਸਿਫ਼ਰਾਂ</a></li><li><a href="#fast-identities">Fast identities · ਫ਼ਾਰਮੂਲੇ</a></li><li><a href="#worked-examples">Worked examples</a></li><li><a href="#common-traps">Common traps</a></li><li><a href="#asked-in-real-papers">Asked in real papers</a></li><li><a href="#quick-revision">Quick revision</a></li><li><a href="#full-notes-as-pdf">Full notes as PDF</a></li></ol><p class="toc-meta">≈ 67 min to finish</p></aside>
         <article class="doc-body prose">
 <h2 id="chapter-at-a-glance">Chapter at a glance</h2>
 <p>Number System is the base of the whole Quant paper. Almost every other chapter (HCF–LCM, simplification, averages, problems on numbers) uses the ideas below: types of numbers, divisibility, factors, unit digits and remainders.</p>
@@ -229,6 +267,9 @@
 <p><strong>5. Unit digit of a sum.</strong> Unit digit of 2^41 + 3^42. 41 ÷ 4 leaves 1 → 2; 42 ÷ 4 leaves 2 → 9. Sum 2 + 9 = 11 → <strong>1</strong>.</p>
 <h2 id="common-traps">Common traps</h2>
 <ol><li>Counting 1 as a prime number.</li><li>Using 2 and 6 (not co-prime) to test divisibility by 12.</li><li>Taking remainder 0 in the unit-digit cycle as the 1st term instead of the 4th.</li><li>Forgetting ⌊n/25⌋ when counting trailing zeros.</li><li>Putting 0 as the first digit when forming the smallest number.</li></ol>
+<h2 id="asked-in-real-papers">Asked in real papers</h2>
+<p>These questions come from papers kept on this site. &quot;Official&quot; marks the recruitment board&#x27;s own answer. Where the paper itself shows no answer, the answer is ours.</p>
+<div class="md-table"><table><thead><tr><th>Question, in short</th><th>Answer</th><th>Paper</th><th>Why</th></tr></thead><tbody><tr><td>Which digits replace @ and # if 54264@# is divisible by both 8 and 5: (5, 0), (2, 0), (4, 0) or (6, 0)?</td><td>4 and 0</td><td>Sub Inspector 2021 (official)</td><td>It must end in 0, and only 440 of 450, 420, 440, 460 divides by 8</td></tr><tr><td>What is the sum of the digits that a perfect square can never have at its units place?</td><td>20</td><td>Sub Inspector 2021 (official)</td><td>Squares never end in 2, 3, 7 or 8, and 2 + 3 + 7 + 8 = 20</td></tr><tr><td>A number divided by 483 leaves 19. What does it leave when divided by 23?</td><td>19</td><td>Sub Inspector 2023 (official)</td><td>483 = 23 × 21, and 19 is already less than 23</td></tr><tr><td>What is the largest 4-digit number exactly divisible by 77?</td><td>9933</td><td>Punjab Police Intelligence and Investigation 2021 (official)</td><td>9999 ÷ 77 leaves 66, and 9999 − 66 = 9933</td></tr><tr><td>How many numbers below 500 are divisible by 5 and 7 but not by 3?</td><td>10</td><td>Punjab Police Intelligence and Investigation 2021 (official)</td><td>14 multiples of 35, less 4 multiples of 105</td></tr><tr><td>Which pair is co-prime: (95, 133), (121, 132), (242, 279) or (104, 182)?</td><td>(242, 279)</td><td>Punjab Police Intelligence and Investigation 2021 (official)</td><td>The others share 19, 11 and 26</td></tr><tr><td>How many primes are there between 1 and 100?</td><td>25</td><td>Punjab Police Intelligence and Investigation 2021 (official)</td><td>Learn the list; it is asked just like this</td></tr><tr><td>What least number must be added to 1056 to make it divisible by 23?</td><td>2</td><td>PPSC Cooperative Inspector 2022 (our answer)</td><td>1056 = 23 × 45 + 21, and 23 − 21 = 2</td></tr><tr><td>How many positive integers up to 100 are divisible by 3 or 5?</td><td>47</td><td>PPSC Naib Tehsildar 2022 (our answer)</td><td>33 + 20 − 6, since multiples of 15 are counted twice</td></tr></tbody></table></div>
 <h2 id="quick-revision">Quick revision</h2>
 <ul><li>Natural ⊂ Whole ⊂ Integer ⊂ Rational; √2, π are irrational.</li><li>1 is neither prime nor composite; 2 is the only even prime; 25 primes below 100.</li><li>Number of factors of a^p b^q = (p+1)(q+1); perfect squares have an odd count.</li><li>Unit-digit cycles: 2, 3, 7, 8 repeat every 4; 4 and 9 every 2; 0, 1, 5, 6 never change.</li><li>Sum 1 to n = n(n+1)/2; first n odd = n²; trailing zeros = count of 5s.</li></ul>
 <p>Test yourself on this chapter with the <a href="/category-quant-01-number-system">Number System MCQs</a>. Next: <a href="/material-maths-hcf-and-lcm-notes-punjabi-english">HCF and LCM</a>.</p>
@@ -240,6 +281,14 @@
       </div>
     </section>
 <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal"><div>
+          <span class="eyebrow">Straight answers</span>
+          <h2>Frequently asked questions</h2>
+        </div></div>
+        <div class="faq-list"><div class="faq-item"><h3>What is the difference between natural and whole numbers?</h3><p>Whole numbers include 0; natural numbers start from 1.</p></div><div class="faq-item"><h3>Is 0 an even number?</h3><p>Yes. Zero divided by 2 leaves no remainder, so it is even.</p></div><div class="faq-item"><h3>Is every whole number a rational number?</h3><p>Yes. Any whole number n can be written as n/1, for example 7 = 7/1.</p></div><div class="faq-item"><h3>How do I find the unit digit of a large power quickly?</h3><p>Divide the power by 4. The remainder tells you which term of the last digit&#x27;s cycle to take; remainder 0 means the fourth term.</p></div></div>
+      </div>
+    </section><section class="section" style="padding-top:0">
       <div class="container">
         <div class="section-head reveal"><div>
           <span class="eyebrow">Recommended</span>

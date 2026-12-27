@@ -1,0 +1,22 @@
+{
+  "maths-simplification-notes-punjabi-english.pdf": {
+    "faq": [
+      {
+        "q": "What is the difference between \"of\" and ×?",
+        "a": "Both multiply, but \"of\" is done before division. So 24 ÷ 4 of 2 = 3, while 24 ÷ 4 × 2 = 12."
+      },
+      {
+        "q": "Is BODMAS the same as PEMDAS?",
+        "a": "Yes. \"Orders\" and \"Exponents\" both mean powers, and the order of work is the same."
+      },
+      {
+        "q": "Is division always done before multiplication?",
+        "a": "No. The two are equal in rank, so take whichever comes first from the left."
+      },
+      {
+        "q": "How can I save time in long sums?",
+        "a": "Look at the options first. If their last digits differ, find only the last digit of the answer."
+      }
+    ]
+  }
+}

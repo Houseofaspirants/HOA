@@ -102,6 +102,29 @@ Two dates exams ask: **1981**, IBM launched the **IBM PC**; **1984**, Apple laun
 | Jack Kilby | Integrated Circuit (IC) |
 | Alan Turing | Father of Computer Science |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which generation used magnetic drums for storage? | First | Punjab Police Head Constable 2021 (official) | Its input came by punched cards and paper tape |
+| Which generation moved from binary machine language to assembly language? | Second | Punjab Police Head Constable 2021 (official) | The same generation brought transistors |
+| Which generation could run several applications at one time? | Third | Punjab Police Head Constable 2021 (official) | An operating system watched over the memory |
+| What was the period of the third generation? | 1965–1971 | Punjab Police Head Constable 2021 (official) | The wrong options all began with 1964 |
+| Which is a third-generation computer: STAR 1000, TDC-316, Apple Macintosh or CRAY-1? | TDC-316 | Punjab Police Head Constable 2021 (official) | The other three are later machines |
+| Which is not a third-generation computer: IBM 360, Honeywell 6000, IBM 7094 or PDP? | IBM 7094 | Punjab Police Head Constable 2021 (official) | It is a second-generation machine |
+| Which technology put a complete CPU on a single chip? | VLSI | Punjab Police Head Constable 2021 (official) | It marks the fourth generation |
+| In which generation did handheld devices such as the mouse develop? | Fourth | Punjab Police Head Constable 2021 (official) | With it came the graphical screen |
+| Which generation uses ULSI technology and parallel processing? | Fifth | Punjab Police Head Constable 2021 (official) | Another shift asked for "artificial intelligence" |
+
+## Common mistakes
+
+- **PDP-11.** Many books list it under the fourth generation, but the Head Constable 2021 answer was the third.
+- **VLSI and ULSI.** V is the fourth generation, U the fifth.
+- **IC and microprocessor.** An IC holds many transistors; a microprocessor is an IC that holds the whole CPU.
+- **Magnetic drum and magnetic core.** Drum is the first generation, core the second and third.
+
 ## Quick revision
 
 - 1st gen: **vacuum tubes**, machine language, magnetic drum, ENIAC.

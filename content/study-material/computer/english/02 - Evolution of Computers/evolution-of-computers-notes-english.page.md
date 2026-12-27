@@ -67,6 +67,24 @@ Introduced in **1951**, UNIVAC-I was the **first commercially available computer
 | **Herman Hollerith** | Invented the punch-card tabulating machine used in the **1890 US Census**; his company later became **IBM** | – |
 | **John W. Mauchly & J. Presper Eckert** | Built ENIAC | – |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Who built the first electronic digital computer? | John V. Atanasoff and Clifford Berry | Punjab Police Head Constable 2021 (official) | Their ABC machine came before ENIAC; Mauchly and Eckert was the trap |
+| UNIVAC belongs to which generation of computers? | First | Punjab Police Head Constable 2021 (official) | It used vacuum tubes |
+| UNIVAC LARC belongs to which generation? | Second | Punjab Police Intelligence and Investigation 2021 (official) | It is a later, transistor machine, not UNIVAC-I |
+| Which generation first used the stored-program idea? | First | Punjab Police Head Constable 2021 (official) | EDSAC and EDVAC were built on it |
+
+## Common mistakes
+
+- **"First" has four answers.** ABC: first electronic digital. ENIAC: first general-purpose electronic. EDSAC: stored program. UNIVAC-I: first commercial.
+- **Two fathers.** Babbage is the father of the computer, Turing of computer science.
+- **Pascaline could not multiply.** It only added and subtracted.
+- **EDSAC and EDVAC.** EDSAC was made in Cambridge, EDVAC in the USA.
+
 ## Quick revision
 
 - Abacus (China, ~5,000 years ago) = earliest calculating device.

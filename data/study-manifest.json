@@ -35,7 +35,7 @@
         "stats": {
           "files": 72,
           "chapters": 65,
-          "pages": 456,
+          "pages": 469,
           "totalSize": 142150152,
           "newest": "2026-12-26",
           "categories": 10,
@@ -49,7 +49,7 @@
             "stats": {
               "files": 44,
               "chapters": 37,
-              "pages": 324,
+              "pages": 337,
               "totalSize": 92658559,
               "newest": "2026-12-26",
               "categories": 5
@@ -65,7 +65,7 @@
                 "stats": {
                   "files": 14,
                   "chapters": 7,
-                  "pages": 95,
+                  "pages": 108,
                   "totalSize": 36447848,
                   "newest": "2026-12-26"
                 },
@@ -86,7 +86,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 8
+                        "pages": 9
                       },
                       {
                         "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
@@ -97,7 +97,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 11
+                        "pages": 12
                       },
                       {
                         "id": "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
@@ -108,7 +108,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 6
+                        "pages": 7
                       },
                       {
                         "id": "modern-history/Chapter 04 - 1857 Revolt",
@@ -119,7 +119,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 8
+                        "pages": 9
                       },
                       {
                         "id": "modern-history/Chapter 05 - Government Administration After 1857",
@@ -130,7 +130,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 5
+                        "pages": 6
                       },
                       {
                         "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
@@ -172,7 +172,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 8
+                        "pages": 9
                       },
                       {
                         "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
@@ -183,7 +183,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 11
+                        "pages": 12
                       },
                       {
                         "id": "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
@@ -194,7 +194,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 6
+                        "pages": 7
                       },
                       {
                         "id": "modern-history/Chapter 04 - 1857 Revolt",
@@ -205,7 +205,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 7
+                        "pages": 9
                       },
                       {
                         "id": "modern-history/Chapter 05 - Government Administration After 1857",
@@ -216,7 +216,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 5
+                        "pages": 6
                       },
                       {
                         "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
@@ -227,7 +227,7 @@
                             "n": 1
                           }
                         ],
-                        "pages": 3
+                        "pages": 5
                       },
                       {
                         "id": "modern-history/Chapter 07 - Indian National Congress",
@@ -322,7 +322,7 @@
                     "stats": {
                       "files": 14,
                       "chapters": 7,
-                      "pages": 95,
+                      "pages": 108,
                       "totalSize": 36447848,
                       "newest": "2026-12-26"
                     },
@@ -343,7 +343,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 8
+                            "pages": 9
                           },
                           {
                             "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
@@ -354,7 +354,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 11
+                            "pages": 12
                           },
                           {
                             "id": "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
@@ -365,7 +365,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 6
+                            "pages": 7
                           },
                           {
                             "id": "modern-history/Chapter 04 - 1857 Revolt",
@@ -376,7 +376,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 8
+                            "pages": 9
                           },
                           {
                             "id": "modern-history/Chapter 05 - Government Administration After 1857",
@@ -387,7 +387,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 5
+                            "pages": 6
                           },
                           {
                             "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
@@ -429,7 +429,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 8
+                            "pages": 9
                           },
                           {
                             "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
@@ -440,7 +440,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 11
+                            "pages": 12
                           },
                           {
                             "id": "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
@@ -451,7 +451,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 6
+                            "pages": 7
                           },
                           {
                             "id": "modern-history/Chapter 04 - 1857 Revolt",
@@ -462,7 +462,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 7
+                            "pages": 9
                           },
                           {
                             "id": "modern-history/Chapter 05 - Government Administration After 1857",
@@ -473,7 +473,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 5
+                            "pages": 6
                           },
                           {
                             "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
@@ -484,7 +484,7 @@
                                 "n": 1
                               }
                             ],
-                            "pages": 3
+                            "pages": 5
                           },
                           {
                             "id": "modern-history/Chapter 07 - Indian National Congress",
@@ -2493,7 +2493,7 @@
                   "n": 1
                 }
               ],
-              "pages": 8
+              "pages": 9
             },
             {
               "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
@@ -2504,7 +2504,7 @@
                   "n": 1
                 }
               ],
-              "pages": 11
+              "pages": 12
             },
             {
               "id": "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
@@ -2515,7 +2515,7 @@
                   "n": 1
                 }
               ],
-              "pages": 6
+              "pages": 7
             },
             {
               "id": "modern-history/Chapter 04 - 1857 Revolt",
@@ -2526,7 +2526,7 @@
                   "n": 1
                 }
               ],
-              "pages": 8
+              "pages": 9
             },
             {
               "id": "modern-history/Chapter 05 - Government Administration After 1857",
@@ -2537,7 +2537,7 @@
                   "n": 1
                 }
               ],
-              "pages": 5
+              "pages": 6
             },
             {
               "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
@@ -2579,7 +2579,7 @@
                   "n": 1
                 }
               ],
-              "pages": 8
+              "pages": 9
             },
             {
               "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
@@ -2590,7 +2590,7 @@
                   "n": 1
                 }
               ],
-              "pages": 11
+              "pages": 12
             },
             {
               "id": "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
@@ -2601,7 +2601,7 @@
                   "n": 1
                 }
               ],
-              "pages": 6
+              "pages": 7
             },
             {
               "id": "modern-history/Chapter 04 - 1857 Revolt",
@@ -2612,7 +2612,7 @@
                   "n": 1
                 }
               ],
-              "pages": 7
+              "pages": 9
             },
             {
               "id": "modern-history/Chapter 05 - Government Administration After 1857",
@@ -2623,7 +2623,7 @@
                   "n": 1
                 }
               ],
-              "pages": 5
+              "pages": 6
             },
             {
               "id": "modern-history/Chapter 06 - Political Association Before Indian National Congress",
@@ -2634,7 +2634,7 @@
                   "n": 1
                 }
               ],
-              "pages": 3
+              "pages": 5
             },
             {
               "id": "modern-history/Chapter 07 - Indian National Congress",

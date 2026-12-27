@@ -1,0 +1,22 @@
+{
+  "english-grammar-subject-verb-agreement-notes.pdf": {
+    "faq": [
+      {
+        "q": "Is it \"ten kilometres is\" or \"are\"?",
+        "a": "\"Is\", when the distance is taken as one amount: \"Ten kilometres is a long walk.\" The same holds for money and time."
+      },
+      {
+        "q": "Which is right, \"a number of\" or \"the number of\"?",
+        "a": "\"A number of students are absent\" (many students). \"The number of students is 40\" (one figure)."
+      },
+      {
+        "q": "Do Mathematics and Physics take \"is\"?",
+        "a": "Yes. Names of subjects end in -s but are singular: \"Physics is easy.\""
+      },
+      {
+        "q": "Is it \"team is\" or \"team are\"?",
+        "a": "In Indian exams use \"is\" when the team acts as one: \"The team is ready.\""
+      }
+    ]
+  }
+}

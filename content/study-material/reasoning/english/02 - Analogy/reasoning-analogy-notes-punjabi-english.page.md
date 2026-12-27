@@ -138,6 +138,22 @@ Each letter + 1 → **NQT**.
 4. In letter questions, counting positions incorrectly; write the alphabet with numbers if needed.
 5. In number questions, applying a rule that works for only one term of the pair.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| 25 : 7 :: ? : 9 | 33 | Punjab Police Intelligence and Investigation 2021 (official) | 4 × 7 − 3 = 25, so 4 × 9 − 3 |
+| 3 : 24 :: 5 : ? | 120 | Punjab Police Intelligence and Investigation 2021 (official) | n³ − n |
+| 125 : 25 :: 343 : ? | 49 | Punjab Police Intelligence and Investigation 2021 (official) | 5³ : 5², so 7³ : 7² |
+| 10 : 91 :: 9 : ? | 72 | PSSSB Patwari 2016 (key in the paper) | n² − 9 |
+| BP : ES :: NT : ? | QW | Punjab Police Intelligence and Investigation 2021 (official) | Every letter + 3 |
+| DJM : ELQ :: PVY : ? | QXC | Punjab Police Intelligence and Investigation 2021 (official) | +1, +2, +4; Y + 4 wraps round to C |
+| Nitrogen : Gaseous :: ? | Mercury : Fluid | Punjab Police Intelligence and Investigation 2021 (official) | Element : its physical state |
+| Examination : Study :: Fit : ? | Workout | Punjab Police Intelligence and Investigation 2021 (official) | Goal : what you do to reach it |
+| Beam : Column :: Transom : ? | Mullion | PPSC Building Inspector 2022 (our answer) | Horizontal member : vertical member; a mullion is the upright bar of a window |
+
 ## Quick revision
 
 - Build a precise bridge sentence; keep the order of the pair.

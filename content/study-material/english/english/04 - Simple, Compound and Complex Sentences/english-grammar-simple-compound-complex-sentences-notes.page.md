@@ -108,6 +108,24 @@ Identify each sentence as Simple, Compound or Complex.
 | 29 | I will help you if I finish my work early. | Complex | *if I finish my work early* is dependent |
 | 30 | The road was narrow, yet the driver handled the car carefully. | Compound | Two independent clauses joined by *yet* |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| "____ had I reached the door ____ I realised I had left the keys in the car." | No sooner; than | Punjab Police Constable 2023 (official) | "No sooner" always goes with "than" |
+| "Though his aunt is wealthy, ____ she is very frugal." (so, since, but, yet) | yet | Punjab Police Constable 2023 (official) | Though … yet, never though … but |
+| "____ she saw him, she left. This started ____ they broke up last year." | As soon as; after | Punjab Police Constable 2023 (official) | Both words begin a dependent clause of time |
+| "____ I start my day, I make a plan ____ make it a successful one." | Before; in order to | Punjab Police Constable 2023 (official) | "Before" starts the dependent clause; "in order to" gives the purpose |
+
+## Common mistakes
+
+- **Although … but.** Use one joining word only: *Although it rained, we played.*
+- **No sooner … when.** The pair is *no sooner … than*; *hardly* and *scarcely* go with *when*.
+- **Joining two full sentences with a comma only.** Add *and* or *so*, or use a full stop.
+- **Judging by length.** *Aman, Ravi and Simran played in the park near the old fort for two hours* is still simple.
+
 ## Quick revision
 
 1. **Simple** = one independent clause (it may still have two subjects or two verbs).

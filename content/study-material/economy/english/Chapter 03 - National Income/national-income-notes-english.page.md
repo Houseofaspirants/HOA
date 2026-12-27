@@ -135,6 +135,24 @@ GDP measures output, not well-being. These measures try to capture more:
 
 > **Exam tip:** GNH → **Bhutan**; HDI → **Mahbub ul Haq and Amartya Sen**, published in the **UNDP's Human Development Report**.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which term shows a rise in the capacity to produce goods and services within the country? | Growth | Sub Inspector 2023 (official) | GDP is the usual way to measure it |
+| What happened to industry's share of GDP between 1950-51 and 1990-91? | It rose from 11.8% to 24.6% | Sub Inspector 2023 (official) | Two of the options showed a fall |
+| Services gave 53.41% of India's GVA in 2022-23. How much did they give in Punjab? | 45.91% | Punjab Police Constable 2023 (official) | GVA is counted sector by sector |
+| What does sustainable development mean? | Long-lasting development that does not harm the environment | PPSC Cooperative Inspector 2022 (our answer) | A rise in GDP alone, an option, is not enough |
+
+## Common mistakes
+
+- **GDP and GNP.** For GDP ask *where*, for GNP ask *who*.
+- **Gross and net.** The only difference is depreciation.
+- **Signs in factor cost.** From market price, take away taxes and add subsidies.
+- **Old goods are not counted.** Selling a used car adds nothing to this year's GDP; only the dealer's fee does.
+
 ## Quick revision
 
 1. **Simon Kuznets** gave the concept of national income (1934).

@@ -101,6 +101,22 @@ Gaps: +2, +2 in the first three; SUX is +2, +3 → **SUX**.
 4. Wrong letter positions; write them out if unsure.
 5. In numbers, stopping after one property (odd/even) when another (prime, square) gives a unique answer.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| GDF, ROQ, NKM, WSU | WSU | Sub Inspector 2021 (official) | The others go −3, +2; this goes −4, +2 |
+| (76, 48), (89, 65), (97, 69), (83, 55) | (89, 65) | Sub Inspector 2021 (official) | The difference is 24, not 28 |
+| 15 : 40, 39 : 104, 36 : 96, 21 : 24 | 21 : 24 | Punjab Police Intelligence and Investigation 2021 (official) | The others are 3 : 8 |
+| 9 – 19, 11 – 24, 7 – 15, 13 – 27 | 11 – 24 | Punjab Police Intelligence and Investigation 2021 (official) | The others are n and 2n + 1 |
+| GHIJ, PQRS, VWXYZ, CDEF | VWXYZ | Punjab Police Intelligence and Investigation 2021 (official) | It has five letters |
+| QV, TX, IM, MQ | QV | Punjab Police Intelligence and Investigation 2021 (official) | The gap is 5, not 4 |
+| Gold, Silver, Iron, Carbon | Carbon | Punjab Police Intelligence and Investigation 2021 (official) | It is not a metal |
+| Lucknow, Jaipur, Bhopal, Pune | Pune | Punjab Police Intelligence and Investigation 2021 (official) | It is not a state capital |
+| Leg bye, Bye, Golden duck, Service box | Service box | Punjab Police Intelligence and Investigation 2021 (official) | It belongs to tennis; the others are cricket words |
+
 ## Quick revision
 
 - Find what the majority shares; the item without it is odd.

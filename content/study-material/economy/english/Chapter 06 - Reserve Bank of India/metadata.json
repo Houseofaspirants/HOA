@@ -1,0 +1,22 @@
+{
+  "reserve-bank-of-india-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "Where was the RBI's first head office?",
+        "a": "In Calcutta. It moved to Bombay for good in 1937."
+      },
+      {
+        "q": "How does the repo rate affect my loan?",
+        "a": "When the repo rate rises, banks pay more for money and charge more on home and car loans. When it falls, EMIs can come down."
+      },
+      {
+        "q": "How many Deputy Governors can the RBI have?",
+        "a": "Up to four, along with one Governor."
+      },
+      {
+        "q": "Who sits on the Monetary Policy Committee?",
+        "a": "Six members: three from the RBI and three chosen by the central government. The Governor heads it and has a casting vote in a tie."
+      }
+    ]
+  }
+}

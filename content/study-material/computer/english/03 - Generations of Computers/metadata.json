@@ -1,0 +1,22 @@
+{
+  "generations-of-computer-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "Why were transistors better than vacuum tubes?",
+        "a": "They are tiny, use little power, stay cooler and do not burn out quickly, so machines became smaller and more reliable."
+      },
+      {
+        "q": "Which generation are today's laptops and phones?",
+        "a": "The fifth. They use ULSI chips, and many of them now have a special part for AI work."
+      },
+      {
+        "q": "Why do books give different years for the generations?",
+        "a": "The change was slow and no body fixed the dates. Learn one set of years and pick the option nearest to it."
+      },
+      {
+        "q": "Who invented the transistor?",
+        "a": "John Bardeen, Walter Brattain and William Shockley, at Bell Laboratories in 1947. They shared the 1956 Nobel Prize in Physics."
+      }
+    ]
+  }
+}

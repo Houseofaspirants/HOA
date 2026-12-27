@@ -123,6 +123,23 @@ Find the subject and the predicate. Watch the inverted sentences (marked ↺), w
 
 The PDF below also gives the Punjabi meaning of every practice sentence.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Fill in: "The memory ____ her." Parts: P cat, Q of the, R haunted, S dead. | QSPR | Punjab Police Constable 2023 (official) | Subject "The memory of the dead cat", predicate "haunted her" |
+| Rearrange: body / one of / the largest / and most / complex / the brain / is / organs in / the human | The brain is one of the largest and most complex organs in the human body. | Punjab Police Constable 2023 (official) | Subject first, then the verb "is" |
+| Arrange: P ancient identity and common descent; Q by definition, a group of people; R is called an ethnic group; S who share a common culture | QSPR | Punjab Police Constable 2023 (official) | The long subject ends before the verb "is called" |
+
+## Common mistakes
+
+- **Taking the first noun as the subject.** In *On the table lay a book*, the subject is *a book*.
+- **Stopping at one word.** In *The memory of the dead cat haunted her*, the whole group before *haunted* is the subject.
+- **Leaving out the hidden subject.** In *Close the door*, the subject is *you*.
+- **Taking a question in its written order.** Turn *Is Aman ready?* into *Aman is ready* first; then *Aman* is clearly the subject.
+
 ## Quick revision
 
 1. A **sentence** is a group of words that expresses a **complete thought**.

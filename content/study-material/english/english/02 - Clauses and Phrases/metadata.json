@@ -1,0 +1,22 @@
+{
+  "english-grammar-clauses-and-phrases-notes.pdf": {
+    "faq": [
+      {
+        "q": "Can a clause be a full sentence?",
+        "a": "Yes, when it is independent. \"She sings\" is one clause and also a simple sentence."
+      },
+      {
+        "q": "Is \"before\" always the start of a clause?",
+        "a": "No. \"Before lunch\" is a phrase. \"Before we ate lunch\" is a clause, because it has \"we\" and \"ate\"."
+      },
+      {
+        "q": "What is a relative clause?",
+        "a": "A clause that describes a noun and begins with who, which, that, whose or where: \"the boy who won the race\"."
+      },
+      {
+        "q": "How do I tell a phrase from a clause in five seconds?",
+        "a": "Look for a subject and its verb inside the group. Both there: clause. One missing: phrase."
+      }
+    ]
+  }
+}

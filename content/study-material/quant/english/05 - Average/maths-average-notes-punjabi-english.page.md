@@ -120,6 +120,22 @@ Required = 11 × 36 − 10 × 32 = 396 − 320 = **76**.
 4. In wrong-entry questions, subtracting the right value and adding the wrong one.
 5. Taking the simple average of two group averages when group sizes differ.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| The average of 5 numbers is 18. Which sixth number makes the average 19? | 24 | Punjab Police Constable 2023 (official) | 6 × 19 − 5 × 18 |
+| 60 students average 39 marks; those who passed average 60 and those who failed 25. How many failed? | 36 | Punjab Police Constable 2023 (official) | Failed : passed = 21 : 14 = 3 : 2 |
+| A 12-year-old leaves a class of 24 and a new student lowers the average age by 1 month. How old is the new student? | 10 years | Punjab Police Constable 2023 (official) | 24 × 1 month = 2 years less |
+| Class I has 12 students of average age 20, Class II has 16 of average 23. Find the average age of all. | 21.7 years | Punjab Police Constable 2023 (official) | (240 + 368) ÷ 28 |
+| Of three numbers, the second is twice the first and thrice the third. The average is 110. Find the smallest. | 60 | Sub Inspector 2021 (official) | Numbers 90, 180 and 60 |
+| 12 numbers average 16; the first two average 14. Find the average of the rest. | 82/5 | Sub Inspector 2021 (official) | (192 − 28) ÷ 10 = 16.4 |
+| What is the average of the first seven odd numbers? | 7 | Punjab Police Intelligence and Investigation 2021 (official) | For the first n odd numbers the average is n |
+| 32 boys average 60 marks and 40 boys average 33. Find the average of all. | 45 | PSSSB Patwari 2016 (key in the paper) | (1920 + 1320) ÷ 72 |
+| Two equal distances are covered at 20 km/h and 30 km/h. Find the average speed. | 24 km/h | PSSSB Forest Guard paper (our answer) | 2 × 20 × 30 ÷ 50, not 25 |
+
 ## Quick revision
 
 - Total = average × count; always switch to totals.
