@@ -1,0 +1,637 @@
+{
+  "schema_version": "1.0",
+  "language": "en",
+  "chapter": {
+    "number": 9,
+    "title": "Inserting Missing Number"
+  },
+  "part": 4,
+  "total_questions": 25,
+  "questions": [
+    {
+      "id": "09-076",
+      "number": 76,
+      "question": "Rupinder's strip has one empty cell: 50, 51, 47, 56, 40, 65, ?. Which number maintains its changing-gap pattern?",
+      "options": [
+        {
+          "label": "A",
+          "text": "101"
+        },
+        {
+          "label": "B",
+          "text": "39"
+        },
+        {
+          "label": "C",
+          "text": "30"
+        },
+        {
+          "label": "D",
+          "text": "29"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Changes are +1², −2², +3², −4², +5², −6². Therefore 65 − 36 = 29."
+    },
+    {
+      "id": "09-077",
+      "number": 77,
+      "question": "The bracket in 49 (28) 16 and 81 (54) 36 combines their square roots. Determine the bracket in 121 (?) 64.",
+      "options": [
+        {
+          "label": "A",
+          "text": "88"
+        },
+        {
+          "label": "B",
+          "text": "96"
+        },
+        {
+          "label": "C",
+          "text": "57"
+        },
+        {
+          "label": "D",
+          "text": "19"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Multiply the square roots: 7 × 4 = 28 and 9 × 6 = 54. Thus 11 × 8 = 88."
+    },
+    {
+      "id": "09-078",
+      "number": 78,
+      "question": "A number grid is 2, 5, 7 / 3, 8, 11 / 5, 13, ?. In every row and every column, the first two entries add to the third. What occupies the empty corner?",
+      "options": [
+        {
+          "label": "A",
+          "text": "18"
+        },
+        {
+          "label": "B",
+          "text": "16"
+        },
+        {
+          "label": "C",
+          "text": "20"
+        },
+        {
+          "label": "D",
+          "text": "19"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The last row gives 5 + 13 = 18. The last column confirms 7 + 11 = 18."
+    },
+    {
+      "id": "09-079",
+      "number": 79,
+      "question": "Read an 8-sector wheel in adjacent clockwise pairs: (7, 14), (8, 24), (9, 36), (10, ?). The multiplier rises by 1 from one pair to the next. What completes the fourth pair?",
+      "options": [
+        {
+          "label": "A",
+          "text": "60"
+        },
+        {
+          "label": "B",
+          "text": "50"
+        },
+        {
+          "label": "C",
+          "text": "40"
+        },
+        {
+          "label": "D",
+          "text": "45"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The multipliers are 2, 3, 4, 5. Hence the missing entry is 10 × 5 = 50."
+    },
+    {
+      "id": "09-080",
+      "number": 80,
+      "question": "A triangle centre equals the average of its three vertices. Top = 17, bottom-right = 26 and centre = 21. Find bottom-left.",
+      "options": [
+        {
+          "label": "A",
+          "text": "19"
+        },
+        {
+          "label": "B",
+          "text": "20"
+        },
+        {
+          "label": "C",
+          "text": "22"
+        },
+        {
+          "label": "D",
+          "text": "21"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The vertex total is 3 × 21 = 63. The missing vertex is 63 − 17 − 26 = 20."
+    },
+    {
+      "id": "09-081",
+      "number": 81,
+      "question": "For crosses, entries are (top, right, bottom, left; centre): (24, 6, 4, 18; 9), (35, 4, 5, 16; 11), (48, 5, 6, 20; ?). Find the last centre using the same divisions.",
+      "options": [
+        {
+          "label": "A",
+          "text": "12"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "18"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Centre = top ÷ bottom + left ÷ right: 6 + 3 = 9 and 7 + 4 = 11. Thus 48 ÷ 6 + 20 ÷ 5 = 12."
+    },
+    {
+      "id": "09-082",
+      "number": 82,
+      "question": "Use A = 1 to Z = 26 in this letter grid: C, D, M / D, C, S / E, A, ?. The same square-based rule connects every row. Which letter is missing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "W"
+        },
+        {
+          "label": "B",
+          "text": "X"
+        },
+        {
+          "label": "C",
+          "text": "Y"
+        },
+        {
+          "label": "D",
+          "text": "Z"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Third position = first² + second: 3² + 4 = 13 and 4² + 3 = 19. Thus 5² + 1 = 26 = Z."
+    },
+    {
+      "id": "09-083",
+      "number": 83,
+      "question": "A chain uses both preceding terms: 4, 7, 18, 43, 104, ?. Choose the next value under the same two-term rule.",
+      "options": [
+        {
+          "label": "A",
+          "text": "233"
+        },
+        {
+          "label": "B",
+          "text": "251"
+        },
+        {
+          "label": "C",
+          "text": "208"
+        },
+        {
+          "label": "D",
+          "text": "247"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Use 2 × 104 + 43 = 251. The same rule gives 2 × 43 + 18 = 104."
+    },
+    {
+      "id": "09-084",
+      "number": 84,
+      "question": "Compare 18 (5) 12 with 28 (3) 14. Their brackets divide the outer sum by the outer difference. What replaces ? in 45 (?) 27?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "6"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Use (left + right) ÷ (left − right). Thus (45 + 27) ÷ (45 − 27) = 72 ÷ 18 = 4."
+    },
+    {
+      "id": "09-085",
+      "number": 85,
+      "question": "Column inputs are combined before squaring. Complete the grid:\n3, 5, 7\n4, 6, 8\n49, 121, ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "196"
+        },
+        {
+          "label": "B",
+          "text": "113"
+        },
+        {
+          "label": "C",
+          "text": "225"
+        },
+        {
+          "label": "D",
+          "text": "256"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bottom = (top + middle)²: 7² = 49 and 11² = 121. Hence (7 + 8)² = 225."
+    },
+    {
+      "id": "09-086",
+      "number": 86,
+      "question": "In a 4-sector circle, opposite entries have the same sum. Top = 17, right = 23 and bottom = 29. Which value belongs on the left?",
+      "options": [
+        {
+          "label": "A",
+          "text": "23"
+        },
+        {
+          "label": "B",
+          "text": "21"
+        },
+        {
+          "label": "C",
+          "text": "25"
+        },
+        {
+          "label": "D",
+          "text": "19"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The vertical pair totals 17 + 29 = 46. Thus the left entry is 46 − 23 = 23."
+    },
+    {
+      "id": "09-087",
+      "number": 87,
+      "question": "A triangle code gives (top, left, right; centre) as (4, 7, 3; 42), (5, 8, 2; 41). Complete (6, 9, 4; ?), keeping the order fixed.",
+      "options": [
+        {
+          "label": "A",
+          "text": "81"
+        },
+        {
+          "label": "B",
+          "text": "91"
+        },
+        {
+          "label": "C",
+          "text": "109"
+        },
+        {
+          "label": "D",
+          "text": "73"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Centre = (top + right)² − left: 7² − 7 = 42 and 7² − 8 = 41. Hence (6 + 4)² − 9 = 91."
+    },
+    {
+      "id": "09-088",
+      "number": 88,
+      "question": "For a rectangle, centre = (top-left + bottom-right) − (top-right + bottom-left). Centre = 9, top-left = 24, top-right = 11 and bottom-left = 17. Find bottom-right.",
+      "options": [
+        {
+          "label": "A",
+          "text": "15"
+        },
+        {
+          "label": "B",
+          "text": "19"
+        },
+        {
+          "label": "C",
+          "text": "13"
+        },
+        {
+          "label": "D",
+          "text": "11"
+        }
+      ],
+      "answer": "C",
+      "explanation": "24 + missing − 11 − 17 = 9. Therefore missing = 9 + 11 + 17 − 24 = 13."
+    },
+    {
+      "id": "09-089",
+      "number": 89,
+      "question": "Clockwise letters on a 7-sector ring are A, C, F, J, O, ?, B. Jumps increase by 1 each time; after Z, counting restarts at A. What is the sixth letter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "T"
+        },
+        {
+          "label": "B",
+          "text": "V"
+        },
+        {
+          "label": "C",
+          "text": "W"
+        },
+        {
+          "label": "D",
+          "text": "U"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Jumps are +2, +3, +4, +5, +6, +7. O + 6 = U; U + 7 wraps to B."
+    },
+    {
+      "id": "09-090",
+      "number": 90,
+      "question": "At a Bathinda quiz, the strip 15, 21, 28, 36, ?, 55 uses successive triangular numbers. Which value fills the gap?",
+      "options": [
+        {
+          "label": "A",
+          "text": "46"
+        },
+        {
+          "label": "B",
+          "text": "48"
+        },
+        {
+          "label": "C",
+          "text": "44"
+        },
+        {
+          "label": "D",
+          "text": "45"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The increases are 6, 7, 8, 9, 10. Therefore 36 + 9 = 45 and 45 + 10 = 55."
+    },
+    {
+      "id": "09-091",
+      "number": 91,
+      "question": "The bracket operation gives 7 (74) 3 and 9 (138) 4. Using their cube-based relation, what value replaces ? in 12 (?) 5?",
+      "options": [
+        {
+          "label": "A",
+          "text": "343"
+        },
+        {
+          "label": "B",
+          "text": "350"
+        },
+        {
+          "label": "C",
+          "text": "360"
+        },
+        {
+          "label": "D",
+          "text": "377"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bracket = (left − right)³ + left + right: 4³ + 10 = 74 and 5³ + 13 = 138. Thus 7³ + 17 = 360."
+    },
+    {
+      "id": "09-092",
+      "number": 92,
+      "question": "Which entry completes the same cross-product rule in each row?\n7, 5, 4, 3, 47\n9, 6, 5, 4, 74\n11, 7, 6, 5, ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "53"
+        },
+        {
+          "label": "B",
+          "text": "47"
+        },
+        {
+          "label": "C",
+          "text": "107"
+        },
+        {
+          "label": "D",
+          "text": "42"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Last = first × second + third × fourth: 35 + 12 = 47 and 54 + 20 = 74. Hence 77 + 30 = 107."
+    },
+    {
+      "id": "09-093",
+      "number": 93,
+      "question": "Wheels use (top, right, bottom, left; centre): (8, 3, 7, 2; 31), (9, 4, 8, 3; 23), (11, 5, 9, 4; ?). Recover the missing centre from the two complete wheels.",
+      "options": [
+        {
+          "label": "A",
+          "text": "24"
+        },
+        {
+          "label": "B",
+          "text": "80"
+        },
+        {
+          "label": "C",
+          "text": "36"
+        },
+        {
+          "label": "D",
+          "text": "18"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Centre = top × bottom − (right + left)²: 56 − 25 = 31 and 72 − 49 = 23. Hence 99 − 81 = 18."
+    },
+    {
+      "id": "09-094",
+      "number": 94,
+      "question": "Triangle entries (top, left, right; centre) are (6, 4, 2; 52), (7, 5, 3; 94), (8, 6, 4; ?). Select the centre using all three vertices.",
+      "options": [
+        {
+          "label": "A",
+          "text": "124"
+        },
+        {
+          "label": "B",
+          "text": "160"
+        },
+        {
+          "label": "C",
+          "text": "100"
+        },
+        {
+          "label": "D",
+          "text": "112"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Centre = top² + left × right²: 36 + 4 × 4 = 52 and 49 + 5 × 9 = 94. Thus 64 + 6 × 16 = 160."
+    },
+    {
+      "id": "09-095",
+      "number": 95,
+      "question": "A strip alternates the square and cube of each successive base: 4, 8, 9, 27, 16, 64, 25, ?. Complete the final pair.",
+      "options": [
+        {
+          "label": "A",
+          "text": "125"
+        },
+        {
+          "label": "B",
+          "text": "150"
+        },
+        {
+          "label": "C",
+          "text": "121"
+        },
+        {
+          "label": "D",
+          "text": "100"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The pairs are (2², 2³), (3², 3³), (4², 4³), (5², 5³). Thus the missing term is 5³ = 125."
+    },
+    {
+      "id": "09-096",
+      "number": 96,
+      "question": "A bracket is the larger outer number minus twice the smaller one: 31 (17) 7 and 42 (24) 9. Which value completes 57 (?) 13?",
+      "options": [
+        {
+          "label": "A",
+          "text": "70"
+        },
+        {
+          "label": "B",
+          "text": "18"
+        },
+        {
+          "label": "C",
+          "text": "31"
+        },
+        {
+          "label": "D",
+          "text": "44"
+        }
+      ],
+      "answer": "C",
+      "explanation": "57 − 2 × 13 = 57 − 26 = 31."
+    },
+    {
+      "id": "09-097",
+      "number": 97,
+      "question": "In each row, multiply the first two entries, add the third, then divide by the fourth. Complete 8, 5, 14, 6, 9 / 9, 7, 17, 8, 10 / 11, 6, 24, 9, ?.",
+      "options": [
+        {
+          "label": "A",
+          "text": "9"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "12"
+        },
+        {
+          "label": "D",
+          "text": "11"
+        }
+      ],
+      "answer": "B",
+      "explanation": "For the final row, (11 × 6 + 24) ÷ 9 = 90 ÷ 9 = 10."
+    },
+    {
+      "id": "09-098",
+      "number": 98,
+      "question": "Use successively larger divisors to finish 5040, 2520, 840, 210, 42, ?. Which term is required?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8"
+        },
+        {
+          "label": "B",
+          "text": "6"
+        },
+        {
+          "label": "C",
+          "text": "14"
+        },
+        {
+          "label": "D",
+          "text": "7"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Divide successively by 2, 3, 4, 5 and 6. The last term is 42 ÷ 6 = 7."
+    },
+    {
+      "id": "09-099",
+      "number": 99,
+      "question": "A rectangle has centre 16 and corners 6, 8, 10, ? clockwise from top-left. Its centre is the square root of the product of the two diagonal sums. Find the missing positive corner.",
+      "options": [
+        {
+          "label": "A",
+          "text": "5"
+        },
+        {
+          "label": "B",
+          "text": "6"
+        },
+        {
+          "label": "C",
+          "text": "7"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The first diagonal sum is 6 + 10 = 16. Thus 16 × (8 + ?) = 16² = 256; 8 + ? = 16, giving 8."
+    },
+    {
+      "id": "09-100",
+      "number": 100,
+      "question": "The first two entries of every row are consecutive numbers; the third is their product plus their difference. Complete 6, 7, 43 / 8, 9, 73 / 11, 12, ?.",
+      "options": [
+        {
+          "label": "A",
+          "text": "143"
+        },
+        {
+          "label": "B",
+          "text": "134"
+        },
+        {
+          "label": "C",
+          "text": "133"
+        },
+        {
+          "label": "D",
+          "text": "132"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The difference is 1. Therefore 11 × 12 + 1 = 133."
+    }
+  ]
+}

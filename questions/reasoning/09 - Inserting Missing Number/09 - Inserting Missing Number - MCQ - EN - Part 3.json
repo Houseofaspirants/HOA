@@ -1,0 +1,637 @@
+{
+  "schema_version": "1.0",
+  "language": "en",
+  "chapter": {
+    "number": 9,
+    "title": "Inserting Missing Number"
+  },
+  "part": 3,
+  "total_questions": 25,
+  "questions": [
+    {
+      "id": "09-051",
+      "number": 51,
+      "question": "Aman adds the previous two terms and then adds 1. His strip reads 6, 10, 17, 28, ?, 75. Which term was erased?",
+      "options": [
+        {
+          "label": "A",
+          "text": "45"
+        },
+        {
+          "label": "B",
+          "text": "47"
+        },
+        {
+          "label": "C",
+          "text": "46"
+        },
+        {
+          "label": "D",
+          "text": "44"
+        }
+      ],
+      "answer": "C",
+      "explanation": "17 + 28 + 1 = 46. Check forward: 28 + 46 + 1 = 75."
+    },
+    {
+      "id": "09-052",
+      "number": 52,
+      "question": "Navdeep records 14 (12) 6 and 23 (11) 4 in a bracket puzzle. Which result completes 17 (?) 8 by the same digit-based rule?",
+      "options": [
+        {
+          "label": "A",
+          "text": "15"
+        },
+        {
+          "label": "B",
+          "text": "9"
+        },
+        {
+          "label": "C",
+          "text": "14"
+        },
+        {
+          "label": "D",
+          "text": "10"
+        }
+      ],
+      "answer": "D",
+      "explanation": "17 × 8 = 136, so the bracket is 1 + 3 + 6 = 10."
+    },
+    {
+      "id": "09-053",
+      "number": 53,
+      "question": "The bottom entry of each column is the top entry plus twice the middle entry. Complete this grid:\n11, 14, 20\n7, 10, 16\n25, 34, ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "56"
+        },
+        {
+          "label": "B",
+          "text": "36"
+        },
+        {
+          "label": "C",
+          "text": "72"
+        },
+        {
+          "label": "D",
+          "text": "52"
+        }
+      ],
+      "answer": "D",
+      "explanation": "For the last column, 20 + 2 × 16 = 52."
+    },
+    {
+      "id": "09-054",
+      "number": 54,
+      "question": "An 8-sector wheel reads 5, 8, 12, 15, 16, 17, 17, ? clockwise. Opposite-pair sums increase by 4, starting with the pair containing the first listed entry. Complete the wheel.",
+      "options": [
+        {
+          "label": "A",
+          "text": "18"
+        },
+        {
+          "label": "B",
+          "text": "20"
+        },
+        {
+          "label": "C",
+          "text": "14"
+        },
+        {
+          "label": "D",
+          "text": "16"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Opposite sums are 21, 25, 29, 33. Therefore 15 + ? = 33, giving 18."
+    },
+    {
+      "id": "09-055",
+      "number": 55,
+      "question": "A triangle centre is made from all the digits at its vertices. Examples: (23, 14, 32; 15), (41, 26, 15; 19). What centre goes with (35, 42, 17)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "23"
+        },
+        {
+          "label": "B",
+          "text": "22"
+        },
+        {
+          "label": "C",
+          "text": "26"
+        },
+        {
+          "label": "D",
+          "text": "21"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Add all vertex digits: 3 + 5 + 4 + 2 + 1 + 7 = 22."
+    },
+    {
+      "id": "09-056",
+      "number": 56,
+      "question": "In a cross, centre = (top² − bottom²) ÷ (left + right). A cross has top 18, left 7, right 9 and centre 14. Find its positive bottom entry.",
+      "options": [
+        {
+          "label": "A",
+          "text": "14"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "12"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bottom² = 18² − 14 × (7 + 9) = 324 − 224 = 100. The positive bottom entry is 10."
+    },
+    {
+      "id": "09-057",
+      "number": 57,
+      "question": "A letter wheel pairs each letter with its reverse-alphabet partner: D is opposite W, H opposite S and K opposite P. Which letter is opposite M?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P"
+        },
+        {
+          "label": "B",
+          "text": "L"
+        },
+        {
+          "label": "C",
+          "text": "N"
+        },
+        {
+          "label": "D",
+          "text": "O"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Opposite alphabet positions add to 27. M = 13, so its opposite is 27 − 13 = 14 = N."
+    },
+    {
+      "id": "09-058",
+      "number": 58,
+      "question": "Which value completes Kavita's number strip: 6, 24, 60, 120, ?, 336?",
+      "options": [
+        {
+          "label": "A",
+          "text": "210"
+        },
+        {
+          "label": "B",
+          "text": "204"
+        },
+        {
+          "label": "C",
+          "text": "216"
+        },
+        {
+          "label": "D",
+          "text": "215"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Terms are 2³ − 2 through 7³ − 7. The blank is 6³ − 6 = 210."
+    },
+    {
+      "id": "09-059",
+      "number": 59,
+      "question": "The rows 18 (27) 6 and 24 (35) 8 use the outer sum and quotient. What bracket completes 35 (?) 7?",
+      "options": [
+        {
+          "label": "A",
+          "text": "47"
+        },
+        {
+          "label": "B",
+          "text": "40"
+        },
+        {
+          "label": "C",
+          "text": "49"
+        },
+        {
+          "label": "D",
+          "text": "42"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bracket = left + right + left ÷ right: 18 + 6 + 3 = 27 and 24 + 8 + 3 = 35. Thus 35 + 7 + 5 = 47."
+    },
+    {
+      "id": "09-060",
+      "number": 60,
+      "question": "All three row products are equal in this table: 3, 8, 10 / 4, 6, 10 / 5, ?, 8. Which value replaces the blank?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7"
+        },
+        {
+          "label": "B",
+          "text": "8"
+        },
+        {
+          "label": "C",
+          "text": "5"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The common product is 3 × 8 × 10 = 240. Hence ? = 240 ÷ (5 × 8) = 6."
+    },
+    {
+      "id": "09-061",
+      "number": 61,
+      "question": "5 sectors of a circle are read clockwise from a marked start: 2, 6, 24, 120, ?. Successive multipliers are 3, 4, 5 and 6. Select the last sector.",
+      "options": [
+        {
+          "label": "A",
+          "text": "720"
+        },
+        {
+          "label": "B",
+          "text": "840"
+        },
+        {
+          "label": "C",
+          "text": "700"
+        },
+        {
+          "label": "D",
+          "text": "600"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The final step is ×6. Therefore 120 × 6 = 720."
+    },
+    {
+      "id": "09-062",
+      "number": 62,
+      "question": "Two triangles have (top, left, right; centre) entries (5, 4, 3; 36), (7, 5, 2; 100). The third has (8, 6, 4; ?). Which centre maintains the pattern?",
+      "options": [
+        {
+          "label": "A",
+          "text": "100"
+        },
+        {
+          "label": "B",
+          "text": "144"
+        },
+        {
+          "label": "C",
+          "text": "324"
+        },
+        {
+          "label": "D",
+          "text": "196"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Centre = (top + left − right)²: 6² = 36 and 10² = 100. The last centre is (8 + 6 − 4)² = 100."
+    },
+    {
+      "id": "09-063",
+      "number": 63,
+      "question": "Square corners are listed (top-left, top-right, bottom-left, bottom-right). The centre is the product of the two row sums. For corners (6, 9, 4, 7), what is the centre?",
+      "options": [
+        {
+          "label": "A",
+          "text": "26"
+        },
+        {
+          "label": "B",
+          "text": "165"
+        },
+        {
+          "label": "C",
+          "text": "150"
+        },
+        {
+          "label": "D",
+          "text": "154"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Top sum = 6 + 9 = 15 and bottom sum = 4 + 7 = 11. Their product is 15 × 11 = 165."
+    },
+    {
+      "id": "09-064",
+      "number": 64,
+      "question": "Using A = 1 to Z = 26, two letter squares map (top-left, top-right, bottom-left; bottom-right) as (C, D, B; J) and (D, E, C; Q). What letter completes (E, E, D; ?)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "T"
+        },
+        {
+          "label": "B",
+          "text": "U"
+        },
+        {
+          "label": "C",
+          "text": "Y"
+        },
+        {
+          "label": "D",
+          "text": "V"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bottom-right position = top-left × top-right − bottom-left: 3 × 4 − 2 = 10 and 4 × 5 − 3 = 17. Thus 5 × 5 − 4 = 21 = U."
+    },
+    {
+      "id": "09-065",
+      "number": 65,
+      "question": "Choose the next entry in 19, 23, 29, 31, 37, ?.",
+      "options": [
+        {
+          "label": "A",
+          "text": "43"
+        },
+        {
+          "label": "B",
+          "text": "47"
+        },
+        {
+          "label": "C",
+          "text": "41"
+        },
+        {
+          "label": "D",
+          "text": "39"
+        }
+      ],
+      "answer": "C",
+      "explanation": "These are consecutive prime numbers beginning at 19. The prime immediately after 37 is 41."
+    },
+    {
+      "id": "09-066",
+      "number": 66,
+      "question": "For the bracket code 3 (84) 4 and 4 (180) 5, the same product-and-sum relation applies. Which number completes 5 (?) 6?",
+      "options": [
+        {
+          "label": "A",
+          "text": "360"
+        },
+        {
+          "label": "B",
+          "text": "300"
+        },
+        {
+          "label": "C",
+          "text": "330"
+        },
+        {
+          "label": "D",
+          "text": "150"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bracket = left × right × (left + right): 3 × 4 × 7 = 84 and 4 × 5 × 9 = 180. Hence 5 × 6 × 11 = 330."
+    },
+    {
+      "id": "09-067",
+      "number": 67,
+      "question": "Inspect the row relation in 5, 4, 29 / 7, 3, 31 / 8, 6, ?. Which final value is consistent?",
+      "options": [
+        {
+          "label": "A",
+          "text": "48"
+        },
+        {
+          "label": "B",
+          "text": "68"
+        },
+        {
+          "label": "C",
+          "text": "56"
+        },
+        {
+          "label": "D",
+          "text": "62"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Third = first × (second + 1) + second: 5 × 5 + 4 = 29 and 7 × 4 + 3 = 31. Hence 8 × 7 + 6 = 62."
+    },
+    {
+      "id": "09-068",
+      "number": 68,
+      "question": "Three circles have outer entries (4, 7, 3; centre 27), (5, 8, 2; centre 27), (6, 9, 4; centre ?). Find the last centre.",
+      "options": [
+        {
+          "label": "A",
+          "text": "30"
+        },
+        {
+          "label": "B",
+          "text": "42"
+        },
+        {
+          "label": "C",
+          "text": "36"
+        },
+        {
+          "label": "D",
+          "text": "48"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Centre = first + 2 × second + 3 × third: 4 + 14 + 9 = 27 and 5 + 16 + 6 = 27. Thus 6 + 18 + 12 = 36."
+    },
+    {
+      "id": "09-069",
+      "number": 69,
+      "question": "A square uses (top-left, top-right, bottom-left, bottom-right; centre). Its examples are (8, 5, 3, 2; 34) and (9, 6, 4, 3; 58). Complete (11, 7, 5, 4; ?).",
+      "options": [
+        {
+          "label": "A",
+          "text": "81"
+        },
+        {
+          "label": "B",
+          "text": "113"
+        },
+        {
+          "label": "C",
+          "text": "97"
+        },
+        {
+          "label": "D",
+          "text": "65"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Centre = (top-left − top-right)² + (bottom-left + bottom-right)²: 9 + 25 = 34 and 9 + 49 = 58. Thus 16 + 81 = 97."
+    },
+    {
+      "id": "09-070",
+      "number": 70,
+      "question": "Nisha uses consecutive prime gaps in 10, 12, 15, 20, 27, 37. The final entry is wrong. Which value should replace 37?",
+      "options": [
+        {
+          "label": "A",
+          "text": "40"
+        },
+        {
+          "label": "B",
+          "text": "38"
+        },
+        {
+          "label": "C",
+          "text": "36"
+        },
+        {
+          "label": "D",
+          "text": "39"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The gaps are consecutive primes 2, 3, 5, 7, 11. Thus the next term is 27 + 11 = 38."
+    },
+    {
+      "id": "09-071",
+      "number": 71,
+      "question": "Two rows are 47 (15) 28 and 58 (17) 39. The bracket is the sum of the units digits. What belongs in 64 (?) 57?",
+      "options": [
+        {
+          "label": "A",
+          "text": "13"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "15"
+        },
+        {
+          "label": "D",
+          "text": "11"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Use only the units digits: 4 + 7 = 11."
+    },
+    {
+      "id": "09-072",
+      "number": 72,
+      "question": "Which missing entry makes the row rule valid?\n3, 4, 5, 50\n5, 2, 7, 78\n6, 3, 8, ?\nThe last entry combines all three squares.",
+      "options": [
+        {
+          "label": "A",
+          "text": "100"
+        },
+        {
+          "label": "B",
+          "text": "91"
+        },
+        {
+          "label": "C",
+          "text": "109"
+        },
+        {
+          "label": "D",
+          "text": "121"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Add the three squares: 9 + 16 + 25 = 50 and 25 + 4 + 49 = 78. Hence 36 + 9 + 64 = 109."
+    },
+    {
+      "id": "09-073",
+      "number": 73,
+      "question": "Complete the interleaved strip 9, 12, 18, 17, 36, 22, ?, 27.",
+      "options": [
+        {
+          "label": "A",
+          "text": "54"
+        },
+        {
+          "label": "B",
+          "text": "72"
+        },
+        {
+          "label": "C",
+          "text": "66"
+        },
+        {
+          "label": "D",
+          "text": "44"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Odd positions double: 9, 18, 36, 72. Even positions increase by 5: 12, 17, 22, 27."
+    },
+    {
+      "id": "09-074",
+      "number": 74,
+      "question": "The rows 216 (11) 25 and 343 (16) 81 combine two different roots. What bracket fits 512 (?) 49?",
+      "options": [
+        {
+          "label": "A",
+          "text": "64"
+        },
+        {
+          "label": "B",
+          "text": "18"
+        },
+        {
+          "label": "C",
+          "text": "14"
+        },
+        {
+          "label": "D",
+          "text": "15"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Add the cube root of the left number to the square root of the right: 6 + 5 = 11 and 7 + 9 = 16. Thus 8 + 7 = 15."
+    },
+    {
+      "id": "09-075",
+      "number": 75,
+      "question": "A 3 × 3 number board has rows 8, 11, 14 / 13, 16, 19 / 18, 21, ?. Moving right adds 3 and moving down adds 5. What is the vacant entry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "24"
+        },
+        {
+          "label": "B",
+          "text": "23"
+        },
+        {
+          "label": "C",
+          "text": "26"
+        },
+        {
+          "label": "D",
+          "text": "25"
+        }
+      ],
+      "answer": "A",
+      "explanation": "From the left, 21 + 3 = 24; from above, 19 + 5 = 24. Both directions give 24."
+    }
+  ]
+}
