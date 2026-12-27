@@ -74,6 +74,26 @@ A Takht ("throne") is a seat of Sikh religious and temporal authority. There are
 
 > **Shortcut:** **three** Takhts are in Punjab (Akal Takht, Damdama Sahib, Keshgarh Sahib) and **two** are outside (Hazur Sahib, Patna Sahib). Both outside ones were built by **Maharaja Ranjit Singh**.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| What is the holy book of the Sikhs? | Sri Guru Granth Sahib | PSSSB Forest Guard paper (our answer) | A direct question; Bible, Ramayana and Quran were the other options |
+| What is the musical recitation of Guru Granth Sahib called? | Shabad Kirtan | Sub Inspector 2021 (official) | Dhadi singing is of heroic ballads, not of bani |
+| Who was chosen as the first Granthi at Harmandir Sahib? | Baba Buddha Ji | Punjab Police Constable 2023 (official) | Guru Arjan Dev Ji, also an option, installed the Granth |
+| In which year was the Adi Granth installed? | 1604 | PSSSB Patwari 2016 (key in the paper) | 1606, also an option, is the year of the Akal Takht |
+| Takht-e-Akbari is in which district? | Gurdaspur | Punjab Police Constable 2023 (official) | It is at Kalanaur, where Akbar was crowned; it is not a Sikh Takht |
+| In which year was the SGPC set up? | 1920 | Punjab Police Constable 2023 (official) | The Sikh Gurdwaras Act came later, in 1925 |
+
+## Common mistakes
+
+- **Takht-e-Akbari is not one of the Five Takhts.** It is the platform at Kalanaur where Akbar was crowned in 1556.
+- **1604 and 1606.** The Adi Granth was installed in 1604; the Akal Takht was founded in 1606.
+- **Six Gurus, not ten.** The bani of only six Gurus is in Guru Granth Sahib: the first five and the ninth.
+- **Oldest and newest.** The Akal Takht is the oldest Takht. Damdama Sahib was the last to be recognised, in 1966.
+
 ## Quick revision
 
 - Guru Granth Sahib: **1,430 Angs** · installed **16 August 1604** · first Granthi **Baba Buddha Ji** · written by **Bhai Gurdas Ji**.

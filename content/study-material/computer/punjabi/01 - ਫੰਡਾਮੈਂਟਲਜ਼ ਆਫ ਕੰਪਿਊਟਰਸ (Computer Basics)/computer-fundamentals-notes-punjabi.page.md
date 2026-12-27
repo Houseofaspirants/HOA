@@ -128,4 +128,4 @@ CPU ਦੇ ਆਪਣੇ ਤਿੰਨ ਹਿੱਸੇ ਹਨ: **ALU** (ਅਰਿ�
 - ਸਭ ਤੋਂ ਆਮ = ਮਾਈਕ੍ਰੋ; ਬੈਂਕ = ਮੇਨਫ੍ਰੇਮ; ਸਭ ਤੋਂ ਤੇਜ਼ = ਸੁਪਰ ਕੰਪਿਊਟਰ।
 - ਪਹਿਲਾ ਸੁਪਰ ਕੰਪਿਊਟਰ **CDC 6600 (1964)**; ਭਾਰਤ ਦਾ ਪਹਿਲਾ **PARAM 8000 (1991), C-DAC**।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/category-computer-01-fundamentals-of-computers) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਕੰਪਿਊਟਰਾਂ ਦਾ ਵਿਕਾਸ](/material-evolution-of-computers-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/pa/category-computer-01-fundamentals-of-computers) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਕੰਪਿਊਟਰਾਂ ਦਾ ਵਿਕਾਸ](/material-evolution-of-computers-notes-punjabi)।

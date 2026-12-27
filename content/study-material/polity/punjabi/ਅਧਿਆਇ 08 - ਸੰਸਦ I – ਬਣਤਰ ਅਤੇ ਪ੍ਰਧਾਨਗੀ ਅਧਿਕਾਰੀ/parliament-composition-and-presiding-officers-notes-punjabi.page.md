@@ -137,4 +137,4 @@
 - ਸਪੀਕਰ ਨੂੰ ਹਟਾਉਣਾ: 14 ਦਿਨ ਦਾ ਨੋਟਿਸ, 50 ਮੈਂਬਰ।
 - ਪ੍ਰੋਟੈਮ: ਰਾਸ਼ਟਰਪਤੀ ਨਿਯੁਕਤ ਕਰਦਾ ਹੈ, ਆਮ ਤੌਰ 'ਤੇ ਸਭ ਤੋਂ ਸੀਨੀਅਰ ਮੈਂਬਰ।
 
-ਹੁਣ ਅਭਿਆਸ ਕਰੋ: [ਸੰਸਦ ਦੇ MCQ, ਭਾਗ 1](/quiz-gk-08-parliament-composition-and-presiding-officers-part1), [ਭਾਗ 2](/quiz-gk-08-parliament-composition-and-presiding-officers-part2) ਅਤੇ [ਭਾਗ 3](/quiz-gk-08-parliament-composition-and-presiding-officers-part3)। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹੋ: [ਸੰਘ ਦੀ ਕਾਰਜਪਾਲਿਕਾ](/material-union-executive-notes-punjabi)।
+ਹੁਣ ਅਭਿਆਸ ਕਰੋ: [ਸੰਸਦ ਦੇ MCQ, ਭਾਗ 1](/pa/quiz-gk-08-parliament-composition-and-presiding-officers-part1), [ਭਾਗ 2](/pa/quiz-gk-08-parliament-composition-and-presiding-officers-part2) ਅਤੇ [ਭਾਗ 3](/pa/quiz-gk-08-parliament-composition-and-presiding-officers-part3)। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹੋ: [ਸੰਘ ਦੀ ਕਾਰਜਪਾਲਿਕਾ](/material-union-executive-notes-punjabi)।

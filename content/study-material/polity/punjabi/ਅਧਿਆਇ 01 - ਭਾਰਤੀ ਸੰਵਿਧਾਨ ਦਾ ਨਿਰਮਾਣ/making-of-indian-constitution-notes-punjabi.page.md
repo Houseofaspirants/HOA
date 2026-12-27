@@ -113,4 +113,4 @@
 9. ਸੰਵਿਧਾਨਕ ਸਲਾਹਕਾਰ **ਸਰ ਬੀ. ਐੱਨ. ਰਾਓ**; ਸਭਾ ਦੀ ਮੋਹਰ: **ਹਾਥੀ**।
 10. ਰਾਸ਼ਟਰੀ ਝੰਡਾ **22 ਜੁਲਾਈ 1947**; ਰਾਸ਼ਟਰੀ ਗਾਨ **24 ਜਨਵਰੀ 1950**।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਦੇ MCQs](/category-gk-polity) ਵਿੱਚ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਅਤੇ ਭਾਗ](/material-preamble-and-parts-of-the-constitution-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਦੇ MCQs](/pa/category-gk-polity) ਵਿੱਚ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਅਤੇ ਭਾਗ](/material-preamble-and-parts-of-the-constitution-notes-punjabi)।

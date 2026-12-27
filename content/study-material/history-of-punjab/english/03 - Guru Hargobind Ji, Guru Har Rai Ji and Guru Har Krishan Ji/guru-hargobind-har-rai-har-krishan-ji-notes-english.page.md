@@ -78,6 +78,25 @@ After the martyrdom of Guru Arjan Dev Ji, the Sikh Gurus added the strength of t
 
 > **Exam tip:** longest Guruship: **Guru Hargobind Ji (38 years)**. Shortest: **Guru Har Krishan Ji (about 3 years)**.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Who built the Akal Takht? | Guru Hargobind Ji | Punjab Police Intelligence and Investigation 2021 (official) | The sixth Guru, who joined Miri with Piri |
+| Which seat of authority did the sixth Guru set up at Amritsar in 1606? | Akal Takht | Punjab Police Constable 2023 (official) | "Khalsa Takht" and "Piri Takht" were invented options |
+| Bandi Chhor Divas marks the release of which Guru? | Guru Hargobind Sahib Ji | Punjab Police Constable 2023 (official) | He came out of Gwalior Fort with 52 hill kings |
+| In which form do Punjab's Sikhs perform their traditional martial art? | Gatka | Punjab Police Constable 2023 (official) | Sammi, Kikli and Luddi, the other options, are folk dances |
+| "Dhadis" are linked with which kind of songs? | Heroic ballads that inspire valour | Sub Inspector 2021 (official) | Dhadi singing grew under Guru Hargobind Ji |
+
+## Common mistakes
+
+- **The number 52 comes twice.** Guru Hargobind Ji kept 52 bodyguards, and 52 hill kings were freed with him from Gwalior.
+- **Two Lohgarhs.** Guru Hargobind Ji's Lohgarh Fort was at Amritsar. Banda Singh Bahadur's capital, also named Lohgarh, was the old Mukhlisgarh fort.
+- **Father and son.** Guru Har Rai Ji was the grandson, not the son, of Guru Hargobind Ji. His father was Baba Gurditta Ji.
+- **Bangla Sahib and Sis Ganj.** Both are in Delhi. Bangla Sahib is linked with Guru Har Krishan Ji, Sis Ganj with Guru Teg Bahadur Ji.
+
 ## Quick revision
 
 - Guru Hargobind Ji: **Miri-Piri** · Akal Takht **1606** · Lohgarh · 52 bodyguards · **Bandi Chhor** (Gwalior) · founded Kiratpur · longest Guruship.

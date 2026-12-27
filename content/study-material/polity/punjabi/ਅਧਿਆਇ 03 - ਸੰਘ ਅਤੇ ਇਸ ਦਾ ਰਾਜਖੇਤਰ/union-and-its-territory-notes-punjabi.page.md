@@ -206,4 +206,4 @@
 9. **ਫ਼ਜ਼ਲ ਅਲੀ ਕਮਿਸ਼ਨ → ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ, 1956 → 14 ਰਾਜ, 6 ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼।**
 10. ਅੱਜ: **28 ਰਾਜ, 8 ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼**; ਜੰਮੂ ਅਤੇ ਕਸ਼ਮੀਰ ਪੁਨਰਗਠਨ ਐਕਟ, **2019**।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਦੇ MCQs](/category-gk-polity) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਅਤੇ ਭਾਗ](/material-preamble-and-parts-of-the-constitution-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਮੌਲਿਕ ਅਧਿਕਾਰ ਅਤੇ ਰਿੱਟਾਂ](/material-fundamental-rights-and-writs-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਦੇ MCQs](/pa/category-gk-polity) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਅਤੇ ਭਾਗ](/material-preamble-and-parts-of-the-constitution-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਮੌਲਿਕ ਅਧਿਕਾਰ ਅਤੇ ਰਿੱਟਾਂ](/material-fundamental-rights-and-writs-notes-punjabi)।

@@ -1,0 +1,62 @@
+{
+  "01 - Punjabi Language, Script and Calendar.pdf": {
+    "faq": [
+      {
+        "q": "How many letters are there in Gurmukhi?",
+        "a": "The basic set has 35 letters, called Painti. Six more with a dot below (ਸ਼, ਖ਼, ਗ਼, ਜ਼, ਫ਼, ਲ਼) take the full count to 41."
+      },
+      {
+        "q": "Which are the main dialects of Punjabi in Indian Punjab?",
+        "a": "Majhi, Malwai, Doabi and Puadhi. A 2023 constable paper gives exactly this set as the right answer."
+      },
+      {
+        "q": "What are the twelve Punjabi months in order?",
+        "a": "Chet, Vaisakh, Jeth, Harh, Sawan, Bhadon, Assu, Kattak, Magghar, Poh, Magh and Phaggan."
+      },
+      {
+        "q": "Which dialect is spoken in Ferozepur and Gurdaspur?",
+        "a": "Malwai in Ferozepur and Majhi in Gurdaspur. Both were asked in the 2023 constable papers."
+      }
+    ]
+  },
+  "02 - Literature of Punjab.pdf": {
+    "faq": [
+      {
+        "q": "Who is the father of the Punjabi novel?",
+        "a": "Nanak Singh, for his large body of popular novels such as Chitta Lahu and Pavitar Paapi. Bhai Vir Singh wrote Sundari earlier."
+      },
+      {
+        "q": "What is a Kafi in Punjabi poetry?",
+        "a": "A short lyric with a repeated line, made to be sung. Shah Hussain began it in Punjabi and Bulleh Shah made it widely known."
+      },
+      {
+        "q": "Who wrote Mahan Kosh and what is it?",
+        "a": "Bhai Kahn Singh Nabha. It is an encyclopaedia of Sikh literature and history, first published in 1930."
+      },
+      {
+        "q": "For which book did Shiv Kumar Batalvi win the Sahitya Akademi Award?",
+        "a": "For Loona, a verse play, in 1967."
+      }
+    ]
+  },
+  "03-literary-awards-and-gharanas-of-punjab-notes-english.pdf": {
+    "faq": [
+      {
+        "q": "Who won the first Jnanpith Award in Punjabi?",
+        "a": "Amrita Pritam, in 1981. Gurdial Singh followed in 1999, sharing the award that year with the Hindi writer Nirmal Verma."
+      },
+      {
+        "q": "How many gharanas of singing does Punjab have?",
+        "a": "Six: Talwandi, Sham Chaurasi, Hariana, Kapurthala, Patiala and Kasur."
+      },
+      {
+        "q": "Who is the most famous singer of the Patiala gharana?",
+        "a": "Ustad Bade Ghulam Ali Khan, born at Kasur in 1902."
+      },
+      {
+        "q": "Who gives the Saraswati Samman?",
+        "a": "The K. K. Birla Foundation, since 1991. It is a private award, not a government one."
+      }
+    ]
+  }
+}

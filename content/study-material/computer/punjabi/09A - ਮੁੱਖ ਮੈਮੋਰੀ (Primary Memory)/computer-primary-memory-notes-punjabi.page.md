@@ -109,4 +109,4 @@ Head Constable 2021 ਵਿੱਚ ਬਿਜਲੀ ਦੀ ਖਪਤ ਵੀ ਪੁ�
 - PROM ਇੱਕ ਵਾਰ, EPROM ਅਲਟਰਾਵਾਇਲਟ ਰੋਸ਼ਨੀ ਨਾਲ, EEPROM ਬਿਜਲੀ ਨਾਲ।
 - ਫਲੈਸ਼ ਬਲਾਕਾਂ ਵਿੱਚ ਮਿਟਦੀ ਹੈ: ਪੈੱਨ ਡਰਾਈਵ, SSD, ਮੈਮੋਰੀ ਕਾਰਡ।
 
-ਹੁਣ ਅਭਿਆਸ ਕਰੋ: [ਮੁੱਖ ਮੈਮੋਰੀ ਦੇ MCQ, ਭਾਗ 1](/quiz-computer-09a-primary-memory-part1) ਅਤੇ [ਭਾਗ 2](/quiz-computer-09a-primary-memory-part2)। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹੋ: [ਕੰਪਿਊਟਰ ਮੈਮੋਰੀ](/material-computer-memory-notes-punjabi)। ਅੱਗੇ: [ਸੈਕੰਡਰੀ ਮੈਮੋਰੀ](/material-computer-secondary-memory-notes-punjabi)।
+ਹੁਣ ਅਭਿਆਸ ਕਰੋ: [ਮੁੱਖ ਮੈਮੋਰੀ ਦੇ MCQ, ਭਾਗ 1](/pa/quiz-computer-09a-primary-memory-part1) ਅਤੇ [ਭਾਗ 2](/pa/quiz-computer-09a-primary-memory-part2)। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹੋ: [ਕੰਪਿਊਟਰ ਮੈਮੋਰੀ](/material-computer-memory-notes-punjabi)। ਅੱਗੇ: [ਸੈਕੰਡਰੀ ਮੈਮੋਰੀ](/material-computer-secondary-memory-notes-punjabi)।

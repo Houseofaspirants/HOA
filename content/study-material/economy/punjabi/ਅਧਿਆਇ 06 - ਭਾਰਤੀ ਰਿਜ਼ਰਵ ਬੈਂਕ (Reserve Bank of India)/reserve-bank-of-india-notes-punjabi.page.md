@@ -162,4 +162,4 @@ RBI ਆਰਥਿਕ ਹਾਲਾਤ ਅਨੁਸਾਰ ਮੁਦਰਾ ਪੂਰ
 9. ਸਿੱਕੇ **₹1,000** ਤੱਕ; ਨੋਟ **₹10,000** ਤੱਕ; ₹1 ਦੇ ਨੋਟ ਉੱਤੇ **ਵਿੱਤ ਸਕੱਤਰ** ਦੇ ਦਸਤਖ਼ਤ।
 10. **MPC** (2016, ਛੇ ਮੈਂਬਰ) ਰੈਪੋ ਦਰ ਤੈਅ ਕਰਦੀ ਹੈ; ਮਹਿੰਗਾਈ ਦਾ ਟੀਚਾ **4% ± 2%**।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਿੰਗ ਪ੍ਰਣਾਲੀ](/material-banking-system-in-india-notes-punjabi)। ਸ਼ੁਰੂ ਤੋਂ ਦੁਬਾਰਾ: [ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ](/material-indian-economy-basic-concepts-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/pa/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਿੰਗ ਪ੍ਰਣਾਲੀ](/material-banking-system-in-india-notes-punjabi)। ਸ਼ੁਰੂ ਤੋਂ ਦੁਬਾਰਾ: [ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ](/material-indian-economy-basic-concepts-notes-punjabi)।

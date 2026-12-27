@@ -149,4 +149,4 @@ GDP ਉਤਪਾਦਨ ਮਾਪਦਾ ਹੈ, ਲੋਕਾਂ ਦੀ ਭਲਾ�
 10. ਤਿੰਨ ਢੰਗ: **ਆਮਦਨ, ਖਰਚ ਅਤੇ ਉਤਪਾਦਨ (ਮੁੱਲ ਵਾਧਾ)**।
 11. **GNH:** ਭੂਟਾਨ; **HDI:** ਮਹਿਬੂਬ ਉਲ ਹੱਕ ਅਤੇ ਅਮਰਤਿਆ ਸੇਨ, UNDP।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਆਰਥਿਕ ਯੋਜਨਾਬੰਦੀ ਅਤੇ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ](/material-economic-planning-and-five-year-plans-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਪੈਸਾ ਅਤੇ ਮੁਦਰਾ ਪੂਰਤੀ](/material-money-and-money-supply-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/pa/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਆਰਥਿਕ ਯੋਜਨਾਬੰਦੀ ਅਤੇ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ](/material-economic-planning-and-five-year-plans-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਪੈਸਾ ਅਤੇ ਮੁਦਰਾ ਪੂਰਤੀ](/material-money-and-money-supply-notes-punjabi)।

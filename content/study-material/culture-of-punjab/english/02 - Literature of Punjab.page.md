@@ -78,6 +78,28 @@ Punjabi literature runs from the Sufi verses of Baba Farid in the 12th century t
 
 > **Shortcut:** Waris–Heer · Fazal–Sohni · Hafiz–Mirza · Hashim–Sassi · Qadaryar–Puran.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Whom did the Jallianwala Bagh massacre move to write Khooni Vaisakhi? | Nanak Singh | Sub Inspector 2021 (official) | He was present in the Bagh that day; the poem was banned |
+| Which novel is by Nanak Singh? | Pavitar Paapi | Sub Inspector 2021 (official) | Pinjar and Kagaz te Canvas are by Amrita Pritam |
+| Who wrote Sundari, Satwant Kaur and Baba Naudh Singh? | Vir Singh | Sub Inspector 2021 (official) | The question calls them historical romance novels |
+| Which is a work of Shiv Kumar Batalvi? | Loona | Punjab Police Intelligence and Investigation 2021 (official) | It retells the Puran Bhagat story from Loona's side |
+| Who wrote Heer Ranjha? | Waris Shah | Sub Inspector 2021 (official) | Fazal Shah, Hafiz Barkhurdar and Hashim Shah were the other options |
+| Who wrote Nadir Shah di Vaar, on the invasion of 1739? | Najabat | Sub Inspector 2021 (official) | Not in most chapter lists, so learn it separately |
+| Who wrote Sultan Razia? | Balwant Gargi | Sub Inspector 2021 (official) | He was a playwright; Gurdial Singh was a novelist |
+| Who is known as "Punjabi Natak di Nakkad Dadi"? | Norah Richards | PPSC Naib Tehsildar 2023 (our answer) | The Irish-born theatre worker who taught I. C. Nanda |
+
+## Common mistakes
+
+- **Khooni Vaisakhi and Ajj Aakhan Waris Shah Nu.** The first is Nanak Singh on Jallianwala Bagh, 1919. The second is Amrita Pritam on Partition, 1947.
+- **Two "fathers".** Baba Farid is the father of Punjabi literature; Bhai Vir Singh of modern Punjabi literature. The word "modern" decides the answer.
+- **Waris Shah did not write every qissa.** Sohni is by Fazal Shah, Sassi by Hashim Shah and Puran Bhagat by Qadaryar.
+- **Three women, three facts.** Amrita Pritam: first woman with the Sahitya Akademi Award. Dalip Kaur Tiwana: Saraswati Samman. Norah Richards: Punjabi theatre.
+
 ## Quick revision
 
 - Father of Punjabi literature: **Baba Farid**. Father of modern Punjabi literature: **Bhai Vir Singh**.

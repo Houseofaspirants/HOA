@@ -59,6 +59,28 @@ The average height of Punjab is **180–300 m above sea level**. Going from nort
 
 > **Memory trick:** in the order Sutlej, Beas, Ravi, the Sanskrit names are **Shatadru, Vipasha, Iravati** ("S, V, I").
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which rivers flow through Punjab in India today? | Sutlej, Ravi and Beas | Punjab Police Constable 2023 (official) | Asked in several shifts; the wrong sets include the Chenab or Jhelum |
+| Where does the Sutlej rise? | Rakshastal lake in Tibet | Punjab Police Constable 2023 (official) | Our table writes the same lake as Rakas Tal |
+| On which river is the Nangal Dam? | Sutlej | Punjab Police Constable 2023 (official) | Bhakra Dam, asked in Sub Inspector 2021, is on the same river |
+| Which river is often called the Sarasvati of the Vedic age? | Ghaggar | Sub Inspector 2021 (official) | Jhelum, Soan and Beas were the other options |
+| Through which district does the Ghaggar flow? | Patiala | Sub Inspector 2021 (official) | Gurdaspur, Fazilka and Kapurthala were the other options |
+| From which barrage does the Indira Gandhi Canal start? | Harike | Sub Inspector 2021 (official) | It carries Punjab's river water to Rajasthan |
+| The Malwa tract lies between which rivers? | Sutlej and Yamuna | Sub Inspector 2021 (official) | A wider use of the name; in Punjab the plain ends at the Ghaggar |
+| With which river is the Sirhind Canal connected? | Sutlej | PSSSB Jail Warder 2021 (our answer) | It leaves the Sutlej at Ropar |
+
+## Common mistakes
+
+- **Five rivers in the name, three on the map.** The name counts all five. Since 1947 the Chenab and Jhelum flow only through the Pakistani side of Punjab.
+- **Dam and river.** Bhakra and Nangal: Sutlej. Pong: Beas. Ranjit Sagar: Ravi.
+- **Doaba or Bari Doab.** Doaba is Bist Doab, between Beas and Sutlej. Bari Doab, between Beas and Ravi, is Majha.
+- **Order of heights.** Shiwalik, Kandi, plains, tibbas: each step is lower and farther south-west.
+
 ## Quick revision
 
 - Shiwalik 400–700 m · Kandi 300–400 m · Plains 180–300 m (70% of area) · Tibbas below 180 m.

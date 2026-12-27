@@ -171,4 +171,4 @@
 9. **1858 ਦੇ ਐਕਟ** ਨੇ ਕੰਪਨੀ ਰਾਜ ਖ਼ਤਮ ਕੀਤਾ; **ਮਹਾਰਾਣੀ ਦੇ ਐਲਾਨਨਾਮੇ (1 ਨਵੰਬਰ 1858)** ਨੇ ਗਵਰਨਰ-ਜਨਰਲ ਨੂੰ **ਵਾਇਸਰਾਏ** ਵੀ ਬਣਾਇਆ।
 10. **ਸਾਵਰਕਰ:** "ਆਜ਼ਾਦੀ ਦੀ ਜੰਗ"; **ਆਰ. ਸੀ. ਮਜੂਮਦਾਰ:** "ਨਾ ਪਹਿਲੀ, ਨਾ ਰਾਸ਼ਟਰੀ, ਨਾ ਆਜ਼ਾਦੀ ਦੀ ਜੰਗ"।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਆਧੁਨਿਕ ਇਤਿਹਾਸ ਦੇ MCQs](/category-gk-modern-history) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਪ੍ਰਸ਼ਾਸਨਿਕ ਨੀਤੀ ਰਾਹੀਂ ਅੰਗਰੇਜ਼ੀ ਸਰਵਉੱਚਤਾ ਦਾ ਵਿਸਥਾਰ](/material-british-paramountcy-administrative-policy-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [1857 ਤੋਂ ਬਾਅਦ ਸਰਕਾਰ ਅਤੇ ਪ੍ਰਸ਼ਾਸਨ](/material-government-administration-after-1857-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਆਧੁਨਿਕ ਇਤਿਹਾਸ ਦੇ MCQs](/pa/category-gk-modern-history) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਪ੍ਰਸ਼ਾਸਨਿਕ ਨੀਤੀ ਰਾਹੀਂ ਅੰਗਰੇਜ਼ੀ ਸਰਵਉੱਚਤਾ ਦਾ ਵਿਸਥਾਰ](/material-british-paramountcy-administrative-policy-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [1857 ਤੋਂ ਬਾਅਦ ਸਰਕਾਰ ਅਤੇ ਪ੍ਰਸ਼ਾਸਨ](/material-government-administration-after-1857-notes-punjabi)।

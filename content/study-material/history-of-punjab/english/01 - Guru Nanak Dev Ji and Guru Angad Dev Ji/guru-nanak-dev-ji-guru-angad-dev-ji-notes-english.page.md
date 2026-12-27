@@ -77,6 +77,26 @@ This chapter covers the first two Sikh Gurus. Guru Nanak Dev Ji founded the fait
 
 > **Remember:** Mata Khivi Ji is remembered for running the langar at Khadur Sahib. Guru Angad Dev Ji strengthened the langar that Guru Nanak Dev Ji had started.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which Mughal emperor lived in the time of Guru Nanak Dev Ji? | Babur | Punjab Police Constable 2023 (official) | Babur took Delhi in 1526; Guru Ji lived until 1539 |
+| Which ruler was not of Guru Nanak Dev Ji's time: Ibrahim Lodhi, Humayun, Akbar or Babur? | Akbar | Punjab Police Constable 2023 (official) | Akbar was born in 1542, three years after Guru Ji's Jyoti Jot |
+| Who put the Gurmukhi letters in order? | Guru Angad Dev Ji | Punjab Police Constable 2023 (official) | The same paper asks this in more than one shift |
+| What is the script of Punjabi given by Guru Angad Dev Ji? | Gurmukhi | PSSSB Forest Guard paper (our answer) | Devanagari is the script of Hindi |
+| Where is Gurdwara Achal Sahib? | Batala | Punjab Police Constable 2023 (official) | Guru Nanak Dev Ji held a dialogue with the Siddhas here |
+| How many Gurus in human form does the Sikh faith have? | Ten | Punjab Police Constable 2023 (official) | The eleventh and eternal Guru is Sri Guru Granth Sahib Ji |
+
+## Common mistakes
+
+- **Two Kartarpurs.** Guru Nanak Dev Ji founded Kartarpur on the Ravi, now in Pakistan. Kartarpur in Jalandhar was founded by Guru Arjan Dev Ji in 1594.
+- **Babur or Humayun.** Babur belongs to the time of Guru Nanak Dev Ji; Humayun came to meet Guru Angad Dev Ji.
+- **Who started, who strengthened.** Langar was started by Guru Nanak Dev Ji. Guru Angad Dev Ji strengthened it and Guru Amar Das Ji made it compulsory.
+- **Birthplace names.** Talwandi Rai Bhoi Ki and Nankana Sahib are the same place, so both can appear as the right answer.
+
 ## Quick revision
 
 - Guru Nanak Dev Ji: born **1469**, Talwandi (Nankana Sahib); founded **Kartarpur** on the Ravi; **974** hymns; Jyoti Jot **1539**.

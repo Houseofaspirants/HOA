@@ -109,4 +109,4 @@
 - ਪੰਜਵੀਂ: **ULSI + AI**, ਪੈਰਲਲ ਪ੍ਰੋਸੈਸਿੰਗ।
 - ਪਹਿਲਾ ਪੂਰਾ PC: **Commodore PET (1977)**।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/category-computer-03-generations-of-computers) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਇਨਪੁੱਟ ਡਿਵਾਈਸਾਂ](/material-computer-input-devices-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/pa/category-computer-03-generations-of-computers) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਇਨਪੁੱਟ ਡਿਵਾਈਸਾਂ](/material-computer-input-devices-notes-punjabi)।

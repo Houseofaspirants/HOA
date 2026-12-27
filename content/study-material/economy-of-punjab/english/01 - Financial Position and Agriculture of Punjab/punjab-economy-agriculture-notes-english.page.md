@@ -97,6 +97,28 @@ Agriculture is the backbone of Punjab. It gives about **27%** of state GSDP and 
 
 > **Memory trick:** **Rabi** = winter, **Kharif** = monsoon, **Zaid** = the short summer gap between them.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Which sector gave the most to Punjab's economy in 2021-22? | Service | Punjab Police Constable 2023 (official) | At current prices; mining, agriculture and manufacturing were the other options |
+| About how much of Punjab's area is under cultivation? | 83% | Punjab Police Constable 2023 (official) | Another shift quotes 82%, from a chamber of commerce figure of July 2023 |
+| What is Punjab's total cultivable area? | 4.2 million hectares | Punjab Police Constable 2023 (official) | Sub Inspector 2021 adds that this is about 3% of India's net sown area |
+| Which region grows the most cotton in Punjab? | Malwa | Punjab Police Constable 2023 (official) | Doaba, Majha and Puadh were the other options |
+| Which crop is shown on the seal of the Punjab government? | Wheat | Punjab Police Constable 2023 (official) | An ear of wheat stands for the state's main crop |
+| What came into Punjab with the Green Revolution? | HYV seeds | Punjab Police Intelligence and Investigation 2021 (official) | High-yielding wheat seed, backed by tubewells and fertiliser |
+| Operation Flood is linked with what in Punjab? | Milk production | Punjab Police Constable 2023 (official) | Flood control was the trap option |
+| In which season are Rabi crops harvested? | Spring | Sub Inspector 2021 (official) | They are sown at the start of winter |
+
+## Common mistakes
+
+- **"Base" or "biggest share".** One 2023 shift marks agriculture as the base of Punjab's economy; another marks services as the largest contributor. Read which one is asked.
+- **Money figures need a year.** GSDP was asked in 2023 as ₹6.98 lakh crore for 2023-24. Later budgets give bigger numbers, so learn the figure with its year.
+- **Tubewells before canals.** Punjab is known for its canals, but tubewells water far more land.
+- **Two deficits.** Revenue deficit covers daily running costs only. Fiscal deficit is the whole borrowing need, so it is the larger figure here.
+
 ## Quick revision
 
 - 15th-largest state economy; GSDP ₹8.02 lakh crore; per capita about ₹2.64 lakh.

@@ -118,4 +118,4 @@
 - ਸਦਾ ਪੁਲਿੰਗ: ਕਾਂ, ਉੱਲੂ · ਸਦਾ ਇਸਤਰੀ-ਲਿੰਗ: ਕੋਇਲ, ਮੱਖੀ।
 - ਵਿਸ਼ੇਸ਼ਣ ਅਤੇ ਕਿਰਿਆ ਨਾਂਵ ਦੇ ਲਿੰਗ ਨਾਲ ਮੇਲ ਖਾਂਦੇ ਹਨ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਲਿੰਗ MCQ ਟੈਸਟ](/category-punjabi-05-ling-gender) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਨਾਂਵ](/material-punjabi-grammar-nanv-noun-notes)। ਅਗਲਾ: [ਵਚਨ](/material-punjabi-grammar-vachan-number-notes)।
+ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਲਿੰਗ MCQ ਟੈਸਟ](/pa/category-punjabi-05-ling-gender) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਨਾਂਵ](/material-punjabi-grammar-nanv-noun-notes)। ਅਗਲਾ: [ਵਚਨ](/material-punjabi-grammar-vachan-number-notes)।

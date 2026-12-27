@@ -101,4 +101,4 @@ RBI ਦੇ ਮਾਪ, ਜੋ 1977 ਤੋਂ ਵਰਤੇ ਜਾ ਰਹੇ ਹਨ
 8. **ਵਪਾਰਕ ਬੈਂਕ ਕਰਜ਼ਾ ਦੇ ਕੇ ਮੁਦਰਾ ਪੈਦਾ ਕਰਦੇ ਹਨ** (ਬੈਂਕ ਮੁਦਰਾ)।
 9. ਮੁਦਰਾ ਦੀ ਪੂਰਤੀ ਕੇਂਦਰੀ ਬੈਂਕ ਦੀ ਨੀਤੀ, ਬੈਂਕਾਂ ਦੇ ਕਰਜ਼ੇ, ਲੋਕਾਂ ਦੀ ਨਕਦੀ ਦੀ ਪਸੰਦ, ਮੁਦਰਾ ਦੇ ਗੇੜ ਦੀ ਰਫ਼ਤਾਰ ਅਤੇ ਸਰਕਾਰੀ ਖਰਚ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਰਾਸ਼ਟਰੀ ਆਮਦਨ](/material-national-income-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਿੰਗ ਪ੍ਰਣਾਲੀ](/material-banking-system-in-india-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/pa/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਰਾਸ਼ਟਰੀ ਆਮਦਨ](/material-national-income-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਿੰਗ ਪ੍ਰਣਾਲੀ](/material-banking-system-in-india-notes-punjabi)।

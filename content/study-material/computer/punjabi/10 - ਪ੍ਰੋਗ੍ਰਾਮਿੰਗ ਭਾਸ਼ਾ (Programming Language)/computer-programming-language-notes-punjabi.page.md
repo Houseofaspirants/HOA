@@ -138,4 +138,4 @@ C++ ਨੂੰ ਅਕਸਰ **ਮਿਡਲ-ਲੈਵਲ ਭਾਸ਼ਾ** ਕਿ�
 - BCD 4 ਬਿੱਟ, ASCII 7 ਬਿੱਟ, EBCDIC 8 ਬਿੱਟ।
 - A = 65, a = 97, 0 = 48।
 
-ਹੁਣ ਆਪਣੀ ਜਾਂਚ ਕਰੋ: [ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ MCQ, ਭਾਗ 1](/quiz-computer-10-programming-language-part1) ਅਤੇ [ਭਾਗ 2](/quiz-computer-10-programming-language-part2)। ਕੋਡ ਅਤੇ ਇਕਾਈਆਂ ਬਾਰੇ ਹੋਰ ਪੜ੍ਹੋ: [ਕੰਪਿਊਟਰ ਮੈਮੋਰੀ](/material-computer-memory-notes-punjabi)।
+ਹੁਣ ਆਪਣੀ ਜਾਂਚ ਕਰੋ: [ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ MCQ, ਭਾਗ 1](/pa/quiz-computer-10-programming-language-part1) ਅਤੇ [ਭਾਗ 2](/pa/quiz-computer-10-programming-language-part2)। ਕੋਡ ਅਤੇ ਇਕਾਈਆਂ ਬਾਰੇ ਹੋਰ ਪੜ੍ਹੋ: [ਕੰਪਿਊਟਰ ਮੈਮੋਰੀ](/material-computer-memory-notes-punjabi)।

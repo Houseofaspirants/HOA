@@ -126,4 +126,4 @@
 - ਸੋਨਾ, ਪਾਣੀ = ਪਦਾਰਥਵਾਚਕ · ਖ਼ੁਸ਼ੀ, ਬਹਾਦਰੀ = ਭਾਵਵਾਚਕ।
 - ਸੁੰਦਰ → ਸੁੰਦਰਤਾ, ਹੱਸਣਾ → ਹਾਸਾ, ਬੱਚਾ → ਬਚਪਨ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਨਾਂਵ MCQ ਟੈਸਟ](/category-punjabi-04-naanv-noun) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਸ਼ਬਦ ਬੋਧ](/material-punjabi-grammar-shabad-bodh-words-notes)। ਅਗਲਾ: [ਲਿੰਗ](/material-punjabi-grammar-ling-gender-notes)।
+ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਨਾਂਵ MCQ ਟੈਸਟ](/pa/category-punjabi-04-naanv-noun) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਸ਼ਬਦ ਬੋਧ](/material-punjabi-grammar-shabad-bodh-words-notes)। ਅਗਲਾ: [ਲਿੰਗ](/material-punjabi-grammar-ling-gender-notes)।

@@ -132,4 +132,4 @@ VR ਕੰਪਿਊਟਰ ਨਾਲ ਬਣਿਆ ਅਜਿਹਾ ਮਾਹੌਲ 
 - **ਟੱਚ ਸਕ੍ਰੀਨ = ਇਨਪੁੱਟ + ਆਉਟਪੁੱਟ।**
 - ਫ਼ਿੰਗਰਪ੍ਰਿੰਟ ਸਕੈਨਰ = ਸਭ ਤੋਂ ਆਮ ਬਾਇਓਮੈਟ੍ਰਿਕ; ਰੈਟਿਨਾ ਸਕੈਨਰ = ਉੱਚ ਸੁਰੱਖਿਆ।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/category-computer-04-input-devices) ਉੱਤੇ ਕਰੋ। ਚੱਕਰ ਦਾ ਦੂਜਾ ਪਾਸਾ: [ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ](/material-computer-output-devices-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/pa/category-computer-04-input-devices) ਉੱਤੇ ਕਰੋ। ਚੱਕਰ ਦਾ ਦੂਜਾ ਪਾਸਾ: [ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ](/material-computer-output-devices-notes-punjabi)।

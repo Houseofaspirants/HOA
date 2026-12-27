@@ -126,4 +126,4 @@
 9. ਦੂਜਾ ਅਫ਼ਗ਼ਾਨ ਯੁੱਧ **ਗੰਡਮਕ ਦੀ ਸੰਧੀ (1879)** ਨਾਲ ਖ਼ਤਮ; **ਡੂਰੰਡ ਸਮਝੌਤਾ** **1893** ਵਿੱਚ।
 10. **ਸਗੌਲੀ (1816)** ਨੇਪਾਲ ਨਾਲ; **ਬਰਮਾ** ਦਾ ਕਬਜ਼ਾ 1885–86; **ਲਹਾਸਾ ਦੀ ਸੰਧੀ (1904)** ਤਿੱਬਤ ਨਾਲ।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਆਧੁਨਿਕ ਇਤਿਹਾਸ ਦੇ MCQs](/category-gk-modern-history) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਭਾਰਤ ਵਿੱਚ ਅੰਗਰੇਜ਼ੀ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਦਾ ਵਿਸਥਾਰ](/material-east-india-company-expansion-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [1857 ਦੀ ਕ੍ਰਾਂਤੀ](/material-1857-revolt-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਆਧੁਨਿਕ ਇਤਿਹਾਸ ਦੇ MCQs](/pa/category-gk-modern-history) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਭਾਰਤ ਵਿੱਚ ਅੰਗਰੇਜ਼ੀ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਦਾ ਵਿਸਥਾਰ](/material-east-india-company-expansion-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [1857 ਦੀ ਕ੍ਰਾਂਤੀ](/material-1857-revolt-notes-punjabi)।

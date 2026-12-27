@@ -169,4 +169,4 @@
 - **ਲਗਾਖਰ:** ਬਿੰਦੀ, ਟਿੱਪੀ (ਨਾਸਕੀ ਧੁਨੀ) ਅਤੇ ਅੱਧਕ (ਦੁੱਗਣੀ ਧੁਨੀ)।
 - **ਪੈਰ ਅੱਖਰ:** ਹ, ਰ, ਵ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਲਿਪੀ ਬੋਧ MCQ ਟੈਸਟ](/category-punjabi-02-gurmukhi-lipi-bodh) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ](/material-punjabi-grammar-punjabi-bhasha-language-notes)। ਅਗਲਾ: [ਸ਼ਬਦ ਬੋਧ](/material-punjabi-grammar-shabad-bodh-words-notes)।
+ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਲਿਪੀ ਬੋਧ MCQ ਟੈਸਟ](/pa/category-punjabi-02-gurmukhi-lipi-bodh) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ](/material-punjabi-grammar-punjabi-bhasha-language-notes)। ਅਗਲਾ: [ਸ਼ਬਦ ਬੋਧ](/material-punjabi-grammar-shabad-bodh-words-notes)।

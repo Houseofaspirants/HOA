@@ -98,6 +98,27 @@ This chapter covers the third, fourth and fifth Sikh Gurus. Together they built 
 
 > **Exam tip:** Guru Arjan Dev Ji is called the **first great martyr** of Sikh history.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Who built Guru Ke Mahal at Amritsar in 1573? | Guru Ram Das Ji | Sub Inspector 2021 (official) | It was his home; Constable 2023 asks the same |
+| Which Guru had Harmandir Sahib built? | Guru Arjan Dev Ji | Punjab Police Constable 2023 (official) | Guru Ram Das Ji began the sarovar, not the building |
+| When was the Adi Granth installed in Harmandir Sahib? | AD 1604 | PSSSB Patwari 2016 (key in the paper) | 1589 and 1606 were options placed close to it |
+| Who was the first Granthi of Harmandir Sahib? | Baba Buddha Ji | Punjab Police Constable 2023 (official) | Bhai Gurdas Ji was the scribe, not the Granthi |
+| Jahangir ordered the martyrdom of which Guru? | Guru Arjan Dev Ji | Punjab Police Constable 2023 (official) | Aurangzeb is linked with Guru Teg Bahadur Ji |
+| Which gurdwara has the largest sarovar? | Sri Tarn Taran Sahib | Sub Inspector 2021 (official) | The Golden Temple is the usual wrong pick |
+| Under which Guru did the Ragi tradition of Shabad Kirtan start? | Guru Arjan Dev Ji | Sub Inspector 2021 (official) | He encouraged the sangat to sing kirtan themselves |
+
+## Common mistakes
+
+- **Manji and Masand.** The 22 Manjis were centres set up by Guru Amar Das Ji. The Masands were representatives appointed by Guru Ram Das Ji, and Guru Gobind Singh Ji ended that system.
+- **City and temple.** Guru Ram Das Ji founded the city of Amritsar; Guru Arjan Dev Ji completed Harmandir Sahib.
+- **Three roles in 1604.** Guru Arjan Dev Ji compiled the Adi Granth, Bhai Gurdas Ji wrote it down, and Baba Buddha Ji became the first Granthi.
+- **Anand Sahib and Anand Karaj.** Anand Sahib is by Guru Amar Das Ji; the Lavan read at Anand Karaj are by Guru Ram Das Ji.
+
 ## Quick revision
 
 - Guru Amar Das Ji: Goindwal Sahib · **22 Manjis** · Anand Sahib · Akbar's visit · against Sati and Purdah.

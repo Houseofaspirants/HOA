@@ -201,6 +201,27 @@ Sikhs were the smallest group in the Sikh Maharaja's empire, which shows that th
 | Hindus | about 24% |
 | Sikhs | about 6–7% |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| What was Ranjit Singh's earlier name? | Budh Singh | Punjab Police Constable 2023 (official) | Maha Singh and Charat Singh were his father and grandfather |
+| In which year did he capture Lahore? | 1799 | Punjab Police Constable 2023 (official) | 1801 is the coronation, 1809 the Treaty of Amritsar |
+| Which river became the eastern limit of his empire under the Treaty of Amritsar, 1809? | Sutlej | Punjab Police Constable 2023 (official) | Ghaggar, Indus and Yamuna were the other options |
+| Which statement about him is wrong? | That he signed the Treaty of Amritsar in 1829 | Punjab Police Constable 2023 (official) | Everything else in it was right; only the year was changed from 1809 |
+| Which two French officers joined his service in 1822? | Captain Allard and Jean-Baptiste Ventura | PPSC Naib Tehsildar 2022 (our answer) | The paper calls both French; Ventura was Italian by birth |
+| Who built Ram Bagh Garden at Amritsar? | Maharaja Ranjit Singh | Punjab Police Constable 2023 (official) | He named it after Guru Ram Das Ji |
+| In which year did he die? | 1839 | Punjab Police Constable 2023 (official) | 1840 and 1845 were also options |
+
+## Common mistakes
+
+- **1799, 1801, 1809, 1839.** Lahore, coronation, Treaty of Amritsar, death. Papers change one of these years and ask which statement is wrong.
+- **Two Treaties of Amritsar.** The one of 1809 was with Ranjit Singh. The one of 1846 was with Raja Gulab Singh, about Kashmir.
+- **Capital and birthplace.** He was born at Gujranwala and ruled from Lahore.
+- **Allard and Ventura.** Allard commanded the cavalry, Ventura organised the infantry of the Fauj-i-Khas.
+
 ## Quick revision
 
 - Born **13 November 1780**, Gujranwala · **Sukerchakia** Misl · childhood name Budh Singh · lost left eye to smallpox.

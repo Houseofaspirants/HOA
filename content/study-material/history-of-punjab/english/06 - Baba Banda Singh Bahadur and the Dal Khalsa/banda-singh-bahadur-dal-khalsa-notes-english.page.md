@@ -87,6 +87,24 @@ When **Ahmad Shah Abdali** invaded in **1748** and weakened the Mughals, the Sik
 
 After the Wadda Ghallughara, the Sikhs regrouped and took back lands from the **Indus to the Yamuna**. After Jassa Singh Ahluwalia died in **1783**, the Dal Khalsa grew weaker, which opened the way for **Maharaja Ranjit Singh** of the Sukerchakia Misl.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| Where is the Baba Banda Singh Bahadur War Memorial? | Chappar Chiri | PPSC Draftsman 2022 (our answer) | It stands where the battle of 1710 was won, near Mohali; Sirhind was also an option |
+| Which statement about Banda Singh Bahadur is incorrect? | "He was tortured to death by the Mughal emperor Aurangzeb" | PPSC Junior Auditor 2024 (our answer) | The emperor was Farrukhsiyar; Aurangzeb had died in 1707 |
+| Maha Singh, leader of the Sukerchakia Misl, was whose father? | Ranjit Singh | Punjab Police Constable 2023 (official) | Charat Singh, also an option, was Maha Singh's father |
+| One word for a battle in which very many people are killed? | Ghallughara | Punjab Police Constable 2023 (official) | Asked in the Punjabi part; Sub Inspector 2023 repeats it |
+
+## Common mistakes
+
+- **Which emperor.** Banda Singh Bahadur was executed under Farrukhsiyar in 1716. Aurangzeb is linked with Guru Teg Bahadur Ji.
+- **Two Ghallugharas.** Chhota is 1746 and Kahnuwan; Wadda is 1762 and Kup-Rahira. The bigger one came later.
+- **Two Jassa Singhs.** Jassa Singh Ahluwalia led the Dal Khalsa and was called Sultan-ul-Qaum. Jassa Singh Ramgarhia led the Ramgarhia Misl.
+- **Nawab Kapur Singh's title.** It came from Zakariya Khan, the governor of Lahore, not from a Sikh assembly or from Abdali.
+
 ## Quick revision
 
 - Banda Singh: born **1670**, Rajouri · Lachhman Dev → Madho Das → Banda Singh · **Chappar Chiri, 12 May 1710** · capital **Lohgarh** · abolished Zamindari · martyred **9 June 1716**.

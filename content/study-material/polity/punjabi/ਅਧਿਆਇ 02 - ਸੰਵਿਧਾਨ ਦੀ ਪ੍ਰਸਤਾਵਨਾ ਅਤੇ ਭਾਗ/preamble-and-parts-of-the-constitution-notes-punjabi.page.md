@@ -154,4 +154,4 @@
 9. ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ ਮਿਤੀ: **26 ਨਵੰਬਰ 1949**।
 10. ਭਾਗ III = ਮੌਲਿਕ ਅਧਿਕਾਰ, ਭਾਗ IV = ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ, ਭਾਗ IVA = ਮੌਲਿਕ ਕਰਤੱਵ, ਭਾਗ XX = ਸੋਧ (ਅਨੁਛੇਦ 368)।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਦੇ MCQs](/category-gk-polity) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਭਾਰਤੀ ਸੰਵਿਧਾਨ ਦਾ ਨਿਰਮਾਣ](/material-making-of-indian-constitution-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਸੰਘ ਅਤੇ ਇਸ ਦਾ ਰਾਜਖੇਤਰ](/material-union-and-its-territory-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਦੇ MCQs](/pa/category-gk-polity) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਭਾਰਤੀ ਸੰਵਿਧਾਨ ਦਾ ਨਿਰਮਾਣ](/material-making-of-indian-constitution-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਸੰਘ ਅਤੇ ਇਸ ਦਾ ਰਾਜਖੇਤਰ](/material-union-and-its-territory-notes-punjabi)।

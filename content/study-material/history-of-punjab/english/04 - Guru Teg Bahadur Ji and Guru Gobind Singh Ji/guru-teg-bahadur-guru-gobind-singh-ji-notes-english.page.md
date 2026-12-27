@@ -94,6 +94,27 @@ After the Battle of Khidrana, Guru Ji went to **Talwandi Sabo** on the invitatio
 - **Hola Mohalla:** started by Guru Ji at **Anandpur Sahib (1701)** as a festival of martial skills, held the day after Holi.
 - **Battle of Jajau:** Guru Ji helped **Bahadur Shah** in the Battle of Jajau on **8 June 1707**, and met the new emperor at **Agra** on **23 July 1707**.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| In which city was the Khalsa Panth founded in 1699? | Anandpur | Sub Inspector 2021 (official) | Hola Mohalla is held in the same city |
+| Which of these is not one of the five Ks: Kurta, Kirpan, Kachhera…? | Kurta | Punjab Police Constable 2023 (official) | It starts with K, but it is an ordinary garment |
+| Which Guru's autobiography is Bachittar Natak? | Guru Gobind Singh Ji | Punjab Police Constable 2023 (official) | It is part of the Dasam Granth |
+| Whose bravery does the Maghi fair remember? | The 40 Muktas | Punjab Police Constable 2023 (official) | They died fighting at Khidrana, now Muktsar |
+| Which festival did Guru Gobind Singh Ji start in 1700 CE? | Hola Mohalla | Punjab Police Constable 2023 (official) | Many books, and this note, give 1701; the festival is the same |
+| Who abolished the Masand system? | Guru Gobind Singh Ji | PPSC Naib Tehsildar 2022 (our answer) | Guru Ram Das Ji had started it |
+| Mai Bhago belonged to which village? | Jhabal | PPSC Cooperative Inspector 2022 (our answer) | Muktsar, also an option, is where she fought |
+
+## Common mistakes
+
+- **Sis Ganj and Rakab Ganj.** Sis Ganj marks the place of martyrdom; Rakab Ganj marks the cremation of the body.
+- **Which Sahibzade, where.** Ajit Singh and Jujhar Singh fell at Chamkaur. Zorawar Singh and Fateh Singh were martyred at Sirhind.
+- **Birth and Jyoti Jot.** Patna is the birthplace of Guru Gobind Singh Ji; Nanded is the place of his Jyoti Jot. Both have a Takht.
+- **Zafarnama is a letter, not a battle.** It was written to Aurangzeb in Persian verse.
+
 ## Quick revision
 
 - Guru Teg Bahadur Ji: **Hind Di Chadar** · Baba Bakala (Makhan Shah Lubana) · founded **Anandpur Sahib** (Chakk Nanaki) · martyred **11 November 1675**, Chandni Chowk.

@@ -79,4 +79,4 @@ EDSAC ਇੰਗਲੈਂਡ ਦੀ **ਕੈਂਬਰਿਜ ਯੂਨੀਵਰਸ
 - **ਐਲਨ ਟਿਊਰਿੰਗ** = ਕੰਪਿਊਟਰ ਵਿਗਿਆਨ ਦਾ ਪਿਤਾ।
 - ਹੋਲੇਰਿਥ ਦੀ ਪੰਚ ਕਾਰਡ ਕੰਪਨੀ ਬਾਅਦ ਵਿੱਚ **IBM** ਬਣੀ।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/category-computer-02-evolution-of-computers) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ [ਕੰਪਿਊਟਰ ਦੀਆਂ ਪੀੜ੍ਹੀਆਂ](/material-generations-of-computer-notes-punjabi) ENIAC ਤੋਂ ਅੱਗੇ ਦੀ ਕਹਾਣੀ ਦੱਸਦਾ ਹੈ।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/pa/category-computer-02-evolution-of-computers) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ [ਕੰਪਿਊਟਰ ਦੀਆਂ ਪੀੜ੍ਹੀਆਂ](/material-generations-of-computer-notes-punjabi) ENIAC ਤੋਂ ਅੱਗੇ ਦੀ ਕਹਾਣੀ ਦੱਸਦਾ ਹੈ।

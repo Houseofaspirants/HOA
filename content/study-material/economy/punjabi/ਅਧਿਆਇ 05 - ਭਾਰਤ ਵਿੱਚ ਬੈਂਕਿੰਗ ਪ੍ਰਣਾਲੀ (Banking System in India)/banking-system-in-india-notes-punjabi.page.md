@@ -91,4 +91,4 @@ RBI ਦੀ ਆਪਣੀ ਭੂਮਿਕਾ ਅਤੇ ਸਾਧਨ ਅਗਲੇ �
 9. **ਬੈਂਕਿੰਗ ਰੈਗੂਲੇਸ਼ਨ (ਸੋਧ) ਐਕਟ 2020** ਨੇ ਸਹਿਕਾਰੀ ਬੈਂਕਾਂ ਨੂੰ RBI ਦੇ ਅਧੀਨ ਲਿਆਂਦਾ।
 10. **ਨਰਸਿਮਹਮ ਕਮੇਟੀਆਂ**: 1991 ਅਤੇ 1998।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਪੈਸਾ ਅਤੇ ਮੁਦਰਾ ਪੂਰਤੀ](/material-money-and-money-supply-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ](/material-reserve-bank-of-india-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/pa/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਪੈਸਾ ਅਤੇ ਮੁਦਰਾ ਪੂਰਤੀ](/material-money-and-money-supply-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ](/material-reserve-bank-of-india-notes-punjabi)।

@@ -131,4 +131,4 @@ LCD ਦਾ ਸੁਧਰਿਆ ਰੂਪ, ਜਿਸ ਵਿੱਚ CCFL ਲੈਂ�
 - ਲੇਜ਼ਰ = ਟੋਨਰ; ਇੰਕਜੈੱਟ = ਤਰਲ ਸਿਆਹੀ।
 - ਪਲੌਟਰ = ਇੰਜੀਨੀਅਰਿੰਗ/CAD ਡਰਾਇੰਗ; ਸਪੀਕਰ = ਆਡੀਓ ਆਉਟਪੁੱਟ।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/category-computer-05-output-devices) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਕੇਂਦਰੀ ਪ੍ਰੋਸੈਸਿੰਗ ਯੂਨਿਟ](/material-cpu-central-processing-unit-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/pa/category-computer-05-output-devices) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਕੇਂਦਰੀ ਪ੍ਰੋਸੈਸਿੰਗ ਯੂਨਿਟ](/material-cpu-central-processing-unit-notes-punjabi)।

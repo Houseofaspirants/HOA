@@ -150,4 +150,4 @@
 - ਸਦਾ ਇਕਵਚਨ: ਦੁੱਧ, ਪਾਣੀ · ਸਦਾ ਬਹੁਵਚਨ: ਲੋਕ, ਦਰਸ਼ਨ, ਪ੍ਰਾਣ।
 - ਸੰਬੰਧਕ ਨਾਲ: ਮੁੰਡੇ → ਮੁੰਡਿਆਂ ਨੇ; ਆਦਰ ਲਈ: ਪਿਤਾ ਜੀ ਗਏ ਹਨ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਵਚਨ MCQ ਟੈਸਟ](/category-punjabi-06-vachan-number) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਲਿੰਗ](/material-punjabi-grammar-ling-gender-notes)। ਅਗਲਾ: [ਕਾਰਕ](/material-punjabi-grammar-karak-case-notes)।
+ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਵਚਨ MCQ ਟੈਸਟ](/pa/category-punjabi-06-vachan-number) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਲਿੰਗ](/material-punjabi-grammar-ling-gender-notes)। ਅਗਲਾ: [ਕਾਰਕ](/material-punjabi-grammar-karak-case-notes)।

@@ -95,4 +95,4 @@
 9. **NABARD** (1982) ਸਿਵਰਾਮਨ ਕਮੇਟੀ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਉੱਤੇ ਬਣਿਆ (ਛੇਵੀਂ ਯੋਜਨਾ)।
 10. **11ਵੀਂ ਯੋਜਨਾ** ਸਭ ਤੋਂ ਸਫਲ (~8% ਵਿਕਾਸ); **12ਵੀਂ ਯੋਜਨਾ** (2012–17) ਆਖ਼ਰੀ ਸੀ।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ](/material-indian-economy-basic-concepts-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਰਾਸ਼ਟਰੀ ਆਮਦਨ](/material-national-income-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/pa/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ](/material-indian-economy-basic-concepts-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਰਾਸ਼ਟਰੀ ਆਮਦਨ](/material-national-income-notes-punjabi)।

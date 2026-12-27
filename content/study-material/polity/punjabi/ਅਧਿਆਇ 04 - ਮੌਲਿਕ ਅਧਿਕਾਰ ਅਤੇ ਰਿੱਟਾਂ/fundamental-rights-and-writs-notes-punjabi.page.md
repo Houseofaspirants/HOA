@@ -158,4 +158,4 @@
 9. ਪੰਜ ਰਿੱਟਾਂ: **ਬੰਦੀ ਪ੍ਰਤੱਖੀਕਰਨ, ਪਰਮਾਦੇਸ਼, ਪ੍ਰਤਿਸ਼ੇਧ, ਉਤਪ੍ਰੇਸ਼ਣ, ਅਧਿਕਾਰ-ਪ੍ਰਿੱਛਾ**।
 10. ਰਿੱਟਾਂ ਅੰਗਰੇਜ਼ੀ ਕਾਨੂੰਨ ਤੋਂ ਆਈਆਂ ("prerogative writs")।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਦੇ MCQs](/category-gk-polity) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਸੰਘ ਅਤੇ ਇਸ ਦਾ ਰਾਜਖੇਤਰ](/material-union-and-its-territory-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਰਾਜ ਦੀ ਨੀਤੀ ਦੇ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਕਰਤੱਵ](/material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਦੇ MCQs](/pa/category-gk-polity) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਸੰਘ ਅਤੇ ਇਸ ਦਾ ਰਾਜਖੇਤਰ](/material-union-and-its-territory-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਰਾਜ ਦੀ ਨੀਤੀ ਦੇ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਕਰਤੱਵ](/material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv)।

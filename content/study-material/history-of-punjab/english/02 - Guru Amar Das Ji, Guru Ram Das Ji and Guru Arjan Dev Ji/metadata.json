@@ -1,5 +1,23 @@
 {
   "guru-amar-das-ram-das-arjan-dev-ji-notes-english.pdf": {
-    "title": "Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji (English)"
+    "title": "Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji (English)",
+    "faq": [
+      {
+        "q": "What is the difference between Adi Granth and Guru Granth Sahib?",
+        "a": "The Adi Granth is the volume completed in 1604. After Guru Teg Bahadur Ji's bani was added and Guru Gobind Singh Ji gave it Guruship in 1708, it is called Sri Guru Granth Sahib."
+      },
+      {
+        "q": "Who was Mian Mir and why is he remembered?",
+        "a": "He was a Sufi saint of Lahore. Tradition says he laid the foundation stone of Harmandir Sahib, a sign that the place is open to every faith."
+      },
+      {
+        "q": "How were the third, fourth and fifth Gurus related?",
+        "a": "Guru Ram Das Ji was the son-in-law of Guru Amar Das Ji through Bibi Bhani Ji, and Guru Arjan Dev Ji was the youngest son of Guru Ram Das Ji."
+      },
+      {
+        "q": "What does Pehle Pangat, Pichhe Sangat mean?",
+        "a": "First sit in a row and eat langar with everyone, then meet the Guru. It broke caste barriers, because every visitor had to sit together."
+      }
+    ]
   }
 }

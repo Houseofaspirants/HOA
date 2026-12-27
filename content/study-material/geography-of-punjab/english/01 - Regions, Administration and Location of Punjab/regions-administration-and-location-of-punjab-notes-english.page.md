@@ -91,6 +91,28 @@ Punjab lies in **north-western India** and is called the **"Land of Five Rivers"
 | Rural and urban area | About 96% rural, 4% urban |
 | Forest cover | About 4% of area; most in **Hoshiarpur**, least in **Sangrur** |
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer. Where the paper itself shows no answer, the answer is ours.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| How many districts does Punjab have? | 23 | Punjab Police Constable 2023 (official) | Malerkotla is the 23rd; books printed before 2021 say 22 |
+| What is the total area of Punjab? | 50,362 sq km | Punjab Police Constable 2023 (official) | 51,362 was placed beside it as a trap |
+| How many districts of Punjab touch Pakistan? | 6 | PPSC Cooperative Inspector 2022 (our answer) | Pathankot, made in 2011, is the one people forget |
+| How long is the Punjab–Pakistan border? | 425 km | Punjab Police Constable 2023 (official) | The options were 100, 125, 130 and 425; the usual figure of 553 km was not offered |
+| How many Lok Sabha seats does Punjab have? | 13 | Punjab Police Constable 2023 (official) | 9, 10 and 12 were the other options |
+| In which district is the Hussainiwala border? | Ferozepur | Punjab Police Constable 2023 (official) | The Attari-Wagah border is in Amritsar |
+| Which river separates Malwa and Doaba? | Sutlej | PSSSB Jail Warder 2021 (our answer) | The Beas separates Doaba from Majha |
+| In which part of India does Punjab lie? | North-west | Punjab Police Constable 2023 (official) | A one-line question from the location part |
+
+## Common mistakes
+
+- **States and Union Territories.** Punjab touches three states (Himachal Pradesh, Haryana, Rajasthan) and two Union Territories (Jammu and Kashmir, Chandigarh). Older books count four states.
+- **Region and division are different.** Hoshiarpur is in Doaba by region and in the Jalandhar division; Amritsar is in Majha but also in the Jalandhar division.
+- **Rajya Sabha 7, Lok Sabha 13.** The smaller number is the upper house.
+- **Chandigarh.** It is the capital of Punjab but not one of its districts.
+
 ## Quick revision
 
 - Malwa: south of the Sutlej, **largest**. Majha: **Cradle of Sikhism**. Doaba: between the Beas and the Sutlej.

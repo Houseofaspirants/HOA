@@ -130,4 +130,4 @@
 - ਮਲਵਈ: ਮਾਲਵਾ · ਦੁਆਬੀ: ਬਿਆਸ-ਸਤਲੁਜ ਵਿਚਕਾਰ · ਪੁਆਧੀ: ਪੁਆਧ (ਰੋਪੜ-ਮੋਹਾਲੀ)।
 - ਸਲੈਂਗ ਮਿਆਰੀ ਲਿਖਤੀ ਭਾਸ਼ਾ ਦਾ ਬਦਲ ਨਹੀਂ ਹੈ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ MCQ ਟੈਸਟ](/category-punjabi-01-punjabi-bhasha-language) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਲਿਪੀ ਬੋਧ (ਗੁਰਮੁਖੀ)](/material-punjabi-grammar-gurmukhi-lipi-bodh-notes)।
+ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ MCQ ਟੈਸਟ](/pa/category-punjabi-01-punjabi-bhasha-language) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਲਿਪੀ ਬੋਧ (ਗੁਰਮੁਖੀ)](/material-punjabi-grammar-gurmukhi-lipi-bodh-notes)।

@@ -214,4 +214,4 @@
 9. ਪਹਿਲਾ ਐਂਗਲੋ-ਸਿੱਖ ਯੁੱਧ **ਲਾਹੌਰ ਦੀ ਸੰਧੀ (1846)** ਨਾਲ ਖ਼ਤਮ; ਕਸ਼ਮੀਰ **ਗੁਲਾਬ ਸਿੰਘ** ਨੂੰ ਵੇਚਿਆ ਗਿਆ।
 10. ਦੂਜੇ ਐਂਗਲੋ-ਸਿੱਖ ਯੁੱਧ ਤੋਂ ਬਾਅਦ **ਮਾਰਚ 1849** ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਕਬਜ਼ਾ; **ਜੌਨ ਲਾਰੈਂਸ** ਪਹਿਲਾ ਚੀਫ਼ ਕਮਿਸ਼ਨਰ (**1853**)।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਆਧੁਨਿਕ ਇਤਿਹਾਸ ਦੇ MCQs](/category-gk-modern-history) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਭਾਰਤ ਵਿੱਚ ਯੂਰਪੀਅਨਾਂ ਦਾ ਆਗਮਨ](/material-arrival-of-europeans-in-india-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਪ੍ਰਸ਼ਾਸਨਿਕ ਨੀਤੀ ਰਾਹੀਂ ਅੰਗਰੇਜ਼ੀ ਸਰਵਉੱਚਤਾ ਦਾ ਵਿਸਥਾਰ](/material-british-paramountcy-administrative-policy-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਆਧੁਨਿਕ ਇਤਿਹਾਸ ਦੇ MCQs](/pa/category-gk-modern-history) ਵਿੱਚ ਕਰੋ। ਪਿਛਲਾ ਅਧਿਆਇ: [ਭਾਰਤ ਵਿੱਚ ਯੂਰਪੀਅਨਾਂ ਦਾ ਆਗਮਨ](/material-arrival-of-europeans-in-india-notes-punjabi)। ਅਗਲਾ ਅਧਿਆਇ: [ਪ੍ਰਸ਼ਾਸਨਿਕ ਨੀਤੀ ਰਾਹੀਂ ਅੰਗਰੇਜ਼ੀ ਸਰਵਉੱਚਤਾ ਦਾ ਵਿਸਥਾਰ](/material-british-paramountcy-administrative-policy-notes-punjabi)।

@@ -162,4 +162,4 @@
 - ਡੀਫ੍ਰੈਗ HDD ਲਈ, SSD ਲਈ ਨਹੀਂ।
 - ਸ਼ੇਅਰਵੇਅਰ = ਪਹਿਲਾਂ ਪਰਖ, ਫਿਰ ਪੈਸੇ।
 
-ਹੁਣ ਆਪਣੀ ਜਾਂਚ ਕਰੋ: [ਸਾਫਟਵੇਅਰ MCQ, ਭਾਗ 1](/quiz-computer-08-software-part1) ਅਤੇ [ਭਾਗ 2](/quiz-computer-08-software-part2)। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹੋ: [ਕੰਪਿਊਟਰ ਸਿਸਟਮ: ਮਦਰਬੋਰਡ ਅਤੇ ਪੋਰਟ](/material-computer-system-notes-punjabi)।
+ਹੁਣ ਆਪਣੀ ਜਾਂਚ ਕਰੋ: [ਸਾਫਟਵੇਅਰ MCQ, ਭਾਗ 1](/pa/quiz-computer-08-software-part1) ਅਤੇ [ਭਾਗ 2](/pa/quiz-computer-08-software-part2)। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹੋ: [ਕੰਪਿਊਟਰ ਸਿਸਟਮ: ਮਦਰਬੋਰਡ ਅਤੇ ਪੋਰਟ](/material-computer-system-notes-punjabi)।

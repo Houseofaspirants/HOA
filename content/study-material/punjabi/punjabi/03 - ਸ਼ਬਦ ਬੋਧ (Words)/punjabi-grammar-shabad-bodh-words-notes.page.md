@@ -118,4 +118,4 @@
 - ਅਤੇ, ਜਾਂ, ਪਰ = ਯੋਜਕ · ਦਾ, ਦੀ, ਨੂੰ, ਨਾਲ = ਸੰਬੰਧਕ · ਵਾਹ!, ਹਾਏ! = ਵਿਸਮਿਕ।
 - ਇੱਕੋ ਸ਼ਬਦ ਦਾ ਸ਼ਬਦ-ਭੇਦ ਵਾਕ ਅਨੁਸਾਰ ਬਦਲ ਸਕਦਾ ਹੈ।
 
-ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਸ਼ਬਦ ਬੋਧ MCQ ਟੈਸਟ](/category-punjabi-03-shabad-bodh) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਲਿਪੀ ਬੋਧ](/material-punjabi-grammar-gurmukhi-lipi-bodh-notes)। ਅਗਲਾ: [ਨਾਂਵ](/material-punjabi-grammar-nanv-noun-notes)।
+ਇਸ ਅਧਿਆਇ ਦੇ ਸਵਾਲਾਂ ਦਾ ਅਭਿਆਸ [ਸ਼ਬਦ ਬੋਧ MCQ ਟੈਸਟ](/pa/category-punjabi-03-shabad-bodh) ਉੱਤੇ ਕਰੋ। ਪਿਛਲਾ: [ਲਿਪੀ ਬੋਧ](/material-punjabi-grammar-gurmukhi-lipi-bodh-notes)। ਅਗਲਾ: [ਨਾਂਵ](/material-punjabi-grammar-nanv-noun-notes)।

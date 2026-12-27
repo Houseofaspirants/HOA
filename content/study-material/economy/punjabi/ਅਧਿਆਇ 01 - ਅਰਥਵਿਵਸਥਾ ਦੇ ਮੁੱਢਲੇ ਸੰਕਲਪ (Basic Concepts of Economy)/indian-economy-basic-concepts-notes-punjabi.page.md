@@ -121,4 +121,4 @@
 8. GDP ਉੱਤੇ ਖਰਚ **ਘਰੇਲੂ, ਕਾਰੋਬਾਰੀ, ਸਰਕਾਰੀ ਅਤੇ ਬਾਹਰੀ** ਖੇਤਰਾਂ ਤੋਂ ਆਉਂਦਾ ਹੈ।
 9. **ਘਰੇਲੂ ਬੱਚਤਾਂ** ਭਾਰਤ ਵਿੱਚ **ਪੂੰਜੀ ਨਿਰਮਾਣ** ਦਾ ਇੱਕ ਮੁੱਖ ਸਰੋਤ ਹਨ।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਆਰਥਿਕ ਯੋਜਨਾਬੰਦੀ ਅਤੇ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ](/material-economic-planning-and-five-year-plans-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQs](/pa/category-gk-economy) ਵਿੱਚ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਆਰਥਿਕ ਯੋਜਨਾਬੰਦੀ ਅਤੇ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ](/material-economic-planning-and-five-year-plans-notes-punjabi)।

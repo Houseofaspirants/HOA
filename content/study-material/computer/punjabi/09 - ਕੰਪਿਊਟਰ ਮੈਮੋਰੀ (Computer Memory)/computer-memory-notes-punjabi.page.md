@@ -128,4 +128,4 @@ CPU, RAM ਨਾਲੋਂ ਬਹੁਤ ਤੇਜ਼ ਕੰਮ ਕਰਦਾ ਹੈ
 - ਐਡਰੈੱਸ ਬੱਸ ਇੱਕ ਪਾਸੇ, ਡਾਟਾ ਬੱਸ ਦੋਵੇਂ ਪਾਸੇ।
 - L1 ਸਭ ਤੋਂ ਤੇਜ਼ ਤੇ ਛੋਟੀ, L3 ਸਭ ਤੋਂ ਹੌਲੀ ਤੇ ਵੱਡੀ।
 
-ਹੁਣ ਅਭਿਆਸ ਕਰੋ: [ਕੰਪਿਊਟਰ ਮੈਮੋਰੀ ਦੇ MCQ](/quiz-computer-09-computer-memory-part1)। ਅੱਗੇ ਪੜ੍ਹੋ: [ਮੁੱਖ ਮੈਮੋਰੀ: RAM ਅਤੇ ROM](/material-computer-primary-memory-notes-punjabi), ਫਿਰ [ਸੈਕੰਡਰੀ ਮੈਮੋਰੀ](/material-computer-secondary-memory-notes-punjabi)।
+ਹੁਣ ਅਭਿਆਸ ਕਰੋ: [ਕੰਪਿਊਟਰ ਮੈਮੋਰੀ ਦੇ MCQ](/pa/quiz-computer-09-computer-memory-part1)। ਅੱਗੇ ਪੜ੍ਹੋ: [ਮੁੱਖ ਮੈਮੋਰੀ: RAM ਅਤੇ ROM](/material-computer-primary-memory-notes-punjabi), ਫਿਰ [ਸੈਕੰਡਰੀ ਮੈਮੋਰੀ](/material-computer-secondary-memory-notes-punjabi)।

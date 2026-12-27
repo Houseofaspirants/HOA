@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1088,
-  "edges": 8452,
+  "nodes": 1113,
+  "edges": 8458,
   "silos": 35,
   "clusters": 293,
   "pillars": 0
@@ -1573,102 +1573,6 @@
   {
    "id": "category-gk-polity.html",
    "url": "/category-gk-polity.html",
-   "type": "landing",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "category-punjabi-01-punjabi-bhasha-language",
-   "url": "/category-punjabi-01-punjabi-bhasha-language",
-   "type": "landing",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "category-punjabi-02-gurmukhi-lipi-bodh",
-   "url": "/category-punjabi-02-gurmukhi-lipi-bodh",
-   "type": "landing",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "category-punjabi-03-shabad-bodh",
-   "url": "/category-punjabi-03-shabad-bodh",
-   "type": "landing",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "category-punjabi-04-naanv-noun",
-   "url": "/category-punjabi-04-naanv-noun",
-   "type": "landing",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "category-punjabi-05-ling-gender",
-   "url": "/category-punjabi-05-ling-gender",
-   "type": "landing",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "category-punjabi-06-vachan-number",
-   "url": "/category-punjabi-06-vachan-number",
-   "type": "landing",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "category-punjabi-07-case",
-   "url": "/category-punjabi-07-case",
-   "type": "landing",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "category-punjabi-08-pronoun",
-   "url": "/category-punjabi-08-pronoun",
    "type": "landing",
    "template": "",
    "title": "",
@@ -8759,8 +8663,260 @@
    "hub": "blogs.html"
   },
   {
+   "id": "pa/category-computer-01-fundamentals-of-computers",
+   "url": "/pa/category-computer-01-fundamentals-of-computers",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-computer-02-evolution-of-computers",
+   "url": "/pa/category-computer-02-evolution-of-computers",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-computer-03-generations-of-computers",
+   "url": "/pa/category-computer-03-generations-of-computers",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-computer-04-input-devices",
+   "url": "/pa/category-computer-04-input-devices",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-computer-05-output-devices",
+   "url": "/pa/category-computer-05-output-devices",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-computer-06-central-processing-unit",
+   "url": "/pa/category-computer-06-central-processing-unit",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-computer-07-computer-system",
+   "url": "/pa/category-computer-07-computer-system",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-gk-culture-of-punjab",
+   "url": "/pa/category-gk-culture-of-punjab",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-gk-economy",
+   "url": "/pa/category-gk-economy",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-gk-economy-of-punjab",
+   "url": "/pa/category-gk-economy-of-punjab",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-gk-geography-of-punjab",
+   "url": "/pa/category-gk-geography-of-punjab",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-gk-history-of-punjab",
+   "url": "/pa/category-gk-history-of-punjab",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "pa/category-gk-modern-history",
    "url": "/pa/category-gk-modern-history",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-gk-polity",
+   "url": "/pa/category-gk-polity",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-punjabi-01-punjabi-bhasha-language",
+   "url": "/pa/category-punjabi-01-punjabi-bhasha-language",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-punjabi-02-gurmukhi-lipi-bodh",
+   "url": "/pa/category-punjabi-02-gurmukhi-lipi-bodh",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-punjabi-03-shabad-bodh",
+   "url": "/pa/category-punjabi-03-shabad-bodh",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-punjabi-04-naanv-noun",
+   "url": "/pa/category-punjabi-04-naanv-noun",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-punjabi-05-ling-gender",
+   "url": "/pa/category-punjabi-05-ling-gender",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-punjabi-06-vachan-number",
+   "url": "/pa/category-punjabi-06-vachan-number",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-punjabi-07-case",
+   "url": "/pa/category-punjabi-07-case",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/category-punjabi-08-pronoun",
+   "url": "/pa/category-punjabi-08-pronoun",
    "type": "page",
    "template": "",
    "title": "",
@@ -11030,6 +11186,138 @@
     "eligibility"
    ],
    "hub": "exams.html"
+  },
+  {
+   "id": "pa/quiz-computer-08-software-part1",
+   "url": "/pa/quiz-computer-08-software-part1",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/quiz-computer-08-software-part2",
+   "url": "/pa/quiz-computer-08-software-part2",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/quiz-computer-09-computer-memory-part1",
+   "url": "/pa/quiz-computer-09-computer-memory-part1",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/quiz-computer-09a-primary-memory-part1",
+   "url": "/pa/quiz-computer-09a-primary-memory-part1",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/quiz-computer-09a-primary-memory-part2",
+   "url": "/pa/quiz-computer-09a-primary-memory-part2",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/quiz-computer-10-programming-language-part1",
+   "url": "/pa/quiz-computer-10-programming-language-part1",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/quiz-computer-10-programming-language-part2",
+   "url": "/pa/quiz-computer-10-programming-language-part2",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/quiz-gk-08-parliament-composition-and-presiding-officers-part1",
+   "url": "/pa/quiz-gk-08-parliament-composition-and-presiding-officers-part1",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/quiz-gk-08-parliament-composition-and-presiding-officers-part2",
+   "url": "/pa/quiz-gk-08-parliament-composition-and-presiding-officers-part2",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/quiz-gk-08-parliament-composition-and-presiding-officers-part3",
+   "url": "/pa/quiz-gk-08-parliament-composition-and-presiding-officers-part3",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1",
+   "url": "/pa/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
   },
   {
    "id": "pa/quiz-gk-indian-national-congress-part-1",
@@ -14172,6 +14460,18 @@
   {
    "id": "quiz-gk-basic-concepts-of-economy-part-1.html",
    "url": "/quiz-gk-basic-concepts-of-economy-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1",
+   "url": "/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -32035,12 +32335,6 @@
   },
   {
    "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
-   "to": "category-gk-culture-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -32054,6 +32348,12 @@
   {
    "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
    "to": "material-02-panjab-da-sahit",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
+   "to": "pa/category-gk-culture-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -32323,12 +32623,6 @@
   },
   {
    "from": "material-02-panjab-da-sahit.html",
-   "to": "category-gk-culture-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-02-panjab-da-sahit.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -32342,6 +32636,12 @@
   {
    "from": "material-02-panjab-da-sahit.html",
    "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-02-panjab-da-sahit.html",
+   "to": "pa/category-gk-culture-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -32515,12 +32815,6 @@
   },
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
-   "to": "category-gk-culture-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -32534,6 +32828,12 @@
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "pa/category-gk-culture-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -32725,12 +33025,6 @@
   },
   {
    "from": "material-1857-revolt-notes-punjabi.html",
-   "to": "category-gk-modern-history",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-1857-revolt-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -32750,6 +33044,12 @@
   {
    "from": "material-1857-revolt-notes-punjabi.html",
    "to": "material-government-administration-after-1857-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-1857-revolt-notes-punjabi.html",
+   "to": "pa/category-gk-modern-history",
    "rel": "contextual",
    "weight": 1
   },
@@ -32839,12 +33139,6 @@
   },
   {
    "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
-   "to": "category-gk-polity",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -32864,6 +33158,12 @@
   {
    "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
    "to": "material-system-of-government-in-india-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
+   "to": "pa/category-gk-polity",
    "rel": "contextual",
    "weight": 1
   },
@@ -33061,12 +33361,6 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
-   "to": "category-gk-modern-history",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -33080,6 +33374,12 @@
   {
    "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
    "to": "material-east-india-company-expansion-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
+   "to": "pa/category-gk-modern-history",
    "rel": "contextual",
    "weight": 1
   },
@@ -33283,12 +33583,6 @@
   },
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
-   "to": "category-gk-history-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -33308,6 +33602,12 @@
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
    "to": "material-maharaja-ranjit-singh-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
+   "to": "pa/category-gk-history-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -33511,12 +33811,6 @@
   },
   {
    "from": "material-banking-system-in-india-notes-punjabi.html",
-   "to": "category-gk-economy",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-banking-system-in-india-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -33536,6 +33830,12 @@
   {
    "from": "material-banking-system-in-india-notes-punjabi.html",
    "to": "material-reserve-bank-of-india-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-banking-system-in-india-notes-punjabi.html",
+   "to": "pa/category-gk-economy",
    "rel": "contextual",
    "weight": 1
   },
@@ -33739,12 +34039,6 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "to": "category-gk-modern-history",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -33764,6 +34058,12 @@
   {
    "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
    "to": "material-east-india-company-expansion-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
+   "to": "pa/category-gk-modern-history",
    "rel": "contextual",
    "weight": 1
   },
@@ -34069,12 +34369,6 @@
   },
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "category-computer-01-fundamentals-of-computers",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-fundamentals-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -34088,6 +34382,12 @@
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
    "to": "material-evolution-of-computers-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-fundamentals-notes-punjabi.html",
+   "to": "pa/category-computer-01-fundamentals-of-computers",
    "rel": "contextual",
    "weight": 1
   },
@@ -34273,12 +34573,6 @@
   },
   {
    "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "category-computer-04-input-devices",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-input-devices-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -34292,6 +34586,12 @@
   {
    "from": "material-computer-input-devices-notes-punjabi.html",
    "to": "material-computer-output-devices-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-input-devices-notes-punjabi.html",
+   "to": "pa/category-computer-04-input-devices",
    "rel": "contextual",
    "weight": 1
   },
@@ -34507,6 +34807,12 @@
   },
   {
    "from": "material-computer-memory-notes-punjabi.html",
+   "to": "pa/quiz-computer-09-computer-memory-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-memory-notes-punjabi.html",
    "to": "pa/study-computer.html",
    "rel": "contextual",
    "weight": 1
@@ -34514,12 +34820,6 @@
   {
    "from": "material-computer-memory-notes-punjabi.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-memory-notes-punjabi.html",
-   "to": "quiz-computer-09-computer-memory-part1",
    "rel": "contextual",
    "weight": 1
   },
@@ -34693,12 +34993,6 @@
   },
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
-   "to": "category-computer-05-output-devices",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-output-devices-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -34712,6 +35006,12 @@
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
    "to": "material-cpu-central-processing-unit-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-output-devices-notes-punjabi.html",
+   "to": "pa/category-computer-05-output-devices",
    "rel": "contextual",
    "weight": 1
   },
@@ -34933,6 +35233,18 @@
   },
   {
    "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "pa/quiz-computer-09a-primary-memory-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "pa/quiz-computer-09a-primary-memory-part2",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-primary-memory-notes-punjabi.html",
    "to": "pa/study-computer.html",
    "rel": "contextual",
    "weight": 1
@@ -34945,19 +35257,7 @@
   },
   {
    "from": "material-computer-primary-memory-notes-punjabi.html",
-   "to": "quiz-computer-09a-primary-memory-part1",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-primary-memory-notes-punjabi.html",
    "to": "quiz-computer-09a-primary-memory-part1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-primary-memory-notes-punjabi.html",
-   "to": "quiz-computer-09a-primary-memory-part2",
    "rel": "contextual",
    "weight": 1
   },
@@ -35179,6 +35479,18 @@
   },
   {
    "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "pa/quiz-computer-10-programming-language-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "pa/quiz-computer-10-programming-language-part2",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
    "to": "pa/study-computer.html",
    "rel": "contextual",
    "weight": 1
@@ -35191,19 +35503,7 @@
   },
   {
    "from": "material-computer-programming-language-notes-punjabi.html",
-   "to": "quiz-computer-10-programming-language-part1",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-programming-language-notes-punjabi.html",
    "to": "quiz-computer-10-programming-language-part1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-programming-language-notes-punjabi.html",
-   "to": "quiz-computer-10-programming-language-part2",
    "rel": "contextual",
    "weight": 1
   },
@@ -35581,6 +35881,18 @@
   },
   {
    "from": "material-computer-software-notes-punjabi.html",
+   "to": "pa/quiz-computer-08-software-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "pa/quiz-computer-08-software-part2",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
    "to": "pa/study-computer.html",
    "rel": "contextual",
    "weight": 1
@@ -35593,19 +35905,7 @@
   },
   {
    "from": "material-computer-software-notes-punjabi.html",
-   "to": "quiz-computer-08-software-part1",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-software-notes-punjabi.html",
    "to": "quiz-computer-08-software-part1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-software-notes-punjabi.html",
-   "to": "quiz-computer-08-software-part2",
    "rel": "contextual",
    "weight": 1
   },
@@ -35773,12 +36073,6 @@
   },
   {
    "from": "material-computer-system-notes-punjabi.html",
-   "to": "category-computer-07-computer-system",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-system-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -35792,6 +36086,12 @@
   {
    "from": "material-computer-system-notes-punjabi.html",
    "to": "material-computer-system-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-system-notes-punjabi.html",
+   "to": "pa/category-computer-07-computer-system",
    "rel": "contextual",
    "weight": 1
   },
@@ -35977,12 +36277,6 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "category-computer-06-central-processing-unit",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-cpu-central-processing-unit-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -35996,6 +36290,12 @@
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
    "to": "material-cpu-central-processing-unit-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-cpu-central-processing-unit-notes-punjabi.html",
+   "to": "pa/category-computer-06-central-processing-unit",
    "rel": "contextual",
    "weight": 1
   },
@@ -36079,6 +36379,12 @@
   },
   {
    "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "category-gk-history-of-punjab",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -36091,6 +36397,12 @@
   },
   {
    "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-maharaja-ranjit-singh-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "to": "practice.html",
    "rel": "contextual",
    "weight": 1
@@ -36098,6 +36410,12 @@
   {
    "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1",
    "rel": "contextual",
    "weight": 1
   },
@@ -36182,6 +36500,24 @@
   {
    "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "pa/category-gk-history-of-punjab",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "pa/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1",
    "rel": "contextual",
    "weight": 1
   },
@@ -36385,12 +36721,6 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-punjabi.html",
-   "to": "category-gk-modern-history",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-east-india-company-expansion-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -36410,6 +36740,12 @@
   {
    "from": "material-east-india-company-expansion-notes-punjabi.html",
    "to": "material-east-india-company-expansion-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-east-india-company-expansion-notes-punjabi.html",
+   "to": "pa/category-gk-modern-history",
    "rel": "contextual",
    "weight": 1
   },
@@ -36613,12 +36949,6 @@
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
-   "to": "category-gk-economy",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -36638,6 +36968,12 @@
   {
    "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
    "to": "material-national-income-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
+   "to": "pa/category-gk-economy",
    "rel": "contextual",
    "weight": 1
   },
@@ -37897,12 +38233,6 @@
   },
   {
    "from": "material-evolution-of-computers-notes-punjabi.html",
-   "to": "category-computer-02-evolution-of-computers",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-evolution-of-computers-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -37916,6 +38246,12 @@
   {
    "from": "material-evolution-of-computers-notes-punjabi.html",
    "to": "material-generations-of-computer-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-evolution-of-computers-notes-punjabi.html",
+   "to": "pa/category-computer-02-evolution-of-computers",
    "rel": "contextual",
    "weight": 1
   },
@@ -38113,12 +38449,6 @@
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
-   "to": "category-gk-polity",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -38138,6 +38468,12 @@
   {
    "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
    "to": "material-union-and-its-territory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
+   "to": "pa/category-gk-polity",
    "rel": "contextual",
    "weight": 1
   },
@@ -38329,12 +38665,6 @@
   },
   {
    "from": "material-generations-of-computer-notes-punjabi.html",
-   "to": "category-computer-03-generations-of-computers",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-generations-of-computer-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -38348,6 +38678,12 @@
   {
    "from": "material-generations-of-computer-notes-punjabi.html",
    "to": "material-generations-of-computer-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-generations-of-computer-notes-punjabi.html",
+   "to": "pa/category-computer-03-generations-of-computers",
    "rel": "contextual",
    "weight": 1
   },
@@ -38545,12 +38881,6 @@
   },
   {
    "from": "material-government-administration-after-1857-notes-punjabi.html",
-   "to": "category-gk-modern-history",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-government-administration-after-1857-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -38570,6 +38900,12 @@
   {
    "from": "material-government-administration-after-1857-notes-punjabi.html",
    "to": "material-government-administration-after-1857-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "pa/category-gk-modern-history",
    "rel": "contextual",
    "weight": 1
   },
@@ -38773,12 +39109,6 @@
   },
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-punjabi.html",
-   "to": "category-gk-history-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -38798,6 +39128,12 @@
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-punjabi.html",
    "to": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-punjabi.html",
+   "to": "pa/category-gk-history-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -39001,12 +39337,6 @@
   },
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-punjabi.html",
-   "to": "category-gk-history-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-guru-granth-sahib-ji-five-takhts-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -39026,6 +39356,12 @@
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-punjabi.html",
    "to": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-guru-granth-sahib-ji-five-takhts-notes-punjabi.html",
+   "to": "pa/category-gk-history-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -39229,12 +39565,6 @@
   },
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-punjabi.html",
-   "to": "category-gk-history-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -39254,6 +39584,12 @@
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-punjabi.html",
    "to": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-punjabi.html",
+   "to": "pa/category-gk-history-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -39451,12 +39787,6 @@
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi.html",
-   "to": "category-gk-history-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -39470,6 +39800,12 @@
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi.html",
    "to": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi.html",
+   "to": "pa/category-gk-history-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -39673,12 +40009,6 @@
   },
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi.html",
-   "to": "category-gk-history-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -39698,6 +40028,12 @@
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi.html",
    "to": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi.html",
+   "to": "pa/category-gk-history-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -39895,12 +40231,6 @@
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
-   "to": "category-gk-economy",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -39914,6 +40244,12 @@
   {
    "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
    "to": "material-indian-economy-basic-concepts-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
+   "to": "pa/category-gk-economy",
    "rel": "contextual",
    "weight": 1
   },
@@ -40351,12 +40687,6 @@
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-punjabi.html",
-   "to": "category-gk-history-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-maharaja-ranjit-singh-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -40370,6 +40700,12 @@
   {
    "from": "material-maharaja-ranjit-singh-notes-punjabi.html",
    "to": "material-maharaja-ranjit-singh-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "pa/category-gk-history-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -40567,12 +40903,6 @@
   },
   {
    "from": "material-making-of-indian-constitution-notes-punjabi.html",
-   "to": "category-gk-polity",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-making-of-indian-constitution-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -40586,6 +40916,12 @@
   {
    "from": "material-making-of-indian-constitution-notes-punjabi.html",
    "to": "material-preamble-and-parts-of-the-constitution-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-making-of-indian-constitution-notes-punjabi.html",
+   "to": "pa/category-gk-polity",
    "rel": "contextual",
    "weight": 1
   },
@@ -41581,12 +41917,6 @@
   },
   {
    "from": "material-money-and-money-supply-notes-punjabi.html",
-   "to": "category-gk-economy",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-money-and-money-supply-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -41606,6 +41936,12 @@
   {
    "from": "material-money-and-money-supply-notes-punjabi.html",
    "to": "material-national-income-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-money-and-money-supply-notes-punjabi.html",
+   "to": "pa/category-gk-economy",
    "rel": "contextual",
    "weight": 1
   },
@@ -41809,12 +42145,6 @@
   },
   {
    "from": "material-national-income-notes-punjabi.html",
-   "to": "category-gk-economy",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-national-income-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -41834,6 +42164,12 @@
   {
    "from": "material-national-income-notes-punjabi.html",
    "to": "material-national-income-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-national-income-notes-punjabi.html",
+   "to": "pa/category-gk-economy",
    "rel": "contextual",
    "weight": 1
   },
@@ -42061,6 +42397,24 @@
   },
   {
    "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "pa/quiz-gk-08-parliament-composition-and-presiding-officers-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "pa/quiz-gk-08-parliament-composition-and-presiding-officers-part2",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
+   "to": "pa/quiz-gk-08-parliament-composition-and-presiding-officers-part3",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "to": "pa/study-polity.html",
    "rel": "contextual",
    "weight": 1
@@ -42073,25 +42427,7 @@
   },
   {
    "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
-   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part1",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
    "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
-   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part2",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-parliament-composition-and-presiding-officers-notes-punjabi.html",
-   "to": "quiz-gk-08-parliament-composition-and-presiding-officers-part3",
    "rel": "contextual",
    "weight": 1
   },
@@ -42253,12 +42589,6 @@
   },
   {
    "from": "material-physical-features-and-rivers-of-punjab-notes-punjabi.html",
-   "to": "category-gk-geography-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-physical-features-and-rivers-of-punjab-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -42272,6 +42602,12 @@
   {
    "from": "material-physical-features-and-rivers-of-punjab-notes-punjabi.html",
    "to": "material-punjab-economy-agriculture-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-physical-features-and-rivers-of-punjab-notes-punjabi.html",
+   "to": "pa/category-gk-geography-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -42649,12 +42985,6 @@
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
-   "to": "category-gk-polity",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -42674,6 +43004,12 @@
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
    "to": "material-union-and-its-territory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
+   "to": "pa/category-gk-polity",
    "rel": "contextual",
    "weight": 1
   },
@@ -42853,12 +43189,6 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "category-gk-economy-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjab-economy-agriculture-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -42872,6 +43202,12 @@
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
    "to": "material-punjab-economy-agriculture-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjab-economy-agriculture-notes-punjabi.html",
+   "to": "pa/category-gk-economy-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -43183,12 +43519,6 @@
   },
   {
    "from": "material-punjabi-grammar-gurmukhi-lipi-bodh-notes.html",
-   "to": "category-punjabi-02-gurmukhi-lipi-bodh",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-gurmukhi-lipi-bodh-notes.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -43214,6 +43544,12 @@
   {
    "from": "material-punjabi-grammar-gurmukhi-lipi-bodh-notes.html",
    "to": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-gurmukhi-lipi-bodh-notes.html",
+   "to": "pa/category-punjabi-02-gurmukhi-lipi-bodh",
    "rel": "contextual",
    "weight": 1
   },
@@ -43303,12 +43639,6 @@
   },
   {
    "from": "material-punjabi-grammar-karak-case-notes.html",
-   "to": "category-punjabi-07-case",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-karak-case-notes.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -43334,6 +43664,12 @@
   {
    "from": "material-punjabi-grammar-karak-case-notes.html",
    "to": "material-punjabi-grammar-vachan-number-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-karak-case-notes.html",
+   "to": "pa/category-punjabi-07-case",
    "rel": "contextual",
    "weight": 1
   },
@@ -43537,12 +43873,6 @@
   },
   {
    "from": "material-punjabi-grammar-ling-gender-notes.html",
-   "to": "category-punjabi-05-ling-gender",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-ling-gender-notes.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -43568,6 +43898,12 @@
   {
    "from": "material-punjabi-grammar-ling-gender-notes.html",
    "to": "material-punjabi-grammar-visheshan-adjective-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-ling-gender-notes.html",
+   "to": "pa/category-punjabi-05-ling-gender",
    "rel": "contextual",
    "weight": 1
   },
@@ -43777,12 +44113,6 @@
   },
   {
    "from": "material-punjabi-grammar-nanv-noun-notes.html",
-   "to": "category-punjabi-04-naanv-noun",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-nanv-noun-notes.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -43802,6 +44132,12 @@
   {
    "from": "material-punjabi-grammar-nanv-noun-notes.html",
    "to": "material-punjabi-grammar-shabad-bodh-words-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-nanv-noun-notes.html",
+   "to": "pa/category-punjabi-04-naanv-noun",
    "rel": "contextual",
    "weight": 1
   },
@@ -43891,12 +44227,6 @@
   },
   {
    "from": "material-punjabi-grammar-parnanv-pronoun-notes.html",
-   "to": "category-punjabi-08-pronoun",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-parnanv-pronoun-notes.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -43916,6 +44246,12 @@
   {
    "from": "material-punjabi-grammar-parnanv-pronoun-notes.html",
    "to": "material-punjabi-grammar-visheshan-adjective-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-parnanv-pronoun-notes.html",
+   "to": "pa/category-punjabi-08-pronoun",
    "rel": "contextual",
    "weight": 1
   },
@@ -44005,12 +44341,6 @@
   },
   {
    "from": "material-punjabi-grammar-punjabi-bhasha-language-notes.html",
-   "to": "category-punjabi-01-punjabi-bhasha-language",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-punjabi-bhasha-language-notes.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -44024,6 +44354,12 @@
   {
    "from": "material-punjabi-grammar-punjabi-bhasha-language-notes.html",
    "to": "material-punjabi-grammar-punjabi-bhasha-language-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-punjabi-bhasha-language-notes.html",
+   "to": "pa/category-punjabi-01-punjabi-bhasha-language",
    "rel": "contextual",
    "weight": 1
   },
@@ -44575,12 +44911,6 @@
   },
   {
    "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
-   "to": "category-punjabi-03-shabad-bodh",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -44600,6 +44930,12 @@
   {
    "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
    "to": "material-punjabi-grammar-shabad-bodh-words-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
+   "to": "pa/category-punjabi-03-shabad-bodh",
    "rel": "contextual",
    "weight": 1
   },
@@ -44809,12 +45145,6 @@
   },
   {
    "from": "material-punjabi-grammar-vachan-number-notes.html",
-   "to": "category-punjabi-06-vachan-number",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-punjabi-grammar-vachan-number-notes.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -44834,6 +45164,12 @@
   {
    "from": "material-punjabi-grammar-vachan-number-notes.html",
    "to": "material-punjabi-grammar-vachan-number-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-vachan-number-notes.html",
+   "to": "pa/category-punjabi-06-vachan-number",
    "rel": "contextual",
    "weight": 1
   },
@@ -46417,12 +46753,6 @@
   },
   {
    "from": "material-regions-administration-and-location-of-punjab-notes-punjabi.html",
-   "to": "category-gk-geography-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-regions-administration-and-location-of-punjab-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -46436,6 +46766,12 @@
   {
    "from": "material-regions-administration-and-location-of-punjab-notes-punjabi.html",
    "to": "material-regions-administration-and-location-of-punjab-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-regions-administration-and-location-of-punjab-notes-punjabi.html",
+   "to": "pa/category-gk-geography-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -46621,12 +46957,6 @@
   },
   {
    "from": "material-reserve-bank-of-india-notes-punjabi.html",
-   "to": "category-gk-economy",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-reserve-bank-of-india-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -46646,6 +46976,12 @@
   {
    "from": "material-reserve-bank-of-india-notes-punjabi.html",
    "to": "material-reserve-bank-of-india-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "pa/category-gk-economy",
    "rel": "contextual",
    "weight": 1
   },
@@ -46849,12 +47185,6 @@
   },
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
-   "to": "category-gk-polity",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-system-of-government-in-india-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -46874,6 +47204,12 @@
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
    "to": "material-system-of-government-in-india-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-system-of-government-in-india-notes-punjabi.html",
+   "to": "pa/category-gk-polity",
    "rel": "contextual",
    "weight": 1
   },
@@ -47269,12 +47605,6 @@
   },
   {
    "from": "material-union-and-its-territory-notes-punjabi.html",
-   "to": "category-gk-polity",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-union-and-its-territory-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -47294,6 +47624,12 @@
   {
    "from": "material-union-and-its-territory-notes-punjabi.html",
    "to": "material-union-and-its-territory-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-union-and-its-territory-notes-punjabi.html",
+   "to": "pa/category-gk-polity",
    "rel": "contextual",
    "weight": 1
   },

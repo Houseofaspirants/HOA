@@ -65,6 +65,28 @@ The Punjabi (Desi) year has twelve months. It begins with **Chet** in mid-March 
 
 > **Shortcut:** most months begin around the **14th–16th** of a Western month. **Vaisakh begins on 14 April**, around Vaisakhi.
 
+## Asked in real papers
+
+These questions come from papers kept on this site. "Official" marks the recruitment board's own answer.
+
+| Question, in short | Answer | Paper | Why |
+|---|---|---|---|
+| What is the alphabet of Punjabi called? | Painti Akhri | Punjab Police Constable 2023 (official) | Gurmukhi was also an option, but that is the script, not the alphabet |
+| Who put the Gurmukhi letters in order? | Guru Angad Dev Ji | Punjab Police Constable 2023 (official) | Guru Nanak Dev Ji and Baba Farid were among the options |
+| Which is the standard (Taksali) form of Punjabi? | Majhi | Punjab Police Constable 2023 (official) | Also asked as "the central dialect" in other shifts |
+| Which set of districts goes with the Puadhi dialect? | SAS Nagar, Ropar, Fatehgarh Sahib | Punjab Police Constable 2023 (official) | The other sets were Malwa, Majha and Doaba districts |
+| Which of these is a dialect of West Punjab (Pakistan): Doabi, Pothohari, Majhi or Malwai? | Pothohari | Punjab Police Constable 2023 (official) | Another shift places it at Jhelum and Rawalpindi |
+| Which is the second month of the Desi year? | Vaisakh | Punjab Police Constable 2023 (official) | Chet is the first and Phaggan the last |
+| Mid-May to mid-June is which Desi month? | Jeth | Punjab Police Constable 2023 (official) | Phaggan and Poh were offered as winter traps |
+| Which Desi month falls in December and January? | Poh | Punjab Police Constable 2023 (official) | It runs from mid-December to mid-January |
+
+## Common mistakes
+
+- **Script and language.** Punjabi is the language. Gurmukhi is the script used in India; in Pakistan Punjabi is written in Shahmukhi.
+- **1967 or 1968.** The Act was passed in 1967. Punjabi became the official language on 13 April 1968.
+- **First and last month.** The year starts with Chet, not Vaisakh, though Vaisakhi is the better-known festival.
+- **Rupnagar's dialect.** It lies south of the Sutlej in Malwa, but papers mark its dialect as Puadhi.
+
 ## Quick revision
 
 - Gurmukhi standardised by **Guru Angad Dev Ji**; **35 letters**; "Patti Likhi" by **Guru Nanak Dev Ji**.

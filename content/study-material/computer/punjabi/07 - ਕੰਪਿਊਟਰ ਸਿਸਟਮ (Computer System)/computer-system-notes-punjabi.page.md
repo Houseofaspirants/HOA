@@ -95,4 +95,4 @@
 - **USB** = Universal Serial Bus; **HDMI** = ਆਡੀਓ + ਵੀਡੀਓ; **VGA** = ਮਾਨੀਟਰ; **PS/2** = ਕੀਬੋਰਡ ਅਤੇ ਮਾਊਸ।
 - **Ethernet** = LAN ਪੋਰਟ; **SATA** ਨੇ **PATA** ਦੀ ਥਾਂ ਲਈ; **FireWire** = IEEE 1394; **AGP** = ਗ੍ਰਾਫ਼ਿਕਸ ਕਾਰਡ।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/category-computer-07-computer-system) ਉੱਤੇ ਕਰੋ। ਵਿਸ਼ੇ ਦਾ ਪਹਿਲਾ ਅਧਿਆਇ: [ਕੰਪਿਊਟਰ ਦੀਆਂ ਬੁਨਿਆਦੀ ਗੱਲਾਂ](/material-computer-fundamentals-notes-punjabi)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/pa/category-computer-07-computer-system) ਉੱਤੇ ਕਰੋ। ਵਿਸ਼ੇ ਦਾ ਪਹਿਲਾ ਅਧਿਆਇ: [ਕੰਪਿਊਟਰ ਦੀਆਂ ਬੁਨਿਆਦੀ ਗੱਲਾਂ](/material-computer-fundamentals-notes-punjabi)।
