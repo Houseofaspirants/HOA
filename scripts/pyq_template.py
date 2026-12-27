@@ -179,7 +179,7 @@ ROLE_ORDER = ["merit", "p1", "p2", "qualifying"]
 def label(slug, paper, part):
     """The part's name on the page: which paper it is and whether it counts."""
     pa, en = part["name"]
-    if len(paper["parts"]) < 2 or not slug.startswith(SPLIT) or "Paper 1 ·" in en:
+    if len(paper["parts"]) < 2 or slug in NO_TREND or not slug.startswith(SPLIT) or "Paper 1 ·" in en:
         return pa, en
     q = re.search(r"Q\d+–\d+", en)
     tail = f", {q[0]}" if q else ""
@@ -576,6 +576,84 @@ def trend(slug, papers, name):
     years = sorted({c["year"] for c in used})
     return {"html": "\n".join(blocks), "links": links, "years": years,
             "n": sum(c["data"]["n"] for c in used), "papers": len({c["paper"]["id"] for c in used})}
+
+
+# --------------------------------- papers of one exam on different subjects --
+def side_by_side(slug, papers, notes):
+    """What an exam in NO_TREND says on its own page: every part of every paper
+    in one table, the chapters two papers share, then what a person wrote in
+    _analysis/<exam>/hub.txt. An exam without that file keeps its cards only. -> (html, anchors)"""
+    cols = [(p, q, parse(q)) for p in papers for q in p["parts"] if parse(q)]
+    if len(papers) < 2 or not cols or not notes:
+        return "", []
+    out, seen = [], []
+
+    def add(anchor, *a, **k):
+        seen.append(anchor)
+        out.append(sec(anchor, *a, **k))
+
+    def who(p, q):
+        base = [re.sub(r"\s*·?\s*(ਪੇਪਰ ਵਿਸ਼ਲੇਸ਼ਣ|paper analysis)$", "", x) for x in p["h1"]]
+        short = [re.sub(r"^.*?\(([^()]+)\) 20\d\d$", r"\1", b) for b in base]
+        short = [re.sub(r"^.* 20\d\d ", "", s) for s in short]
+        return tuple(s if len(p["parts"]) == 1 else f"{s}: {q['name'][i]}" for i, s in enumerate(short))
+
+    if notes.get("find"):
+        add("findings", ("ਮੁੱਖ ਨਤੀਜੇ", "Key findings"),
+            ("ਦੋਵੇਂ ਪੇਪਰ ਪੜ੍ਹ ਕੇ ਕੀ ਪਤਾ ਲੱਗਾ", "What reading both papers shows"),
+            '<div class="tk">' + "".join(f"<div>{bi(*f)}</div>" for f in notes["find"]) + "</div>")
+    rows = ""
+    for p, q, d in cols:
+        top = chapters(d)
+        n = f"#part-{p['parts'].index(q) + 1}" if len(p["parts"]) > 1 else ""
+        e, m, h = d["emh"]
+        rows += (f'<tr><td><a href="/pyq/{slug}/{p["id"]}{n}">{x2(who(p, q))}</a></td><td>{d["n"]}</td>'
+                 f"<td>{e} · {m} · {h}</td><td>{bi(listing(top, 5, 0), listing(top, 5, 1))}</td></tr>")
+    add("subjects", ("ਭਾਗ-ਵਾਰ", "Part by part"),
+        ("ਹਰ ਭਾਗ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਕੀ ਪੁੱਛਿਆ", "What each part asked most"),
+        f'<div class="tw"><table><tr><th>{bi("ਪੇਪਰ / ਭਾਗ", "Paper / part")}</th><th>{bi("ਸਵਾਲ", "Questions")}</th>'
+        f'<th>{bi("ਆਸਾਨ · ਦਰਮਿਆਨੇ · ਔਖੇ", "Easy · Medium · Hard")}</th>'
+        f'<th>{bi("ਸਭ ਤੋਂ ਵੱਡੇ ਚੈਪਟਰ", "Biggest chapters")}</th></tr>{rows}</table></div>',
+        lead=("ਬਰੈਕਟ ਵਿੱਚ ਸਵਾਲਾਂ ਦੀ ਗਿਣਤੀ ਹੈ। ਮੁਸ਼ਕਲ ਪੱਧਰ ਸਾਡੀ ਆਪਣੀ ਰੇਟਿੰਗ ਹੈ।",
+              "The number in brackets is how many questions came. The difficulty rating is our own."))
+    for i, (p, q, d) in enumerate(cols):
+        for p2, q2, d2 in cols[i + 1:]:
+            if p2 is p:
+                continue
+            a = {(r[0][1], r[2][1]): r for r in chapters(d)}
+            b = {(r[0][1], r[2][1]): r for r in chapters(d2)}
+            both = [k for k in a if k in b]
+            if len(both) < 5:
+                continue
+            na, nb = who(p, q), who(p2, q2)
+            if {k: a[k][3] for k in a} == {k: b[k][3] for k in b}:     # one and the same set of questions
+                body = "".join(f"<tr><td>{x2(s[0])}</td><td>{s[1]}</td><td>"
+                               + bi(*(", ".join(f"{c[0][j]} ({c[1]})" for g in s[3] for c in g[3]) for j in (0, 1)))
+                               + "</td></tr>" for s in d["tree"])
+                head = (f'<th>{bi("ਵਿਸ਼ਾ", "Subject")}</th><th>{bi("ਸਵਾਲ", "Questions")}</th>'
+                        f'<th>{bi("ਚੈਪਟਰ", "Chapters")}</th>')
+                title = (f"ਦੋਵਾਂ ਪੇਪਰਾਂ ਦਾ ਸਾਂਝਾ ਹਿੱਸਾ: {d['n']} ਸਵਾਲ", f"The part both papers share: {d['n']} questions")
+                lead = None
+            else:
+                both.sort(key=lambda k: (-(a[k][3] + b[k][3]), k))
+                body = "".join(f"<tr><td>{x2(a[k][2])}</td><td>{a[k][3]}</td><td>{b[k][3]}</td>"
+                               f"<td><b>{a[k][3] + b[k][3]}</b></td></tr>" for k in both)
+                head = (f'<th>{bi("ਚੈਪਟਰ", "Chapter")}</th><th>{x2(na)}</th><th>{x2(nb)}</th>'
+                        f'<th>{bi("ਕੁੱਲ", "Total")}</th>')
+                title = (f"ਦੋਵਾਂ ਪੇਪਰਾਂ ਵਿੱਚ ਆਏ {len(both)} ਚੈਪਟਰ", f"{len(both)} chapters that came in both papers")
+                lead = (f"{na[0]} ({d['n']} ਸਵਾਲ) ਅਤੇ {nb[0]} ({d2['n']} ਸਵਾਲ) ਦੀ ਤੁਲਨਾ।",
+                        f"{na[1]} ({d['n']} questions) against {nb[1]} ({d2['n']} questions).")
+            add("heatmap" if "heatmap" not in seen else f"shared-{len(seen)}",
+                ("ਸਾਂਝੇ ਚੈਪਟਰ", "Shared chapters"), title,
+                f'<div class="tw"><table><tr>{head}</tr>{body}</table></div>', lead=lead)
+    if notes.get("tip"):
+        li = "".join(f"<li>{bi(*x)}</li>" for x in notes["tip"])
+        out.append(f'<div class="take pya-sec"><h2>{bi("ਤਿਆਰੀ ਕਿਵੇਂ ਕਰੀਏ", "How to prepare")}</h2><ol>{li}</ol></div>')
+    if notes.get("faq"):
+        out.append(sec("", ("ਸਵਾਲ-ਜਵਾਬ", "FAQ"), ("ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ", "Frequently asked questions"), "".join(
+            f'<details class="faq"><summary>{bi(escape(f[0]), escape(f[1]))}</summary><p>{bi(escape(f[2]), escape(f[3]))}</p></details>'
+            for f in notes["faq"])))
+    return "\n".join(out), seen
 
 
 # -------------------------------------------- the qualifying papers together --

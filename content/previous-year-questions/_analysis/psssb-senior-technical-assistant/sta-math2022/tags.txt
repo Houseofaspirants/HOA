@@ -1,0 +1,165 @@
+exam: PSSSB ਸੀਨੀਅਰ ਟੈਕਨੀਕਲ ਅਸਿਸਟੈਂਟ
+exam_en: PSSSB Senior Technical Assistant
+source: scan
+label: (ਗਣਿਤ) 2022
+label_en: (Mathematics) 2022
+date: 2022
+date_en: 2022
+key: none
+neg: ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਬਾਰੇ ਸਾਡੇ ਕੋਲ ਮੌਜੂਦ ਪੰਨਿਆਂ ਉੱਤੇ ਕੁਝ ਨਹੀਂ ਲਿਖਿਆ।
+neg_en: The pages we have print nothing about negative marking.
+lead: 120 ਸਵਾਲਾਂ ਦਾ ਪੇਪਰ: ਭਾਗ-A ਵਿੱਚ M.Sc. ਪੱਧਰ ਦੇ ਗਣਿਤ ਦੇ 90 ਸਵਾਲ ਅਤੇ ਭਾਗ-B ਵਿੱਚ ਰੀਜ਼ਨਿੰਗ, ਅੰਕ-ਗਣਿਤ, ਜੀ.ਕੇ., ਅੰਗਰੇਜ਼ੀ ਤੇ ਪੰਜਾਬੀ ਦੇ 30 ਆਮ ਸਵਾਲ।
+lead_en: A 120-question paper: 90 questions of M.Sc.-level mathematics in Part A and 30 general questions on reasoning, arithmetic, GK, English and Punjabi in Part B.
+pdf: question ; 2022-question-paper-mathematics.pdf ; Senior Technical Assistant (Mathematics) 2022 – question paper
+part: 1-90 ; ਭਾਗ-A (ਗਣਿਤ) ; Part A (Mathematics) ; ਕੈਲਕੁਲਸ, ਬੀਜ-ਗਣਿਤ, ਜਿਓਮੈਟਰੀ ਤੇ ਵਿਹਾਰਕ ਗਣਿਤ (1–90) ; Calculus, algebra, geometry and applied mathematics (1–90)
+part: 91-120 ; ਭਾਗ-B (ਆਮ ਸਵਾਲ) ; Part B (General) ; ਰੀਜ਼ਨਿੰਗ, ਗਣਿਤ, ਜੀ.ਕੇ., ਅੰਗਰੇਜ਼ੀ ਤੇ ਪੰਜਾਬੀ (91–120) ; Reasoning, arithmetic, GK, English and Punjabi (91–120)
+find 1: ਸਵਾਲ ਵਿਸ਼ਾ-ਵਾਰ ਝੁੰਡਾਂ ਵਿੱਚ ਆਏ: ਸਵਾਲ 2 ਤੋਂ 7 ਵੈਕਟਰ ਕੈਲਕੁਲਸ, 74 ਤੋਂ 82 ਡਿਫਰੈਂਸ਼ੀਅਲ ਜਿਓਮੈਟਰੀ ਤੇ ਟੈਂਸਰ, 83 ਤੋਂ 87 ਮਕੈਨਿਕਸ। ਆਪਣਾ ਪੱਕਾ ਵਿਸ਼ਾ ਲੱਭ ਕੇ ਪਹਿਲਾਂ ਕਰੋ।|Questions came in topic blocks: 2 to 7 vector calculus, 74 to 82 differential geometry and tensors, 83 to 87 mechanics. Find your strong block and do it first.
+find 1: ਚੱਕਰ ਵਿੱਚ ਇਕਸਾਰ ਗਤੀ ਉੱਤੇ ਲਗਾਤਾਰ ਚਾਰ ਸਵਾਲ ਆਏ (Q84–Q87)। ਗਤੀ ਤੇ ਗਤਿਜ ਊਰਜਾ ਸਥਿਰ ਰਹਿੰਦੀਆਂ ਹਨ, ਵੇਗ ਤੇ ਪ੍ਰਵੇਗ ਦੀ ਦਿਸ਼ਾ ਬਦਲਦੀ ਹੈ।|Uniform circular motion alone gave four questions in a row (Q84–Q87). Speed and kinetic energy stay constant; the direction of velocity and acceleration changes.
+find 2: ਰਸਾਇਣ ਤੇ ਗਣਿਤ ਦੋਵਾਂ ਪੇਪਰਾਂ ਦੇ ਭਾਗ-B ਵਿੱਚ ਉਹੀ 30 ਸਵਾਲ ਸਨ, ਸਿਰਫ਼ ਕ੍ਰਮ ਵੱਖਰਾ ਸੀ।|Part B carried the same 30 questions in the Chemistry and the Mathematics paper; only the order differed.
+1 - E mint
+2 - M mvcal
+3 - M mvcal
+4 - M mvcal
+5 - M mvcal
+6 - M mvcal
+7 - M mvcal
+8 - M mcoo
+9 - M mcoo
+10 - E mcoo
+11 - M mpde
+12 - M mpde
+13 - M mpde
+14 - E mvcal
+15 - E mvcal
+16 - E mvcal
+17 - M mpde
+18 - E mvec
+19 - M mapd
+20 - M mapd
+21 - H mgrp
+22 - M mgrp
+23 - H mgrp
+24 - H mvcal
+25 - H mvcal
+26 - E mgrp
+27 - H mgrp
+28 - M mode
+29 - H mode
+30 - H mode
+31 - M mcoo
+32 - H mcan
+33 - H mcan
+34 - M mcan
+35 - H mint
+36 - M mint
+37 - E mlin
+38 - E mlin
+39 - M mlin
+40 - M mlin
+41 - M mtrn
+42 - M mtrn
+43 - H mtrn
+44 - E mtrn
+45 - H mode
+46 - H mode
+47 - M mode
+48 - H mode
+49 - H mode
+50 - M mtop
+51 - H mmec
+52 - E mmec
+53 - M mmec
+54 - H mmec
+55 - E mmec
+56 - M mtrn
+57 - E mtrn
+58 - M mtrn
+59 - E mtrn
+60 - E mtrn
+61 - E mnm
+62 - M mnm
+63 - E mlpp
+64 - M mlpp
+65 - M mlpp
+66 - E mlpp
+67 - M mpro
+68 - E mpro
+69 - M mpro
+70 - H mpro
+71 - M mtop
+72 - M mtop
+73 - M mtop
+74 - M mdge
+75 - E mdge
+76 - M mdge
+77 - M mdge
+78 - H mdge
+79 - M mdge
+80 - E mdge
+81 - M mdge
+82 - E mdge
+83 - M mmec
+84 - E mmec
+85 - E mmec
+86 - E mmec
+87 - E mmec
+88 - E mmat
+89 - E mmat
+90 - E mmat
+91 - M blood
+92 - E dirn
+93 - E code
+94 - E age
+95 - E hcf
+96 - H hcf
+97 - E hcf
+98 - M ratio
+99 - H speed
+100 - H work
+101 - M sport
+102 - E free
+103 - E cultp
+104 - E env
+105 - M inst
+106 - H caawd
+107 - M caeco
+108 - M casch
+109 - M book
+110 - M caint
+111 - M akhan
+112 - M pbone
+113 - M trans
+114 - M spell
+115 - M pbpron
+116 - M ennar
+117 - E ensyn
+118 - E enphr
+119 - E enone
+120 - E enfill
+Q8 | The conic r = e(d − r cos θ), if e > 1, is a: | Hyperbola | Ellipse | Parabola | Cone
+Q14 | The length of the vector ∇f is: | The average rate of increase of f | The maximum rate of increase of f | The minimum rate of increase of f | Always half the magnitude of the average of f
+Q20 | A cylinder has fixed volume. For minimum surface area, the relation between height h and radius r of the base is: | r = 2h | 2r = h | r = √h | 2r = √h
+Q21 | The group of automorphisms of the octic group D₄ has order: | 8 | 4 | 6 | 2
+Q22 | The group A₅ is: | A non-abelian non-simple group | An abelian simple group | An abelian non-simple group | A non-abelian simple group
+Q26 | Let F be a field. Then its characteristic can be | 0 or 2 | 0 or 3 | 0 or 7 | Any of the above
+Q42 | According to Parseval's theorem the energy spectral density curve is equal to? | Area under magnitude of the signal | Area under square of the magnitude of the signal | Area under square root of magnitude of the signal | None of these
+Q50 | Which of the following is not a topological property? | Openness | Closeness | Connectedness | Boundedness
+Q60 | A Laplace transform exists when | The function is piece-wise continuous and of exponential order | The function is piece-wise discrete and of differential order | The function is piece-wise continuous and of differential order | The function is piece-wise discrete and of exponential order
+Q61 | Which of the methods is a direct method for solving simultaneous algebraic equations? | Relaxation method | Gauss-Seidel method | Jacobi's method | Cramer's rule
+Q62 | The parameter E used in the least squares method is called: | Sum of residues | Residues | Error | Sum of errors
+Q66 | The coefficient of slack/surplus variables in the objective function are always assumed to be | 0 | 1 | M | -M
+Q73 | If X = {a, b, c}, how many topologies are possible on X? | 9 | 29 | 27 | 31
+Q74 | The dimension of the tangent space to an n-surface in Rⁿ⁺¹ at a point is: | 1 | n | n − 1 | n + 1
+Q82 | The number of components of a tensor whose rank is r in n-dimensional space is: | nr | nʳ | rⁿ | (nr)²
+Q83 | The moment of inertia of a thin spherical shell is | Mr⁴/2 | Mr² | 2/3 Mr² | 2/5 Mr²
+Q90 | A matrix which does not have an inverse is classified as which of the following? | singular matrix | non-singular matrix | linear matrix | unidentified matrix
+Q94 | Six years ago, the ratio of the ages of Kunal and Sagar was 6:5. Four years hence, the ratio of their ages will be 11:10. What is Sagar's age at present? | 15 | 16 | 17 | 18
+Q97 | If the LCM of two numbers is 750 and their product is 18750, find the HCF of the numbers. | 40 | 35 | 25 | 45
+Q101 | Which sport's competition is known as the 'Korn Ferry Tour'? | Golf | Baseball | Tennis | Chess
+Q102 | The term 'Boycott of British Goods' was used in which of the following movements? | Swadeshi Movement | Quit India Movement | Non Cooperative Movement | Home Rule Movement
+Q104 | Which gas is most effective for ozone depletion? | CMC | CFC | CCF | CDC
+Q105 | In which year was the National Commission for Women set up? | 1992 | 1990 | 2015 | 2012
+Q112 | ਜਿਸ ਕੁੜੀ ਵਿੱਚ ਮੁੰਡਿਆਂ ਵਾਲੀਆਂ ਆਦਤਾਂ ਹੋਣ ਉਸ ਨੂੰ ਕੀ ਆਖਦੇ ਹਨ? | ਜਨਾਨੜਾ | ਮੁੰਡੂ | ਮਾਹੀ-ਮੁੰਡਾ | ਖੁਸਰਾ
+Q113 | Time Barred ਦਾ ਅਰਥ ਹੈ: | ਮੁਅੱਤਲੀ ਸਮਾਂ | ਸੀਮਤ ਸਮਾਂ | ਮਿਆਦ ਪੁੱਗੀ | ਮਿਤੀ ਬੱਧ
+Q118 | Choose the correct phrasal or prepositional verb for 'to enter by force': | break into | break away | break down | break out
+Q119 | Choose one word substitute for an action that is likely to make people very angry. | inflationary | inflammable | commensurable | inflammatory

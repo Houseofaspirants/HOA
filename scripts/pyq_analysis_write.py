@@ -326,6 +326,20 @@ CH = {
     "ahort": ("ag", "agcr", "ਬਾਗ਼ਬਾਨੀ|Horticulture"),
     "asoil": ("ag", "agso", "ਮਿੱਟੀ, ਸਿੰਚਾਈ ਤੇ ਰੋਗ|Soil, Irrigation & Disorders"),
     "apol": ("ag", "agso", "ਖੇਤੀ ਨੀਤੀ ਤੇ ਅੰਕੜੇ|Farm Policy & Statistics"),
+    "mvcal": ("ma", "mcal", "ਵੈਕਟਰ ਕੈਲਕੁਲਸ|Vector Calculus"),
+    "mcan": ("ma", "mcal", "ਕੰਪਲੈਕਸ ਐਨਾਲਿਸਿਸ|Complex Analysis"),
+    "mtrn": ("ma", "mcal", "ਟ੍ਰਾਂਸਫਾਰਮ ਤੇ ਖ਼ਾਸ ਫੰਕਸ਼ਨ|Transforms & Special Functions"),
+    "mtop": ("ma", "mabs", "ਟੋਪੋਲੋਜੀ|Topology"),
+    "mdge": ("ma", "mgeo", "ਡਿਫਰੈਂਸ਼ੀਅਲ ਜਿਓਮੈਟਰੀ ਤੇ ਟੈਂਸਰ|Differential Geometry & Tensors"),
+    "cclu": ("cx", "cino", "ਔਰਗੈਨੋਮੈਟੈਲਿਕ ਤੇ ਕਲੱਸਟਰ|Organometallics & Clusters"),
+    "cbin": ("cx", "cino", "ਬਾਇਓ-ਅਕਾਰਬਨਿਕ ਰਸਾਇਣ|Bioinorganic Chemistry"),
+    "cste": ("cx", "corg", "ਸਟੀਰੀਓ-ਰਸਾਇਣ|Stereochemistry"),
+    "cphc": ("cx", "corg", "ਪੈਰੀਸਾਈਕਲਿਕ ਤੇ ਪ੍ਰਕਾਸ਼-ਰਸਾਇਣ|Pericyclic & Photochemistry"),
+    "cana": ("cx", "cphy", "ਵਿਸ਼ਲੇਸ਼ਣੀ ਰਸਾਇਣ|Analytical Chemistry"),
+    "cqua": ("cx", "cphy", "ਕੁਆਂਟਮ ਤੇ ਅੰਕੜਾ ਰਸਾਇਣ|Quantum & Statistical Chemistry"),
+    "hcf": ("qa", "numb", "ਮ.ਸ.ਵ.-ਲ.ਸ.ਵ.|HCF & LCM"),
+    "pbpron": ("pb", "gram", "ਪੜਨਾਂਵ|Pronoun"),
+    "pbone": ("pb", "voc", "ਇੱਕ ਸ਼ਬਦ ਵਿੱਚ|One-word Substitution"),
 }
 LV = {"E": ("ਆਸਾਨ", "Easy"), "M": ("ਦਰਮਿਆਨਾ", "Medium"), "H": ("ਔਖਾ", "Hard")}
 

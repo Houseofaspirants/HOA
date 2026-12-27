@@ -434,6 +434,23 @@ def _paper_body(slug, paper, path, own, notes, files, href_of):
     return _nav(path, links), html, tail
 
 
+def _hub_notes(slug):
+    """What a person wrote for the page of an exam whose papers test different
+    subjects. hub.txt: "find: pa | en", "tip: pa | en" and
+    "faq: question pa | question en | answer pa | answer en"."""
+    f, out = SRC / slug / "hub.txt", {}
+    if f.is_file():
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if not line.strip() or line.startswith("#"):
+                continue
+            k, _, v = line.partition(":")
+            row = [x.strip() for x in v.split(" | ")]
+            if len(row) != {"find": 2, "tip": 2, "faq": 4}.get(k):
+                raise SystemExit(f"{f}: cannot read: {line}")
+            out.setdefault(k, []).append(row)
+    return out
+
+
 def _bar(emh):
     total = sum(emh)
     if not total:
@@ -498,7 +515,7 @@ def _title(raw, limit=60):
         t = step(t)
         if len(t) <= limit:
             return t
-    return t[:limit].rsplit(" ", 1)[0]
+    return re.sub(r"\s*&$", "", t[:limit].rsplit(" ", 1)[0])
 
 
 def _desc(lead, extras):
@@ -599,7 +616,7 @@ def build(exam, href_of, doc_href):
         single = p["parts"][0] if len(p["parts"]) == 1 else None
         total = p["n"]
         parts = f" in {len(p['parts'])} parts" if len(p["parts"]) > 1 else ""
-        base = re.sub(r" (Question )?(Paper )?& Analysis$", "", _title(p["title"]))
+        base = re.sub(r" (Question )?(Paper)?( ?& Analysis)?$", "", _title(p["title"]))
         year = p["year"]
         subject = base if year in base else f"{base} {year}"
         return {
@@ -661,8 +678,9 @@ def build(exam, href_of, doc_href):
         total = _num(facts, "Questions read", "Questions tagged") or total
         date = trend["date"]
     else:
-        links = [("papers", NAV["papers"])]
-        html = _cards(slug, papers) + "\n" + _method(
+        side, seen = T.side_by_side(slug, papers, _hub_notes(slug))
+        links = [("papers", NAV["papers"])] + [(k, NAV[k]) for k in seen if k in NAV]
+        html = _cards(slug, papers) + (f"\n{side}" if side else "") + "\n" + _method(
             [x for p in papers for x in p["parts"]])
         n = len(papers)
         yr = span

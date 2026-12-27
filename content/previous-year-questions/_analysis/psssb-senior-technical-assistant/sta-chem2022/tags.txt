@@ -1,0 +1,159 @@
+exam: PSSSB ਸੀਨੀਅਰ ਟੈਕਨੀਕਲ ਅਸਿਸਟੈਂਟ
+exam_en: PSSSB Senior Technical Assistant
+source: scan
+label: (ਕੈਮਿਸਟਰੀ) 2022
+label_en: (Chemistry) 2022
+date: 2022
+date_en: 2022
+key: none
+neg: ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਬਾਰੇ ਸਾਡੇ ਕੋਲ ਮੌਜੂਦ ਪੰਨਿਆਂ ਉੱਤੇ ਕੁਝ ਨਹੀਂ ਲਿਖਿਆ।
+neg_en: The pages we have print nothing about negative marking.
+lead: 120 ਸਵਾਲਾਂ ਦਾ ਪੇਪਰ: ਭਾਗ-A ਵਿੱਚ M.Sc. ਪੱਧਰ ਦੀ ਕੈਮਿਸਟਰੀ ਦੇ 90 ਸਵਾਲ ਅਤੇ ਭਾਗ-B ਵਿੱਚ ਜੀ.ਕੇ., ਰੀਜ਼ਨਿੰਗ, ਅੰਕ-ਗਣਿਤ, ਅੰਗਰੇਜ਼ੀ ਤੇ ਪੰਜਾਬੀ ਦੇ 30 ਆਮ ਸਵਾਲ।
+lead_en: A 120-question paper: 90 questions of M.Sc.-level chemistry in Part A and 30 general questions on GK, reasoning, arithmetic, English and Punjabi in Part B.
+pdf: question ; 2022-question-paper-chemistry.pdf ; Senior Technical Assistant (Chemistry) 2022 – question paper
+part: 1-90 ; ਭਾਗ-A (ਕੈਮਿਸਟਰੀ) ; Part A (Chemistry) ; ਅਕਾਰਬਨਿਕ, ਕਾਰਬਨਿਕ ਤੇ ਭੌਤਿਕ ਰਸਾਇਣ (1–90) ; Inorganic, organic and physical chemistry (1–90)
+part: 91-120 ; ਭਾਗ-B (ਆਮ ਸਵਾਲ) ; Part B (General) ; ਰੀਜ਼ਨਿੰਗ, ਗਣਿਤ, ਜੀ.ਕੇ., ਅੰਗਰੇਜ਼ੀ ਤੇ ਪੰਜਾਬੀ (91–120) ; Reasoning, arithmetic, GK, English and Punjabi (91–120)
+find 1: ਪੇਪਰ ਦਾ ਕ੍ਰਮ ਸਾਫ਼ ਸੀ: ਸਵਾਲ 1 ਤੋਂ 30 ਜ਼ਿਆਦਾਤਰ ਅਕਾਰਬਨਿਕ, 40 ਤੋਂ 60 ਜ਼ਿਆਦਾਤਰ ਕਾਰਬਨਿਕ ਅਤੇ 61 ਤੋਂ 90 ਭੌਤਿਕ ਰਸਾਇਣ।|The order was clear: questions 1 to 30 were mostly inorganic, 40 to 60 mostly organic and 61 to 90 physical chemistry.
+find 1: ਆਖ਼ਰੀ 30 ਸਵਾਲ (61–90) ਸਭ ਤੋਂ ਸੌਖੇ ਸਨ: NMR ਦਾ ਪੂਰਾ ਨਾਮ, ਫੇਜ਼ ਨਿਯਮ, ਲੀ-ਸ਼ਾਤੇਲੀਏ ਦਾ ਸਿਧਾਂਤ। ਭਾਗ-A ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰਨਾ ਸਮਝਦਾਰੀ ਹੈ।|The last 30 (61–90) were the easiest: the full form of NMR, the phase rule, Le Chatelier's principle. It makes sense to begin Part A here.
+find 2: ਰਸਾਇਣ ਤੇ ਗਣਿਤ ਦੋਵਾਂ ਪੇਪਰਾਂ ਦੇ ਭਾਗ-B ਵਿੱਚ ਉਹੀ 30 ਸਵਾਲ ਸਨ, ਸਿਰਫ਼ ਕ੍ਰਮ ਵੱਖਰਾ ਸੀ।|Part B carried the same 30 questions in the Chemistry and the Mathematics paper; only the order differed.
+1 - M cper
+2 - M cbin
+3 - M ccoor
+4 - H cclu
+5 - M ccoor
+6 - H ccoor
+7 - M ccoor
+8 - H cclu
+9 - H ccoor
+10 - H ccoor
+11 - M cper
+12 - H cspec
+13 - H cclu
+14 - M cclu
+15 - H cclu
+16 - M ccoor
+17 - H cclu
+18 - M cper
+19 - M celec
+20 - E ccoor
+21 - M cana
+22 - M ccoor
+23 - H cclu
+24 - M ccoor
+25 - H cclu
+26 - M cbin
+27 - E cbin
+28 - M cbin
+29 - H cbin
+30 - M cbin
+31 - H csurf
+32 - M csurf
+33 - E csurf
+34 - M cana
+35 - M cana
+36 - M cana
+37 - E cspec
+38 - M cspec
+39 - M cspec
+40 - M cphc
+41 - M cphc
+42 - H cphc
+43 - M cste
+44 - M cbio
+45 - M cste
+46 - H crea
+47 - M cste
+48 - E cbio
+49 - M cbio
+50 - M cste
+51 - M crea
+52 - M cphc
+53 - H crea
+54 - M cstb
+55 - H cste
+56 - H cspec
+57 - H cphc
+58 - M cste
+59 - H cspec
+60 - M cphc
+61 - M cqua
+62 - E cqua
+63 - E cspec
+64 - E cspec
+65 - E cspec
+66 - E cequi
+67 - E cequi
+68 - M cther
+69 - E cther
+70 - E cequi
+71 - H cqua
+72 - M csto
+73 - M csto
+74 - E cther
+75 - M cther
+76 - E celec
+77 - E celec
+78 - E celec
+79 - E celec
+80 - E celec
+81 - E ckin
+82 - E ckin
+83 - M cqua
+84 - E cequi
+85 - E ckin
+86 - E csurf
+87 - M celec
+88 - E csurf
+89 - E csurf
+90 - M csurf
+91 - M sport
+92 - E free
+93 - E cultp
+94 - E env
+95 - M inst
+96 - H caawd
+97 - M caeco
+98 - M casch
+99 - M book
+100 - M caint
+101 - M blood
+102 - E dirn
+103 - E code
+104 - E age
+105 - E hcf
+106 - H hcf
+107 - E hcf
+108 - M ratio
+109 - H speed
+110 - H work
+111 - M ennar
+112 - E ensyn
+113 - E enphr
+114 - E enone
+115 - E enfill
+116 - M akhan
+117 - M pbone
+118 - M trans
+119 - M spell
+120 - M pbpron
+Q2 | The oxidation state of iron in met-hemoglobin is: | Three | Two | Four | Zero
+Q3 | As a ligand, Cl⁻ is: | Only a σ-donor | Only a π-donor | Both a σ-donor and a π-donor | A σ-donor and a π-acceptor
+Q23 | The cluster having arachno type structure is | [Os₅(CO)₁₆] | [Os₃(CO)₁₂] | [Ir₄(CO)₁₂] | [Rh₆(CO)₁₆]
+Q30 | Which of the following prevents the inactivation of nitrogenase by oxygen? | Cytochrome | Carotene | Xanthophyll | Leghaemoglobin
+Q37 | The ¹H-NMR spectrum of 1,4-dimethylbenzene will have | Ten singlets | Two singlets | Two doublets and one singlet | Two doublets and two singlets
+Q72 | The pressure of an ideal gas in a vessel is p. The gas is heated at constant volume until the r.m.s. speed of the gas molecules is doubled. What is the new pressure of the gas? | √2 p | 2p | 3p | 4p
+Q91 | Which sport's competition is known as the 'Korn Ferry Tour'? | Golf | Baseball | Tennis | Chess
+Q92 | The term 'Boycott of British Goods' was used in which of the following movements? | Swadeshi Movement | Quit India Movement | Non Cooperative Movement | Home Rule Movement
+Q93 | Rani-ki-Vav (the Queen's Stepwell), in the UNESCO World Heritage List, is located in which state? | Gujarat | Madhya Pradesh | Rajasthan | Uttar Pradesh
+Q95 | In which year was the National Commission for Women set up? | 1992 | 1990 | 2015 | 2012
+Q96 | Who was honoured for film and television achievements at the MTV Movie & TV Awards 2022? | Jennifer Lopez | Tom Cruise | Will Smith | Angelina Jolie
+Q97 | What is the repo rate after the August 2022 Monetary Policy Committee meeting? | 5.0% | 5.2% | 5.4% | 5.75%
+Q98 | Which state government has partnered with LinkedIn to boost employability skills of its students? | Punjab | Haryana | Kerala | Tamil Nadu
+Q99 | Who has written the book 'New Dimensions of India's Foreign Policy'? | Raghuram Rajan | Amartya Sen | Atal Bihari Vajpayee | Amit Chaudhuri
+Q100 | Which global organisation launched the initiative COVID-19 Technology Access Pool (C-TAP)? | World Health Organisation | World Trade Organisation | UNICEF | World Bank
+Q107 | If the LCM of two numbers is 750 and their product is 18750, find the HCF of the numbers. | 40 | 35 | 25 | 45
+Q113 | Choose the correct phrasal or prepositional verb for 'to enter by force': | break into | break away | break down | break out
+Q114 | Choose one word substitute for an action that is likely to make people very angry. | inflationary | inflammable | commensurable | inflammatory
+Q115 | Many older people feel a slight pang of ______ as they think back on their school days. | anger | tears | pride | nostalgia
+Q117 | ਜਿਸ ਕੁੜੀ ਵਿੱਚ ਮੁੰਡਿਆਂ ਵਾਲੀਆਂ ਆਦਤਾਂ ਹੋਣ ਉਸ ਨੂੰ ਕੀ ਆਖਦੇ ਹਨ? | ਜਨਾਨੜਾ | ਮੁੰਡੂ | ਮਾਹੀ-ਮੁੰਡਾ | ਖੁਸਰਾ
+Q118 | Time Barred ਦਾ ਅਰਥ ਹੈ: | ਮੁਅੱਤਲੀ ਸਮਾਂ | ਸੀਮਤ ਸਮਾਂ | ਮਿਆਦ ਪੁੱਗੀ | ਮਿਤੀ ਬੱਧ
