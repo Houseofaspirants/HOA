@@ -450,6 +450,7 @@
 /category-reasoning-06-blood-relations
 /category-reasoning-07-directions
 /category-reasoning-08-sequencing
+/category-reasoning-09-inserting-missing-number
 /category-reasoning-analogy
 /category-reasoning-number-series
 /chapter-gk-culture-of-punjab-literary-awards-and-gharanas-of-punjab
@@ -1308,6 +1309,7 @@
 /material-reasoning-en-ch01
 /material-reasoning-en-ch02
 /material-reasoning-en-ch03
+/material-reasoning-inserting-missing-number-notes-punjabi-english
 /material-reasoning-number-series-notes-english
 /material-reasoning-number-series-notes-punjabi
 /material-reasoning-number-series-notes-punjabi-english
@@ -1444,6 +1446,7 @@
 /pa/category-reasoning-06-blood-relations
 /pa/category-reasoning-07-directions
 /pa/category-reasoning-08-sequencing
+/pa/category-reasoning-09-inserting-missing-number
 /pa/category-reasoning-analogy
 /pa/chapter-gk-culture-of-punjab-literary-awards-and-gharanas-of-punjab
 /pa/chapter-gk-culture-of-punjab-literature-of-punjab
@@ -2281,6 +2284,18 @@
 /pa/quiz-reasoning-08-sequencing-part-2
 /pa/quiz-reasoning-08-sequencing-part-3
 /pa/quiz-reasoning-08-sequencing-part-4
+/pa/quiz-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 1
+/pa/quiz-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 2
+/pa/quiz-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 3
+/pa/quiz-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 4
+/pa/quiz-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%201
+/pa/quiz-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%202
+/pa/quiz-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%203
+/pa/quiz-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%204
+/pa/quiz-reasoning-09-inserting-missing-number-part-1
+/pa/quiz-reasoning-09-inserting-missing-number-part-2
+/pa/quiz-reasoning-09-inserting-missing-number-part-3
+/pa/quiz-reasoning-09-inserting-missing-number-part-4
 /pa/recruit-bank-of-maharashtra-generalist-officer-2026-27
 /pa/recruit-crpf-paramedical-staff-2027
 /pa/recruit-cupb-non-teaching-2026-27
@@ -2782,6 +2797,18 @@
 /pa/topic-reasoning-08-sequencing-part-2
 /pa/topic-reasoning-08-sequencing-part-3
 /pa/topic-reasoning-08-sequencing-part-4
+/pa/topic-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 1
+/pa/topic-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 2
+/pa/topic-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 3
+/pa/topic-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 4
+/pa/topic-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%201
+/pa/topic-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%202
+/pa/topic-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%203
+/pa/topic-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%204
+/pa/topic-reasoning-09-inserting-missing-number-part-1
+/pa/topic-reasoning-09-inserting-missing-number-part-2
+/pa/topic-reasoning-09-inserting-missing-number-part-3
+/pa/topic-reasoning-09-inserting-missing-number-part-4
 /pa/topic-reasoning-analogy-part-1
 /pa/topic-reasoning-analogy-part-3
 /pa/topic-reasoning-analogy-part-4
@@ -3434,6 +3461,18 @@
 /quiz-reasoning-08-sequencing-part-2
 /quiz-reasoning-08-sequencing-part-3
 /quiz-reasoning-08-sequencing-part-4
+/quiz-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 1
+/quiz-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 2
+/quiz-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 3
+/quiz-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 4
+/quiz-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%201
+/quiz-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%202
+/quiz-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%203
+/quiz-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%204
+/quiz-reasoning-09-inserting-missing-number-part-1
+/quiz-reasoning-09-inserting-missing-number-part-2
+/quiz-reasoning-09-inserting-missing-number-part-3
+/quiz-reasoning-09-inserting-missing-number-part-4
 /quiz-reasoning-analogy-part-1
 /quiz-reasoning-number-series-part-1
 /quiz-reasoning-number-series-part-3
@@ -3971,6 +4010,18 @@
 /topic-reasoning-08-sequencing-part-2
 /topic-reasoning-08-sequencing-part-3
 /topic-reasoning-08-sequencing-part-4
+/topic-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 1
+/topic-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 2
+/topic-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 3
+/topic-reasoning-09 - Inserting Missing Number - MCQ - EN - Part 4
+/topic-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%201
+/topic-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%202
+/topic-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%203
+/topic-reasoning-09%20-%20Inserting%20Missing%20Number%20-%20MCQ%20-%20EN%20-%20Part%204
+/topic-reasoning-09-inserting-missing-number-part-1
+/topic-reasoning-09-inserting-missing-number-part-2
+/topic-reasoning-09-inserting-missing-number-part-3
+/topic-reasoning-09-inserting-missing-number-part-4
 /topic-reasoning-analogy-part-1
 /topic-reasoning-analogy-part-2
 /topic-reasoning-analogy-part-3

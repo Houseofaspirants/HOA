@@ -3,10 +3,10 @@
   "generatedAt": "2026-12-24T19:27:28.460Z",
   "stats": {
     "subjects": 7,
-    "categories": 76,
-    "topics": 234,
-    "quizzes": 234,
-    "questions": 5565,
+    "categories": 77,
+    "topics": 238,
+    "quizzes": 238,
+    "questions": 5665,
     "studentsPracticed": 12500
   },
   "site": {
@@ -8240,6 +8240,126 @@
           "landing": "/quiz-reasoning-07-directions-part-6"
         },
         {
+          "id": "09 - Inserting Missing Number - MCQ - EN - Part 1",
+          "name": "Inserting Missing Number MCQ – Part 1",
+          "description": "",
+          "file": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 1.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798394275685,
+          "category": "09-inserting-missing-number",
+          "language": "en",
+          "variants": {
+            "en": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 1.json",
+            "pa": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - PA - Part 1.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Inserting Missing Number MCQ – Part 1",
+            "pa": "ਗੁੰਮ ਸੰਖਿਆ ਭਰਨਾ MCQ – Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-reasoning-09-inserting-missing-number-part-1"
+        },
+        {
+          "id": "09 - Inserting Missing Number - MCQ - EN - Part 2",
+          "name": "Inserting Missing Number MCQ – Part 2",
+          "description": "",
+          "file": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 2.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798394275685,
+          "category": "09-inserting-missing-number",
+          "language": "en",
+          "variants": {
+            "en": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 2.json",
+            "pa": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - PA - Part 2.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Inserting Missing Number MCQ – Part 2",
+            "pa": "ਗੁੰਮ ਸੰਖਿਆ ਭਰਨਾ MCQ – Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-reasoning-09-inserting-missing-number-part-2"
+        },
+        {
+          "id": "09 - Inserting Missing Number - MCQ - EN - Part 3",
+          "name": "Inserting Missing Number MCQ – Part 3",
+          "description": "",
+          "file": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 3.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798394275685,
+          "category": "09-inserting-missing-number",
+          "language": "en",
+          "variants": {
+            "en": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 3.json",
+            "pa": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - PA - Part 3.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Inserting Missing Number MCQ – Part 3",
+            "pa": "ਗੁੰਮ ਸੰਖਿਆ ਭਰਨਾ MCQ – Part 3"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-reasoning-09-inserting-missing-number-part-3"
+        },
+        {
+          "id": "09 - Inserting Missing Number - MCQ - EN - Part 4",
+          "name": "Inserting Missing Number MCQ – Part 4",
+          "description": "",
+          "file": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 4.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798394275685,
+          "category": "09-inserting-missing-number",
+          "language": "en",
+          "variants": {
+            "en": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 4.json",
+            "pa": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - PA - Part 4.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Inserting Missing Number MCQ – Part 4",
+            "pa": "ਗੁੰਮ ਸੰਖਿਆ ਭਰਨਾ MCQ – Part 4"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-reasoning-09-inserting-missing-number-part-4"
+        },
+        {
           "id": "01 - Number Series - MCQ - EN - Part 1",
           "name": "Number Series MCQ – Part 1",
           "description": "",
@@ -10052,6 +10172,135 @@
             }
           ],
           "landing": "/category-reasoning-08-sequencing"
+        },
+        {
+          "id": "09-inserting-missing-number",
+          "name": "09   Inserting Missing Number",
+          "folder": "09 - Inserting Missing Number",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "09 - Inserting Missing Number - MCQ - EN - Part 1",
+              "name": "Inserting Missing Number MCQ – Part 1",
+              "description": "",
+              "file": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 1.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798394275685,
+              "category": "09-inserting-missing-number",
+              "language": "en",
+              "variants": {
+                "en": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 1.json",
+                "pa": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - PA - Part 1.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Inserting Missing Number MCQ – Part 1",
+                "pa": "ਗੁੰਮ ਸੰਖਿਆ ਭਰਨਾ MCQ – Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-reasoning-09-inserting-missing-number-part-1"
+            },
+            {
+              "id": "09 - Inserting Missing Number - MCQ - EN - Part 2",
+              "name": "Inserting Missing Number MCQ – Part 2",
+              "description": "",
+              "file": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 2.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798394275685,
+              "category": "09-inserting-missing-number",
+              "language": "en",
+              "variants": {
+                "en": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 2.json",
+                "pa": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - PA - Part 2.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Inserting Missing Number MCQ – Part 2",
+                "pa": "ਗੁੰਮ ਸੰਖਿਆ ਭਰਨਾ MCQ – Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-reasoning-09-inserting-missing-number-part-2"
+            },
+            {
+              "id": "09 - Inserting Missing Number - MCQ - EN - Part 3",
+              "name": "Inserting Missing Number MCQ – Part 3",
+              "description": "",
+              "file": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 3.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798394275685,
+              "category": "09-inserting-missing-number",
+              "language": "en",
+              "variants": {
+                "en": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 3.json",
+                "pa": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - PA - Part 3.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Inserting Missing Number MCQ – Part 3",
+                "pa": "ਗੁੰਮ ਸੰਖਿਆ ਭਰਨਾ MCQ – Part 3"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-reasoning-09-inserting-missing-number-part-3"
+            },
+            {
+              "id": "09 - Inserting Missing Number - MCQ - EN - Part 4",
+              "name": "Inserting Missing Number MCQ – Part 4",
+              "description": "",
+              "file": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 4.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798394275685,
+              "category": "09-inserting-missing-number",
+              "language": "en",
+              "variants": {
+                "en": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 4.json",
+                "pa": "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - PA - Part 4.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Inserting Missing Number MCQ – Part 4",
+                "pa": "ਗੁੰਮ ਸੰਖਿਆ ਭਰਨਾ MCQ – Part 4"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-reasoning-09-inserting-missing-number-part-4"
+            }
+          ],
+          "landing": "/category-reasoning-09-inserting-missing-number"
         }
       ],
       "landing": "/subject-reasoning"
@@ -15523,6 +15772,22 @@
     "questions/reasoning/08 - Sequencing/08 - Sequencing - MCQ - EN - Part 4.json": [
       "11b6d565417d9094",
       1797854731956
+    ],
+    "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 1.json": [
+      "3db28fd43ff4bf97",
+      1798394275685
+    ],
+    "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 2.json": [
+      "f4414632d485b9ab",
+      1798394275685
+    ],
+    "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 3.json": [
+      "2c8faa84ba3bd84e",
+      1798394275685
+    ],
+    "questions/reasoning/09 - Inserting Missing Number/09 - Inserting Missing Number - MCQ - EN - Part 4.json": [
+      "77f837916048b6f9",
+      1798394275685
     ]
   }
 }

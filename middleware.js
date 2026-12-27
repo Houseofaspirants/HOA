@@ -227,6 +227,7 @@ const MAP = {
   "subject=reasoning&language=en&chapter=06 - Blood Relations": "/material-reasoning-blood-relations-notes-punjabi-english",
   "subject=reasoning&language=en&chapter=07 - Directions": "/material-reasoning-directions-notes-punjabi-english",
   "subject=reasoning&language=en&chapter=08 - Sequencing": "/material-reasoning-sequencing-notes-punjabi-english",
+  "subject=reasoning&language=en&chapter=09 - Inserting Missing Number": "/material-reasoning-inserting-missing-number-notes-punjabi-english",
   "subject=reasoning&language=pa": "/study-reasoning"
 };
 

@@ -1630,9 +1630,9 @@
       "color": "#f59e0b",
       "description": "Analogy, Coding, Blood Relations, Syllogism and Puzzles.",
       "order": 3,
-      "count": 8,
-      "newest": "2026-12-21",
-      "totalSize": 41961782,
+      "count": 9,
+      "newest": "2026-12-27",
+      "totalSize": 45599906,
       "languages": [
         {
           "id": "pa",
@@ -1647,7 +1647,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 8,
+          "count": 9,
           "chapters": [
             {
               "id": "01 - Number Series",
@@ -1736,13 +1736,24 @@
                 }
               ],
               "pages": 41
+            },
+            {
+              "id": "09 - Inserting Missing Number",
+              "name": "Chapter 9: Inserting Missing Number",
+              "parts": [
+                {
+                  "file": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 41
             }
           ]
         }
       ],
-      "chapters": 8,
+      "chapters": 9,
       "counts": {
-        "en": 8,
+        "en": 9,
         "pa": 0
       },
       "pages": {
@@ -3673,6 +3684,6 @@
       "page": "study-gk.html"
     }
   ],
-  "total": 141,
+  "total": 142,
   "generatedBy": "scripts/study_material.py"
 }

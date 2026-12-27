@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1115,
-  "edges": 8482,
+  "nodes": 1118,
+  "edges": 8498,
   "silos": 35,
-  "clusters": 293,
+  "clusters": 298,
   "pillars": 0
  },
  "nodes": [
@@ -7257,6 +7257,30 @@
    "type": "study-material",
    "template": "",
    "title": "Chapter 7: Directions (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study.html"
+  },
+  {
+   "id": "material-reasoning-inserting-missing-number-notes-punjabi-english",
+   "url": "/material-reasoning-inserting-missing-number-notes-punjabi-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "url": "/material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 9: Inserting Missing Number (English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -15036,6 +15060,18 @@
   {
    "id": "quiz-reasoning-08-sequencing-part-2",
    "url": "/quiz-reasoning-08-sequencing-part-2",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-reasoning-09-inserting-missing-number-part-1.html",
+   "url": "/quiz-reasoning-09-inserting-missing-number-part-1.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -45919,13 +45955,13 @@
   },
   {
    "from": "material-reasoning-analogy-notes-punjabi-english.html",
-   "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-reasoning-analogy-notes-punjabi-english.html",
-   "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -46039,7 +46075,7 @@
   },
   {
    "from": "material-reasoning-blood-relations-notes-punjabi-english.html",
-   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "to": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -46153,13 +46189,13 @@
   },
   {
    "from": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
-   "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
-   "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -46273,12 +46309,108 @@
   },
   {
    "from": "material-reasoning-directions-notes-punjabi-english.html",
-   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "to": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "material-reasoning-inserting-missing-number-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "quiz-reasoning-09-inserting-missing-number-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "study-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "study.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "material-reasoning-analogy-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "material-reasoning-number-series-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "material-reasoning-verbal-classification-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "to": "material-reasoning-sequencing-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -46381,13 +46513,13 @@
   },
   {
    "from": "material-reasoning-number-series-notes-punjabi-english.html",
-   "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-reasoning-number-series-notes-punjabi-english.html",
-   "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -46501,13 +46633,13 @@
   },
   {
    "from": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
-   "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
-   "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -46633,7 +46765,7 @@
   },
   {
    "from": "material-reasoning-sequencing-notes-punjabi-english.html",
-   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "to": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -46735,13 +46867,13 @@
   },
   {
    "from": "material-reasoning-verbal-classification-notes-punjabi-english.html",
-   "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-reasoning-verbal-classification-notes-punjabi-english.html",
-   "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -67438,6 +67570,7 @@
     "category-reasoning-06-blood-relations.html",
     "category-reasoning-07-directions.html",
     "category-reasoning-08-sequencing.html",
+    "category-reasoning-09-inserting-missing-number.html",
     "topic-reasoning-01-number-series-part-1.html",
     "topic-reasoning-01-number-series-part-2.html",
     "topic-reasoning-01-number-series-part-3.html",
@@ -67477,7 +67610,11 @@
     "topic-reasoning-08-sequencing-part-1.html",
     "topic-reasoning-08-sequencing-part-2.html",
     "topic-reasoning-08-sequencing-part-3.html",
-    "topic-reasoning-08-sequencing-part-4.html"
+    "topic-reasoning-08-sequencing-part-4.html",
+    "topic-reasoning-09-inserting-missing-number-part-1.html",
+    "topic-reasoning-09-inserting-missing-number-part-2.html",
+    "topic-reasoning-09-inserting-missing-number-part-3.html",
+    "topic-reasoning-09-inserting-missing-number-part-4.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",
