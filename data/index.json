@@ -3,10 +3,10 @@
   "generatedAt": "2026-12-27T18:05:26.621Z",
   "stats": {
     "subjects": 7,
-    "categories": 77,
-    "topics": 238,
-    "quizzes": 238,
-    "questions": 5665,
+    "categories": 78,
+    "topics": 240,
+    "quizzes": 240,
+    "questions": 5715,
     "studentsPracticed": 12500
   },
   "site": {
@@ -11726,6 +11726,58 @@
             "en": 25
           },
           "landing": "/quiz-english-09-adjectives-part-2"
+        },
+        {
+          "id": "10-adverbs-part-1",
+          "name": "10 Adverbs Part 1",
+          "description": "",
+          "file": "questions/english/10 - Adverbs/10-adverbs-part-1-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798484535044,
+          "category": "10-adverbs",
+          "language": "en",
+          "variants": {
+            "en": "questions/english/10 - Adverbs/10-adverbs-part-1-en.json"
+          },
+          "availableLanguages": [
+            "en"
+          ],
+          "titles": {
+            "en": "10 Adverbs Part 1"
+          },
+          "counts": {
+            "en": 25
+          },
+          "landing": "/quiz-english-10-adverbs-part-1"
+        },
+        {
+          "id": "10-adverbs-part-2",
+          "name": "10 Adverbs Part 2",
+          "description": "",
+          "file": "questions/english/10 - Adverbs/10-adverbs-part-2-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798484535044,
+          "category": "10-adverbs",
+          "language": "en",
+          "variants": {
+            "en": "questions/english/10 - Adverbs/10-adverbs-part-2-en.json"
+          },
+          "availableLanguages": [
+            "en"
+          ],
+          "titles": {
+            "en": "10 Adverbs Part 2"
+          },
+          "counts": {
+            "en": 25
+          },
+          "landing": "/quiz-english-10-adverbs-part-2"
         }
       ],
       "categories": [
@@ -12190,6 +12242,67 @@
             }
           ],
           "landing": "/category-english-09-adjectives"
+        },
+        {
+          "id": "10-adverbs",
+          "name": "10   Adverbs",
+          "folder": "10 - Adverbs",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "10-adverbs-part-1",
+              "name": "10 Adverbs Part 1",
+              "description": "",
+              "file": "questions/english/10 - Adverbs/10-adverbs-part-1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798484535044,
+              "category": "10-adverbs",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/10 - Adverbs/10-adverbs-part-1-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "10 Adverbs Part 1"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-10-adverbs-part-1"
+            },
+            {
+              "id": "10-adverbs-part-2",
+              "name": "10 Adverbs Part 2",
+              "description": "",
+              "file": "questions/english/10 - Adverbs/10-adverbs-part-2-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798484535044,
+              "category": "10-adverbs",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/10 - Adverbs/10-adverbs-part-2-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "10 Adverbs Part 2"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-10-adverbs-part-2"
+            }
+          ],
+          "landing": "/category-english-10-adverbs"
         }
       ],
       "landing": "/subject-english"
@@ -15060,6 +15173,14 @@
     "questions/english/09 - Adjectives/09-adjectives-part-2-en.json": [
       "501765a235527f8c",
       1798088411912
+    ],
+    "questions/english/10 - Adverbs/10-adverbs-part-1-en.json": [
+      "2380aeafe559628b",
+      1798484535044
+    ],
+    "questions/english/10 - Adverbs/10-adverbs-part-2-en.json": [
+      "99ee1f127a82e7c6",
+      1798484535044
     ],
     "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json": [
       "7aeedccb67a660fa",

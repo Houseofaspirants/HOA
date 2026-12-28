@@ -4212,6 +4212,42 @@
       }
     },
     {
+      "id": "10-adverbs-part-1",
+      "subject": "english",
+      "category": "10-adverbs",
+      "availableLanguages": [
+        "en"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25
+      },
+      "titles": {
+        "en": "10 Adverbs Part 1"
+      },
+      "variants": {
+        "en": "questions/english/10 - Adverbs/10-adverbs-part-1-en.json"
+      }
+    },
+    {
+      "id": "10-adverbs-part-2",
+      "subject": "english",
+      "category": "10-adverbs",
+      "availableLanguages": [
+        "en"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25
+      },
+      "titles": {
+        "en": "10 Adverbs Part 2"
+      },
+      "variants": {
+        "en": "questions/english/10 - Adverbs/10-adverbs-part-2-en.json"
+      }
+    },
+    {
       "id": "06-central-processing-unit-part1",
       "subject": "computer",
       "category": "06-central-processing-unit",

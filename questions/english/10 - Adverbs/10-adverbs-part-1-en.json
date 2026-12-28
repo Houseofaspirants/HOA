@@ -1,0 +1,502 @@
+[
+  {
+    "id": "english-10-1-01",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Choose the sentence in which inversion is correctly avoided because the negative expression belongs to the subject.",
+    "options": [
+      "Not a single objection did remain unresolved.",
+      "Not a single objection remained unresolved.",
+      "Not a single objection remained did unresolved.",
+      "Not a single objection did remained unresolved."
+    ],
+    "answer": 1,
+    "explanation": "A negative expression within the subject does not trigger subject–auxiliary inversion. 'Did remain' could add emphasis, but it does not satisfy the instruction to avoid inversion and auxiliary emphasis.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "subject ਦੇ ਅੰਦਰ ਆਇਆ negative expression, subject–auxiliary inversion ਨਹੀਂ ਕਰਵਾਉਂਦਾ। 'Did remain' ਜ਼ੋਰ ਦੇ ਸਕਦਾ ਹੈ, ਪਰ ਇਹ inversion ਅਤੇ auxiliary ਰਾਹੀਂ ਜ਼ੋਰ ਦੇਣ ਤੋਂ ਬਚਣ ਦੀ ਹਦਾਇਤ ਨੂੰ ਪੂਰਾ ਨਹੀਂ ਕਰਦਾ।"
+  },
+  {
+    "id": "english-10-1-02",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct pair: The bus arrived _____ yesterday, but it has been punctual _____.",
+    "options": [
+      "late; lately",
+      "lately; late",
+      "lately; lately",
+      "late; late"
+    ],
+    "answer": 0,
+    "explanation": "'Late' means after the expected time, whereas 'lately' means recently. 'Lately' cannot describe the timing of one arrival yesterday.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Late' ਦਾ ਮਤਲਬ ਉਮੀਦ ਕੀਤੇ ਸਮੇਂ ਤੋਂ ਬਾਅਦ ਹੈ, ਜਦਕਿ 'lately' ਦਾ ਮਤਲਬ ਹਾਲ ਹੀ ਵਿੱਚ ਹੈ। ਬੀਤੇ ਕੱਲ੍ਹ ਕਿਸੇ ਦੇ ਇੱਕ ਵਾਰ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ ਦੱਸਣ ਲਈ 'lately' ਨਹੀਂ ਵਰਤ ਸਕਦੇ।"
+  },
+  {
+    "id": "english-10-1-03",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Easy",
+    "question": "Select the correct option: The server is _____ slow to process the application before the deadline.",
+    "options": [
+      "too",
+      "very",
+      "much",
+      "enough"
+    ],
+    "answer": 0,
+    "explanation": "'Too + adjective + to-infinitive' expresses a degree that prevents the intended result. 'Very' intensifies 'slow' but does not form this construction.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Too + adjective + to-infinitive' ਅਜਿਹੀ ਹੱਦ ਦੱਸਦਾ ਹੈ ਜਿਸ ਕਾਰਨ ਚਾਹਿਆ ਨਤੀਜਾ ਨਹੀਂ ਨਿਕਲ ਸਕਦਾ। 'Very', 'slow' ਦੀ ਤੀਬਰਤਾ ਵਧਾਉਂਦਾ ਹੈ, ਪਰ ਇਸ ਨਾਲ ਇਹ ਬਣਤਰ ਨਹੀਂ ਬਣਦੀ।"
+  },
+  {
+    "id": "english-10-1-04",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: After the overnight journey, the passengers looked _____.",
+    "options": [
+      "tired",
+      "tiredly",
+      "wearily",
+      "exhaustedly"
+    ],
+    "answer": 0,
+    "explanation": "'Looked' is a linking verb here and takes an adjective describing the passengers. An adverb such as 'tiredly' would describe the act of looking.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਇੱਥੇ 'looked' ਇੱਕ linking verb ਹੈ, ਇਸ ਲਈ ਇਸ ਨਾਲ ਯਾਤਰੀਆਂ ਦੀ ਹਾਲਤ ਦੱਸਣ ਵਾਲਾ adjective ਆਵੇਗਾ। 'Tiredly' ਵਰਗਾ adverb ਦੇਖਣ ਦੀ ਕਿਰਿਆ ਦਾ ਢੰਗ ਦੱਸੇਗਾ।"
+  },
+  {
+    "id": "english-10-1-05",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: Never before _____ such a detailed verification of certificates.",
+    "options": [
+      "the board has conducted",
+      "the board had conduct",
+      "has the board conducted",
+      "has conducted the board"
+    ],
+    "answer": 2,
+    "explanation": "Initial 'never before' requires subject–auxiliary inversion: 'has the board conducted'. Keeping the subject before 'has' fails to apply inversion.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਸ਼ੁਰੂ ਵਿੱਚ 'never before' ਆਉਣ ਨਾਲ subject–auxiliary inversion ਲਾਜ਼ਮੀ ਹੈ: 'has the board conducted'। subject ਨੂੰ 'has' ਤੋਂ ਪਹਿਲਾਂ ਰੱਖਣ ਨਾਲ inversion ਲਾਗੂ ਨਹੀਂ ਹੁੰਦੀ।"
+  },
+  {
+    "id": "english-10-1-06",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Easy",
+    "question": "Select the correct option: The clerk worked _____ to clear the pending files.",
+    "options": [
+      "hardly",
+      "hardness",
+      "hard",
+      "harden"
+    ],
+    "answer": 2,
+    "explanation": "'Hard' functions as an adverb meaning 'with great effort'. 'Hardly' means 'scarcely' and would reverse the intended meaning.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Hard' ਇੱਥੇ adverb ਹੈ ਅਤੇ ਇਸ ਦਾ ਮਤਲਬ ਬਹੁਤ ਮਿਹਨਤ ਨਾਲ ਹੈ। 'Hardly' ਦਾ ਮਤਲਬ ਮੁਸ਼ਕਲ ਨਾਲ ਜਾਂ ਲਗਭਗ ਨਹੀਂ ਹੈ, ਜਿਸ ਨਾਲ ਚਾਹਿਆ ਅਰਥ ਉਲਟ ਜਾਵੇਗਾ।"
+  },
+  {
+    "id": "english-10-1-07",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Choose the sentence that unambiguously means the officer came close to rejecting every application, but did not actually reject any.",
+    "options": [
+      "The officer rejected almost every application.",
+      "The officer rejected every application almost.",
+      "Almost every application was rejected by the officer.",
+      "The officer almost rejected every application."
+    ],
+    "answer": 3,
+    "explanation": "'Almost' before 'rejected' places the action itself short of completion. Before 'every application', it indicates that nearly all applications were actually rejected.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Rejected' ਤੋਂ ਪਹਿਲਾਂ 'almost' ਲਾਉਣ ਦਾ ਅਰਥ ਹੈ ਕਿ ਰੱਦ ਕਰਨ ਦੀ ਕਿਰਿਆ ਪੂਰੀ ਹੋਣ ਤੋਂ ਰਹਿ ਗਈ। 'Every application' ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਲਗਭਗ ਸਾਰੀਆਂ ਅਰਜ਼ੀਆਂ ਅਸਲ ਵਿੱਚ ਰੱਦ ਕਰ ਦਿੱਤੀਆਂ ਗਈਆਂ।"
+  },
+  {
+    "id": "english-10-1-08",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct pair: We were _____ at the examination centre when I realised that I had _____ forgotten my identity card.",
+    "options": [
+      "nearly; near",
+      "nearly; nearly",
+      "near; nearly",
+      "near; near"
+    ],
+    "answer": 1,
+    "explanation": "'Nearly' means 'almost' in both blanks. 'Near' refers to proximity and cannot replace 'almost' before 'forgotten'.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਦੋਵੇਂ ਖਾਲੀ ਥਾਵਾਂ ਵਿੱਚ 'nearly' ਦਾ ਮਤਲਬ ਲਗਭਗ, ਅਰਥਾਤ 'almost', ਹੈ। 'Near' ਨੇੜਤਾ ਦੱਸਦਾ ਹੈ ਅਤੇ 'forgotten' ਤੋਂ ਪਹਿਲਾਂ 'almost' ਦੀ ਥਾਂ ਨਹੀਂ ਆ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-10-1-09",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Choose the sentence in which 'only' clearly limits the recipient to the supervisor.",
+    "options": [
+      "I sent the corrected statement only to the supervisor.",
+      "Only I sent the corrected statement to the supervisor.",
+      "I sent only the corrected statement to the supervisor.",
+      "I only sent the corrected statement to the supervisor."
+    ],
+    "answer": 0,
+    "explanation": "Placing 'only' immediately before 'to the supervisor' clearly restricts the recipient. Before 'the corrected statement', it restricts what was sent.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Only' ਨੂੰ 'to the supervisor' ਤੋਂ ਬਿਲਕੁਲ ਪਹਿਲਾਂ ਰੱਖਣ ਨਾਲ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ ਕਿ ਪ੍ਰਾਪਤ ਕਰਨ ਵਾਲਾ ਸਿਰਫ਼ supervisor ਸੀ। 'The corrected statement' ਤੋਂ ਪਹਿਲਾਂ ਰੱਖਣ ਨਾਲ ਇਹ ਸੀਮਾ ਲੱਗਦੀ ਹੈ ਕਿ ਭੇਜੀ ਗਈ ਚੀਜ਼ ਸਿਰਫ਼ ਸੋਧਿਆ ਹੋਇਆ ਬਿਆਨ ਸੀ।"
+  },
+  {
+    "id": "english-10-1-10",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct pair: The drone flew _____ above the fields, and its camera was rated _____ by the survey team.",
+    "options": [
+      "highly; high",
+      "highly; highly",
+      "high; high",
+      "high; highly"
+    ],
+    "answer": 3,
+    "explanation": "'High' indicates physical elevation; 'highly' means favourably or to a great degree. 'Flew highly' cannot express physical height.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'High' ਅਸਲ ਉਚਾਈ ਦੱਸਦਾ ਹੈ, ਜਦਕਿ 'highly' ਦਾ ਮਤਲਬ ਅਨੁਕੂਲ ਢੰਗ ਨਾਲ ਜਾਂ ਬਹੁਤ ਹੱਦ ਤੱਕ ਹੈ। 'Flew highly' ਨਾਲ ਅਸਲ ਉਚਾਈ ਉੱਤੇ ਉੱਡਣ ਦਾ ਅਰਥ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-10-1-11",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Easy",
+    "question": "In the sentence 'The recruitment notice will be published tomorrow', what does the adverb 'tomorrow' indicate?",
+    "options": [
+      "The manner of publication",
+      "The place of publication",
+      "The time of publication",
+      "The frequency of publication"
+    ],
+    "answer": 2,
+    "explanation": "'Tomorrow' answers 'when' and is an adverb of time. It does not indicate frequency, which answers 'how often'.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Tomorrow', 'when' ਦਾ ਜਵਾਬ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਇਹ adverb of time ਹੈ। ਇਹ frequency ਨਹੀਂ ਦੱਸਦਾ, ਕਿਉਂਕਿ frequency ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਕੋਈ ਕੰਮ ਕਿੰਨੀ ਵਾਰ ਹੁੰਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-10-1-12",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: The instructions were so faint that I could _____ read them.",
+    "options": [
+      "hard",
+      "hardly",
+      "harder",
+      "hardest"
+    ],
+    "answer": 1,
+    "explanation": "'Hardly' means 'scarcely' and expresses difficulty in making out the instructions. 'Hard' means 'with effort' and does not fit this position or meaning.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Hardly' ਦਾ ਮਤਲਬ ਮੁਸ਼ਕਲ ਨਾਲ ਹੈ ਅਤੇ ਇੱਥੇ ਇਹ ਹਦਾਇਤਾਂ ਸਮਝਣ ਵਿੱਚ ਆ ਰਹੀ ਔਖ ਦੱਸਦਾ ਹੈ। 'Hard' ਦਾ ਮਤਲਬ ਮਿਹਨਤ ਨਾਲ ਹੈ ਅਤੇ ਇਹ ਇਸ ਥਾਂ ਜਾਂ ਇਸ ਅਰਥ ਵਿੱਚ ਠੀਕ ਨਹੀਂ ਬੈਠਦਾ।"
+  },
+  {
+    "id": "english-10-1-13",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Easy",
+    "question": "Select the correct option: The typist entered the registration numbers _____.",
+    "options": [
+      "careful",
+      "carefully",
+      "carefulness",
+      "more careful"
+    ],
+    "answer": 1,
+    "explanation": "An adverb modifies the action 'entered', so 'carefully' is required. 'Careful' is an adjective and cannot describe how the action was performed.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Entered' ਦੀ ਕਿਰਿਆ ਦਾ ਢੰਗ ਦੱਸਣ ਲਈ adverb ਚਾਹੀਦਾ ਹੈ, ਇਸ ਲਈ 'carefully' ਆਵੇਗਾ। 'Careful' ਇੱਕ adjective ਹੈ ਅਤੇ ਇਹ ਨਹੀਂ ਦੱਸ ਸਕਦਾ ਕਿ ਕਿਰਿਆ ਕਿਸ ਢੰਗ ਨਾਲ ਕੀਤੀ ਗਈ।"
+  },
+  {
+    "id": "english-10-1-14",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Choose the sentence with the normal end-position order of manner, place and time.",
+    "options": [
+      "The trainees practised yesterday diligently in the hall.",
+      "The trainees practised in the hall yesterday diligently.",
+      "The trainees practised diligently yesterday in the hall.",
+      "The trainees practised diligently in the hall yesterday."
+    ],
+    "answer": 3,
+    "explanation": "When these adverbials occur together at the end, the usual neutral order is manner, place, then time. Other arrangements may shift emphasis but do not follow the requested order.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਜਦੋਂ ਇਹ adverbials ਵਾਕ ਦੇ ਅੰਤ ਵਿੱਚ ਇਕੱਠੇ ਆਉਣ, ਤਾਂ ਆਮ, ਬਿਨਾਂ ਖ਼ਾਸ ਜ਼ੋਰ ਵਾਲਾ ਕ੍ਰਮ manner, place ਅਤੇ ਫਿਰ time ਹੁੰਦਾ ਹੈ। ਹੋਰ ਕ੍ਰਮਾਂ ਨਾਲ ਜ਼ੋਰ ਬਦਲ ਸਕਦਾ ਹੈ, ਪਰ ਉਹ ਮੰਗੇ ਗਏ ਕ੍ਰਮ ਅਨੁਸਾਰ ਨਹੀਂ ਹਨ।"
+  },
+  {
+    "id": "english-10-1-15",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Select the correct option: Seldom _____ so many applicants waiting outside this branch on a weekday.",
+    "options": [
+      "we see",
+      "do we sees",
+      "do we see",
+      "we do see"
+    ],
+    "answer": 2,
+    "explanation": "Fronted 'seldom' requires inversion: 'do we see'. Although 'we do see' is possible elsewhere as an emphatic form, it is not correct after fronted 'seldom' here.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Seldom' ਨੂੰ ਸ਼ੁਰੂ ਵਿੱਚ ਰੱਖਣ ਨਾਲ inversion ਲਾਜ਼ਮੀ ਹੈ: 'do we see'। 'We do see' ਹੋਰ ਥਾਵਾਂ ਉੱਤੇ ਜ਼ੋਰ ਦੇਣ ਲਈ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਪਰ ਇੱਥੇ ਸ਼ੁਰੂ ਵਿੱਚ ਆਏ 'seldom' ਤੋਂ ਬਾਅਦ ਇਹ ਠੀਕ ਨਹੀਂ ਹੈ।"
+  },
+  {
+    "id": "english-10-1-16",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Select the correct pair: The milk smelled _____, so the attendant examined the container _____.",
+    "options": [
+      "sour; cautiously",
+      "sourly; cautiously",
+      "sour; cautious",
+      "sourly; cautious"
+    ],
+    "answer": 0,
+    "explanation": "Linking 'smelled' takes the adjective 'sour', while the action 'examined' takes the adverb 'cautiously'. 'Sourly' cannot describe the milk's condition after a linking verb.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "Linking verb 'smelled' ਨਾਲ adjective 'sour' ਆਵੇਗਾ, ਜਦਕਿ ਕਿਰਿਆ 'examined' ਨਾਲ adverb 'cautiously' ਆਵੇਗਾ। Linking verb ਤੋਂ ਬਾਅਦ 'sourly' ਦੁੱਧ ਦੀ ਹਾਲਤ ਨਹੀਂ ਦੱਸ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-10-1-17",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "Rarely a candidate does solve every puzzle within ten minutes.",
+      "Rarely does a candidate solves every puzzle within ten minutes.",
+      "Rarely does a candidate solve every puzzle within ten minutes.",
+      "Rarely a candidate solves does every puzzle within ten minutes."
+    ],
+    "answer": 2,
+    "explanation": "Initial 'rarely' requires inversion with 'does', followed by the base form 'solve'. 'Does ... solves' incorrectly marks the verb twice.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਸ਼ੁਰੂ ਵਿੱਚ 'rarely' ਆਉਣ ਨਾਲ 'does' ਵਾਲੀ inversion ਲਾਜ਼ਮੀ ਹੈ ਅਤੇ ਇਸ ਤੋਂ ਬਾਅਦ base form 'solve' ਆਵੇਗੀ। 'Does ... solves' ਵਿੱਚ verb ਨੂੰ ਦੋ ਵਾਰ ਬਦਲਿਆ ਗਿਆ ਹੈ, ਜੋ ਗ਼ਲਤ ਹੈ।"
+  },
+  {
+    "id": "english-10-1-18",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Select the correct option: The volunteers were _____ appreciated by the organisers for restoring the village library.",
+    "options": [
+      "very",
+      "very much",
+      "much very",
+      "very many"
+    ],
+    "answer": 1,
+    "explanation": "'Very much' can intensify the passive participle 'appreciated'; 'much' alone would also be grammatical but is not offered. 'Very' alone does not normally modify this verbal participle.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Very much', passive participle 'appreciated' ਦਾ ਭਾਵ ਹੋਰ ਤੀਬਰ ਕਰ ਸਕਦਾ ਹੈ; ਇਕੱਲਾ 'much' ਵੀ grammatical ਤੌਰ ਉੱਤੇ ਠੀਕ ਹੋਵੇਗਾ, ਪਰ ਉਹ option ਵਿੱਚ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ। ਇਕੱਲਾ 'very' ਆਮ ਤੌਰ ਉੱਤੇ ਇਸ verbal participle ਨੂੰ modify ਨਹੀਂ ਕਰਦਾ।"
+  },
+  {
+    "id": "english-10-1-19",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: The announcement was not loud _____ for those at the back to hear.",
+    "options": [
+      "too",
+      "very",
+      "much",
+      "enough"
+    ],
+    "answer": 3,
+    "explanation": "'Enough' follows 'loud' and expresses the degree needed for the stated result. 'Too' must precede an adjective and indicates excess.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Enough', 'loud' ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਹੈ ਅਤੇ ਦੱਸੇ ਗਏ ਨਤੀਜੇ ਲਈ ਲੋੜੀਂਦੀ ਹੱਦ ਦੱਸਦਾ ਹੈ। 'Too' ਲਾਜ਼ਮੀ ਤੌਰ ਉੱਤੇ adjective ਤੋਂ ਪਹਿਲਾਂ ਆਉਂਦਾ ਹੈ ਅਤੇ ਲੋੜ ਤੋਂ ਵੱਧ ਹੋਣਾ ਦੱਸਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-10-1-20",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: The revised timetable is _____ more convenient for candidates travelling from villages.",
+    "options": [
+      "very",
+      "too",
+      "much",
+      "enough"
+    ],
+    "answer": 2,
+    "explanation": "'Much' can modify a comparative such as 'more convenient'. 'Very' normally modifies a positive adjective, not a comparative.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Much', 'more convenient' ਵਰਗੇ comparative ਨੂੰ modify ਕਰ ਸਕਦਾ ਹੈ। 'Very' ਆਮ ਤੌਰ ਉੱਤੇ positive adjective ਨੂੰ modify ਕਰਦਾ ਹੈ, comparative ਨੂੰ ਨਹੀਂ।"
+  },
+  {
+    "id": "english-10-1-21",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "In 'The applicant answered remarkably well', which word does 'remarkably' modify?",
+    "options": [
+      "The noun 'applicant'",
+      "The verb 'answered'",
+      "The article 'the'",
+      "The adverb 'well'"
+    ],
+    "answer": 3,
+    "explanation": "'Remarkably' specifies the degree of 'well', illustrating that an adverb can modify another adverb. 'Well' itself describes how the applicant answered.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Remarkably', 'well' ਦੀ ਹੱਦ ਦੱਸਦਾ ਹੈ, ਜਿਸ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਇੱਕ adverb ਦੂਜੇ adverb ਨੂੰ ਵੀ modify ਕਰ ਸਕਦਾ ਹੈ। 'Well' ਆਪ ਦੱਸਦਾ ਹੈ ਕਿ ਉਮੀਦਵਾਰ ਨੇ ਕਿਸ ਢੰਗ ਨਾਲ ਜਵਾਬ ਦਿੱਤਾ।"
+  },
+  {
+    "id": "english-10-1-22",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Select the correct option: The proposal has been _____ criticised by residents; use the standard intensifier immediately before the passive participle.",
+    "options": [
+      "very",
+      "too",
+      "enough",
+      "much"
+    ],
+    "answer": 3,
+    "explanation": "'Much' can directly intensify a verbal passive participle: 'much criticised'. 'Very' alone cannot normally modify 'criticised' in this passive construction; 'very much' would also be possible if offered.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Much' ਸਿੱਧੇ verbal passive participle ਦਾ ਭਾਵ ਤੀਬਰ ਕਰ ਸਕਦਾ ਹੈ: 'much criticised'। ਇਸ passive ਬਣਤਰ ਵਿੱਚ ਇਕੱਲਾ 'very' ਆਮ ਤੌਰ ਉੱਤੇ 'criticised' ਨੂੰ modify ਨਹੀਂ ਕਰ ਸਕਦਾ; ਜੇ 'very much' option ਵਿੱਚ ਹੁੰਦਾ, ਤਾਂ ਉਹ ਵੀ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਸੀ।"
+  },
+  {
+    "id": "english-10-1-23",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Easy",
+    "question": "Select the correct option: The cupboard is _____ to hold all these registers.",
+    "options": [
+      "enough spacious",
+      "spaciously enough",
+      "enough spaciously",
+      "spacious enough"
+    ],
+    "answer": 3,
+    "explanation": "'Enough' follows the adjective it modifies: 'spacious enough'. Placing it before 'spacious' is incorrect.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Enough' ਉਸ adjective ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਹੈ ਜਿਸ ਨੂੰ ਇਹ modify ਕਰਦਾ ਹੈ: 'spacious enough'। ਇਸ ਨੂੰ 'spacious' ਤੋਂ ਪਹਿਲਾਂ ਰੱਖਣਾ ਗ਼ਲਤ ਹੈ।"
+  },
+  {
+    "id": "english-10-1-24",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Select the correct option: Hardly _____ the hearing begun when the electricity failed.",
+    "options": [
+      "had",
+      "did",
+      "has",
+      "was"
+    ],
+    "answer": 0,
+    "explanation": "The past sequence uses 'hardly had + subject + past participle ... when'. 'Did' requires a base verb and cannot precede 'begun'.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਬੀਤੇ ਸਮੇਂ ਵਿੱਚ ਘਟਨਾਵਾਂ ਦਾ ਕ੍ਰਮ ਦੱਸਣ ਲਈ 'hardly had + subject + past participle ... when' ਬਣਤਰ ਵਰਤੀ ਜਾਂਦੀ ਹੈ। 'Did' ਨਾਲ base verb ਚਾਹੀਦੀ ਹੈ, ਇਸ ਲਈ ਇਹ 'begun' ਤੋਂ ਪਹਿਲਾਂ ਨਹੀਂ ਆ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-10-1-25",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Choose the sentence with the standard neutral position of the adverb of frequency.",
+    "options": [
+      "Simran usually is punctual.",
+      "Simran is usually punctual.",
+      "Usually punctual is Simran.",
+      "Simran is punctual usually."
+    ],
+    "answer": 1,
+    "explanation": "In neutral word order, an adverb of frequency follows the main verb 'be'. 'Usually is' can occur with special emphasis but is not the neutral order requested.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਆਮ, ਬਿਨਾਂ ਖ਼ਾਸ ਜ਼ੋਰ ਵਾਲੇ word order ਵਿੱਚ adverb of frequency, main verb 'be' ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਹੈ। 'Usually is' ਖ਼ਾਸ ਜ਼ੋਰ ਦੇਣ ਲਈ ਆ ਸਕਦਾ ਹੈ, ਪਰ ਇਹ ਮੰਗਿਆ ਗਿਆ ਆਮ ਕ੍ਰਮ ਨਹੀਂ ਹੈ।"
+  }
+]

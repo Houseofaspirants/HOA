@@ -396,6 +396,7 @@
 /category-english-07-parts-of-speech-nouns-and-pronouns
 /category-english-08-verbs
 /category-english-09-adjectives
+/category-english-10-adverbs
 /category-gk-ancient-history
 /category-gk-culture-of-punjab
 /category-gk-economy
@@ -1170,6 +1171,7 @@
 /material-economic-planning-and-five-year-plans-notes-english
 /material-economic-planning-and-five-year-plans-notes-punjabi
 /material-english-grammar-adjectives-notes
+/material-english-grammar-adverbs-notes
 /material-english-grammar-clauses-and-phrases-notes
 /material-english-grammar-parts-of-speech-nouns-and-pronouns-notes
 /material-english-grammar-simple-compound-complex-sentences-notes
@@ -3103,6 +3105,8 @@
 /quiz-english-08-verbs-part-3
 /quiz-english-09-adjectives-part-1
 /quiz-english-09-adjectives-part-2
+/quiz-english-10-adverbs-part-1
+/quiz-english-10-adverbs-part-2
 /quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1
 /quiz-gk-01-financial-position-and-agriculture-of-punjab-part-2
 /quiz-gk-01-making-of-the-indian-constitution-part1
@@ -3656,6 +3660,8 @@
 /topic-english-08-verbs-part-3
 /topic-english-09-adjectives-part-1
 /topic-english-09-adjectives-part-2
+/topic-english-10-adverbs-part-1
+/topic-english-10-adverbs-part-2
 /topic-gk-01-financial-position-and-agriculture-of-punjab-part-1
 /topic-gk-01-financial-position-and-agriculture-of-punjab-part-2
 /topic-gk-01-making-of-the-indian-constitution-part1

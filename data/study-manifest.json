@@ -2040,9 +2040,9 @@
       "color": "#10b981",
       "description": "Grammar, Vocabulary, Idioms, One Word and Error Detection.",
       "order": 5,
-      "count": 9,
-      "newest": "2026-12-24",
-      "totalSize": 24100772,
+      "count": 10,
+      "newest": "2026-12-29",
+      "totalSize": 26759952,
       "languages": [
         {
           "id": "pa",
@@ -2057,7 +2057,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 9,
+          "count": 10,
           "chapters": [
             {
               "id": "01 - Subject and Predicate",
@@ -2157,13 +2157,24 @@
                 }
               ],
               "pages": 13
+            },
+            {
+              "id": "10 - Adverbs",
+              "name": "Chapter 10: Adverbs",
+              "parts": [
+                {
+                  "file": "material-english-grammar-adverbs-notes.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
             }
           ]
         }
       ],
-      "chapters": 9,
+      "chapters": 10,
       "counts": {
-        "en": 9,
+        "en": 10,
         "pa": 0
       },
       "pages": {
@@ -3684,6 +3695,6 @@
       "page": "study-gk.html"
     }
   ],
-  "total": 142,
+  "total": 143,
   "generatedBy": "scripts/study_material.py"
 }

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "english-10-2-01",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: The lane was _____ narrow for a fire engine to enter.",
+    "options": [
+      "very",
+      "much",
+      "enough",
+      "too"
+    ],
+    "answer": 3,
+    "explanation": "'Too ... for ... to' indicates an excessive degree that prevents the action. 'Very' expresses intensity but does not establish this result construction.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Too ... for ... to' ਇੰਨੀ ਵੱਧ ਮਾਤਰਾ ਜਾਂ ਹੱਦ ਦੱਸਦਾ ਹੈ ਕਿ ਕੰਮ ਹੋ ਹੀ ਨਹੀਂ ਸਕਦਾ। 'Very' ਤੀਬਰਤਾ ਦੱਸਦਾ ਹੈ, ਪਰ ਨਤੀਜਾ ਦੱਸਣ ਵਾਲੀ ਇਹ construction ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+  },
+  {
+    "id": "english-10-2-02",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "Seldom has the valley experience such dense fog.",
+      "Seldom the valley has experienced such dense fog.",
+      "Seldom has experienced the valley such dense fog.",
+      "Seldom has the valley experienced such dense fog."
+    ],
+    "answer": 3,
+    "explanation": "Initial 'seldom' requires the auxiliary before the subject, while the participle remains after it: 'has the valley experienced'. 'Has ... experience' incorrectly uses the base form after 'has'.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਸ਼ੁਰੂ ਵਿੱਚ 'seldom' ਆਉਣ ਨਾਲ auxiliary, subject ਤੋਂ ਪਹਿਲਾਂ ਆਉਂਦੀ ਹੈ, ਜਦਕਿ participle ਉਸ ਤੋਂ ਬਾਅਦ ਰਹਿੰਦਾ ਹੈ: 'has the valley experienced'। 'Has ... experience' ਗ਼ਲਤ ਹੈ ਕਿਉਂਕਿ ਇਸ ਵਿੱਚ 'has' ਤੋਂ ਬਾਅਦ base form ਵਰਤੀ ਗਈ ਹੈ।"
+  },
+  {
+    "id": "english-10-2-03",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Choose the sentence with the standard neutral placement of 'often' between the modal auxiliary and the main verb.",
+    "options": [
+      "You can often find useful maps in this atlas.",
+      "You often can find useful maps in this atlas.",
+      "Often you can find useful maps in this atlas.",
+      "You can find useful maps in this atlas often."
+    ],
+    "answer": 0,
+    "explanation": "In neutral mid-position, an adverb of frequency follows a modal and precedes the main verb: 'can often find'. Initial 'often' is possible but does not occupy the position specified.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਆਮ mid-position ਵਿੱਚ adverb of frequency, modal ਤੋਂ ਬਾਅਦ ਅਤੇ main verb ਤੋਂ ਪਹਿਲਾਂ ਆਉਂਦਾ ਹੈ: 'can often find'। 'Often' ਸ਼ੁਰੂ ਵਿੱਚ ਵੀ ਆ ਸਕਦਾ ਹੈ, ਪਰ ਉਹ ਇੱਥੇ ਦੱਸੀ ਗਈ position ਨਹੀਂ ਹੈ।"
+  },
+  {
+    "id": "english-10-2-04",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Choose the sentence that specifically limits the number of recipients, without limiting the amount of money distributed.",
+    "options": [
+      "The trust distributed nearly all the grants to the researchers.",
+      "The trust nearly distributed the grants to all the researchers.",
+      "The trust distributed the grants to nearly all the researchers.",
+      "The trust distributed nearly the grants to all the researchers."
+    ],
+    "answer": 2,
+    "explanation": "'Nearly' immediately before 'all the researchers' limits the recipients to almost everyone. Before 'all the grants', it limits the grants distributed instead.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'All the researchers' ਤੋਂ ਬਿਲਕੁਲ ਪਹਿਲਾਂ 'nearly' ਲਾਉਣ ਨਾਲ ਭਾਵ ਬਣਦਾ ਹੈ ਕਿ ਪ੍ਰਾਪਤ ਕਰਨ ਵਾਲੇ ਲਗਭਗ ਸਾਰੇ ਖੋਜਕਰਤਾ ਹਨ। 'All the grants' ਤੋਂ ਪਹਿਲਾਂ ਲਾਉਣ ਨਾਲ ਇਹ ਵੰਡੀਆਂ ਗਈਆਂ grants ਦੀ ਗਿਣਤੀ ਨੂੰ ਸੀਮਤ ਕਰਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-10-2-05",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Easy",
+    "question": "Select the correct option: The librarian explained the borrowing procedure _____.",
+    "options": [
+      "clear",
+      "clarity",
+      "clearly",
+      "clearness"
+    ],
+    "answer": 2,
+    "explanation": "The verb 'explained' needs an adverb of manner, 'clearly'. The adjective 'clear' cannot describe the manner of explaining here.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "Verb 'explained' ਲਈ ਸਮਝਾਉਣ ਦਾ ਢੰਗ ਦੱਸਣ ਵਾਲਾ adverb of manner 'clearly' ਚਾਹੀਦਾ ਹੈ। Adjective 'clear' ਇੱਥੇ ਸਮਝਾਉਣ ਦਾ ਢੰਗ ਨਹੀਂ ਦੱਸ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-10-2-06",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Select the correct option: Never _____ that the missing parcel had been delivered to a neighbouring shop.",
+    "options": [
+      "Harjit did suspect",
+      "had Harjit suspected",
+      "did Harjit suspect",
+      "Harjit suspected"
+    ],
+    "answer": 2,
+    "explanation": "Fronted 'never' requires inversion; 'did Harjit suspect' fits the completed past narrative. 'Had Harjit suspected that ... had been delivered' would shift the suspicion to an earlier past reference point that this sentence does not supply.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਸ਼ੁਰੂ ਵਿੱਚ 'never' ਆਉਣ ਨਾਲ inversion ਲੋੜੀਂਦੀ ਹੈ; 'did Harjit suspect' ਬੀਤੇ ਸਮੇਂ ਦੀ ਪੂਰੀ ਹੋ ਚੁੱਕੀ ਘਟਨਾ ਦੇ ਵਰਣਨ ਨਾਲ ਢੁਕਦਾ ਹੈ। 'Had Harjit suspected that ... had been delivered' ਸ਼ੱਕ ਨੂੰ ਬੀਤੇ ਸਮੇਂ ਦੇ ਕਿਸੇ ਹੋਰ ਵੀ ਪਹਿਲੇ ਪੜਾਅ ਨਾਲ ਜੋੜ ਦੇਵੇਗਾ, ਜਿਸ ਦਾ ਹਵਾਲਾ ਇਸ sentence ਵਿੱਚ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ।"
+  },
+  {
+    "id": "english-10-2-07",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Easy",
+    "question": "Select the correct option: There were _____ chairs for everyone attending the seminar.",
+    "options": [
+      "enough",
+      "very",
+      "much",
+      "too"
+    ],
+    "answer": 0,
+    "explanation": "'Enough' precedes a noun when it expresses a sufficient quantity. 'Much' cannot modify the plural countable noun 'chairs'.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਜਦੋਂ 'enough' ਲੋੜੀਂਦੀ ਮਾਤਰਾ ਦੱਸਦਾ ਹੈ, ਤਾਂ ਇਹ noun ਤੋਂ ਪਹਿਲਾਂ ਆਉਂਦਾ ਹੈ। 'Much', plural countable noun 'chairs' ਨੂੰ modify ਨਹੀਂ ਕਰ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-10-2-08",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Select the correct option: The archivist's contribution was _____ acknowledged in the official history.",
+    "options": [
+      "very",
+      "many",
+      "enough",
+      "very much"
+    ],
+    "answer": 3,
+    "explanation": "'Very much' can modify the verbal passive participle 'acknowledged'. 'Very' alone does not normally intensify this passive verb.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Very much', verbal passive participle 'acknowledged' ਨੂੰ modify ਕਰ ਸਕਦਾ ਹੈ। ਇਕੱਲਾ 'very' ਆਮ ਤੌਰ ’ਤੇ ਇਸ passive verb ਦੀ ਤੀਬਰਤਾ ਨਹੀਂ ਵਧਾਉਂਦਾ।"
+  },
+  {
+    "id": "english-10-2-09",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Easy",
+    "question": "Select the correct option: This exercise is _____ difficult, but it is still manageable.",
+    "options": [
+      "much",
+      "enough",
+      "many",
+      "very"
+    ],
+    "answer": 3,
+    "explanation": "'Very' intensifies the positive adjective 'difficult'. 'Much' alone does not normally intensify an ordinary positive adjective.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Very', positive adjective 'difficult' ਦੀ ਤੀਬਰਤਾ ਵਧਾਉਂਦਾ ਹੈ। ਇਕੱਲਾ 'much' ਆਮ ਤੌਰ ’ਤੇ ਕਿਸੇ ਆਮ positive adjective ਦੀ ਤੀਬਰਤਾ ਨਹੀਂ ਵਧਾਉਂਦਾ।"
+  },
+  {
+    "id": "english-10-2-10",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Easy",
+    "question": "In 'The security guards searched everywhere', which kind of adverb is 'everywhere'?",
+    "options": [
+      "Adverb of frequency",
+      "Adverb of place",
+      "Adverb of degree",
+      "Adverb of manner"
+    ],
+    "answer": 1,
+    "explanation": "'Everywhere' answers 'where' and is an adverb of place. It describes the extent of the search across locations, not how often it occurred.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Everywhere', 'where' ਦਾ ਜਵਾਬ ਦਿੰਦਾ ਹੈ ਅਤੇ adverb of place ਹੈ। ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਖੋਜ ਕਿੰਨੀਆਂ ਥਾਵਾਂ ਤੱਕ ਕੀਤੀ ਗਈ, ਇਹ ਨਹੀਂ ਕਿ ਖੋਜ ਕਿੰਨੀ ਵਾਰ ਹੋਈ।"
+  },
+  {
+    "id": "english-10-2-11",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Easy",
+    "question": "Select the correct option: The newly appointed receptionist spoke _____ to the visitors.",
+    "options": [
+      "polite",
+      "politeness",
+      "politely",
+      "more polite"
+    ],
+    "answer": 2,
+    "explanation": "'Politely' modifies the action 'spoke'. 'Polite' describes a person or thing and cannot replace the adverb here.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Politely', 'spoke' ਨਾਲ ਦਰਸਾਏ ਕੰਮ ਦਾ ਢੰਗ ਦੱਸਦਾ ਹੈ। 'Polite' ਕਿਸੇ ਵਿਅਕਤੀ ਜਾਂ ਚੀਜ਼ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਦੱਸਦਾ ਹੈ ਅਤੇ ਇੱਥੇ adverb ਦੀ ਥਾਂ ਨਹੀਂ ਆ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-10-2-12",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: Although the witness sounded _____, the investigator checked his account.",
+    "options": [
+      "honestly",
+      "honesty",
+      "honest",
+      "more honestly"
+    ],
+    "answer": 2,
+    "explanation": "'Sounded' links the witness to an apparent quality, so the adjective 'honest' is needed. 'Honestly' describes how an action is performed.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Sounded' ਗਵਾਹ ਨੂੰ ਉਸ ਦੇ ਜਾਪਦੇ ਗੁਣ ਨਾਲ ਜੋੜਦਾ ਹੈ, ਇਸ ਲਈ adjective 'honest' ਚਾਹੀਦਾ ਹੈ। 'Honestly' ਦੱਸਦਾ ਹੈ ਕਿ ਕੋਈ ਕੰਮ ਕਿਵੇਂ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-10-2-13",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Select the correct option: This is a _____-discussed issue in municipal meetings.",
+    "options": [
+      "much",
+      "very",
+      "too",
+      "many"
+    ],
+    "answer": 0,
+    "explanation": "'Much-discussed' is a compound modifier in which 'much' indicates the extent of discussion. 'Very' alone cannot modify the verbal participle 'discussed'.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Much-discussed' ਇੱਕ compound modifier ਹੈ, ਜਿਸ ਵਿੱਚ 'much' ਦੱਸਦਾ ਹੈ ਕਿ ਚਰਚਾ ਕਿੰਨੀ ਹੋਈ ਹੈ। ਇਕੱਲਾ 'very', verbal participle 'discussed' ਨੂੰ modify ਨਹੀਂ ਕਰ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-10-2-14",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Choose the sentence that places the adverb of manner correctly without separating the transitive verb from its direct object.",
+    "options": [
+      "The mechanic inspected the engine thoroughly.",
+      "The mechanic inspected thoroughly the engine.",
+      "The mechanic inspected thorough the engine.",
+      "The mechanic inspected the engine thorough."
+    ],
+    "answer": 0,
+    "explanation": "An adverb of manner normally follows the direct object rather than separating a transitive verb from a short object. 'Thorough' is an adjective and cannot modify 'inspected'.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "Adverb of manner ਆਮ ਤੌਰ ’ਤੇ direct object ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਹੈ; ਇਹ transitive verb ਅਤੇ ਉਸ ਦੇ ਛੋਟੇ object ਦੇ ਵਿਚਕਾਰ ਨਹੀਂ ਆਉਂਦਾ। 'Thorough' ਇੱਕ adjective ਹੈ ਅਤੇ 'inspected' ਨੂੰ modify ਨਹੀਂ ਕਰ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-10-2-15",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "In 'The pensioner visits the dispensary twice a month', what does 'twice a month' express?",
+    "options": [
+      "The duration of each visit",
+      "The purpose of each visit",
+      "The manner of visiting",
+      "The frequency of visiting"
+    ],
+    "answer": 3,
+    "explanation": "'Twice a month' states how often the visits occur. Duration would indicate how long each visit lasts.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Twice a month' ਦੱਸਦਾ ਹੈ ਕਿ ਮੁਲਾਕਾਤਾਂ ਕਿੰਨੀ ਵਾਰ ਹੁੰਦੀਆਂ ਹਨ। Duration ਇਹ ਦੱਸੇਗੀ ਕਿ ਹਰ ਮੁਲਾਕਾਤ ਕਿੰਨਾ ਸਮਾਂ ਚੱਲਦੀ ਹੈ।"
+  },
+  {
+    "id": "english-10-2-16",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: Rarely _____ the canal overflow during the dry season.",
+    "options": [
+      "do",
+      "does",
+      "has",
+      "is"
+    ],
+    "answer": 1,
+    "explanation": "Initial 'rarely' requires inversion, and the singular subject 'the canal' takes 'does' before the base verb 'overflow'. 'Has' would require the participle 'overflowed'.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਸ਼ੁਰੂ ਵਿੱਚ 'rarely' ਆਉਣ ਨਾਲ inversion ਲੋੜੀਂਦੀ ਹੈ ਅਤੇ singular subject 'the canal' ਨਾਲ base verb 'overflow' ਤੋਂ ਪਹਿਲਾਂ 'does' ਆਉਂਦਾ ਹੈ। 'Has' ਨਾਲ participle 'overflowed' ਚਾਹੀਦਾ ਹੋਵੇਗਾ।"
+  },
+  {
+    "id": "english-10-2-17",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Select the correct pair: The chef tasted the soup _____; it tasted _____ despite having no added salt.",
+    "options": [
+      "cautious; pleasantly",
+      "cautiously; pleasant",
+      "cautiously; pleasantly",
+      "cautious; pleasant"
+    ],
+    "answer": 1,
+    "explanation": "The first 'tasted' is an action verb modified by 'cautiously'; the second is a linking verb followed by the adjective 'pleasant'. 'Pleasantly' would incorrectly describe an action performed by the soup.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਪਹਿਲਾ 'tasted' ਇੱਕ action verb ਹੈ, ਜਿਸ ਨੂੰ 'cautiously' modify ਕਰਦਾ ਹੈ; ਦੂਜਾ linking verb ਹੈ, ਜਿਸ ਤੋਂ ਬਾਅਦ adjective 'pleasant' ਆਉਂਦਾ ਹੈ। 'Pleasantly' ਲਾਉਣ ਨਾਲ ਗ਼ਲਤ ਭਾਵ ਬਣੇਗਾ ਕਿ soup ਆਪ ਕੋਈ ਕੰਮ ਕਰ ਰਿਹਾ ਹੈ।"
+  },
+  {
+    "id": "english-10-2-18",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: Ritu _____ goes to the cinema—perhaps once in two years.",
+    "options": [
+      "hard",
+      "harder",
+      "hardly ever",
+      "hardest"
+    ],
+    "answer": 2,
+    "explanation": "'Hardly ever' means very rarely and fits the stated frequency. 'Hard' refers to effort and cannot express how frequently she visits the cinema.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Hardly ever' ਦਾ ਮਤਲਬ ਹੈ ਬਹੁਤ ਹੀ ਘੱਟ ਵਾਰ ਅਤੇ ਇਹ ਦੱਸੀ ਗਈ frequency ਨਾਲ ਢੁਕਦਾ ਹੈ। 'Hard' ਮਿਹਨਤ ਜਾਂ ਜਤਨ ਦੱਸਦਾ ਹੈ ਅਤੇ ਇਹ ਨਹੀਂ ਦੱਸ ਸਕਦਾ ਕਿ ਉਹ cinema ਕਿੰਨੀ ਵਾਰ ਜਾਂਦੀ ਹੈ।"
+  },
+  {
+    "id": "english-10-2-19",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Choose the correctly ordered sentence beginning with an adverb of place and having a personal pronoun as its subject.",
+    "options": [
+      "Here comes it.",
+      "Here it comes.",
+      "Here does it comes.",
+      "Here coming it."
+    ],
+    "answer": 1,
+    "explanation": "With a personal pronoun, the subject normally precedes the verb after introductory 'here': 'Here it comes'. The inversion found in 'Here comes the train' does not normally apply to 'it'.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਸ਼ੁਰੂਆਤੀ 'here' ਤੋਂ ਬਾਅਦ personal pronoun ਹੋਵੇ ਤਾਂ subject ਆਮ ਤੌਰ ’ਤੇ verb ਤੋਂ ਪਹਿਲਾਂ ਆਉਂਦਾ ਹੈ: 'Here it comes'। 'Here comes the train' ਵਾਲੀ inversion ਆਮ ਤੌਰ ’ਤੇ 'it' ਨਾਲ ਨਹੀਂ ਵਰਤੀ ਜਾਂਦੀ।"
+  },
+  {
+    "id": "english-10-2-20",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: The revised estimate is _____ lower than the original one.",
+    "options": [
+      "very",
+      "much",
+      "enough",
+      "many"
+    ],
+    "answer": 1,
+    "explanation": "'Much' modifies the comparative 'lower'. 'Very' is normally used with a positive adjective and cannot directly intensify this comparative.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Much', comparative 'lower' ਨੂੰ modify ਕਰਦਾ ਹੈ। 'Very' ਆਮ ਤੌਰ ’ਤੇ positive adjective ਨਾਲ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਇਸ comparative ਦੀ ਤੀਬਰਤਾ ਸਿੱਧੇ ਤੌਰ ’ਤੇ ਨਹੀਂ ਵਧਾ ਸਕਦਾ।"
+  },
+  {
+    "id": "english-10-2-21",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct pair: Have you visited Bathinda _____? My cousin returned from there _____ last night.",
+    "options": [
+      "late; lately",
+      "lately; lately",
+      "late; late",
+      "lately; late"
+    ],
+    "answer": 3,
+    "explanation": "'Lately' asks about the recent period, while 'late' describes a return at an advanced hour. 'Lately last night' incorrectly combines a general recent period with a specific occasion.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Lately' ਹਾਲ ਹੀ ਦੇ ਸਮੇਂ ਬਾਰੇ ਪੁੱਛਦਾ ਹੈ, ਜਦਕਿ 'late' ਦੱਸਦਾ ਹੈ ਕਿ ਵਾਪਸੀ ਦੇਰ ਵੇਲੇ ਹੋਈ। 'Lately last night' ਗ਼ਲਤ ਹੈ ਕਿਉਂਕਿ ਇਹ ਹਾਲ ਹੀ ਦੇ ਆਮ ਸਮੇਂ ਨੂੰ ਇੱਕ ਖ਼ਾਸ ਮੌਕੇ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-10-2-22",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: Gurleen did not speak _____ for the microphone to pick up her voice.",
+    "options": [
+      "enough distinctly",
+      "distinct enough",
+      "enough distinct",
+      "distinctly enough"
+    ],
+    "answer": 3,
+    "explanation": "'Enough' follows the adverb it modifies: 'distinctly enough'. 'Distinct enough' uses an adjective where the verb 'speak' requires an adverb.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Enough' ਉਸ adverb ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਹੈ ਜਿਸ ਨੂੰ ਇਹ modify ਕਰਦਾ ਹੈ: 'distinctly enough'। 'Distinct enough' ਵਿੱਚ adjective ਵਰਤਿਆ ਗਿਆ ਹੈ, ਜਦਕਿ verb 'speak' ਲਈ adverb ਚਾਹੀਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-10-2-23",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct option: The visiting economist is _____ respected for her research on rural employment.",
+    "options": [
+      "highly",
+      "high",
+      "height",
+      "higher"
+    ],
+    "answer": 0,
+    "explanation": "'Highly' expresses a great degree of respect. 'High' generally refers to physical height when used as an adverb.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Highly' ਸਤਿਕਾਰ ਦੀ ਵੱਡੀ ਹੱਦ ਦੱਸਦਾ ਹੈ। Adverb ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ 'high' ਆਮ ਤੌਰ ’ਤੇ ਭੌਤਿਕ ਉਚਾਈ ਦੱਸਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-10-2-24",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Hard",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "Hardly had the procession moved when it began to rain.",
+      "Hardly had the procession moved than it began to rain.",
+      "Hardly the procession had moved when it began to rain.",
+      "Hardly did the procession moved when it began to rain."
+    ],
+    "answer": 0,
+    "explanation": "Fronted 'hardly' takes inversion, and this sequence uses 'hardly ... when'. 'Than' belongs to the corresponding 'no sooner ... than' construction.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "ਸ਼ੁਰੂ ਵਿੱਚ 'hardly' ਆਉਣ ਨਾਲ inversion ਹੁੰਦੀ ਹੈ ਅਤੇ ਇਸ ਬਣਤਰ ਵਿੱਚ 'hardly ... when' ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। 'Than' ਇਸ ਨਾਲ ਮਿਲਦੀ ਬਣਤਰ 'no sooner ... than' ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+  },
+  {
+    "id": "english-10-2-25",
+    "subject": "English",
+    "topic": "Adverbs",
+    "difficulty": "Moderate",
+    "question": "Select the correct pair: The deadline is drawing _____, and the translation is _____ complete.",
+    "options": [
+      "nearly; near",
+      "near; nearly",
+      "nearly; nearly",
+      "near; near"
+    ],
+    "answer": 1,
+    "explanation": "'Near' means close in time, whereas 'nearly' means almost. 'Near complete' is not the standard adverbial construction required before 'complete'.",
+    "tags": [
+      "adverbs",
+      "Punjab competitive exams"
+    ],
+    "explanation_pa": "'Near' ਦਾ ਮਤਲਬ ਸਮੇਂ ਦੇ ਪੱਖੋਂ ਨੇੜੇ ਹੈ, ਜਦਕਿ 'nearly' ਦਾ ਮਤਲਬ ਲਗਭਗ ਹੈ। 'Near complete', 'complete' ਤੋਂ ਪਹਿਲਾਂ ਲੋੜੀਂਦੀ standard adverbial construction ਨਹੀਂ ਹੈ।"
+  }
+]
