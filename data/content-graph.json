@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1121,
-  "edges": 8505,
+  "nodes": 1123,
+  "edges": 8509,
   "silos": 35,
   "clusters": 301,
   "pillars": 0
@@ -5360,7 +5360,7 @@
    "url": "/material-english-grammar-adverbs-notes.html",
    "type": "study-material",
    "template": "",
-   "title": "Chapter 10: Adverbs (English)",
+   "title": "Chapter 10: Adverbs (Punjabi + English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -14278,8 +14278,32 @@
    "hub": ""
   },
   {
+   "id": "quiz-english-10-adverbs-part-1",
+   "url": "/quiz-english-10-adverbs-part-1",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-english-10-adverbs-part-1.html",
    "url": "/quiz-english-10-adverbs-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-10-adverbs-part-2",
+   "url": "/quiz-english-10-adverbs-part-2",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -37321,7 +37345,19 @@
   },
   {
    "from": "material-english-grammar-adverbs-notes.html",
+   "to": "material-english-grammar-adjectives-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adverbs-notes.html",
    "to": "material-english-grammar-adverbs-notes",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adverbs-notes.html",
+   "to": "material-english-grammar-verbs-notes",
    "rel": "contextual",
    "weight": 1
   },
@@ -37333,7 +37369,19 @@
   },
   {
    "from": "material-english-grammar-adverbs-notes.html",
+   "to": "quiz-english-10-adverbs-part-1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adverbs-notes.html",
    "to": "quiz-english-10-adverbs-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-english-grammar-adverbs-notes.html",
+   "to": "quiz-english-10-adverbs-part-2",
    "rel": "contextual",
    "weight": 1
   },

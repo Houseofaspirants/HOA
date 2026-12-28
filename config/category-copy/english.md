@@ -220,3 +220,32 @@ q: What is the difference between “less” and “fewer”?
 a: Use “fewer” with things you can count and “less” with things you cannot: fewer mistakes, less noise. Periods and sums of money usually take “less”.
 q: Which is right, “the first two pages” or “the two first pages”?
 a: “The first two pages”. The ordinal comes before the number, because only one page can be first.
+
+=== 10-adverbs
+lead: Inversion, word position and look-alike adverbs, where moving one word changes the answer.
+answer: Adverb questions here test five things: the kind of adverb, its position in the sentence, pairs such as late and lately, the choice between very, much, too and enough, and the question-like word order after never, seldom, rarely and hardly. Decide first which word the adverb describes.
+## When the sentence opens with a negative adverb
+If *never, seldom, rarely* or *hardly* comes first, the helping verb jumps ahead of the subject, as in a question.
+| Normal order | Adverb first |
+| The valley has seldom seen such fog. | Seldom **has the valley** seen such fog. |
+| A candidate rarely solves every puzzle. | Rarely **does a candidate solve** every puzzle. |
+| The match had hardly begun when it rained. | Hardly **had the match** begun when it rained. |
+With no helping verb in the sentence, bring in *do, does* or *did* and return the main verb to its first form. *Hardly* pairs with *when*, while *no sooner* pairs with *than*.
+There is one trap. In “Not a single seat remained empty”, the negative words are part of the subject, so nothing is inverted.
+## Move “only” or “almost” and the meaning moves
+- He **almost** rejected every form: he came close, but rejected none.
+- He rejected **almost** every form: most of them were rejected.
+- I sent the letter **only** to the clerk: nobody else received it.
+- **Only** I sent the letter: nobody else sent one.
+Such a word limits what stands right after it. Read that next word before you look at the options.
+## Very or much?
+- *Very* goes with a plain adjective: very difficult.
+- *Much* goes with a comparative: much lower, much more convenient.
+- *Very much* or *much* goes with a passive verb: very much appreciated, much criticised.
+- *Highly* has its own partners: highly respected, highly rated.
+q: Which is correct, “Here comes the bus” or “Here the bus comes”?
+a: “Here comes the bus”. With a noun as subject the verb comes first. With a pronoun it does not: “Here it comes”.
+q: Why is “The witness sounded honestly” wrong?
+a: “Sounded” links the witness to a quality, so it needs the adjective “honest”. An adverb would describe an action, and no action is being described.
+q: Does “hardly ever” mean the same as “never”?
+a: No. “Hardly ever” means very rarely, perhaps once in two years. “Never” means not even once.

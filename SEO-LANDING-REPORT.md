@@ -51,7 +51,7 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 27 | `/category-reasoning-06-blood-relations` | category | Blood Relations MCQs Chapter Wise for Punjab Exams (50) | 158 | Blood Relations MCQs for Punjab Exams | 427 | BreadcrumbList, FAQPage, WebPage |
 | 28 | `/category-reasoning-07-directions` | category | Directions MCQs Chapter Wise for Punjab Exams (45) | 157 | Directions MCQs for Punjab Exams | 399 | BreadcrumbList, FAQPage, WebPage |
 | 29 | `/category-reasoning-08-sequencing` | category | Sequencing MCQs Chapter Wise for Punjab Exams (45) | 157 | Sequencing MCQs for Punjab Exams | 385 | BreadcrumbList, FAQPage, WebPage |
-| 30 | `/category-reasoning-09-inserting-missing-number` | category | Inserting Missing Number MCQs Chapter Wise for Punjab Exams (59) | 140 | Inserting Missing Number MCQs for Punjab Exams | 181 | BreadcrumbList, FAQPage, WebPage |
+| 30 | `/category-reasoning-09-inserting-missing-number` | category | Inserting Missing Number MCQs Chapter Wise for Punjab Exams (59) | 140 | Inserting Missing Number MCQs for Punjab Exams | 229 | BreadcrumbList, FAQPage, WebPage |
 | 31 | `/category-punjabi-01-punjabi-bhasha-language` | category | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs Chapter Wise (49) | 144 | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs for Punjab Exams | 339 | BreadcrumbList, FAQPage, WebPage |
 | 32 | `/category-punjabi-02-gurmukhi-lipi-bodh` | category | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs Chapter Wise (48) | 143 | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs for Punjab Exams | 254 | BreadcrumbList, FAQPage, WebPage |
 | 33 | `/category-punjabi-03-shabad-bodh` | category | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs Chapter Wise for Punjab Exams (60) | 152 | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs for Punjab Exams | 305 | BreadcrumbList, FAQPage, WebPage |
@@ -68,7 +68,7 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 44 | `/category-english-07-parts-of-speech-nouns-and-pronouns` | category | Parts Of Speech Nouns And Pronouns MCQs Chapter Wise (52) | 147 | Parts Of Speech Nouns And Pronouns MCQs for Punjab Exams | 461 | BreadcrumbList, FAQPage, WebPage |
 | 45 | `/category-english-08-verbs` | category | Verbs MCQs Chapter Wise for Punjab Exams (40) | 149 | Verbs MCQs for Punjab Exams | 461 | BreadcrumbList, FAQPage, WebPage |
 | 46 | `/category-english-09-adjectives` | category | Adjectives MCQs Chapter Wise for Punjab Exams (45) | 154 | Adjectives MCQs for Punjab Exams | 433 | BreadcrumbList, FAQPage, WebPage |
-| 47 | `/category-english-10-adverbs` | category | Adverbs MCQs Chapter Wise for Punjab Exams (42) | 151 | Adverbs MCQs for Punjab Exams | 163 | BreadcrumbList, FAQPage, WebPage |
+| 47 | `/category-english-10-adverbs` | category | Adverbs MCQs Chapter Wise for Punjab Exams (42) | 151 | Adverbs MCQs for Punjab Exams | 368 | BreadcrumbList, FAQPage, WebPage |
 | 48 | `/category-computer-01-fundamentals-of-computers` | category | Fundamentals Of Computers MCQs Chapter Wise for Punjab Exams (60) | 153 | Fundamentals Of Computers MCQs for Punjab Exams | 352 | BreadcrumbList, FAQPage, WebPage |
 | 49 | `/category-computer-02-evolution-of-computers` | category | Evolution Of Computers MCQs Chapter Wise for Punjab Exams (57) | 150 | Evolution Of Computers MCQs for Punjab Exams | 418 | BreadcrumbList, FAQPage, WebPage |
 | 50 | `/category-computer-03-generations-of-computers` | category | Generations Of Computers MCQs Chapter Wise for Punjab Exams (59) | 152 | Generations Of Computers MCQs for Punjab Exams | 392 | BreadcrumbList, FAQPage, WebPage |

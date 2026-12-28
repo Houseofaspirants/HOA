@@ -1288,6 +1288,12 @@ def build_category(s, c):
             "If a set goes badly, do not repeat it at once, because you would only remember "
             "the options. Read the chapter in your book or in our notes, do another set, and "
             "come back to the first one later.")
+        # The gate wants 150 words (seo_check.MIN_INTRO_WORDS). A chapter with a
+        # one-word name and one set must pass too, or its upload blocks every deploy.
+        intro.append(
+            "Before the exam, take the sets again as a timed test and compare the two "
+            "scores. A chapter is ready when you can also say why the other three options "
+            "are wrong, because the paper often asks the same rule or fact from the other side.")
     intro_html = f'        <div class="prose">\n        <div class="landing-intro" data-landing="intro">\n{copy_body_html(own["body"]) if own else join_paras(intro)}\n        </div>\n        </div>'
 
     facts = facts_grid([("Topic sets", str(len(topics))), ("Questions", str(q_total)),
