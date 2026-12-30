@@ -23,21 +23,21 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 1,
-      "count": 72,
-      "newest": "2026-12-26",
-      "totalSize": 142150152,
-      "chapters": 65,
+      "count": 74,
+      "newest": "2026-12-29",
+      "totalSize": 145665909,
+      "chapters": 67,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 72,
-          "chapters": 65,
-          "pages": 469,
-          "totalSize": 142150152,
-          "newest": "2026-12-26",
+          "files": 74,
+          "chapters": 67,
+          "pages": 479,
+          "totalSize": 145665909,
+          "newest": "2026-12-29",
           "categories": 10,
           "regions": 2
         },
@@ -993,11 +993,11 @@
             "name": "Punjab GK",
             "description": "The state paper: Punjab's history, culture, literature, geography and economy.",
             "stats": {
-              "files": 28,
-              "chapters": 28,
-              "pages": 132,
-              "totalSize": 49491593,
-              "newest": "2026-12-06",
+              "files": 30,
+              "chapters": 30,
+              "pages": 142,
+              "totalSize": 53007350,
+              "newest": "2026-12-29",
               "categories": 5
             },
             "categories": [
@@ -1222,11 +1222,11 @@
                   "culture-of-punjab"
                 ],
                 "stats": {
-                  "files": 6,
-                  "chapters": 6,
-                  "pages": 26,
-                  "totalSize": 10562305,
-                  "newest": "2026-12-01"
+                  "files": 8,
+                  "chapters": 8,
+                  "pages": 36,
+                  "totalSize": 14078062,
+                  "newest": "2026-12-29"
                 },
                 "languages": [
                   {
@@ -1234,7 +1234,7 @@
                     "name": "Punjabi",
                     "native": "ਪੰਜਾਬੀ",
                     "flag": "🇵🇺",
-                    "count": 3,
+                    "count": 4,
                     "chapters": [
                       {
                         "id": "01-panjabi-bhasha-lipi-ate-kailandr",
@@ -1268,6 +1268,17 @@
                           }
                         ],
                         "pages": 4
+                      },
+                      {
+                        "id": "fairs-festivals-and-folk-dances-of-punjab-notes-punjabi",
+                        "name": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - ਭਾਗ 4",
+                        "parts": [
+                          {
+                            "file": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+                            "n": 4
+                          }
+                        ],
+                        "pages": 5
                       }
                     ]
                   },
@@ -1276,7 +1287,7 @@
                     "name": "English",
                     "native": "English",
                     "flag": "🇬🇧",
-                    "count": 3,
+                    "count": 4,
                     "chapters": [
                       {
                         "id": "01-punjabi-language-script-and-calendar",
@@ -1310,6 +1321,17 @@
                           }
                         ],
                         "pages": 4
+                      },
+                      {
+                        "id": "fairs-festivals-and-folk-dances-of-punjab-notes-english",
+                        "name": "Fairs Festivals and Folk Dances of Punjab Notes",
+                        "parts": [
+                          {
+                            "file": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+                            "n": 4
+                          }
+                        ],
+                        "pages": 5
                       }
                     ]
                   }
@@ -1497,8 +1519,8 @@
         ]
       },
       "counts": {
-        "en": 36,
-        "pa": 36
+        "en": 37,
+        "pa": 37
       },
       "pages": {
         "en": "study-gk.html",
@@ -3403,16 +3425,16 @@
       "color": "#ec4899",
       "description": "Festivals, folk forms, gurdwaras, cuisine and the living customs of the state.",
       "order": 15,
-      "count": 6,
-      "newest": "2026-12-01",
-      "totalSize": 10562305,
+      "count": 8,
+      "newest": "2026-12-29",
+      "totalSize": 14078062,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 3,
+          "count": 4,
           "chapters": [
             {
               "id": "01-panjabi-bhasha-lipi-ate-kailandr",
@@ -3446,6 +3468,17 @@
                 }
               ],
               "pages": 4
+            },
+            {
+              "id": "fairs-festivals-and-folk-dances-of-punjab-notes-punjabi",
+              "name": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - ਭਾਗ 4",
+              "parts": [
+                {
+                  "file": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+                  "n": 4
+                }
+              ],
+              "pages": 5
             }
           ]
         },
@@ -3454,7 +3487,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 3,
+          "count": 4,
           "chapters": [
             {
               "id": "01-punjabi-language-script-and-calendar",
@@ -3488,15 +3521,26 @@
                 }
               ],
               "pages": 4
+            },
+            {
+              "id": "fairs-festivals-and-folk-dances-of-punjab-notes-english",
+              "name": "Fairs Festivals and Folk Dances of Punjab Notes",
+              "parts": [
+                {
+                  "file": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+                  "n": 4
+                }
+              ],
+              "pages": 5
             }
           ]
         }
       ],
-      "chapters": 6,
+      "chapters": 8,
       "hidden": true,
       "counts": {
-        "en": 3,
-        "pa": 3
+        "en": 4,
+        "pa": 4
       },
       "pages": {
         "en": "study-culture-of-punjab.html",
@@ -3695,6 +3739,6 @@
       "page": "study-gk.html"
     }
   ],
-  "total": 143,
+  "total": 145,
   "generatedBy": "scripts/study_material.py"
 }

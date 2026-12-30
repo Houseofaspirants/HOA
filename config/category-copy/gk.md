@@ -127,8 +127,8 @@ a: Miri is temporal power and Piri is spiritual authority. Guru Hargobind Ji wor
 
 === culture-of-punjab
 papers: Culture & Literature; Folk Culture & Festivals; Literature, Art & Personalities
-lead: Writers and their books, literary awards, music gharanas, and the desi calendar.
-answer: Culture of Punjab here means its literature, language, awards, music and calendar. Expect questions that match a writer with a work, a book with an award, a qissa with its poet, a gharana with its founder, or a desi month with its festival. The subject is wide, so learning in pairs works better than reading long biographies.
+lead: Writers and their books, literary awards, music gharanas, the desi calendar, fairs, festivals and folk dances.
+answer: Culture of Punjab here means its literature, language, awards, music, calendar, fairs, festivals and folk dances. Expect questions that match a writer with a work, a book with an award, a qissa with its poet, a gharana with its founder, a fair with its town, or a dance with its dancers. The subject is wide, so learning in pairs works better than reading long biographies.
 ## Writers, titles and works
 | Writer | Known as or for | Work |
 | Baba Farid | Father of Punjabi literature | Shaloks |
@@ -150,6 +150,9 @@ Harbhajan Singh, Dalip Kaur Tiwana and Surjit Patar are the Punjabi names for th
 ## Gharanas and the calendar
 The Patiala Gharana was founded by Ali Bakhsh and Fateh Ali, known as Aliya-Fattu, and Bade Ghulam Ali Khan carried its name across India. The Talwandi Gharana is linked with dhrupad.
 The desi year begins with **Chet**, from about 14 March, and ends with **Phaggan**. Vaisakhi falls on the first day of Vaisakh, Lohri on the last night of Poh, and Maghi on the first day of Magh. A month in the desi calendar starts near the middle of an English month, so each one touches two of them.
+## Fairs by town, dances by dancer
+Fairs are easiest to hold as towns. Muktsar has Maghi, Fatehgarh Sahib has the Shaheedi Jor Mel, Malerkotla has Haider Sheikh, and Jalandhar has Baba Sodal and Harballabh. Kila Raipur, Jarag, Chhapar and Jagraon all lie in Ludhiana district.
+For dances, first settle who performs them. Giddha, Sammi, Jaago and Kikli belong to women. Bhangra, Jhumar, Luddi and Julli belong to men, and so does Malwai Giddha, in spite of its name.
 q: Who wrote “Loona”, and why is it famous?
 a: Shiv Kumar Batalvi. It tells the story of Puran Bhagat from the side of Loona, and it won him the Sahitya Akademi Award for 1967.
 q: Which Punjabi writers have won the Jnanpith Award?

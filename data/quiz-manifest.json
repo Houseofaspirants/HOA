@@ -508,6 +508,72 @@
       }
     },
     {
+      "id": "04-fairs-festivals-and-folk-dances-of-punjab-part-1",
+      "subject": "gk",
+      "category": "culture-of-punjab",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 24,
+      "counts": {
+        "en": 24,
+        "pa": 24
+      },
+      "titles": {
+        "en": "Fairs, Festivals and Folk Dances of Punjab - Part 1",
+        "pa": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - Part 1"
+      },
+      "variants": {
+        "en": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-1.en.json",
+        "pa": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-1.pa.json"
+      }
+    },
+    {
+      "id": "04-fairs-festivals-and-folk-dances-of-punjab-part-2",
+      "subject": "gk",
+      "category": "culture-of-punjab",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 24,
+      "counts": {
+        "en": 24,
+        "pa": 24
+      },
+      "titles": {
+        "en": "Fairs, Festivals and Folk Dances of Punjab - Part 2",
+        "pa": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - Part 2"
+      },
+      "variants": {
+        "en": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-2.en.json",
+        "pa": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-2.pa.json"
+      }
+    },
+    {
+      "id": "04-fairs-festivals-and-folk-dances-of-punjab-part-3",
+      "subject": "gk",
+      "category": "culture-of-punjab",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 24,
+      "counts": {
+        "en": 24,
+        "pa": 24
+      },
+      "titles": {
+        "en": "Fairs, Festivals and Folk Dances of Punjab - Part 3",
+        "pa": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - Part 3"
+      },
+      "variants": {
+        "en": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-3.en.json",
+        "pa": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-3.pa.json"
+      }
+    },
+    {
       "id": "01-financial-position-and-agriculture-of-punjab-part-1",
       "subject": "gk",
       "category": "economy-of-punjab",

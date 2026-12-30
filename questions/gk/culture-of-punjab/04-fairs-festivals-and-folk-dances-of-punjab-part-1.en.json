@@ -1,0 +1,531 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Maghi Mela, also called Ghorian da Mela, is held at which place?",
+    "options": [
+      "Fatehgarh Sahib",
+      "Sri Muktsar Sahib",
+      "Jalandhar",
+      "Malerkotla"
+    ],
+    "answer": 1,
+    "explanation": "Sri Muktsar Sahib is the venue of the three-day Maghi Mela. It commemorates the heroic fight of the Chali Mukte in the Battle of Khidrana. Fatehgarh Sahib is associated with the Shaheedi Jor Mel, Jalandhar with Harballabh Sangeet Mela, and Malerkotla with the Haider Sheikh Fair.",
+    "tags": [
+      "Culture of Punjab",
+      "Maghi Mela",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which event is popularly known as the Rural Olympics of Punjab?",
+    "options": [
+      "Bathinda Virasat Mela",
+      "Chhapar Fair",
+      "Kila Raipur Sports Festival",
+      "Roshni Fair"
+    ],
+    "answer": 2,
+    "explanation": "The Kila Raipur Sports Festival is popularly known as the Rural Olympics. It is held at Kila Raipur in Ludhiana district. Bathinda Virasat Mela is a heritage fair, Chhapar Fair is held at Gugge di Marhi, and Roshni Fair is known as the Fair of Lights.",
+    "tags": [
+      "Culture of Punjab",
+      "Kila Raipur",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Jarag Fair is held in honour of which goddess?",
+    "options": [
+      "Goddess Durga",
+      "Goddess Saraswati",
+      "Goddess Lakshmi",
+      "Goddess Sheetla"
+    ],
+    "answer": 3,
+    "explanation": "Jarag Fair is held in honour of Goddess Sheetla at Jarag in Ludhiana. It is also called the Babrian fair. Sweet gulgule are prepared to feed donkeys, while the other goddesses listed are not identified with this fair.",
+    "tags": [
+      "Culture of Punjab",
+      "Jarag Fair",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "match",
+    "question": "Match List-I with List-II:\nList-I: A. Rauza Sharif Fair  B. Harballabh Sangeet Mela  C. Haider Sheikh Fair\nList-II: 1. Malerkotla  2. Fatehgarh Sahib  3. Jalandhar  4. Anandpur Sahib\nChoose the correct code.",
+    "options": [
+      "A-2, B-3, C-1",
+      "A-4, B-3, C-1",
+      "A-2, B-1, C-3",
+      "A-3, B-4, C-2"
+    ],
+    "answer": 1,
+    "explanation": "Rauza Sharif Fair is held at Fatehgarh Sahib, Harballabh Sangeet Mela at Devi Talab Mandir in Jalandhar, and Haider Sheikh Fair at Malerkotla. Therefore, the code in option 1 is correct; Anandpur Sahib is the unused distractor place in this matching set. The other codes misplace at least one of the three fairs.",
+    "tags": [
+      "Culture of Punjab",
+      "Fair-place matching",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Rauza Sharif Fair is held in memory of which Sufi saint?",
+    "options": [
+      "Abdul Qadir Jilani",
+      "Sheikh Ahmad Farooqi Sirhindi",
+      "Gugga Pir",
+      "Haider Sheikh"
+    ],
+    "answer": 1,
+    "explanation": "Rauza Sharif Fair is held in memory of Sheikh Ahmad Farooqi Sirhindi. The fair is held at Fatehgarh Sahib in May. Abdul Qadir Jilani is associated with Roshni Fair, Gugga Pir with Gugga Naumi, and Haider Sheikh with the fair at Malerkotla.",
+    "tags": [
+      "Culture of Punjab",
+      "Rauza Sharif",
+      "Sufi fairs"
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "difficult",
+    "type": "statement",
+    "question": "Consider the following statements:\n1. Chhapar Fair is a three-day fair held at Gugge di Marhi.\n2. Gugga Naumi is held in honour of Gugga Pir.\n3. Roshni Fair is known as the Fair of Lights.\nWhich of the statements given above are correct?",
+    "options": [
+      "1, 2 and 3",
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only"
+    ],
+    "answer": 0,
+    "explanation": "Statement 1 is correct because Chhapar Fair is a three-day fair at Gugge di Marhi. Statement 2 is correct because Gugga Naumi honours Gugga Pir, and statement 3 is correct because Roshni Fair is called the Fair of Lights. Hence all three statements are correct.",
+    "tags": [
+      "Culture of Punjab",
+      "Chhapar Fair",
+      "Gugga Naumi",
+      "Roshni Fair"
+    ]
+  },
+  {
+    "id": 7,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Shaheedi Jor Mel at Fatehgarh Sahib pays homage to the martyrdom of which pair?",
+    "options": [
+      "Chali Mukte and Guru Gobind Singh Ji",
+      "Guru Hargobind Ji and the 52 princes",
+      "Sahibzada Zorawar Singh and Sahibzada Fateh Singh",
+      "Guru Nanak Dev Ji and Guru Gobind Singh Ji"
+    ],
+    "answer": 2,
+    "explanation": "Shaheedi Jor Mel pays homage to Sahibzada Zorawar Singh and Sahibzada Fateh Singh. It is held at Fatehgarh Sahib in December. The Chali Mukte are linked with Maghi Mela, while the 52 princes are linked with Guru Hargobind Ji’s release remembered during Diwali.",
+    "tags": [
+      "Culture of Punjab",
+      "Shaheedi Jor Mel",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 8,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Harballabh Sangeet Mela is held at which location?",
+    "options": [
+      "Qila Mubarak, Patiala",
+      "Anandpur Sahib",
+      "Kila Raipur, Ludhiana",
+      "Devi Talab Mandir, Jalandhar"
+    ],
+    "answer": 3,
+    "explanation": "Harballabh Sangeet Mela is held at Devi Talab Mandir in Jalandhar. It is a music festival held in memory of Swami Harballabh. Qila Mubarak is associated with the Patiala Heritage Festival, Anandpur Sahib with Hola Mohalla, and Kila Raipur with the Rural Olympics.",
+    "tags": [
+      "Culture of Punjab",
+      "Harballabh Sangeet Mela",
+      "Jalandhar"
+    ]
+  },
+  {
+    "id": 9,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Childless women visit which fair to seek blessings for children?",
+    "options": [
+      "Jarag Fair",
+      "Haider Sheikh Fair",
+      "Gadri Babeyan da Mela",
+      "Bathinda Virasat Mela"
+    ],
+    "answer": 1,
+    "explanation": "Childless women visit the Haider Sheikh Fair at the shrine of Haider Sheikh in Malerkotla to seek blessings for children. It is a four-day fair held in December. Jarag Fair honours Goddess Sheetla, Gadri Babeyan da Mela remembers Ghadarite revolutionaries, and Bathinda Virasat Mela is a heritage fair.",
+    "tags": [
+      "Culture of Punjab",
+      "Haider Sheikh Fair",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 10,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Bathinda Virasat Mela, a heritage fair, is held in which month?",
+    "options": [
+      "August",
+      "September",
+      "December",
+      "March"
+    ],
+    "answer": 2,
+    "explanation": "Bathinda Virasat Mela is held in December. It is described as a heritage fair in Bathinda. August is associated with Baba Sodal and Chhapar Fair, September with Gugga Naumi, and March with Jarag Fair.",
+    "tags": [
+      "Culture of Punjab",
+      "Bathinda Virasat Mela",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 11,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Lohri in Punjab is celebrated on which date?",
+    "options": [
+      "14 April",
+      "15 January",
+      "13 April",
+      "13 January"
+    ],
+    "answer": 3,
+    "explanation": "Lohri is celebrated on 13 January. People sing and dance around bonfires, and children receive gifts and treats. The other dates are not given for Lohri.",
+    "tags": [
+      "Culture of Punjab",
+      "Lohri",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 12,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The grand Basant celebrations of Kapurthala state were started by whom?",
+    "options": [
+      "Guru Gobind Singh Ji",
+      "Maharaja Jagatjit Singh",
+      "Guru Hargobind Ji",
+      "Swami Harballabh"
+    ],
+    "answer": 1,
+    "explanation": "The grand Basant celebrations of Kapurthala state were started by Maharaja Jagatjit Singh. Basant is described as a spring festival celebrated during January and February. Guru Gobind Singh Ji is linked with Hola Mohalla, Guru Hargobind Ji with Bandi Chhor Diwas, and Swami Harballabh with the music festival at Jalandhar.",
+    "tags": [
+      "Culture of Punjab",
+      "Basant",
+      "Kapurthala"
+    ]
+  },
+  {
+    "id": 13,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements about Hola Mohalla:\n1. It is a three-day Sikh festival at Anandpur Sahib.\n2. It begins the day after Holi.\n3. It marks martial training of the Nihangs started by Guru Gobind Singh Ji.\nWhich of the statements given above are correct?",
+    "options": [
+      "1, 2 and 3",
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only"
+    ],
+    "answer": 0,
+    "explanation": "Statement 1 is correct because Hola Mohalla is a three-day Sikh festival at Anandpur Sahib. Statement 2 is correct because it begins the day after Holi, and statement 3 is correct because it marks the martial training of the Nihangs started by Guru Gobind Singh Ji. Therefore, all three statements are correct.",
+    "tags": [
+      "Culture of Punjab",
+      "Hola Mohalla",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 14,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "difficult",
+    "type": "match",
+    "question": "Match the festival with its description:\nA. Baisakhi  B. Nimani Ekadashi  C. Teeyan  D. Rakhri\n1. Monsoon celebration in which married women visit their parents\n2. Bond of protection between brothers and sisters\n3. First day of the new year in the traditional Vikrami calendar\n4. Fast observed by Hindu women with powdered sandalwood applied on the body\nChoose the correct code.",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "answer": 0,
+    "explanation": "Baisakhi matches 3 because it is the first day of the new year in the traditional Vikrami calendar. Nimani Ekadashi matches 4, Teeyan matches 1, and Rakhri matches 2. The remaining codes interchange these festival descriptions and are therefore incorrect.",
+    "tags": [
+      "Culture of Punjab",
+      "Festival matching",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 15,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Which of the following statements about Baisakhi is correct?\n1. It commemorates the founding of the Khalsa.\n2. It marks the reaping of the rabi crop.\n3. It is the first day of the new year in the traditional Vikrami calendar.",
+    "options": [
+      "1 only",
+      "1 and 2 only",
+      "2 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 3,
+    "explanation": "Statement 1 is correct because Baisakhi commemorates the founding of the Khalsa. Statement 2 is correct because it marks the reaping of the rabi, or winter, crop, and statement 3 is correct because it is the first day of the new year in the traditional Vikrami calendar. Hence all three statements are correct.",
+    "tags": [
+      "Culture of Punjab",
+      "Baisakhi",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 16,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Nimani Ekadashi is also known by which name?",
+    "options": [
+      "Vijayadashami",
+      "Bandi Chhor Diwas",
+      "Nirjala Ekadashi",
+      "Teejan da Tyohar"
+    ],
+    "answer": 2,
+    "explanation": "Nimani Ekadashi is also called Nirjala Ekadashi. Hindu women observe a fast and apply powdered sandalwood on the body on this occasion. Vijayadashami is Dussehra, Bandi Chhor Diwas is associated with Diwali, and Teeyan da Tyohar is another name for Teeyan.",
+    "tags": [
+      "Culture of Punjab",
+      "Nimani Ekadashi",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 17,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Teeyan primarily celebrates which seasonal feature?",
+    "options": [
+      "The winter crop harvest",
+      "The return of Lord Ram",
+      "The victory of good over evil",
+      "The monsoon"
+    ],
+    "answer": 3,
+    "explanation": "Teeyan celebrates the monsoon and is observed during July and August. Married women visit their parents’ homes to take part. The winter crop harvest is linked with Baisakhi, the return of Lord Ram with Diwali, and victory of good over evil with Dussehra.",
+    "tags": [
+      "Culture of Punjab",
+      "Teeyan",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 18,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Diwali in Punjab also marks which event involving Guru Hargobind Ji?",
+    "options": [
+      "His founding of the Khalsa",
+      "His start of martial training at Anandpur Sahib",
+      "His release from Gwalior with 52 princes",
+      "His victory in the Battle of Khidrana"
+    ],
+    "answer": 2,
+    "explanation": "Diwali also marks Guru Hargobind Ji’s release from Gwalior with 52 princes, an event known as Bandi Chhor Diwas. The founding of the Khalsa is linked with Baisakhi, martial training at Anandpur Sahib with Hola Mohalla, and the Battle of Khidrana with Maghi Mela. Thus only the first option fits the stated association.",
+    "tags": [
+      "Culture of Punjab",
+      "Diwali",
+      "Bandi Chhor Diwas"
+    ]
+  },
+  {
+    "id": 19,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "not-correct",
+    "question": "Which of the following statements is NOT correct?",
+    "options": [
+      "Dussehra is also called Vijayadashami.",
+      "Dussehra celebrates the victory of good over evil.",
+      "Dussehra falls about 20 days after Diwali.",
+      "Karva Chauth is observed for the well-being and long life of husbands."
+    ],
+    "answer": 2,
+    "explanation": "The incorrect statement is that Dussehra falls about 20 days after Diwali; historical sources place it about 20 days before Diwali. Dussehra is also called Vijayadashami and celebrates good over evil. Karva Chauth involves married Hindu women fasting for the well-being and long life of their husbands.",
+    "tags": [
+      "Culture of Punjab",
+      "Dussehra",
+      "Karva Chauth"
+    ]
+  },
+  {
+    "id": 20,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "match",
+    "question": "Match the women’s folk dance with its description:\nA. Sammi  B. Giddha  C. Jaago  D. Kikli\n1. Wedding dance with a decorated pot carrying lit lamps\n2. Female counterpart of Bhangra\n3. Paired dance with rapid spinning\n4. Tribal dance of the Sandalbar region\nChoose the correct code.",
+    "options": [
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-3, D-1",
+      "A-4, B-1, C-2, D-3",
+      "A-3, B-2, C-1, D-4"
+    ],
+    "answer": 0,
+    "explanation": "Sammi matches 4 because it is a tribal dance of the Sandalbar region. Giddha matches 2, Jaago matches 1, and Kikli matches 3 because it is performed in pairs with rapid spinning. The other codes assign at least one women’s dance to the wrong description.",
+    "tags": [
+      "Culture of Punjab",
+      "Women’s folk dances",
+      "Folk dances"
+    ]
+  },
+  {
+    "id": 21,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Bhangra originated in which area and is traditionally associated with which occasion?",
+    "options": [
+      "Sialkot area and Vaisakhi",
+      "Sandalbar region and Teeyan",
+      "Malwa region and Lohri",
+      "Sutlej region and Dussehra"
+    ],
+    "answer": 0,
+    "explanation": "Bhangra originated in the Sialkot area, now in Pakistan, and is associated with Vaisakhi. It was traditionally performed by farmers to celebrate the harvest. Sandalbar is linked with Jhumar and Sammi, Malwa with Malwai Giddha, and the Sutlej region with Luddi.",
+    "tags": [
+      "Culture of Punjab",
+      "Bhangra",
+      "Folk dances"
+    ]
+  },
+  {
+    "id": 22,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "difficult",
+    "type": "statement",
+    "question": "Consider the following statements about men’s folk dances:\n1. Dankara is a stick dance similar to Dandiya.\n2. Dhamal is performed in circles and represents joy and festivity.\n3. Luddi is popular in the Sutlej region and celebrates victory.\nWhich of the statements given above are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 3,
+    "explanation": "Statement 1 is correct because Dankara uses rhythmic clashing of sticks and resembles Dandiya. Statement 2 is correct because Dhamal is performed in circles and represents joy and festivity, while statement 3 is correct because Luddi celebrates victory and is popular in the Sutlej region. Therefore all three statements are correct.",
+    "tags": [
+      "Culture of Punjab",
+      "Men’s folk dances",
+      "Folk dances"
+    ]
+  },
+  {
+    "id": 23,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "match",
+    "question": "Match the dance with its distinctive association:\nA. Julli  B. Jhumar  C. Malwai Giddha  D. Gatka\n1. Sikh martial art showing weaponry skills\n2. Religious dance associated with pirs\n3. Dance of the Malwa region, also called Babeyan da Giddha\n4. Circle dance with a dholi in the centre\nChoose the correct code.",
+    "options": [
+      "A-2, B-4, C-3, D-1",
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-3, C-4, D-1",
+      "A-1, B-4, C-3, D-2"
+    ],
+    "answer": 0,
+    "explanation": "Julli matches 2 because it is a religious dance associated with pirs. Jhumar matches 4, Malwai Giddha matches 3, and Gatka matches 1 because it is a Sikh martial art involving weaponry skills. The other options interchange these distinctive associations.",
+    "tags": [
+      "Culture of Punjab",
+      "Men’s folk dances",
+      "Gatka"
+    ]
+  },
+  {
+    "id": 24,
+    "part": 1,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "difficult",
+    "type": "assertion-reason",
+    "question": "Assertion (A): Gatka is classified among the performances of both men and women.\nReason (R): Gatka is a Sikh martial art showing weaponry skills and disciplined movements.\nChoose the correct answer:",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 1,
+    "explanation": "The assertion is true because Gatka appears in the category of dances performed by both men and women. The reason is also true because Gatka shows Sikh martial-art skills, weaponry, and disciplined movements. However, that description explains what Gatka is, not why historical sources place it in the combined category, so the reason is not the correct explanation of the assertion.",
+    "tags": [
+      "Culture of Punjab",
+      "Gatka",
+      "Assertion-reason"
+    ]
+  }
+]

@@ -1303,6 +1303,25 @@ def chapter_summary(md, budget=CHAPTER_LIMIT):
     return page.strip() + "\n" if page else ""
 
 
+def heading_ladder(md):
+    """The page's headings, starting at `##` and never skipping a level.
+
+    The title of the PDF is the page's <h1>, so a page opening with `###`
+    skips h2; seo_check.py then stops the whole publish. Headings that were
+    siblings stay siblings."""
+    out, above = [], []
+    for line in md.split("\n"):
+        m = re.match(r"(#{2,6})(\s+.*)$", line)
+        if m:
+            level = len(m.group(1))
+            while above and above[-1] >= level:
+                above.pop()
+            above.append(level)
+            line = "#" * (len(above) + 1) + m.group(2)
+        out.append(line)
+    return "\n".join(out)
+
+
 def page_text(pdf, md):
     """What goes on the site for this PDF. The full text of a long PDF is
     never published: a chapter gets its summary, a magazine its highlights,
@@ -1406,7 +1425,7 @@ def main():
     for pdf in todo:
         try:
             full = convert(pdf)
-            md = page_text(pdf, full)
+            md = heading_ladder(page_text(pdf, full))
         except Exception as exc:          # one bad file never stops a publish
             print(f"  ⚠ could not read {pdf.relative_to(ROOT)}: {exc}")
             continue

@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1123,
-  "edges": 8509,
+  "nodes": 1130,
+  "edges": 8547,
   "silos": 35,
-  "clusters": 301,
+  "clusters": 304,
   "pillars": 0
  },
  "nodes": [
@@ -1754,6 +1754,18 @@
    "id": "category-reasoning-07-directions",
    "url": "/category-reasoning-07-directions",
    "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "chapter-gk-culture-of-punjab-fairs-festivals-and-folk-dances-of-punjab",
+   "url": "/chapter-gk-culture-of-punjab-fairs-festivals-and-folk-dances-of-punjab",
+   "type": "page",
    "template": "",
    "title": "",
    "lang": "en",
@@ -5608,6 +5620,54 @@
    "hub": "study.html"
   },
   {
+   "id": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english",
+   "url": "/material-fairs-festivals-and-folk-dances-of-punjab-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "url": "/material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Fairs Festivals and Folk Dances - Part 4 (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study.html"
+  },
+  {
+   "id": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi",
+   "url": "/material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "url": "/material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - ਭਾਗ 4",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study.html"
+  },
+  {
    "id": "material-fundamental-rights-and-writs-notes-english",
    "url": "/material-fundamental-rights-and-writs-notes-english",
    "type": "document",
@@ -8989,6 +9049,18 @@
   {
    "id": "pa/category-punjabi-08-pronoun",
    "url": "/pa/category-punjabi-08-pronoun",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/chapter-gk-culture-of-punjab-fairs-festivals-and-folk-dances-of-punjab",
+   "url": "/pa/chapter-gk-culture-of-punjab-fairs-festivals-and-folk-dances-of-punjab",
    "type": "page",
    "template": "",
    "title": "",
@@ -14388,6 +14460,18 @@
   {
    "id": "quiz-gk-03-union-and-its-territory-part1.html",
    "url": "/quiz-gk-03-union-and-its-territory-part1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-1.html",
+   "url": "/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-1.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -32521,12 +32605,6 @@
   },
   {
    "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
-   "to": "material-01-punjabi-language-script-and-calendar.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
    "to": "material-02-panjab-da-sahit.html",
    "rel": "related-pdf",
    "weight": 1
@@ -32539,7 +32617,19 @@
   },
   {
    "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
    "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -32617,12 +32707,6 @@
   },
   {
    "from": "material-01-punjabi-language-script-and-calendar.html",
-   "to": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-01-punjabi-language-script-and-calendar.html",
    "to": "material-02-literature-of-punjab.html",
    "rel": "related-pdf",
    "weight": 1
@@ -32635,7 +32719,13 @@
   },
   {
    "from": "material-01-punjabi-language-script-and-calendar.html",
-   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-01-punjabi-language-script-and-calendar.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -32713,12 +32803,6 @@
   },
   {
    "from": "material-02-literature-of-punjab.html",
-   "to": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-02-literature-of-punjab.html",
    "to": "material-01-punjabi-language-script-and-calendar.html",
    "rel": "related-pdf",
    "weight": 1
@@ -32731,7 +32815,13 @@
   },
   {
    "from": "material-02-literature-of-punjab.html",
-   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-02-literature-of-punjab.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -32815,19 +32905,25 @@
   },
   {
    "from": "material-02-panjab-da-sahit.html",
-   "to": "material-01-punjabi-language-script-and-calendar.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-02-panjab-da-sahit.html",
    "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-02-panjab-da-sahit.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-02-panjab-da-sahit.html",
    "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-02-panjab-da-sahit.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -32905,12 +33001,6 @@
   },
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
-   "to": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
    "to": "material-01-punjabi-language-script-and-calendar.html",
    "rel": "related-pdf",
    "weight": 1
@@ -32923,7 +33013,19 @@
   },
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
    "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -33007,19 +33109,25 @@
   },
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
-   "to": "material-01-punjabi-language-script-and-calendar.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "to": "material-02-panjab-da-sahit.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -38550,6 +38658,210 @@
    "weight": 1
   },
   {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "chapter-gk-culture-of-punjab-fairs-festivals-and-folk-dances-of-punjab",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "material-01-punjabi-language-script-and-calendar",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "study-culture-of-punjab.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "study.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "material-01-punjabi-language-script-and-calendar.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "material-02-literature-of-punjab.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "material-01-panjabi-bhasha-lipi-ate-kailandr",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "pa/chapter-gk-culture-of-punjab-fairs-festivals-and-folk-dances-of-punjab",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "pa/study-culture-of-punjab.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "study.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "material-02-panjab-da-sahit.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
    "from": "material-fundamental-rights-and-writs-notes-english.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -43429,13 +43741,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-computer-programming-language-notes-english.html",
+   "to": "material-english-grammar-adverbs-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-english-grammar-adverbs-notes.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -43519,13 +43831,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-computer-programming-language-notes-english.html",
+   "to": "material-english-grammar-adverbs-notes.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-english-grammar-adverbs-notes.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -67385,6 +67697,9 @@
     "topic-gk-03-union-and-its-territory-part1.html",
     "topic-gk-03-union-and-its-territory-part2.html",
     "topic-gk-03-union-and-its-territory-part3.html",
+    "topic-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-1.html",
+    "topic-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-2.html",
+    "topic-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-3.html",
     "topic-gk-04-fundamental-rights-and-writs-part1.html",
     "topic-gk-04-fundamental-rights-and-writs-part2.html",
     "topic-gk-04-fundamental-rights-and-writs-part3.html",

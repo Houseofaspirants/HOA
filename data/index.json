@@ -4,9 +4,9 @@
   "stats": {
     "subjects": 7,
     "categories": 78,
-    "topics": 240,
-    "quizzes": 240,
-    "questions": 5715,
+    "topics": 243,
+    "quizzes": 243,
+    "questions": 5787,
     "studentsPracticed": 12500
   },
   "site": {
@@ -752,6 +752,96 @@
             "pa": 25
           },
           "landing": "/quiz-gk-extension-of-british-paramountcy-through-administrative-policy-part-3"
+        },
+        {
+          "id": "04-fairs-festivals-and-folk-dances-of-punjab-part-1",
+          "name": "Fairs, Festivals and Folk Dances of Punjab - Part 1",
+          "description": "",
+          "file": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-1.en.json",
+          "count": 24,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798558170810,
+          "category": "culture-of-punjab",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-1.en.json",
+            "pa": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Fairs, Festivals and Folk Dances of Punjab - Part 1",
+            "pa": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - Part 1"
+          },
+          "counts": {
+            "en": 24,
+            "pa": 24
+          },
+          "landing": "/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-1"
+        },
+        {
+          "id": "04-fairs-festivals-and-folk-dances-of-punjab-part-2",
+          "name": "Fairs, Festivals and Folk Dances of Punjab - Part 2",
+          "description": "",
+          "file": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-2.en.json",
+          "count": 24,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798558170810,
+          "category": "culture-of-punjab",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-2.en.json",
+            "pa": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Fairs, Festivals and Folk Dances of Punjab - Part 2",
+            "pa": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - Part 2"
+          },
+          "counts": {
+            "en": 24,
+            "pa": 24
+          },
+          "landing": "/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-2"
+        },
+        {
+          "id": "04-fairs-festivals-and-folk-dances-of-punjab-part-3",
+          "name": "Fairs, Festivals and Folk Dances of Punjab - Part 3",
+          "description": "",
+          "file": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-3.en.json",
+          "count": 24,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798558170810,
+          "category": "culture-of-punjab",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-3.en.json",
+            "pa": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-3.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Fairs, Festivals and Folk Dances of Punjab - Part 3",
+            "pa": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - Part 3"
+          },
+          "counts": {
+            "en": 24,
+            "pa": 24
+          },
+          "landing": "/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-3"
         },
         {
           "id": "01-financial-position-and-agriculture-of-punjab-part-1",
@@ -4762,6 +4852,96 @@
           "folder": "culture-of-punjab",
           "icon": "📁",
           "topics": [
+            {
+              "id": "04-fairs-festivals-and-folk-dances-of-punjab-part-1",
+              "name": "Fairs, Festivals and Folk Dances of Punjab - Part 1",
+              "description": "",
+              "file": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-1.en.json",
+              "count": 24,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798558170810,
+              "category": "culture-of-punjab",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-1.en.json",
+                "pa": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Fairs, Festivals and Folk Dances of Punjab - Part 1",
+                "pa": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - Part 1"
+              },
+              "counts": {
+                "en": 24,
+                "pa": 24
+              },
+              "landing": "/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-1"
+            },
+            {
+              "id": "04-fairs-festivals-and-folk-dances-of-punjab-part-2",
+              "name": "Fairs, Festivals and Folk Dances of Punjab - Part 2",
+              "description": "",
+              "file": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-2.en.json",
+              "count": 24,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798558170810,
+              "category": "culture-of-punjab",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-2.en.json",
+                "pa": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Fairs, Festivals and Folk Dances of Punjab - Part 2",
+                "pa": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - Part 2"
+              },
+              "counts": {
+                "en": 24,
+                "pa": 24
+              },
+              "landing": "/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-2"
+            },
+            {
+              "id": "04-fairs-festivals-and-folk-dances-of-punjab-part-3",
+              "name": "Fairs, Festivals and Folk Dances of Punjab - Part 3",
+              "description": "",
+              "file": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-3.en.json",
+              "count": 24,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798558170810,
+              "category": "culture-of-punjab",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-3.en.json",
+                "pa": "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-3.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Fairs, Festivals and Folk Dances of Punjab - Part 3",
+                "pa": "ਪੰਜਾਬ ਦੇ ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ ਨਾਚ - Part 3"
+              },
+              "counts": {
+                "en": 24,
+                "pa": 24
+              },
+              "landing": "/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-3"
+            },
             {
               "id": "literary-awards-and-gharanas-of-punjab-part-1",
               "name": "Literary Awards and Gharanas of Punjab - Part 1",
@@ -15197,6 +15377,18 @@
     "questions/gk/culture-of-punjab/02-literature-of-punjab-part-2.en.json": [
       "a1727817e57991b2",
       1796116319436
+    ],
+    "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-1.en.json": [
+      "1e7d446c7688c8f2",
+      1798558170810
+    ],
+    "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-2.en.json": [
+      "b10e9e2d1c127205",
+      1798558170810
+    ],
+    "questions/gk/culture-of-punjab/04-fairs-festivals-and-folk-dances-of-punjab-part-3.en.json": [
+      "c2500200025f7ee2",
+      1798558170810
     ],
     "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-1.en.json": [
       "d8305c254d5f0b6a",

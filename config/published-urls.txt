@@ -454,6 +454,7 @@
 /category-reasoning-09-inserting-missing-number
 /category-reasoning-analogy
 /category-reasoning-number-series
+/chapter-gk-culture-of-punjab-fairs-festivals-and-folk-dances-of-punjab
 /chapter-gk-culture-of-punjab-literary-awards-and-gharanas-of-punjab
 /chapter-gk-culture-of-punjab-literature-of-punjab
 /chapter-gk-culture-of-punjab-punjabi-language-script-and-calendar
@@ -1198,6 +1199,8 @@
 /material-expansion-of-english-east-india-company-in-india-part-2-en
 /material-expansion-of-english-east-india-company-in-india-part-2-pa
 /material-expansion-of-english-east-india-company-in-india-part-3-pa
+/material-fairs-festivals-and-folk-dances-of-punjab-notes-english
+/material-fairs-festivals-and-folk-dances-of-punjab-notes-punjabi
 /material-fairs-of-punjab-notes-english
 /material-fundamental-rights-and-writs-notes-english
 /material-fundamental-rights-and-writs-notes-punjabi
@@ -1450,6 +1453,7 @@
 /pa/category-reasoning-08-sequencing
 /pa/category-reasoning-09-inserting-missing-number
 /pa/category-reasoning-analogy
+/pa/chapter-gk-culture-of-punjab-fairs-festivals-and-folk-dances-of-punjab
 /pa/chapter-gk-culture-of-punjab-literary-awards-and-gharanas-of-punjab
 /pa/chapter-gk-culture-of-punjab-literature-of-punjab
 /pa/chapter-gk-culture-of-punjab-punjabi-language-script-and-calendar
@@ -1965,6 +1969,9 @@
 /pa/quiz-gk-03-union-and-its-territory-part1
 /pa/quiz-gk-03-union-and-its-territory-part2
 /pa/quiz-gk-03-union-and-its-territory-part3
+/pa/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-1
+/pa/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-2
+/pa/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-3
 /pa/quiz-gk-04-fundamental-rights-and-writs-part1
 /pa/quiz-gk-04-fundamental-rights-and-writs-part2
 /pa/quiz-gk-04-fundamental-rights-and-writs-part3
@@ -2458,6 +2465,9 @@
 /pa/topic-gk-03-union-and-its-territory-part1
 /pa/topic-gk-03-union-and-its-territory-part2
 /pa/topic-gk-03-union-and-its-territory-part3
+/pa/topic-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-1
+/pa/topic-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-2
+/pa/topic-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-3
 /pa/topic-gk-04-fundamental-rights-and-writs-part1
 /pa/topic-gk-04-fundamental-rights-and-writs-part2
 /pa/topic-gk-04-fundamental-rights-and-writs-part3
@@ -3122,6 +3132,9 @@
 /quiz-gk-03-union-and-its-territory-part1
 /quiz-gk-03-union-and-its-territory-part2
 /quiz-gk-03-union-and-its-territory-part3
+/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-1
+/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-2
+/quiz-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-3
 /quiz-gk-04-fundamental-rights-and-writs-part1
 /quiz-gk-04-fundamental-rights-and-writs-part2
 /quiz-gk-04-fundamental-rights-and-writs-part3
@@ -3677,6 +3690,9 @@
 /topic-gk-03-union-and-its-territory-part1
 /topic-gk-03-union-and-its-territory-part2
 /topic-gk-03-union-and-its-territory-part3
+/topic-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-1
+/topic-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-2
+/topic-gk-04-fairs-festivals-and-folk-dances-of-punjab-part-3
 /topic-gk-04-fundamental-rights-and-writs-part1
 /topic-gk-04-fundamental-rights-and-writs-part2
 /topic-gk-04-fundamental-rights-and-writs-part3

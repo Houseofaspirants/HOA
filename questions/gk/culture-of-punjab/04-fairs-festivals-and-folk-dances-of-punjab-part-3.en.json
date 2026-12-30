@@ -1,0 +1,530 @@
+[
+  {
+    "id": 49,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Baba Sodal Mela is held in which month?",
+    "options": [
+      "August",
+      "May",
+      "September",
+      "December"
+    ],
+    "answer": 0,
+    "explanation": "Baba Sodal Mela is listed in August and is associated with Jalandhar. September is associated with Gugga Naumi, December with several fairs including Shaheedi Jor Mel, and May with Rauza Sharif Fair. Therefore the first option is correct.",
+    "tags": [
+      "Culture of Punjab",
+      "Baba Sodal Mela",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 50,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "The Maghi Mela description connects the Battle of Khidrana with which year?",
+    "options": [
+      "1605",
+      "1750",
+      "1705",
+      "1857"
+    ],
+    "answer": 2,
+    "explanation": "The Maghi Mela description connects the heroic fight of the Chali Mukte in the Battle of Khidrana with 1705. The other years are not given for this event. Thus 1705 is the correct answer.",
+    "tags": [
+      "Culture of Punjab",
+      "Maghi Mela",
+      "Khidrana"
+    ]
+  },
+  {
+    "id": 51,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "What do devotees visit after bathing in the Muktsar sarovar during Maghi Mela?",
+    "options": [
+      "The Qila Mubarak complex",
+      "Gugge di Marhi",
+      "Devi Talab Mandir",
+      "Three holy mounds"
+    ],
+    "answer": 3,
+    "explanation": "During Maghi Mela, devotees bathe in the Muktsar sarovar on Makar Sankranti and visit three holy mounds. Qila Mubarak is linked with Patiala Heritage Festival, Gugge di Marhi with Chhapar Fair, and Devi Talab Mandir with Harballabh Sangeet Mela.",
+    "tags": [
+      "Culture of Punjab",
+      "Maghi Mela",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 52,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Kila Raipur Sports Festival is held in which month?",
+    "options": [
+      "February",
+      "January",
+      "March",
+      "December"
+    ],
+    "answer": 0,
+    "explanation": "Kila Raipur Sports Festival is held in February at Kila Raipur, Ludhiana. January is associated with Maghi Mela, March with Jarag Fair, and December with several winter fairs.",
+    "tags": [
+      "Culture of Punjab",
+      "Kila Raipur",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 53,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Rauza Sharif Fair is held in which month?",
+    "options": [
+      "March",
+      "August",
+      "May",
+      "December"
+    ],
+    "answer": 2,
+    "explanation": "Rauza Sharif Fair is held in May at Fatehgarh Sahib. Jarag Fair is listed in March, Baba Sodal and Chhapar Fair in August, and Shaheedi Jor Mel in December.",
+    "tags": [
+      "Culture of Punjab",
+      "Rauza Sharif",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 54,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Shaheedi Jor Mel is held in which month?",
+    "options": [
+      "November",
+      "October",
+      "September",
+      "December"
+    ],
+    "answer": 3,
+    "explanation": "Shaheedi Jor Mel is held in December at Fatehgarh Sahib. November is associated with Bhai Dooj, while October and September are not the stated months for this fair.",
+    "tags": [
+      "Culture of Punjab",
+      "Shaheedi Jor Mel",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 55,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Harballabh Sangeet Mela is held in which month?",
+    "options": [
+      "August",
+      "December",
+      "May",
+      "January"
+    ],
+    "answer": 1,
+    "explanation": "Harballabh Sangeet Mela is held in December at Devi Talab Mandir in Jalandhar. It is a music festival in memory of Swami Harballabh. August is associated with Baba Sodal and Chhapar Fair, May with Rauza Sharif Fair, and January with Maghi Mela.",
+    "tags": [
+      "Culture of Punjab",
+      "Harballabh Sangeet Mela",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 56,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "How long does the Haider Sheikh Fair last?",
+    "options": [
+      "Three days",
+      "Two days",
+      "Four days",
+      "One week"
+    ],
+    "answer": 2,
+    "explanation": "The Haider Sheikh Fair is described as a four-day fair at the shrine of Haider Sheikh in Malerkotla. Chhapar Fair and Hola Mohalla are described as three-day events, but that duration does not apply here.",
+    "tags": [
+      "Culture of Punjab",
+      "Haider Sheikh Fair",
+      "Fairs"
+    ]
+  },
+  {
+    "id": 57,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Basant is celebrated during which period?",
+    "options": [
+      "March–April",
+      "May–June",
+      "July–August",
+      "January–February"
+    ],
+    "answer": 3,
+    "explanation": "Basant is a spring festival celebrated during January and February. May–June is the period listed for Nimani Ekadashi, July–August for Teeyan, and March is associated with Hola Mohalla.",
+    "tags": [
+      "Culture of Punjab",
+      "Basant",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 58,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "difficult",
+    "type": "statement",
+    "question": "Consider the following statements about Hola Mohalla:\n1. It begins the day after Holi.\n2. It is connected with the start of Chet.\n3. It is held at Anandpur Sahib.\nWhich of the statements given above are correct?",
+    "options": [
+      "1, 2 and 3",
+      "1 only",
+      "1 and 2 only",
+      "2 and 3 only"
+    ],
+    "answer": 0,
+    "explanation": "Statement 1 is correct because Hola Mohalla begins the day after Holi. Statement 2 is correct because this is identified with the start of Chet, and statement 3 is correct because the festival is held at Anandpur Sahib. Hence all three statements are correct.",
+    "tags": [
+      "Culture of Punjab",
+      "Hola Mohalla",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 59,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Nimani Ekadashi falls in which period?",
+    "options": [
+      "January–February",
+      "May–June",
+      "July–August",
+      "October–November"
+    ],
+    "answer": 1,
+    "explanation": "Nimani Ekadashi is listed in May–June and is also called Nirjala Ekadashi. January–February is associated with Basant, July–August with Teeyan, and October–November with Diwali.",
+    "tags": [
+      "Culture of Punjab",
+      "Nimani Ekadashi",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 60,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Teeyan is celebrated in which period?",
+    "options": [
+      "May–June",
+      "August–September",
+      "July–August",
+      "October–November"
+    ],
+    "answer": 2,
+    "explanation": "Teeyan is listed in July–August and celebrates the monsoon. Nimani Ekadashi is in May–June, while Diwali is listed in October–November.",
+    "tags": [
+      "Culture of Punjab",
+      "Teeyan",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 61,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "match",
+    "question": "Match the festival with the period in which it is usually celebrated:\nA. Dussehra  B. Karva Chauth  C. Diwali  D. Bhai Dooj\n1. October–November  2. November  3. October  4. October\nChoose the correct code.",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-3, C-1, D-2"
+    ],
+    "answer": 0,
+    "explanation": "Dussehra and Karva Chauth are listed in October, Diwali in October–November, and Bhai Dooj in November. Therefore A-3, B-4, C-1, D-2 is the correct code. The other codes interchange at least one festival period.",
+    "tags": [
+      "Culture of Punjab",
+      "Festival-period matching",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 62,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "How often does Gurpurab occur in a year?",
+    "options": [
+      "Every January",
+      "Varies",
+      "Every August",
+      "Every December"
+    ],
+    "answer": 1,
+    "explanation": "Gurpurab is listed as having a varying period because it marks anniversaries of the ten Sikh Gurus. Historical sources do not assign it to one fixed month such as January, August, or December.",
+    "tags": [
+      "Culture of Punjab",
+      "Gurpurab",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 63,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "difficult",
+    "type": "statement",
+    "question": "Which statements correctly describe the festival periods?\n1. Rakhri is celebrated in August.\n2. Dussehra is celebrated in October.\n3. Bhai Dooj is celebrated in November.\nWhich of the statements given above are correct?",
+    "options": [
+      "1, 2 and 3",
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only"
+    ],
+    "answer": 0,
+    "explanation": "Rakhri is listed in August, Dussehra in October, and Bhai Dooj in November. Thus statements 1, 2, and 3 are all correct. These periods distinguish the festivals from Teeyan, Diwali, and other celebrations.",
+    "tags": [
+      "Culture of Punjab",
+      "Festival periods",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 64,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "difficult",
+    "type": "not-correct",
+    "question": "Which of the following is NOT correctly matched with its festival period?",
+    "options": [
+      "Nimani Ekadashi — May–June",
+      "Teeyan — July–August",
+      "Basant — January–February",
+      "Diwali — September–October"
+    ],
+    "answer": 3,
+    "explanation": "Diwali is listed in October–November, not September–October, so option 4 is incorrect. Basant is January–February, Nimani Ekadashi is May–June, and Teeyan is July–August.",
+    "tags": [
+      "Culture of Punjab",
+      "Festival periods",
+      "Festivals"
+    ]
+  },
+  {
+    "id": 65,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Sammi’s storytelling themes include which combination?",
+    "options": [
+      "War, taxation, and royal succession",
+      "Trade, architecture, and astronomy",
+      "Monsoon, sibling bonds, and fasting",
+      "Love, nature, and cultural pride"
+    ],
+    "answer": 3,
+    "explanation": "Sammi includes storytelling themes of love, nature, and cultural pride. It is a tribal dance of the Sandalbar region with intricate footwork and hand movements. The other combinations are not the themes stated for Sammi.",
+    "tags": [
+      "Culture of Punjab",
+      "Sammi",
+      "Women’s folk dances"
+    ]
+  },
+  {
+    "id": 66,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Giddha is derived from which older dance form?",
+    "options": [
+      "Dandiya",
+      "The ancient ring dance",
+      "A martial drill",
+      "A circle dance with a dholi"
+    ],
+    "answer": 1,
+    "explanation": "Giddha is derived from the ancient ring dance and is considered the female counterpart of Bhangra. Dandiya is used as a comparison for Dankara, while martial drill describes Gatka and the central dholi is a feature of Jhumar.",
+    "tags": [
+      "Culture of Punjab",
+      "Giddha",
+      "Women’s folk dances"
+    ]
+  },
+  {
+    "id": 67,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Traditionally, who performed Bhangra to celebrate the harvest?",
+    "options": [
+      "Childless women",
+      "Nihangs",
+      "Farmers",
+      "Ghadarite revolutionaries"
+    ],
+    "answer": 2,
+    "explanation": "Bhangra was traditionally performed by farmers to celebrate the harvest and is associated with Vaisakhi. Nihangs are connected with the martial training marked by Hola Mohalla. The other groups are not identified as traditional Bhangra performers.",
+    "tags": [
+      "Culture of Punjab",
+      "Bhangra",
+      "Folk dances"
+    ]
+  },
+  {
+    "id": 68,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Luddi celebrates what?",
+    "options": [
+      "Victory in any field",
+      "Devotion to pirs",
+      "Agricultural plenty",
+      "The monsoon"
+    ],
+    "answer": 0,
+    "explanation": "Luddi celebrates victory in any field and is popular in the Sutlej region. The monsoon is associated with Teeyan, devotion to pirs with Julli, and agricultural plenty with Karthi.",
+    "tags": [
+      "Culture of Punjab",
+      "Luddi",
+      "Men’s folk dances"
+    ]
+  },
+  {
+    "id": 69,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Julli is characterised by which type of movement?",
+    "options": [
+      "Rapid paired spinning",
+      "Devotional movements",
+      "Weaponry skills",
+      "Storytelling about nature"
+    ],
+    "answer": 1,
+    "explanation": "Julli is a religious dance associated with pirs and uses devotional movements. Rapid paired spinning describes Kikli, weaponry skills describe Gatka, and storytelling about nature is among Sammi’s themes.",
+    "tags": [
+      "Culture of Punjab",
+      "Julli",
+      "Men’s folk dances"
+    ]
+  },
+  {
+    "id": 70,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Malwai Giddha is also known by which name?",
+    "options": [
+      "Ghorian da Mela",
+      "Teejan da Tyohar",
+      "Babeyan da Giddha",
+      "Bandi Chhor Diwas"
+    ],
+    "answer": 2,
+    "explanation": "Malwai Giddha is also called Babeyan da Giddha and is popular in the Malwa region. Ghorian da Mela is another name for Maghi Mela, Teejan da Tyohar for Teeyan, and Bandi Chhor Diwas is associated with Diwali.",
+    "tags": [
+      "Culture of Punjab",
+      "Malwai Giddha",
+      "Men’s folk dances"
+    ]
+  },
+  {
+    "id": 71,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "What does Karthi celebrate?",
+    "options": [
+      "Victory over evil",
+      "The birth of Guru Nanak Dev Ji",
+      "The Ghadar movement",
+      "Agricultural plenty"
+    ],
+    "answer": 3,
+    "explanation": "Karthi is performed by both men and women during the harvest season and celebrates agricultural plenty. Victory over evil is associated with Dussehra, Guru Nanak Dev Ji’s birth with Guru Nanak Prakash Utsav, and the Ghadar movement with Gadri Babeyan da Mela.",
+    "tags": [
+      "Culture of Punjab",
+      "Karthi",
+      "Folk dances"
+    ]
+  },
+  {
+    "id": 72,
+    "part": 3,
+    "subject": "Culture of Punjab",
+    "topic": "Fairs, Festivals and Folk Dances of Punjab",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "What do male and female dancers express through Jindua?",
+    "options": [
+      "Martial discipline and weaponry",
+      "Romance and cultural stories",
+      "Devotion to pirs",
+      "The victory of farmers"
+    ],
+    "answer": 1,
+    "explanation": "Jindua is a love-folklore dance performed by male and female dancers. It expresses romance and cultural stories. Martial discipline belongs to Gatka, devotion to pirs to Julli, and the harvest association of farmers to Bhangra.",
+    "tags": [
+      "Culture of Punjab",
+      "Jindua",
+      "Folk dances"
+    ]
+  }
+]
