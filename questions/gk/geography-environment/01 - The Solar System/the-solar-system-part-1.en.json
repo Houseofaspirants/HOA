@@ -1,0 +1,527 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which is the largest planet of the Solar System?",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Uranus",
+      "Neptune"
+    ],
+    "answer": 1,
+    "explanation": "Jupiter is the largest of the 8 planets. It is so big that all the other planets together would weigh less than half of it. Saturn is the second largest.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which planet is nearest to the Sun?",
+    "options": [
+      "Venus",
+      "Earth",
+      "Mars",
+      "Mercury"
+    ],
+    "answer": 3,
+    "explanation": "The order from the Sun is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. So Mercury is nearest. It is also the smallest planet.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which is the hottest planet?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Jupiter"
+    ],
+    "answer": 1,
+    "explanation": "Venus is farther from the Sun than Mercury, yet hotter. Its thick carbon dioxide atmosphere lets sunlight in but does not let the heat escape. This trapping of heat is called the greenhouse effect.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which planet is called the Red Planet?",
+    "options": [
+      "Venus",
+      "Jupiter",
+      "Mars",
+      "Mercury"
+    ],
+    "answer": 2,
+    "explanation": "Mars looks red because its surface soil has iron oxide, which is the same substance as rust on iron.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which planet is known as the Blue Planet?",
+    "options": [
+      "Neptune",
+      "Uranus",
+      "Venus",
+      "Earth"
+    ],
+    "answer": 3,
+    "explanation": "About 71% of the Earth's surface is water. Seen from space, this water makes the Earth look blue.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which planet is called the Morning Star and the Evening Star?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Mars",
+      "Saturn"
+    ],
+    "answer": 0,
+    "explanation": "Venus is very bright and stays close to the Sun in our sky. So we see it in the east before sunrise (Morning Star) or in the west after sunset (Evening Star). It is a planet, not a star.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 7,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "What is the source of the Sun's energy?",
+    "options": [
+      "Nuclear fission",
+      "Burning of coal",
+      "Chemical reaction",
+      "Nuclear fusion"
+    ],
+    "answer": 3,
+    "explanation": "In nuclear fusion, light nuclei (the centres of atoms) join to form a heavier one. In the Sun, hydrogen becomes helium and huge energy is released. Fission is the opposite: a heavy nucleus splits.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 8,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which gas is most abundant in the Sun?",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Oxygen",
+      "Nitrogen"
+    ],
+    "answer": 0,
+    "explanation": "Hydrogen makes up about three-fourths of the Sun's mass and helium about one-fourth. All other elements together are a very small part.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 9,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "About how long does sunlight take to reach the Earth?",
+    "options": [
+      "1.3 seconds",
+      "8 minutes 20 seconds",
+      "24 minutes",
+      "4.24 minutes"
+    ],
+    "answer": 1,
+    "explanation": "Light travels about 3 lakh km per second. The Sun is about 15 crore km away, so its light needs about 500 seconds, that is 8 minutes 20 seconds. Moonlight takes only about 1.3 seconds.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 10,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The outermost layer of the Sun, seen during a total solar eclipse, is the:",
+    "options": [
+      "Photosphere",
+      "Chromosphere",
+      "Corona",
+      "Core"
+    ],
+    "answer": 2,
+    "explanation": "The Sun's outer layers from inside out are photosphere, chromosphere and corona. The corona is very faint, so it is seen only when the Moon hides the bright disc during a total solar eclipse.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 11,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The bright visible surface of the Sun is called the:",
+    "options": [
+      "Corona",
+      "Chromosphere",
+      "Stratosphere",
+      "Photosphere"
+    ],
+    "answer": 3,
+    "explanation": "\"Photo\" means light. The photosphere is the bright surface of the Sun that we see, at about 5,500°C. The chromosphere and corona lie above it.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 12,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "One Astronomical Unit (AU) is the average distance between:",
+    "options": [
+      "Earth and Sun",
+      "Earth and Moon",
+      "Sun and Neptune",
+      "Earth and Mars"
+    ],
+    "answer": 0,
+    "explanation": "An Astronomical Unit (AU) is a \"ruler\" for distances inside the Solar System. 1 AU is the average Earth-Sun distance, about 15 crore km. For example, Jupiter is about 5.2 AU from the Sun.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 13,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "A light-year is a unit of:",
+    "options": [
+      "Time",
+      "Speed",
+      "Distance",
+      "Brightness"
+    ],
+    "answer": 2,
+    "explanation": "Though the name has \"year\", it measures distance. One light-year is the distance light covers in one year, about 9.46 lakh crore km.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 14,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Our Solar System belongs to which galaxy?",
+    "options": [
+      "Milky Way",
+      "Andromeda",
+      "Triangulum",
+      "Sombrero"
+    ],
+    "answer": 0,
+    "explanation": "A galaxy is a huge group of stars, gas and dust held together by gravity. Our Sun is in the Milky Way (Akash Ganga), which is spiral in shape. Andromeda is our large neighbouring galaxy.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 15,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which is the nearest star to the Earth after the Sun?",
+    "options": [
+      "Sirius",
+      "Vega",
+      "Proxima Centauri",
+      "Polaris"
+    ],
+    "answer": 2,
+    "explanation": "The Sun is the nearest star. The next nearest is Proxima Centauri, about 4.24 light-years away: its light takes over 4 years to reach us. Sirius is the brightest night star, not the nearest.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 16,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "How many constellations are officially recognised?",
+    "options": [
+      "12",
+      "88",
+      "27",
+      "108"
+    ],
+    "answer": 1,
+    "explanation": "A constellation is a pattern of stars in the sky, such as the Great Bear (Saptarishi). The International Astronomical Union (IAU) lists 88. Do not confuse this with the 12 zodiac signs.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 17,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Who provided evidence that the universe is expanding?",
+    "options": [
+      "Isaac Newton",
+      "Galileo",
+      "Copernicus",
+      "Edwin Hubble"
+    ],
+    "answer": 3,
+    "explanation": "In the 1920s Edwin Hubble found that far galaxies are moving away, and the farther they are, the faster they move. This shows the universe is expanding and supports the Big Bang theory.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 18,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Nebular Hypothesis was first given by:",
+    "options": [
+      "Charles Darwin",
+      "Alfred Wegener",
+      "Edwin Hubble",
+      "Immanuel Kant"
+    ],
+    "answer": 3,
+    "explanation": "A nebula is a huge cloud of gas and dust. The hypothesis says the Sun and planets formed from such a rotating cloud. Kant gave it in 1755 and Laplace developed it in 1796.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 19,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Solar System was formed about how many years ago?",
+    "options": [
+      "13.8 billion",
+      "4.6 billion",
+      "4.6 million",
+      "460 million"
+    ],
+    "answer": 1,
+    "explanation": "The Sun and planets formed about 4.6 billion (460 crore) years ago. Remember the contrast: the universe is older, about 13.8 billion years.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 20,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "How many planets are there in the Solar System?",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "There are 8 planets. Pluto was counted as the ninth until 2006, when the IAU called it a dwarf planet because it has not cleared other objects from its orbital path.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 21,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which group contains only terrestrial planets?",
+    "options": [
+      "Jupiter, Saturn, Uranus, Neptune",
+      "Mercury, Venus, Earth, Mars",
+      "Earth, Mars, Jupiter, Saturn",
+      "Venus, Earth, Uranus, Neptune"
+    ],
+    "answer": 1,
+    "explanation": "\"Terrestrial\" means Earth-like: small, rocky and dense. These are Mercury, Venus, Earth and Mars. The other four are giant planets made mostly of gases and ices.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 22,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The main asteroid belt lies between:",
+    "options": [
+      "Mars and Jupiter",
+      "Earth and Mars",
+      "Jupiter and Saturn",
+      "Venus and Earth"
+    ],
+    "answer": 0,
+    "explanation": "Asteroids are small rocky bodies going round the Sun. Most of them lie in a belt between Mars (the last inner planet) and Jupiter (the first outer planet).",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 23,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which planet has the highest density?",
+    "options": [
+      "Earth",
+      "Jupiter",
+      "Saturn",
+      "Mars"
+    ],
+    "answer": 0,
+    "explanation": "Density means how tightly matter is packed (mass in a given volume). Earth is the densest planet, about 5.5 times as dense as water. Jupiter is the heaviest, but not the densest.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 24,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Which planet has a density lower than that of water?",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Uranus",
+      "Neptune"
+    ],
+    "answer": 0,
+    "explanation": "Water has a density of 1 g/cm³ and Saturn's average is only about 0.69. So Saturn would float if there were an ocean big enough to hold it.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 25,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which two planets rotate from east to west?",
+    "options": [
+      "Mercury and Venus",
+      "Earth and Mars",
+      "Venus and Uranus",
+      "Saturn and Neptune"
+    ],
+    "answer": 2,
+    "explanation": "Most planets spin from west to east, the same way they go round the Sun. Venus and Uranus are the exceptions, so on Venus the Sun rises in the west.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  }
+]

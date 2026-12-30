@@ -1,0 +1,527 @@
+[
+  {
+    "id": 26,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which planets have no natural satellite?",
+    "options": [
+      "Mars and Venus",
+      "Mercury and Mars",
+      "Earth and Mercury",
+      "Mercury and Venus"
+    ],
+    "answer": 3,
+    "explanation": "A natural satellite (moon) is a body that goes round a planet. Mercury and Venus have none. Earth has one and Mars has two.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 27,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Phobos and Deimos are satellites of:",
+    "options": [
+      "Jupiter",
+      "Mars",
+      "Saturn",
+      "Neptune"
+    ],
+    "answer": 1,
+    "explanation": "Mars has two small, irregular-shaped moons, Phobos and Deimos. Both were discovered in 1877.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 28,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which is the largest satellite in the Solar System?",
+    "options": [
+      "Titan",
+      "Moon",
+      "Ganymede",
+      "Triton"
+    ],
+    "answer": 2,
+    "explanation": "Ganymede, a moon of Jupiter, is the largest moon and is even bigger than the planet Mercury. Titan (Saturn) is second.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 29,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Titan is the largest moon of which planet?",
+    "options": [
+      "Jupiter",
+      "Uranus",
+      "Mars",
+      "Saturn"
+    ],
+    "answer": 3,
+    "explanation": "Titan is Saturn's largest moon. It is special because it has a thick atmosphere, mainly of nitrogen.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 30,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Great Red Spot is found on:",
+    "options": [
+      "Mars",
+      "Saturn",
+      "Jupiter",
+      "Venus"
+    ],
+    "answer": 2,
+    "explanation": "The Great Red Spot is a giant storm on Jupiter, wider than the Earth, that has been observed for centuries.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 31,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which planet has the shortest day (fastest rotation)?",
+    "options": [
+      "Mercury",
+      "Jupiter",
+      "Earth",
+      "Neptune"
+    ],
+    "answer": 1,
+    "explanation": "A day is the time for one spin on the axis. Jupiter, though the biggest, spins fastest: one spin takes under 10 hours.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 32,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which planet takes the least time to go around the Sun?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Mercury"
+    ],
+    "answer": 3,
+    "explanation": "The nearer a planet is to the Sun, the shorter its path and the faster it moves. Mercury completes one round in about 88 days.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 33,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Uranus was discovered in 1781 by:",
+    "options": [
+      "William Herschel",
+      "Galileo",
+      "Clyde Tombaugh",
+      "Edmond Halley"
+    ],
+    "answer": 0,
+    "explanation": "William Herschel discovered Uranus in 1781. It was the first planet found with a telescope. Clyde Tombaugh found Pluto in 1930.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 34,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The blue-green colour of Uranus is mainly due to:",
+    "options": [
+      "Oxygen",
+      "Methane",
+      "Water",
+      "Iron oxide"
+    ],
+    "answer": 1,
+    "explanation": "Methane gas in the atmosphere of Uranus absorbs the red part of sunlight and reflects blue-green, so the planet looks blue-green.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 35,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which planet is farthest from the Sun?",
+    "options": [
+      "Uranus",
+      "Neptune",
+      "Pluto",
+      "Saturn"
+    ],
+    "answer": 1,
+    "explanation": "Neptune is the eighth and farthest planet. Pluto goes farther out, but it is a dwarf planet, so it is not counted.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 36,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Arrange in order of size, largest first:",
+    "options": [
+      "Jupiter, Saturn, Neptune, Uranus",
+      "Saturn, Jupiter, Uranus, Neptune",
+      "Jupiter, Saturn, Uranus, Neptune",
+      "Jupiter, Uranus, Saturn, Neptune"
+    ],
+    "answer": 2,
+    "explanation": "By diameter the order is Jupiter, Saturn, Uranus, Neptune, Earth, Venus, Mars, Mercury. Note the trap: Neptune is heavier than Uranus, but Uranus is slightly bigger in size.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 37,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Earth's axis is tilted from the vertical to its orbital plane by about:",
+    "options": [
+      "23½°",
+      "66½°",
+      "45°",
+      "90°"
+    ],
+    "answer": 0,
+    "explanation": "The axis is the imaginary line on which the Earth spins. It leans 23½° from the upright. The same axis makes 66½° with the orbital plane (the flat surface of the Earth's path). 23½ + 66½ = 90.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 38,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "The Earth is nearest to the Sun (perihelion) around:",
+    "options": [
+      "4 July",
+      "21 March",
+      "3 January",
+      "23 September"
+    ],
+    "answer": 2,
+    "explanation": "Perihelion (\"peri\" = near, \"helios\" = Sun) is around 3 January. So the Earth is nearest the Sun in our winter. This proves seasons are not caused by distance but by the tilt of the axis.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 39,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The point in the Moon's orbit nearest to the Earth is called:",
+    "options": [
+      "Perigee",
+      "Apogee",
+      "Perihelion",
+      "Aphelion"
+    ],
+    "answer": 0,
+    "explanation": "Remember: \"gee\" refers to the Earth and \"helion\" to the Sun. Perigee is the Moon's nearest point to the Earth and apogee the farthest.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 40,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Moon's gravity is about what fraction of the Earth's?",
+    "options": [
+      "One-sixth",
+      "One-fourth",
+      "One-half",
+      "One-tenth"
+    ],
+    "answer": 0,
+    "explanation": "The Moon is much smaller than the Earth, so its pull is weaker, about one-sixth. A person weighing 60 kg on Earth would feel like about 10 kg there, though the amount of matter in the body stays the same.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 41,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Why do we see only one side of the Moon?",
+    "options": [
+      "Its rotation and revolution periods are equal",
+      "It does not rotate",
+      "It does not revolve",
+      "The other side does not exist"
+    ],
+    "answer": 0,
+    "explanation": "The Moon spins once in the same time (about 27.3 days) that it goes once round the Earth. So the same face always stays towards us. This is called synchronous rotation.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 42,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The scientific study of the Moon is called:",
+    "options": [
+      "Seismology",
+      "Cosmology",
+      "Selenology",
+      "Pedology"
+    ],
+    "answer": 2,
+    "explanation": "Selene is the Greek word for the Moon, so its study is Selenology. Seismology studies earthquakes, pedology studies soil and cosmology studies the universe.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 43,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "In which year was Pluto reclassified as a dwarf planet?",
+    "options": [
+      "2006",
+      "1996",
+      "2000",
+      "2012"
+    ],
+    "answer": 0,
+    "explanation": "On 24 August 2006 the IAU, meeting at Prague, set three tests for a planet. Pluto failed the third (clearing its orbital path), so it became a dwarf planet.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 44,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Which of these is a dwarf planet found in the asteroid belt?",
+    "options": [
+      "Eris",
+      "Haumea",
+      "Makemake",
+      "Ceres"
+    ],
+    "answer": 3,
+    "explanation": "The five recognised dwarf planets are Ceres, Pluto, Eris, Haumea and Makemake. Only Ceres lies in the asteroid belt; the others are beyond Neptune.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 45,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The tail of a comet always points:",
+    "options": [
+      "Towards the Sun",
+      "Away from the Sun",
+      "Towards the Earth",
+      "Towards the Moon"
+    ],
+    "answer": 1,
+    "explanation": "A comet is a ball of ice and dust. Near the Sun it releases gas and dust, and radiation and solar wind (particles flowing out from the Sun) push them away. So the tail points away from the Sun.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 46,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Halley's Comet returns about every:",
+    "options": [
+      "12 years",
+      "76 years",
+      "100 years",
+      "50 years"
+    ],
+    "answer": 1,
+    "explanation": "Halley's Comet appears about every 76 years. It was last seen in 1986 and is expected again around 2061.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 47,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "A piece of rock from space that reaches the Earth's surface is called a:",
+    "options": [
+      "Meteor",
+      "Comet",
+      "Meteorite",
+      "Asteroid belt"
+    ],
+    "answer": 2,
+    "explanation": "Learn the three words: a meteoroid is the small rock in space, a meteor is the streak of light when it burns in the air (\"shooting star\"), and a meteorite is the piece that reaches the ground.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 48,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Chandrayaan-3 landed on the Moon on:",
+    "options": [
+      "2 September 2023",
+      "24 September 2014",
+      "6 January 2024",
+      "23 August 2023"
+    ],
+    "answer": 3,
+    "explanation": "Chandrayaan-3's Vikram lander touched down near the Moon's south polar region on 23 August 2023. The date is now National Space Day.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 49,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "India's Aditya-L1 mission studies:",
+    "options": [
+      "The Sun",
+      "The Moon",
+      "Mars",
+      "Venus"
+    ],
+    "answer": 0,
+    "explanation": "\"Aditya\" means the Sun. Aditya-L1 is India's first space observatory to study it. It is placed around the L1 point, about 15 lakh km from Earth, from where the Sun can be watched without eclipses.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 50,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements:\n1. Mercury is the smallest planet.\n2. Jupiter is the largest planet.\n3. Mercury is the hottest planet.\nWhich of the statements is/are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 0,
+    "explanation": "Statement 1 is true and statement 2 is true. Statement 3 is false: the hottest planet is Venus, not Mercury, because Venus's thick atmosphere traps heat.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  }
+]

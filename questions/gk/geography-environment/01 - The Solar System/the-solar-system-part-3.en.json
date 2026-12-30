@@ -1,0 +1,527 @@
+[
+  {
+    "id": 51,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Who first used the word \"Geography\"?",
+    "options": [
+      "Eratosthenes",
+      "Ptolemy",
+      "Aristotle",
+      "Herodotus"
+    ],
+    "answer": 0,
+    "explanation": "Eratosthenes, a Greek scholar, first used the word \"Geography\" (Geo = Earth, graphos = description) and also estimated the Earth's circumference. He is called the Father of Geography.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 52,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Who was the first to reach the South Pole, in 1911?",
+    "options": [
+      "James Cook",
+      "Ferdinand Magellan",
+      "Roald Amundsen",
+      "Christopher Columbus"
+    ],
+    "answer": 2,
+    "explanation": "Roald Amundsen reached the South Pole in 1911. James Cook sailed round Antarctica much earlier (1772–75) but did not reach the Pole.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 53,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Who is regarded as the first cartographer (map maker)?",
+    "options": [
+      "Herodotus",
+      "Anaximander",
+      "Hipparchus",
+      "Aristotle"
+    ],
+    "answer": 1,
+    "explanation": "A cartographer is a map maker (cartography = the art of making maps). Anaximander, a Greek, is regarded as the first to draw a map of the known world.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 54,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "\"Kitab-al-Hind\" was written by:",
+    "options": [
+      "Al-Khwarizmi",
+      "Al-Biruni",
+      "Al-Balkhi",
+      "Marco Polo"
+    ],
+    "answer": 1,
+    "explanation": "Al-Biruni came to India with Mahmud of Ghazni and wrote Kitab-al-Hind (about 1030), describing Indian society, religion, science and geography.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 55,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Vasco da Gama reached Calicut in:",
+    "options": [
+      "1492",
+      "1498",
+      "1520",
+      "1510"
+    ],
+    "answer": 1,
+    "explanation": "Vasco da Gama of Portugal reached Calicut in May 1498 by sailing round the Cape of Good Hope (the southern tip region of Africa). This opened the direct sea route from Europe to India.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 56,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The first voyage round the world (1519–1522) was led by:",
+    "options": [
+      "Vasco da Gama",
+      "Ferdinand Magellan",
+      "Christopher Columbus",
+      "Abel Tasman"
+    ],
+    "answer": 1,
+    "explanation": "Magellan led the expedition but died on the way in 1521; his crew completed the voyage in 1522.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 57,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The continent of America is named after:",
+    "options": [
+      "Christopher Columbus",
+      "Vasco da Gama",
+      "James Cook",
+      "Amerigo Vespucci"
+    ],
+    "answer": 3,
+    "explanation": "Columbus reached America in 1492, but the land was named after the Italian explorer Amerigo Vespucci.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 58,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "About how much time passes from one New Moon to the next?",
+    "options": [
+      "24 days",
+      "27.3 days",
+      "29.5 days",
+      "31 days"
+    ],
+    "answer": 2,
+    "explanation": "The synodic month (New Moon to New Moon) is about 29.5 days. The sidereal month, one round of the Earth measured against the stars, is about 27.3 days.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 59,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "The mean density of the Earth is about:",
+    "options": [
+      "2.7 g/cm³",
+      "5.5 g/cm³",
+      "8.9 g/cm³",
+      "13.6 g/cm³"
+    ],
+    "answer": 1,
+    "explanation": "The Earth's mean density is 5,514 kg/m³, about 5.5 g/cm³. It is the densest planet of the Solar System.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 60,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Steady State Theory was proposed by:",
+    "options": [
+      "Gold and Bondi",
+      "Georges Lemaître",
+      "Alan Guth",
+      "Allan Sandage"
+    ],
+    "answer": 0,
+    "explanation": "The Steady State Theory (Gold, Bondi and Hoyle) says the universe always looked much the same, with new matter forming as it expands. Evidence now favours the Big Bang theory.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 61,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Large Hadron Collider is located near:",
+    "options": [
+      "London",
+      "Geneva",
+      "Washington",
+      "Paris"
+    ],
+    "answer": 1,
+    "explanation": "The Large Hadron Collider is a huge ring-shaped machine near Geneva, on the Swiss-French border, run by CERN. It crashes particles at very high speed to study matter.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 62,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The word \"boson\" honours which Indian scientist?",
+    "options": [
+      "J. C. Bose",
+      "C. V. Raman",
+      "Meghnad Saha",
+      "S. N. Bose"
+    ],
+    "answer": 3,
+    "explanation": "Bosons are a family of particles named after Satyendra Nath Bose, whose 1924 work with Einstein gave Bose-Einstein statistics.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 63,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "A quasar is:",
+    "options": [
+      "A dead star",
+      "A very bright active galactic nucleus",
+      "A small planet",
+      "A kind of comet"
+    ],
+    "answer": 1,
+    "explanation": "A quasar is the extremely bright centre of a distant galaxy, powered by gas falling into a giant black hole (an object whose gravity does not let even light escape).",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 64,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The farthest object visible to the naked eye is:",
+    "options": [
+      "Proxima Centauri",
+      "Pole Star",
+      "Neptune",
+      "Andromeda galaxy"
+    ],
+    "answer": 3,
+    "explanation": "The Andromeda galaxy, about 25 lakh light-years away, can be seen without a telescope on a dark night. It is far beyond any single star we see.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 65,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The brightest star in the night sky is:",
+    "options": [
+      "Pole Star",
+      "Sirius",
+      "Vega",
+      "Betelgeuse"
+    ],
+    "answer": 1,
+    "explanation": "Sirius (the Dog Star) is the brightest star of the night sky. A common mistake is to choose the Pole Star, which is useful for finding north but is not the brightest.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 66,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Who proposed the heliocentric model in 1543?",
+    "options": [
+      "Ptolemy",
+      "Galileo",
+      "Copernicus",
+      "Kepler"
+    ],
+    "answer": 2,
+    "explanation": "Heliocentric means Sun-centred (helios = Sun). Copernicus proposed it in 1543. The older geocentric (Earth-centred) model was supported by Ptolemy.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 67,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Sunspot numbers follow a cycle of about:",
+    "options": [
+      "7 years",
+      "22 months",
+      "76 years",
+      "11 years"
+    ],
+    "answer": 3,
+    "explanation": "Sunspots are cooler, darker patches on the Sun. Their number rises and falls in a cycle of about 11 years.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 68,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Aurora seen near the South Pole is called:",
+    "options": [
+      "Aurora Australis",
+      "Aurora Borealis",
+      "Corona",
+      "Solar flare"
+    ],
+    "answer": 0,
+    "explanation": "An aurora is a coloured light in the sky near the poles, made when charged particles from the Sun hit gases in the upper air. In the south it is Aurora Australis, in the north Aurora Borealis.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 69,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Aditya-L1 was launched by which rocket?",
+    "options": [
+      "PSLV-C11",
+      "LVM3-M4",
+      "PSLV-C25",
+      "PSLV-C57"
+    ],
+    "answer": 3,
+    "explanation": "Aditya-L1 was launched on 2 September 2023 by PSLV-C57 from Sriharikota. PSLV (Polar Satellite Launch Vehicle) is ISRO's trusted rocket.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 70,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "match",
+    "question": "Match the satellite with its planet:\nA. Phobos   B. Ganymede   C. Titan   D. Triton\n1. Saturn   2. Mars   3. Neptune   4. Jupiter",
+    "options": [
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-4, C-1, D-2"
+    ],
+    "answer": 1,
+    "explanation": "Phobos is a moon of Mars, Ganymede of Jupiter, Titan of Saturn and Triton of Neptune. Triton is unusual because it goes round Neptune in the backward direction.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 71,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "assertion-reason",
+    "question": "Assertion (A): Venus is called the Veiled Planet.\nReason (R): Its surface is hidden by thick clouds.",
+    "options": [
+      "Both A and R are true, and R correctly explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Both are true: thick clouds completely hide the surface of Venus, and that is why it is called the Veiled Planet (\"veil\" = a covering cloth).",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 72,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Four total lunar eclipses in a row are called:",
+    "options": [
+      "Blue Moon",
+      "Blood Moon",
+      "Lunar Tetrad",
+      "Super Moon"
+    ],
+    "answer": 2,
+    "explanation": "A tetrad means a set of four. Four total lunar eclipses one after another, with no partial eclipse between them, are called a lunar tetrad. A Blue Moon is a second full moon in one calendar month.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 73,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "difficult",
+    "type": "statement",
+    "question": "Consider the following statements about the Earth:\n1. Its equatorial diameter is greater than its polar diameter.\n2. About 71% of its surface is covered by water.\n3. It is flattened at the Equator.\nWhich of the statements are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 0,
+    "explanation": "The equatorial diameter (12,756 km) is greater than the polar (12,713.6 km), and water covers about 71%. The Earth is flattened at the Poles, not at the Equator, where it bulges.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 74,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The true shape of the Earth is:",
+    "options": [
+      "Perfect sphere",
+      "Flat disc",
+      "Oblate spheroid",
+      "Cylinder"
+    ],
+    "answer": 2,
+    "explanation": "The spinning Earth bulges at the Equator and is slightly flat at the poles. This shape is called an oblate spheroid, or geoid for the Earth's actual uneven shape.",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  },
+  {
+    "id": 75,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "The Solar System",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Which is the most abundant element in the whole Earth?",
+    "options": [
+      "Oxygen",
+      "Silicon",
+      "Iron",
+      "Aluminium"
+    ],
+    "answer": 2,
+    "explanation": "Taking the whole Earth, iron is the most abundant because the core is mostly iron. In the crust (outer shell) alone, oxygen comes first. Read the question carefully: \"whole Earth\" or \"crust\".",
+    "tags": [
+      "Geography",
+      "The Solar System"
+    ]
+  }
+]

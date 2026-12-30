@@ -1346,6 +1346,8 @@
 /material-subject-predicate-complete-simple
 /material-system-of-government-in-india-notes-english
 /material-system-of-government-in-india-notes-punjabi
+/material-the-solar-system-notes-english
+/material-the-solar-system-notes-punjabi
 /material-types-of-banks-in-india-notes-english
 /material-types-of-banks-in-india-notes-punjabi
 /material-types-of-sentences

@@ -23,21 +23,21 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 1,
-      "count": 74,
-      "newest": "2026-12-29",
-      "totalSize": 145665909,
-      "chapters": 67,
+      "count": 76,
+      "newest": "2026-12-31",
+      "totalSize": 153593933,
+      "chapters": 69,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 74,
-          "chapters": 67,
-          "pages": 479,
-          "totalSize": 145665909,
-          "newest": "2026-12-29",
+          "files": 76,
+          "chapters": 69,
+          "pages": 505,
+          "totalSize": 153593933,
+          "newest": "2026-12-31",
           "categories": 10,
           "regions": 2
         },
@@ -47,11 +47,11 @@
             "name": "India GK",
             "description": "The national paper: history, polity, geography, science and the economy of India.",
             "stats": {
-              "files": 44,
-              "chapters": 37,
-              "pages": 337,
-              "totalSize": 92658559,
-              "newest": "2026-12-26",
+              "files": 46,
+              "chapters": 39,
+              "pages": 363,
+              "totalSize": 100586583,
+              "newest": "2026-12-31",
               "categories": 5
             },
             "categories": [
@@ -733,11 +733,11 @@
                   "geography"
                 ],
                 "stats": {
-                  "files": 0,
-                  "chapters": 0,
-                  "pages": 0,
-                  "totalSize": 0,
-                  "newest": ""
+                  "files": 2,
+                  "chapters": 2,
+                  "pages": 26,
+                  "totalSize": 7928024,
+                  "newest": "2026-12-31"
                 },
                 "languages": [
                   {
@@ -745,16 +745,40 @@
                     "name": "Punjabi",
                     "native": "ਪੰਜਾਬੀ",
                     "flag": "🇵🇺",
-                    "count": 0,
-                    "chapters": []
+                    "count": 1,
+                    "chapters": [
+                      {
+                        "id": "01 - ਸੂਰਜੀ ਮੰਡਲ",
+                        "name": "ਅਧਿਆਇ 1: ਸੂਰਜੀ ਮੰਡਲ",
+                        "parts": [
+                          {
+                            "file": "material-the-solar-system-notes-punjabi.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 13
+                      }
+                    ]
                   },
                   {
                     "id": "en",
                     "name": "English",
                     "native": "English",
                     "flag": "🇬🇧",
-                    "count": 0,
-                    "chapters": []
+                    "count": 1,
+                    "chapters": [
+                      {
+                        "id": "01 - The Solar System",
+                        "name": "Chapter 1: The Solar System",
+                        "parts": [
+                          {
+                            "file": "material-the-solar-system-notes-english.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 13
+                      }
+                    ]
                   }
                 ],
                 "subCategories": [],
@@ -1519,8 +1543,8 @@
         ]
       },
       "counts": {
-        "en": 37,
-        "pa": 37
+        "en": 38,
+        "pa": 38
       },
       "pages": {
         "en": "study-gk.html",
@@ -2931,38 +2955,62 @@
       "color": "#10b981",
       "description": "Rivers, soils, climate, agriculture and the maps that get asked.",
       "order": 10,
-      "count": 0,
-      "newest": "",
-      "totalSize": 0,
+      "count": 2,
+      "newest": "2026-12-31",
+      "totalSize": 7928024,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 0,
-          "chapters": []
+          "count": 1,
+          "chapters": [
+            {
+              "id": "01 - ਸੂਰਜੀ ਮੰਡਲ",
+              "name": "ਅਧਿਆਇ 1: ਸੂਰਜੀ ਮੰਡਲ",
+              "parts": [
+                {
+                  "file": "material-the-solar-system-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
+            }
+          ]
         },
         {
           "id": "en",
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 0,
-          "chapters": []
+          "count": 1,
+          "chapters": [
+            {
+              "id": "01 - The Solar System",
+              "name": "Chapter 1: The Solar System",
+              "parts": [
+                {
+                  "file": "material-the-solar-system-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
+            }
+          ]
         }
       ],
-      "chapters": 0,
+      "chapters": 2,
       "hidden": true,
       "counts": {
-        "en": 0,
-        "pa": 0
+        "en": 1,
+        "pa": 1
       },
       "pages": {
-        "en": "study-gk.html",
-        "pa": "pa/study-gk.html"
+        "en": "study-geography.html",
+        "pa": "pa/study-geography.html"
       },
-      "page": "study-gk.html"
+      "page": "study-geography.html"
     },
     {
       "id": "economy",
@@ -3739,6 +3787,6 @@
       "page": "study-gk.html"
     }
   ],
-  "total": 145,
+  "total": 147,
   "generatedBy": "scripts/study_material.py"
 }

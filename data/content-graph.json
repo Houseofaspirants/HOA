@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1140,
-  "edges": 8654,
+  "nodes": 1146,
+  "edges": 8680,
   "silos": 35,
   "clusters": 304,
   "pillars": 0
@@ -7624,6 +7624,54 @@
    "hub": "study.html"
   },
   {
+   "id": "material-the-solar-system-notes-english",
+   "url": "/material-the-solar-system-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-the-solar-system-notes-english.html",
+   "url": "/material-the-solar-system-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 1: The Solar System (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study.html"
+  },
+  {
+   "id": "material-the-solar-system-notes-punjabi",
+   "url": "/material-the-solar-system-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-the-solar-system-notes-punjabi.html",
+   "url": "/material-the-solar-system-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 1: ਸੂਰਜੀ ਮੰਡਲ",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study.html"
+  },
+  {
    "id": "material-types-of-banks-in-india-notes-english",
    "url": "/material-types-of-banks-in-india-notes-english",
    "type": "document",
@@ -11872,6 +11920,18 @@
    "hub": ""
   },
   {
+   "id": "pa/study-geography.html",
+   "url": "/pa/study-geography.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "pa/study-history-of-punjab.html",
    "url": "/pa/study-history-of-punjab.html",
    "type": "page",
@@ -15744,6 +15804,18 @@
   {
    "id": "study-geography-of-punjab.html",
    "url": "/study-geography-of-punjab.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "study-geography.html",
+   "url": "/study-geography.html",
    "type": "page",
    "template": "",
    "title": "",
@@ -43861,13 +43933,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-english-grammar-adverbs-notes.html",
+   "to": "material-the-solar-system-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "material-the-solar-system-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -43951,13 +44023,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-english-grammar-adverbs-notes.html",
+   "to": "material-the-solar-system-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "to": "material-the-solar-system-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -48092,6 +48164,162 @@
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
    "to": "material-union-executive-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "material-the-solar-system-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "quiz-gk-banking-system-in-india-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "study-geography.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "study.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "material-the-solar-system-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "material-english-grammar-adverbs-notes.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "material-the-solar-system-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "pa/study-geography.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "study.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "material-the-solar-system-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "material-english-grammar-adverbs-notes.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "material-fairs-festivals-and-folk-dances-of-punjab-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
