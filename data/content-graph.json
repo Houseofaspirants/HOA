@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1131,
-  "edges": 8550,
+  "nodes": 1140,
+  "edges": 8654,
   "silos": 35,
   "clusters": 304,
   "pillars": 0
@@ -11572,6 +11572,30 @@
    "hub": "recruitment.html"
   },
   {
+   "id": "pa/recruit-dsssb-advt-07-2026",
+   "url": "/pa/recruit-dsssb-advt-07-2026",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-dsssb-advt-07-2026.html",
+   "url": "/pa/recruit-dsssb-advt-07-2026.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "DSSSB 07/2026: 1,994 ਪੋਸਟਾਂ, 1,355 ਨਰਸਿੰਗ ਅਫ਼ਸਰ",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
    "id": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27",
    "url": "/pa/recruit-gndu-clerk-security-guard-faculty-2026-27",
    "type": "page",
@@ -11685,6 +11709,30 @@
    "type": "recruitment",
    "template": "recruitment-notification",
    "title": "PSTCL ਗ੍ਰੈਜੂਏਟ ਅਤੇ ਟੈਕਨੀਸ਼ੀਅਨ ਅਪ੍ਰੈਂਟਿਸ 2026-27",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "pa/recruit-rrb-group-d-cen-10-2026",
+   "url": "/pa/recruit-rrb-group-d-cen-10-2026",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "url": "/pa/recruit-rrb-group-d-cen-10-2026.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "RRB ਗਰੁੱਪ D ਭਰਤੀ 2027: 35,600 ਪੋਸਟਾਂ, ਫਾਰਮ ਦੀਆਂ ਤਾਰੀਖਾਂ",
    "lang": "pa",
    "subjects": [],
    "exams": [],
@@ -15322,6 +15370,30 @@
    "hub": "recruitment.html"
   },
   {
+   "id": "recruit-dsssb-advt-07-2026",
+   "url": "/recruit-dsssb-advt-07-2026",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-dsssb-advt-07-2026.html",
+   "url": "/recruit-dsssb-advt-07-2026.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "DSSSB 07/2026: 1,994 Posts, 1,355 Nursing Officer Seats",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
    "id": "recruit-gndu-clerk-security-guard-faculty-2026-27",
    "url": "/recruit-gndu-clerk-security-guard-faculty-2026-27",
    "type": "document",
@@ -15442,6 +15514,30 @@
    "hub": "recruitment.html"
   },
   {
+   "id": "recruit-rrb-group-d-cen-10-2026",
+   "url": "/recruit-rrb-group-d-cen-10-2026",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "recruit-rrb-group-d-cen-10-2026.html",
+   "url": "/recruit-rrb-group-d-cen-10-2026.html",
+   "type": "recruitment",
+   "template": "recruitment-notification",
+   "title": "RRB Group D 2027 (CEN 10/2026): 35,600 Posts, Form Dates",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
    "id": "recruit-sainik-school-kapurthala-2026-27",
    "url": "/recruit-sainik-school-kapurthala-2026-27",
    "type": "document",
@@ -15531,6 +15627,18 @@
    "type": "page",
    "template": "",
    "title": "Central Government Jobs 2026-27: Open Recruitments",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "recruitment.html"
+  },
+  {
+   "id": "recruitment/other-states/index.html",
+   "url": "/recruitment/other-states/index.html",
+   "type": "page",
+   "template": "",
+   "title": "Other States Government Jobs 2026-27: Open Recruitments",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -62869,7 +62977,7 @@
   },
   {
    "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -62881,7 +62989,7 @@
   },
   {
    "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -62918,6 +63026,12 @@
   {
    "from": "pa/recruit-crpf-paramedical-staff-2027.html",
    "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -62983,7 +63097,7 @@
   },
   {
    "from": "pa/recruit-crpf-paramedical-staff-2027.html",
-   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -62995,7 +63109,7 @@
   },
   {
    "from": "pa/recruit-crpf-paramedical-staff-2027.html",
-   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63103,7 +63217,7 @@
   },
   {
    "from": "pa/recruit-cupb-non-teaching-2026-27.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63115,12 +63229,126 @@
   },
   {
    "from": "pa/recruit-cupb-non-teaching-2026-27.html",
-   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-cupb-non-teaching-2026-27.html",
+   "to": "study.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "pa/recruit-dsssb-advt-07-2026",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "subject-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
+   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-dsssb-advt-07-2026.html",
    "to": "study.html",
    "rel": "section-study-material",
    "weight": 1
@@ -63158,6 +63386,12 @@
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "to": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -63229,7 +63463,7 @@
   },
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63241,7 +63475,7 @@
   },
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63337,13 +63571,13 @@
   },
   {
    "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
-   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63392,6 +63626,12 @@
   {
    "from": "pa/recruit-pspcl-clerk-2026.html",
    "to": "pa/recruit-pspcl-clerk-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-pspcl-clerk-2026.html",
+   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -63463,7 +63703,7 @@
   },
   {
    "from": "pa/recruit-pspcl-clerk-2026.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63475,7 +63715,7 @@
   },
   {
    "from": "pa/recruit-pspcl-clerk-2026.html",
-   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63577,7 +63817,7 @@
   },
   {
    "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63589,7 +63829,7 @@
   },
   {
    "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63685,7 +63925,7 @@
   },
   {
    "from": "pa/recruit-pstcl-apprentice-2026-27.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63697,12 +63937,126 @@
   },
   {
    "from": "pa/recruit-pstcl-apprentice-2026-27.html",
-   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "to": "study.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "subject-current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "subject-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "to": "study.html",
    "rel": "section-study-material",
    "weight": 1
@@ -63734,6 +64088,12 @@
   {
    "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
    "to": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -63799,7 +64159,7 @@
   },
   {
    "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63811,7 +64171,7 @@
   },
   {
    "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63919,7 +64279,7 @@
   },
   {
    "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -63931,7 +64291,7 @@
   },
   {
    "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -64033,19 +64393,19 @@
   },
   {
    "from": "pa/recruit-sebi-grade-a-officer-2026.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
-   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-sebi-grade-a-officer-2026.html",
    "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "pa/recruit-sebi-grade-a-officer-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -65689,13 +66049,19 @@
   },
   {
    "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -65732,6 +66098,12 @@
   {
    "from": "recruit-crpf-paramedical-staff-2027.html",
    "to": "recruit-crpf-paramedical-staff-2027",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-crpf-paramedical-staff-2027.html",
+   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -65791,7 +66163,7 @@
   },
   {
    "from": "recruit-crpf-paramedical-staff-2027.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -65803,7 +66175,7 @@
   },
   {
    "from": "recruit-crpf-paramedical-staff-2027.html",
-   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -65905,18 +66277,132 @@
   },
   {
    "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-cupb-non-teaching-2026-27.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-cupb-non-teaching-2026-27.html",
-   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-cupb-non-teaching-2026-27.html",
+   "to": "study.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "recruit-dsssb-advt-07-2026",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "subject-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
+   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-dsssb-advt-07-2026.html",
    "to": "study.html",
    "rel": "section-study-material",
    "weight": 1
@@ -66019,13 +66505,19 @@
   },
   {
    "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -66121,7 +66613,13 @@
   },
   {
    "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -66235,13 +66733,19 @@
   },
   {
    "from": "recruit-pspcl-clerk-2026.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-clerk-2026.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-pspcl-clerk-2026.html",
-   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -66337,13 +66841,19 @@
   },
   {
    "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -66427,18 +66937,132 @@
   },
   {
    "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-pstcl-apprentice-2026-27.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-pstcl-apprentice-2026-27.html",
-   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-pstcl-apprentice-2026-27.html",
+   "to": "study.html",
+   "rel": "section-study-material",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "subject-current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "subject-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruit-crpf-paramedical-staff-2027.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruit-cupb-non-teaching-2026-27.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
+   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-rrb-group-d-cen-10-2026.html",
    "to": "study.html",
    "rel": "section-study-material",
    "weight": 1
@@ -66529,13 +67153,19 @@
   },
   {
    "from": "recruit-sainik-school-kapurthala-2026-27.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sainik-school-kapurthala-2026-27.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -66637,13 +67267,19 @@
   },
   {
    "from": "recruit-sbs-nagar-court-stenographer-2026.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -66733,13 +67369,19 @@
   },
   {
    "from": "recruit-sebi-grade-a-officer-2026.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-sebi-grade-a-officer-2026.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "rel": "related-recruitment",
+   "weight": 1
+  },
+  {
+   "from": "recruit-sebi-grade-a-officer-2026.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -66865,6 +67507,12 @@
   },
   {
    "from": "recruitment.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
    "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -66890,6 +67538,12 @@
   {
    "from": "recruitment.html",
    "to": "pa/recruit-pstcl-apprentice-2026-27.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -66931,6 +67585,12 @@
   },
   {
    "from": "recruitment.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
    "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -66961,6 +67621,12 @@
   },
   {
    "from": "recruitment.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
    "to": "recruit-sainik-school-kapurthala-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -66980,6 +67646,12 @@
   {
    "from": "recruitment.html",
    "to": "recruitment/central/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment.html",
+   "to": "recruitment/other-states/index.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -67021,6 +67693,12 @@
   },
   {
    "from": "recruitment/central/index.html",
+   "to": "pa/recruit-rrb-group-d-cen-10-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
    "to": "pa/recruit-sainik-school-kapurthala-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -67057,6 +67735,12 @@
   },
   {
    "from": "recruitment/central/index.html",
+   "to": "recruit-rrb-group-d-cen-10-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
    "to": "recruit-sainik-school-kapurthala-2026-27.html",
    "rel": "contextual",
    "weight": 1
@@ -67075,6 +67759,48 @@
   },
   {
    "from": "recruitment/central/index.html",
+   "to": "recruitment/other-states/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/central/index.html",
+   "to": "recruitment/punjab/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/other-states/index.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/other-states/index.html",
+   "to": "pa/recruit-dsssb-advt-07-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/other-states/index.html",
+   "to": "recruit-dsssb-advt-07-2026.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/other-states/index.html",
+   "to": "recruitment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/other-states/index.html",
+   "to": "recruitment/central/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/other-states/index.html",
    "to": "recruitment/punjab/index.html",
    "rel": "contextual",
    "weight": 1
@@ -67160,6 +67886,12 @@
   {
    "from": "recruitment/punjab/index.html",
    "to": "recruitment/central/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "recruitment/punjab/index.html",
+   "to": "recruitment/other-states/index.html",
    "rel": "contextual",
    "weight": 1
   },

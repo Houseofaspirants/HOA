@@ -24,7 +24,7 @@
       "url": "https://houseofaspirants.in/recruitment",
       "title": "Govt Recruitment 2026-27: Punjab & Central Jobs",
       "description": "Open Punjab and central government recruitments, each explained from its official notification: vacancies, fee, age checker, last date and the PDF.",
-      "count": 22
+      "count": 26
     },
     {
       "collection": "blogs",
@@ -721,6 +721,12 @@
       "url": "https://houseofaspirants.in/recruitment/punjab",
       "title": "Punjab Government Jobs 2026-27: Open Recruitments",
       "description": "Punjab government jobs and apprenticeships: PSPCL, PSTCL, district courts and state boards, each with vacancies, fee, age and dates from the official notice."
+    },
+    {
+      "file": "recruitment/other-states/index.html",
+      "url": "https://houseofaspirants.in/recruitment/other-states",
+      "title": "Other States Government Jobs 2026-27: Open Recruitments",
+      "description": "Government jobs in Haryana, Himachal, Chandigarh and other states that Punjab candidates can apply for, with vacancies, fee, age and dates from each notice."
     },
     {
       "file": "study-gk.html",
@@ -13099,6 +13105,32 @@
     },
     {
       "collection": "recruitment",
+      "file": "pa/recruit-dsssb-advt-07-2026.html",
+      "url": "https://houseofaspirants.in/pa/recruit-dsssb-advt-07-2026",
+      "title": "DSSSB 07/2026: 1,994 ਪੋਸਟਾਂ, 1,355 ਨਰਸਿੰਗ ਅਫ਼ਸਰ",
+      "description": "DSSSB ਇਸ਼ਤਿਹਾਰ 07/2026: 25 ਪੋਸਟ ਕੋਡਾਂ ਵਿੱਚ 1,994 ਪੋਸਟਾਂ, 1,355 ਨਰਸਿੰਗ ਅਫ਼ਸਰ ਦੀਆਂ। ਯੋਗਤਾ, ਉਮਰ, 100 ਰੁਪਏ ਫੀਸ, ਪੇਪਰ ਪੈਟਰਨ ਅਤੇ ਪੰਜਾਬ ਦੇ ਉਮੀਦਵਾਰਾਂ ਲਈ ਨਿਯਮ।",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 6,
+      "lang": "pa",
+      "featured": false,
+      "path": "content/recruitment/dsssb-advt-07-2026.pa.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Nursing Officer, Statistical Assistant, Librarian, Nursery Teacher and 21 other posts",
+      "official_url": "https://dsssb.delhi.gov.in/dsssb-vacancies",
+      "pdf": "assets/pdfs/recruitment/dsssb-advt-07-2026-notification.pdf",
+      "alt": {
+        "lang": "en",
+        "file": "recruit-dsssb-advt-07-2026.html",
+        "url": "https://houseofaspirants.in/recruit-dsssb-advt-07-2026"
+      }
+    },
+    {
+      "collection": "recruitment",
       "file": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
       "url": "https://houseofaspirants.in/pa/recruit-gndu-clerk-security-guard-faculty-2026-27",
       "title": "GNDU ਭਰਤੀ 2026-27: ਕਲਰਕ, ਗਾਰਡ ਸਮੇਤ 66 ਅਸਾਮੀਆਂ",
@@ -13224,6 +13256,32 @@
         "lang": "en",
         "file": "recruit-pstcl-apprentice-2026-27.html",
         "url": "https://houseofaspirants.in/recruit-pstcl-apprentice-2026-27"
+      }
+    },
+    {
+      "collection": "recruitment",
+      "file": "pa/recruit-rrb-group-d-cen-10-2026.html",
+      "url": "https://houseofaspirants.in/pa/recruit-rrb-group-d-cen-10-2026",
+      "title": "RRB ਗਰੁੱਪ D ਭਰਤੀ 2027: 35,600 ਪੋਸਟਾਂ, ਫਾਰਮ ਦੀਆਂ ਤਾਰੀਖਾਂ",
+      "description": "RRB ਗਰੁੱਪ D 2027 (CEN 10/2026) ਦਾ ਸੰਕੇਤਕ ਨੋਟਿਸ: ਲਗਭਗ 35,600 ਲੈਵਲ 1 ਪੋਸਟਾਂ, ਫਾਰਮ 5 ਜਨਵਰੀ ਤੋਂ 3 ਫਰਵਰੀ 2027 ਤੱਕ, ਅਤੇ ਆਧਾਰ ਵਿੱਚ ਹੁਣੇ ਕੀ ਠੀਕ ਕਰਵਾਉਣਾ ਹੈ।",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 4,
+      "lang": "pa",
+      "featured": false,
+      "path": "content/recruitment/rrb-group-d-cen-10-2026.pa.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Various posts in Level 1 (Group D)",
+      "official_url": "https://rrb.indianrailways.gov.in/",
+      "pdf": "assets/pdfs/recruitment/rrb-group-d-cen-10-2026-notification.pdf",
+      "alt": {
+        "lang": "en",
+        "file": "recruit-rrb-group-d-cen-10-2026.html",
+        "url": "https://houseofaspirants.in/recruit-rrb-group-d-cen-10-2026"
       }
     },
     {
@@ -13402,6 +13460,32 @@
     },
     {
       "collection": "recruitment",
+      "file": "recruit-dsssb-advt-07-2026.html",
+      "url": "https://houseofaspirants.in/recruit-dsssb-advt-07-2026",
+      "title": "DSSSB 07/2026: 1,994 Posts, 1,355 Nursing Officer Seats",
+      "description": "DSSSB Advt 07/2026: 1,994 posts in 25 post codes, 1,355 of them Nursing Officer. Qualification, age, Rs 100 fee, exam pattern and rules for Punjab candidates.",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 6,
+      "lang": "en",
+      "featured": false,
+      "path": "content/recruitment/dsssb-advt-07-2026.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Nursing Officer, Statistical Assistant, Librarian, Nursery Teacher and 21 other posts",
+      "official_url": "https://dsssb.delhi.gov.in/dsssb-vacancies",
+      "pdf": "assets/pdfs/recruitment/dsssb-advt-07-2026-notification.pdf",
+      "alt": {
+        "lang": "pa",
+        "file": "pa/recruit-dsssb-advt-07-2026.html",
+        "url": "https://houseofaspirants.in/pa/recruit-dsssb-advt-07-2026"
+      }
+    },
+    {
+      "collection": "recruitment",
       "file": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
       "url": "https://houseofaspirants.in/recruit-gndu-clerk-security-guard-faculty-2026-27",
       "title": "GNDU Recruitment 2026-27: 66 Clerk, Guard, Faculty Posts",
@@ -13527,6 +13611,32 @@
         "lang": "pa",
         "file": "pa/recruit-pstcl-apprentice-2026-27.html",
         "url": "https://houseofaspirants.in/pa/recruit-pstcl-apprentice-2026-27"
+      }
+    },
+    {
+      "collection": "recruitment",
+      "file": "recruit-rrb-group-d-cen-10-2026.html",
+      "url": "https://houseofaspirants.in/recruit-rrb-group-d-cen-10-2026",
+      "title": "RRB Group D 2027 (CEN 10/2026): 35,600 Posts, Form Dates",
+      "description": "RRB Group D 2027 indicative notice, CEN 10/2026: about 35,600 Level 1 posts, form from 5 January to 3 February 2027, and the Aadhaar fixes to make now.",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 4,
+      "lang": "en",
+      "featured": false,
+      "path": "content/recruitment/rrb-group-d-cen-10-2026.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Various posts in Level 1 (Group D)",
+      "official_url": "https://rrb.indianrailways.gov.in/",
+      "pdf": "assets/pdfs/recruitment/rrb-group-d-cen-10-2026-notification.pdf",
+      "alt": {
+        "lang": "pa",
+        "file": "pa/recruit-rrb-group-d-cen-10-2026.html",
+        "url": "https://houseofaspirants.in/pa/recruit-rrb-group-d-cen-10-2026"
       }
     },
     {
@@ -20686,7 +20796,7 @@
     "magazine": 0,
     "strategy": 118,
     "sessions": 0,
-    "recruitment": 22,
+    "recruitment": 26,
     "blogs": 62,
     "news": 0,
     "announcements": 0,
