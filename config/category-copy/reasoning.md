@@ -213,3 +213,31 @@ q: How do I solve blanks such as a _ b a _ b?
 a: Guess the length of the repeating block from the total number of letters, divide the row into equal parts and fill each blank so that all parts match.
 q: Are capital letters or spaces considered in dictionary order?
 a: Not in these questions. Words are compared letter by letter from the left, and capital letters make no difference.
+
+=== 09-inserting-missing-number
+papers: Matrix & Missing Number
+lead: Grids, wheels, triangles, squares and bracket codes with one entry missing. Every one hides a single rule.
+answer: Inserting missing number questions leave one entry blank in a series, grid, wheel, triangle, square or bracket row. The complete parts show the rule. Work it out from one part, confirm it on another, and apply it to the incomplete one. If an outside entry is missing, run the rule backwards.
+## Read the question before the numbers
+These sets use two styles. In the first, the rule is given in words, for example “opposite pairs have equal sums”, and only the calculation is left. In the second, you get two complete examples and must find the rule yourself. Decide which one you have. Searching for a rule that is already printed is the most common waste of time here.
+## A fixed order for each figure
+| Figure | First test | If that fails |
+| Grid | Two entries of a row make the third | Read the columns the same way |
+| Wheel | Opposite sectors: sum, difference, product | Clockwise series, or neighbours in pairs |
+| Triangle | Top with the sum of the lower corners | Square of the top, then add or subtract |
+| Square | Product of one diagonal minus the other | Top row with bottom row |
+| Bracket row | Product of the outer numbers | Squares, cubes, digit sums |
+## One grid solved in full
+Take the rows 5, 2, 27 and 4, 6, 22 and 7, 3, ?. The last entry is a little above a square: 25 + 2 = 27 and 16 + 6 = 22. The rule is first² + second, so the answer is 49 + 3 = 52. The second row did the real work. From the first row alone, 5 × 2 + 17 would also have looked possible.
+## Working backwards
+Suppose centre = top × left + right, with top 6, right 5 and centre 47. Undo the last step first: 47 − 5 = 42. Then 42 ÷ 6 = 7, so left is 7. Put 7 back into the rule before marking the option. If the missing entry was squared, take the square root at the end.
+## Letters and ratios
+- In letter grids, write the positions from A = 1 to Z = 26 and solve the grid as numbers.
+- In a wheel of reverse-alphabet partners, the two positions add up to 27.
+- In a ratio row, first : second = third : fourth, so the outer product equals the inner product.
+q: What should I do when no rule seems to fit?
+a: Change the direction of reading: rows to columns, or opposite sectors to neighbours. After that, test squares, cubes and digit sums. If nothing appears in about a minute, mark the question and move on.
+q: Can two different rules both be right?
+a: Two rules can fit the given parts by chance, especially when only two examples are printed. Work out both answers and see which one is among the options. Prefer the simpler rule.
+q: Which tables should I learn for missing number questions?
+a: Squares up to 25, cubes up to 12 and the letter positions. Most rules become visible as soon as you recognise a number such as 169, 216 or 343.

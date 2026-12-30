@@ -1,0 +1,36 @@
+{
+  "reasoning-inserting-missing-number-notes-punjabi-english.pdf": {
+    "title": "Chapter 9: Inserting Missing Number (Punjabi + English)",
+    "seoTitle": "Missing Number Reasoning: Matrix, Circle, Triangle Tricks",
+    "description": "Missing number reasoning in Punjabi and English: series, bracket, matrix, circle, triangle and square rules, solved examples and real PSSSB questions.",
+    "keywords": [
+      "missing number reasoning",
+      "inserting missing number",
+      "number matrix questions",
+      "missing number in circle and triangle",
+      "reasoning notes in Punjabi"
+    ],
+    "faq": [
+      {
+        "q": "What is the fastest way to solve a missing number matrix?",
+        "a": "Check whether two numbers in a row make the third. If not, do the same down the columns, then compare the row totals. Most exam grids open at one of these three steps."
+      },
+      {
+        "q": "How is a missing number question different from a number series?",
+        "a": "A series runs in one line and each term follows from the earlier ones. In a grid or figure the rule works inside each row, column or figure, so you compare separate parts."
+      },
+      {
+        "q": "How do I know whether to read rows or columns?",
+        "a": "Look at the biggest numbers. If they stand in the last column, the rows usually make them. If they stand in the last row, read the columns."
+      },
+      {
+        "q": "Are missing number questions asked in Punjab exams?",
+        "a": "Yes. PSSSB Patwari 2016, Chandigarh Police Constable 2018 and PPSC Draftsman 2022 each had a grid or figure of this kind, and they are solved on this page."
+      },
+      {
+        "q": "ਗੁੰਮ ਸੰਖਿਆ ਵਾਲੇ ਸਵਾਲ ਉੱਤੇ ਕਿੰਨਾ ਸਮਾਂ ਲਾਈਏ?",
+        "a": "ਲਗਭਗ 40 ਸਕਿੰਟ ਤੋਂ ਇੱਕ ਮਿੰਟ। ਜੋੜ, ਗੁਣਾ ਅਤੇ ਵਰਗ ਪਰਖਣ ਤੋਂ ਬਾਅਦ ਵੀ ਨਿਯਮ ਨਾ ਦਿਸੇ ਤਾਂ ਸਵਾਲ ਛੱਡ ਕੇ ਅੱਗੇ ਵਧੋ ਅਤੇ ਅੰਤ ਵਿੱਚ ਮੁੜ ਆਓ।"
+      }
+    ]
+  }
+}

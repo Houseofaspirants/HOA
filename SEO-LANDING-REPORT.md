@@ -51,7 +51,7 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 27 | `/category-reasoning-06-blood-relations` | category | Blood Relations MCQs Chapter Wise for Punjab Exams (50) | 158 | Blood Relations MCQs for Punjab Exams | 427 | BreadcrumbList, FAQPage, WebPage |
 | 28 | `/category-reasoning-07-directions` | category | Directions MCQs Chapter Wise for Punjab Exams (45) | 157 | Directions MCQs for Punjab Exams | 399 | BreadcrumbList, FAQPage, WebPage |
 | 29 | `/category-reasoning-08-sequencing` | category | Sequencing MCQs Chapter Wise for Punjab Exams (45) | 157 | Sequencing MCQs for Punjab Exams | 385 | BreadcrumbList, FAQPage, WebPage |
-| 30 | `/category-reasoning-09-inserting-missing-number` | category | Inserting Missing Number MCQs Chapter Wise for Punjab Exams (59) | 140 | Inserting Missing Number MCQs for Punjab Exams | 229 | BreadcrumbList, FAQPage, WebPage |
+| 30 | `/category-reasoning-09-inserting-missing-number` | category | Inserting Missing Number MCQs Chapter Wise for Punjab Exams (59) | 140 | Inserting Missing Number MCQs for Punjab Exams | 417 | BreadcrumbList, FAQPage, WebPage |
 | 31 | `/category-punjabi-01-punjabi-bhasha-language` | category | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs Chapter Wise (49) | 144 | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs for Punjab Exams | 339 | BreadcrumbList, FAQPage, WebPage |
 | 32 | `/category-punjabi-02-gurmukhi-lipi-bodh` | category | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs Chapter Wise (48) | 143 | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs for Punjab Exams | 254 | BreadcrumbList, FAQPage, WebPage |
 | 33 | `/category-punjabi-03-shabad-bodh` | category | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs Chapter Wise for Punjab Exams (60) | 152 | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs for Punjab Exams | 305 | BreadcrumbList, FAQPage, WebPage |
@@ -1046,7 +1046,7 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 1022 | `/pa/category-reasoning-06-blood-relations` | category-pa | Blood Relations MCQ in Punjabi | ਖ਼ੂਨ ਦੇ ਰਿਸ਼ਤੇ (47) | 149 | ਖ਼ੂਨ ਦੇ ਰਿਸ਼ਤੇ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 167 | BreadcrumbList, FAQPage, WebPage |
 | 1023 | `/pa/category-reasoning-07-directions` | category-pa | ਦਿਸ਼ਾ ਗਿਆਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Direction Sense MCQ in Punjabi (59) | 158 | ਦਿਸ਼ਾ ਗਿਆਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 142 | BreadcrumbList, FAQPage, WebPage |
 | 1024 | `/pa/category-reasoning-08-sequencing` | category-pa | ਕ੍ਰਮਬੱਧਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Sequencing MCQ in Punjabi (53) | 156 | ਕ੍ਰਮਬੱਧਤਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 143 | BreadcrumbList, FAQPage, WebPage |
-| 1025 | `/pa/category-reasoning-09-inserting-missing-number` | category-pa | 09 Inserting Missing Number MCQ in Punjabi | 09 Inserting (57) | 157 | 09   Inserting Missing Number MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 27 | BreadcrumbList, FAQPage, WebPage |
+| 1025 | `/pa/category-reasoning-09-inserting-missing-number` | category-pa | ਗੁੰਮ ਸੰਖਿਆ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Missing Number MCQ in Punjabi (58) | 157 | ਗੁੰਮ ਸੰਖਿਆ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 139 | BreadcrumbList, FAQPage, WebPage |
 | 1026 | `/pa/category-punjabi-01-punjabi-bhasha-language` | category-pa | Punjabi Bhasha (Language) MCQ in Punjabi | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ (59) | 152 | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 134 | BreadcrumbList, FAQPage, WebPage |
 | 1027 | `/pa/category-punjabi-02-gurmukhi-lipi-bodh` | category-pa | Gurmukhi Lipi (Script) MCQ in Punjabi | ਲਿਪੀ ਬੋਧ (48) | 149 | ਲਿਪੀ ਬੋਧ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 105 | BreadcrumbList, FAQPage, WebPage |
 | 1028 | `/pa/category-punjabi-03-shabad-bodh` | category-pa | Shabad Bodh (Word Knowledge) MCQ in Punjabi | ਸ਼ਬਦ ਬੋਧ (54) | 141 | ਸ਼ਬਦ ਬੋਧ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 174 | BreadcrumbList, FAQPage, WebPage |
@@ -1180,7 +1180,7 @@ All landing metadata is **static HTML** - it is present before JavaScript runs, 
 ## 3. Internal links created (21315)
 
 - Links between generated entities: **21315**
-- Every internal anchor on the 1130 generated pages: **40687** (includes links to site guides, `/faq`, `/mock` and the app views)
+- Every internal anchor on the 1130 generated pages: **40693** (includes links to site guides, `/faq`, `/mock` and the app views)
 - Counts are re-read from the shipped HTML, not from the generator's log, so this table cannot drift from the pages themselves.
 - Every link is a plain `<a href>` in static HTML (no JS-dependent navigation).
 

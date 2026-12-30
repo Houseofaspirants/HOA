@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1130,
-  "edges": 8547,
+  "nodes": 1131,
+  "edges": 8550,
   "silos": 35,
   "clusters": 304,
   "pillars": 0
@@ -1753,6 +1753,18 @@
   {
    "id": "category-reasoning-07-directions",
    "url": "/category-reasoning-07-directions",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-reasoning-09-inserting-missing-number",
+   "url": "/category-reasoning-09-inserting-missing-number",
    "type": "landing",
    "template": "",
    "title": "",
@@ -7364,7 +7376,7 @@
    "url": "/material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "type": "study-material",
    "template": "",
-   "title": "Chapter 9: Inserting Missing Number (English)",
+   "title": "Chapter 9: Inserting Missing Number (Punjabi + English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -46765,6 +46777,12 @@
   },
   {
    "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "category-reasoning-09-inserting-missing-number",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -46772,6 +46790,18 @@
   {
    "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
    "to": "material-reasoning-inserting-missing-number-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "material-reasoning-number-series-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-inserting-missing-number-notes-punjabi-english.html",
+   "to": "material-reasoning-sequencing-notes-punjabi-english",
    "rel": "contextual",
    "weight": 1
   },
