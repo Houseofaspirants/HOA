@@ -6643,6 +6643,12 @@ def study_fixed_sections(cfg, lang, name, by_num):
             num = (study_chapter_number(tail) or ("", None))[0]
             key = f"{pre}/{num}" if pre and num else num
             c = by_num.get(key)
+            # `match` instead of a number: the chapter whose address has these
+            # words, so a dropped chapter links its own line by itself.
+            if not num and entry.get("match"):
+                c = next((x for x in by_num.values()
+                          if re.search(str(entry["match"]), str(x["read"]))), None)
+                num = c["num"][0] if c else ""
             label = str(entry.get(lang) or entry.get("en")
                         or (c["title"] if c else num))
             # The full syllabus stays listed so a reader sees what the subject

@@ -190,6 +190,21 @@ function langFiles(subjectId, subjectDir, bucket) {
   return out;
 }
 
+/** Every question file of a category as [path inside it, language or null]: its
+ *  own files first, then those in chapter folders, however deep. Same rule and
+ *  order as category_files() in build_index.py. */
+function categoryFiles(base, inner = "", lang = null) {
+  const entries = fs
+    .readdirSync(path.join(base, inner), { withFileTypes: true })
+    .sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+  const at = (n) => (inner ? `${inner}/${n}` : n);
+  const out = entries.filter((e) => e.name.endsWith(".json")).map((e) => [at(e.name), lang]);
+  for (const e of entries) {
+    if (e.isDirectory()) out.push(...categoryFiles(base, at(e.name), langCode(e.name) || lang));
+  }
+  return out;
+}
+
 /** The name of a whole question SET. The house format is a bare array of
  *  questions, where `topic` sits on every question rather than on the file -
  *  so look at the file first, then fall back to question 0. */
@@ -510,7 +525,7 @@ if (!fs.existsSync(QUESTIONS_DIR)) {
 
     for (const sub of subDirs) {
       const subPath = path.join(subjectDir, sub);
-      const files = fs.readdirSync(subPath).filter((f) => f.endsWith(".json")).sort();
+      const files = categoryFiles(subPath);
       const key = slug(sub);
       // Config match by slug(folder) | slug(name) | id — tolerant of naming.
       const preset =
@@ -526,11 +541,12 @@ if (!fs.existsSync(QUESTIONS_DIR)) {
       if (!preset && files.length) {
         info(`${subjectId}/${sub}/ - not in subjects.json, auto-added as category "${cat.name}"`);
       }
-      for (const file of files) {
+      for (const [inner, lang] of files) {
         questionFiles.push({
-          subjectId, file, categoryId: cat.id,
-          full: path.join(subPath, file),
-          rel: `questions/${subjectId}/${sub}/${file}`,
+          subjectId, file: inner.slice(inner.lastIndexOf("/") + 1), categoryId: cat.id,
+          full: path.join(subPath, inner),
+          rel: `questions/${subjectId}/${sub}/${inner}`,
+          ...(lang ? { lang } : {}),
         });
       }
     }

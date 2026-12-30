@@ -1,0 +1,234 @@
+{
+  "$note": "The fixed text of this subject's page. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` is the syllabus. An entry's `match` is looked for in the web address of a published chapter (it comes from the PDF's file name, English words in both languages), so a new PDF links its own line whatever its number; an entry that matches nothing is a plain line. Read by scripts/build_content.py (study_subject_config, study_fixed_sections).",
+  "mcq": "category-gk-geography-environment",
+  "en": {
+    "title": "Geography Study Notes in English - PDFs",
+    "description": "Free chapter-wise Geography notes in English, starting with the Solar System, for Punjab Police, PSSSB, Patwari and Naib Tehsildar. Read online or as PDF.",
+    "h1": "Geography Study Notes",
+    "intro": "Free chapter-wise notes on world and Indian Geography for Punjab Police, PSSSB, Patwari, Naib Tehsildar and other government exams. Read online or download the PDF.",
+    "mcqLabel": "Practise Geography MCQs",
+    "about": "Geography explains the Earth and our place on it: the Sun and the planets, how the land, air and oceans behave, and how India's mountains, rivers, climate, soils and crops fit together. In the Punjab papers on this site it usually gives a few questions, more in the Naib Tehsildar paper than in the police or clerk papers. The facts hardly change from year to year, so a chapter learnt well once keeps paying. The state's own map is a separate subject, the [Geography of Punjab](study-geography-of-punjab).",
+    "tips": [
+      "Keep an atlas open. Mark every river, pass, park and city you read on a blank map of India; a place you have marked yourself is hard to forget.",
+      "Learn the pairs that papers swap: rotation and revolution, perigee and apogee, latitude and longitude, weather and climate.",
+      "Learn order lists such as planets, layers and longest rivers by a memory line, then write them once without looking.",
+      "After each chapter take the [Geography MCQs](category-gk-geography-environment), and add space missions, new Ramsar sites and cyclone names from [current affairs](current-affairs)."
+    ],
+    "weightage": [
+      [
+        "[Naib Tehsildar](exams/punjab-naib-tehsildar), [Punjab Civil Services](exams/punjab-pcs), [UPSC](exams/upsc-cse)",
+        "High, in depth",
+        "Statement questions on seasons, climate, rivers, soils and the environment."
+      ],
+      [
+        "[Punjab Police SI](exams/punjab-police-sub-inspector), [Constable](exams/punjab-police-constable)",
+        "Medium",
+        "Rivers and physical features of India, space missions and one-line facts."
+      ],
+      [
+        "[Patwari](exams/punjab-patwari), [Clerk](exams/psssb-clerk), [Excise Inspector](exams/psssb-excise-inspector)",
+        "Low to medium",
+        "Direct facts: planets, rivers, states and world records."
+      ],
+      [
+        "SSC, Railways (central)",
+        "Medium",
+        "Solar System, atmosphere, rivers, crops and national parks."
+      ]
+    ]
+  },
+  "pa": {
+    "title": "ਭੂਗੋਲ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ - PDF",
+    "description": "ਭੂਗੋਲ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ, ਸੂਰਜੀ ਮੰਡਲ ਤੋਂ ਸ਼ੁਰੂ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB, ਪਟਵਾਰੀ ਅਤੇ ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।",
+    "h1": "ਭੂਗੋਲ ਦੇ ਨੋਟਸ",
+    "intro": "ਦੁਨੀਆ ਅਤੇ ਭਾਰਤ ਦੇ ਭੂਗੋਲ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB, ਪਟਵਾਰੀ, ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।",
+    "mcqLabel": "ਭੂਗੋਲ ਦੇ MCQ ਹੱਲ ਕਰੋ",
+    "about": "ਭੂਗੋਲ ਧਰਤੀ ਅਤੇ ਇਸ ਉੱਤੇ ਸਾਡੀ ਥਾਂ ਨੂੰ ਸਮਝਾਉਂਦਾ ਹੈ: ਸੂਰਜ ਅਤੇ ਗ੍ਰਹਿ, ਜ਼ਮੀਨ, ਹਵਾ ਅਤੇ ਸਮੁੰਦਰ ਕਿਵੇਂ ਚੱਲਦੇ ਹਨ, ਅਤੇ ਭਾਰਤ ਦੇ ਪਹਾੜ, ਦਰਿਆ, ਜਲਵਾਯੂ, ਮਿੱਟੀ ਅਤੇ ਫ਼ਸਲਾਂ ਆਪਸ ਵਿੱਚ ਕਿਵੇਂ ਜੁੜਦੇ ਹਨ। ਇਸ ਸਾਈਟ ਉੱਤੇ ਰੱਖੇ ਪੰਜਾਬ ਦੇ ਪੇਪਰਾਂ ਵਿੱਚ ਇਸ ਦੇ ਆਮ ਤੌਰ ਉੱਤੇ ਕੁਝ ਸਵਾਲ ਆਉਂਦੇ ਹਨ; ਪੁਲਿਸ ਜਾਂ ਕਲਰਕ ਨਾਲੋਂ ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ ਦੇ ਪੇਪਰ ਵਿੱਚ ਵੱਧ। ਇਸ ਦੇ ਤੱਥ ਸਾਲ-ਦਰ-ਸਾਲ ਘੱਟ ਹੀ ਬਦਲਦੇ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਵਾਰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਪੜ੍ਹਿਆ ਅਧਿਆਇ ਹਰ ਪੇਪਰ ਵਿੱਚ ਕੰਮ ਆਉਂਦਾ ਹੈ। ਰਾਜ ਦਾ ਆਪਣਾ ਨਕਸ਼ਾ ਵੱਖਰਾ ਵਿਸ਼ਾ ਹੈ: [ਪੰਜਾਬ ਦਾ ਭੂਗੋਲ](pa/study-geography-of-punjab)।",
+    "tips": [
+      "ਐਟਲਸ ਖੋਲ੍ਹ ਕੇ ਪੜ੍ਹੋ। ਜਿਹੜਾ ਵੀ ਦਰਿਆ, ਦੱਰਾ, ਪਾਰਕ ਜਾਂ ਸ਼ਹਿਰ ਪੜ੍ਹੋ, ਭਾਰਤ ਦੇ ਖ਼ਾਲੀ ਨਕਸ਼ੇ ਉੱਤੇ ਆਪ ਭਰੋ; ਆਪ ਭਰੀ ਥਾਂ ਛੇਤੀ ਨਹੀਂ ਭੁੱਲਦੀ।",
+      "ਉਹ ਜੋੜੇ ਯਾਦ ਕਰੋ ਜੋ ਪੇਪਰ ਬਦਲ ਕੇ ਪੁੱਛਦਾ ਹੈ: ਰੋਟੇਸ਼ਨ ਅਤੇ ਰੈਵੋਲਿਊਸ਼ਨ, ਪੈਰੀਜੀ ਅਤੇ ਐਪੋਜੀ, ਅਕਸ਼ਾਂਸ਼ ਅਤੇ ਦੇਸ਼ਾਂਤਰ, ਮੌਸਮ ਅਤੇ ਜਲਵਾਯੂ।",
+      "ਕ੍ਰਮ ਵਾਲੀਆਂ ਸੂਚੀਆਂ, ਜਿਵੇਂ ਗ੍ਰਹਿ, ਪਰਤਾਂ ਅਤੇ ਸਭ ਤੋਂ ਲੰਮੇ ਦਰਿਆ, ਕਿਸੇ ਇੱਕ ਲਾਈਨ ਨਾਲ ਯਾਦ ਕਰੋ, ਫਿਰ ਬਿਨਾਂ ਵੇਖੇ ਇੱਕ ਵਾਰ ਲਿਖੋ।",
+      "ਹਰ ਅਧਿਆਇ ਤੋਂ ਬਾਅਦ [ਭੂਗੋਲ ਦੇ MCQ](pa/category-gk-geography-environment) ਲਗਾਓ, ਅਤੇ ਪੁਲਾੜ ਮਿਸ਼ਨ, ਨਵੇਂ ਰਾਮਸਰ ਸਥਾਨ ਅਤੇ ਚੱਕਰਵਾਤਾਂ ਦੇ ਨਾਂ [ਕਰੰਟ ਅਫੇਅਰਜ਼](current-affairs) ਤੋਂ ਜੋੜੋ।"
+    ],
+    "weightage": [
+      [
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exams/punjab-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exams/punjab-pcs), [UPSC](exams/upsc-cse)",
+        "ਜ਼ਿਆਦਾ, ਡੂੰਘਾਈ ਨਾਲ",
+        "ਰੁੱਤਾਂ, ਜਲਵਾਯੂ, ਦਰਿਆ, ਮਿੱਟੀ ਅਤੇ ਵਾਤਾਵਰਨ ਉੱਤੇ ਕਥਨ ਵਾਲੇ ਸਵਾਲ।"
+      ],
+      [
+        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exams/punjab-police-sub-inspector), [ਕਾਂਸਟੇਬਲ](exams/punjab-police-constable)",
+        "ਦਰਮਿਆਨੀ",
+        "ਭਾਰਤ ਦੇ ਦਰਿਆ ਅਤੇ ਭੌਤਿਕ ਰੂਪ, ਪੁਲਾੜ ਮਿਸ਼ਨ ਅਤੇ ਇੱਕ ਲਾਈਨ ਵਾਲੇ ਤੱਥ।"
+      ],
+      [
+        "[ਪਟਵਾਰੀ](exams/punjab-patwari), [ਕਲਰਕ](exams/psssb-clerk), [ਐਕਸਾਈਜ਼ ਇੰਸਪੈਕਟਰ](exams/psssb-excise-inspector)",
+        "ਘੱਟ ਤੋਂ ਦਰਮਿਆਨੀ",
+        "ਸਿੱਧੇ ਤੱਥ: ਗ੍ਰਹਿ, ਦਰਿਆ, ਰਾਜ ਅਤੇ ਦੁਨੀਆ ਦੇ ਰਿਕਾਰਡ।"
+      ],
+      [
+        "SSC, ਰੇਲਵੇ (ਕੇਂਦਰੀ)",
+        "ਦਰਮਿਆਨੀ",
+        "ਸੂਰਜੀ ਮੰਡਲ, ਵਾਯੂਮੰਡਲ, ਦਰਿਆ, ਫ਼ਸਲਾਂ ਅਤੇ ਰਾਸ਼ਟਰੀ ਪਾਰਕ।"
+      ]
+    ]
+  },
+  "topics": [
+    {
+      "en": "The Universe and the Earth",
+      "pa": "ਬ੍ਰਹਿਮੰਡ ਅਤੇ ਧਰਤੀ",
+      "chapters": [
+        {
+          "match": "solar-system|universe",
+          "en": "The Solar System",
+          "pa": "ਸੂਰਜੀ ਮੰਡਲ"
+        },
+        {
+          "match": "latitude|longitude",
+          "en": "Latitudes, Longitudes and Time Zones",
+          "pa": "ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਸਮਾਂ ਖੇਤਰ"
+        },
+        {
+          "match": "motion|rotation|season|eclipse",
+          "en": "Motions of the Earth, Seasons and Eclipses",
+          "pa": "ਧਰਤੀ ਦੀਆਂ ਗਤੀਆਂ, ਰੁੱਤਾਂ ਅਤੇ ਗ੍ਰਹਿਣ"
+        }
+      ]
+    },
+    {
+      "en": "The Land",
+      "pa": "ਧਰਤੀ ਦੀ ਸਤ੍ਹਾ",
+      "chapters": [
+        {
+          "match": "interior",
+          "en": "Interior of the Earth",
+          "pa": "ਧਰਤੀ ਦੀ ਅੰਦਰੂਨੀ ਬਣਤਰ"
+        },
+        {
+          "match": "rock",
+          "en": "Rocks",
+          "pa": "ਚੱਟਾਨਾਂ"
+        },
+        {
+          "match": "earthquake|volcano",
+          "en": "Earthquakes and Volcanoes",
+          "pa": "ਭੂਚਾਲ ਅਤੇ ਜੁਆਲਾਮੁਖੀ"
+        },
+        {
+          "match": "landform|mountain",
+          "en": "Mountains, Plateaus, Plains and Other Landforms",
+          "pa": "ਪਹਾੜ, ਪਠਾਰ, ਮੈਦਾਨ ਅਤੇ ਹੋਰ ਭੂ-ਆਕਾਰ"
+        }
+      ]
+    },
+    {
+      "en": "Air and Water",
+      "pa": "ਹਵਾ ਅਤੇ ਪਾਣੀ",
+      "chapters": [
+        {
+          "match": "atmosphere",
+          "en": "The Atmosphere and Its Layers",
+          "pa": "ਵਾਯੂਮੰਡਲ ਅਤੇ ਇਸ ਦੀਆਂ ਪਰਤਾਂ"
+        },
+        {
+          "match": "wind|cyclone|rainfall",
+          "en": "Pressure, Winds, Cyclones and Rainfall",
+          "pa": "ਹਵਾ ਦਾ ਦਬਾਅ, ਪੌਣਾਂ, ਚੱਕਰਵਾਤ ਅਤੇ ਵਰਖਾ"
+        },
+        {
+          "match": "ocean",
+          "en": "Oceans, Currents and Tides",
+          "pa": "ਮਹਾਂਸਾਗਰ, ਧਾਰਾਵਾਂ ਅਤੇ ਜਵਾਰ-ਭਾਟਾ"
+        },
+        {
+          "match": "continent",
+          "en": "Continents of the World",
+          "pa": "ਦੁਨੀਆ ਦੇ ਮਹਾਂਦੀਪ"
+        }
+      ]
+    },
+    {
+      "en": "Physical Geography of India",
+      "pa": "ਭਾਰਤ ਦਾ ਭੌਤਿਕ ਭੂਗੋਲ",
+      "chapters": [
+        {
+          "match": "location|frontier|border",
+          "en": "India: Location, Size and Borders",
+          "pa": "ਭਾਰਤ: ਸਥਿਤੀ, ਆਕਾਰ ਅਤੇ ਹੱਦਾਂ"
+        },
+        {
+          "match": "physiograph|physical-(?:feature|division)|himalaya",
+          "en": "Physical Divisions of India",
+          "pa": "ਭਾਰਤ ਦੇ ਭੌਤਿਕ ਭਾਗ"
+        },
+        {
+          "match": "river|drainage",
+          "en": "Rivers, Lakes and Dams",
+          "pa": "ਦਰਿਆ, ਝੀਲਾਂ ਅਤੇ ਬੰਨ੍ਹ"
+        },
+        {
+          "match": "climate-of|indian-climate|monsoon",
+          "en": "Climate and Monsoon",
+          "pa": "ਜਲਵਾਯੂ ਅਤੇ ਮਾਨਸੂਨ"
+        },
+        {
+          "match": "soil",
+          "en": "Soils of India",
+          "pa": "ਭਾਰਤ ਦੀਆਂ ਮਿੱਟੀਆਂ"
+        },
+        {
+          "match": "forest|vegetation",
+          "en": "Forests and Natural Vegetation",
+          "pa": "ਜੰਗਲ ਅਤੇ ਕੁਦਰਤੀ ਬਨਸਪਤੀ"
+        }
+      ]
+    },
+    {
+      "en": "Economic and Human Geography",
+      "pa": "ਆਰਥਿਕ ਅਤੇ ਮਨੁੱਖੀ ਭੂਗੋਲ",
+      "chapters": [
+        {
+          "match": "agricultur|crop|irrigation",
+          "en": "Agriculture, Crops and Irrigation",
+          "pa": "ਖੇਤੀਬਾੜੀ, ਫ਼ਸਲਾਂ ਅਤੇ ਸਿੰਚਾਈ"
+        },
+        {
+          "match": "mineral|energy",
+          "en": "Minerals and Energy",
+          "pa": "ਖਣਿਜ ਅਤੇ ਊਰਜਾ"
+        },
+        {
+          "match": "industr|transport",
+          "en": "Industries and Transport",
+          "pa": "ਉਦਯੋਗ ਅਤੇ ਆਵਾਜਾਈ"
+        },
+        {
+          "match": "population|census|tribe",
+          "en": "Population, Census and Tribes",
+          "pa": "ਆਬਾਦੀ, ਜਨਗਣਨਾ ਅਤੇ ਕਬੀਲੇ"
+        }
+      ]
+    },
+    {
+      "en": "Environment",
+      "pa": "ਵਾਤਾਵਰਨ",
+      "chapters": [
+        {
+          "match": "ecolog|ecosystem",
+          "en": "Ecology and Ecosystems",
+          "pa": "ਪਰਿਸਥਿਤੀ ਵਿਗਿਆਨ ਅਤੇ ਈਕੋਸਿਸਟਮ"
+        },
+        {
+          "match": "biodiversity|national-park|wildlife",
+          "en": "Biodiversity, National Parks and Sanctuaries",
+          "pa": "ਜੀਵ ਵੰਨ-ਸੁਵੰਨਤਾ, ਰਾਸ਼ਟਰੀ ਪਾਰਕ ਅਤੇ ਰੱਖਾਂ"
+        },
+        {
+          "match": "climate-change|pollution",
+          "en": "Pollution and Climate Change",
+          "pa": "ਪ੍ਰਦੂਸ਼ਣ ਅਤੇ ਜਲਵਾਯੂ ਤਬਦੀਲੀ"
+        }
+      ]
+    }
+  ]
+}

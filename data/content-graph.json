@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1146,
-  "edges": 8680,
+  "nodes": 1151,
+  "edges": 8684,
   "silos": 35,
-  "clusters": 304,
+  "clusters": 312,
   "pillars": 0
  },
  "nodes": [
@@ -1513,6 +1513,18 @@
   {
    "id": "category-gk-economy.html",
    "url": "/category-gk-economy.html",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-gk-geography-environment",
+   "url": "/category-gk-geography-environment",
    "type": "landing",
    "template": "",
    "title": "",
@@ -8975,6 +8987,18 @@
    "hub": ""
   },
   {
+   "id": "pa/category-gk-geography-environment",
+   "url": "/pa/category-gk-geography-environment",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "pa/category-gk-geography-of-punjab",
    "url": "/pa/category-gk-geography-of-punjab",
    "type": "page",
@@ -11898,6 +11922,18 @@
   {
    "id": "pa/study-economy.html",
    "url": "/pa/study-economy.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/study-geography-of-punjab",
+   "url": "/pa/study-geography-of-punjab",
    "type": "page",
    "template": "",
    "title": "",
@@ -15010,6 +15046,18 @@
    "hub": ""
   },
   {
+   "id": "quiz-gk-the-solar-system-part-1.html",
+   "url": "/quiz-gk-the-solar-system-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-gk-types-of-banks-in-india-part-1.html",
    "url": "/quiz-gk-types-of-banks-in-india-part-1.html",
    "type": "quiz",
@@ -15792,6 +15840,18 @@
   {
    "id": "study-english.html",
    "url": "/study-english.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "study-geography-of-punjab",
+   "url": "/study-geography-of-punjab",
    "type": "page",
    "template": "",
    "title": "",
@@ -48175,6 +48235,12 @@
   },
   {
    "from": "material-the-solar-system-notes-english.html",
+   "to": "category-gk-geography-environment",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -48193,7 +48259,13 @@
   },
   {
    "from": "material-the-solar-system-notes-english.html",
-   "to": "quiz-gk-banking-system-in-india-part-1.html",
+   "to": "quiz-gk-the-solar-system-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-english.html",
+   "to": "study-geography-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -48260,6 +48332,18 @@
   {
    "from": "material-the-solar-system-notes-punjabi.html",
    "to": "material-the-solar-system-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "pa/category-gk-geography-environment",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-the-solar-system-notes-punjabi.html",
+   "to": "pa/study-geography-of-punjab",
    "rel": "contextual",
    "weight": 1
   },
@@ -68216,7 +68300,9 @@
    "name": "Forest Guard",
    "pillar": null,
    "hub": "exams/psssb-forest-guard.html",
-   "clusters": [],
+   "clusters": [
+    "category-gk-geography-environment.html"
+   ],
    "leaves": []
   },
   {
@@ -68247,7 +68333,9 @@
    "name": "Patwari",
    "pillar": null,
    "hub": "exams/punjab-patwari.html",
-   "clusters": [],
+   "clusters": [
+    "category-gk-geography-environment.html"
+   ],
    "leaves": [
     "exams/punjab-patwari.html"
    ]
@@ -68668,6 +68756,7 @@
     "category-gk-culture-of-punjab.html",
     "category-gk-economy-of-punjab.html",
     "category-gk-economy.html",
+    "category-gk-geography-environment.html",
     "category-gk-geography-of-punjab.html",
     "category-gk-history-of-punjab.html",
     "category-gk-modern-history.html",
@@ -68754,6 +68843,11 @@
     "topic-gk-reserve-bank-of-india-part-1.html",
     "topic-gk-reserve-bank-of-india-part-2.html",
     "topic-gk-reserve-bank-of-india-part-3.html",
+    "topic-gk-the-solar-system-part-1.html",
+    "topic-gk-the-solar-system-part-2.html",
+    "topic-gk-the-solar-system-part-3.html",
+    "topic-gk-the-solar-system-part-4.html",
+    "topic-gk-the-solar-system-part-5.html",
     "topic-gk-types-of-banks-in-india-part-1.html",
     "topic-gk-types-of-banks-in-india-part-2.html",
     "topic-gk-types-of-banks-in-india-part-3.html",

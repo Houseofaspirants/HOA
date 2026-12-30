@@ -1425,6 +1425,7 @@
 /pa/category-gk-culture-of-punjab
 /pa/category-gk-economy
 /pa/category-gk-economy-of-punjab
+/pa/category-gk-geography-environment
 /pa/category-gk-geography-of-punjab
 /pa/category-gk-history-of-punjab
 /pa/category-gk-modern-history
@@ -2038,6 +2039,11 @@
 /pa/quiz-gk-reserve-bank-of-india-part-1
 /pa/quiz-gk-reserve-bank-of-india-part-2
 /pa/quiz-gk-reserve-bank-of-india-part-3
+/pa/quiz-gk-the-solar-system-part-1
+/pa/quiz-gk-the-solar-system-part-2
+/pa/quiz-gk-the-solar-system-part-3
+/pa/quiz-gk-the-solar-system-part-4
+/pa/quiz-gk-the-solar-system-part-5
 /pa/quiz-gk-types-of-banks-in-india-part-1
 /pa/quiz-gk-types-of-banks-in-india-part-2
 /pa/quiz-gk-types-of-banks-in-india-part-3
@@ -2556,6 +2562,11 @@
 /pa/topic-gk-sikhism-part1-20-mcqs
 /pa/topic-gk-sikhism-part2-20-mcqs
 /pa/topic-gk-sikhism-part3-20-mcqs
+/pa/topic-gk-the-solar-system-part-1
+/pa/topic-gk-the-solar-system-part-2
+/pa/topic-gk-the-solar-system-part-3
+/pa/topic-gk-the-solar-system-part-4
+/pa/topic-gk-the-solar-system-part-5
 /pa/topic-gk-types-of-banks-in-india-part-1
 /pa/topic-gk-types-of-banks-in-india-part-2
 /pa/topic-gk-types-of-banks-in-india-part-3
@@ -3225,6 +3236,11 @@
 /quiz-gk-sikhism-part2-20-mcqs
 /quiz-gk-sikhism-part3-20-mcqs
 /quiz-gk-sikhism-part4-20-mcqs
+/quiz-gk-the-solar-system-part-1
+/quiz-gk-the-solar-system-part-2
+/quiz-gk-the-solar-system-part-3
+/quiz-gk-the-solar-system-part-4
+/quiz-gk-the-solar-system-part-5
 /quiz-gk-types-of-banks-in-india-part-1
 /quiz-gk-types-of-banks-in-india-part-2
 /quiz-gk-types-of-banks-in-india-part-3
@@ -3781,6 +3797,11 @@
 /topic-gk-reserve-bank-of-india-part-3
 /topic-gk-sikhism-part1-20-mcqs
 /topic-gk-sikhism-part3-20-mcqs
+/topic-gk-the-solar-system-part-1
+/topic-gk-the-solar-system-part-2
+/topic-gk-the-solar-system-part-3
+/topic-gk-the-solar-system-part-4
+/topic-gk-the-solar-system-part-5
 /topic-gk-types-of-banks-in-india-part-1
 /topic-gk-types-of-banks-in-india-part-2
 /topic-gk-types-of-banks-in-india-part-3

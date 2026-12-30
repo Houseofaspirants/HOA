@@ -1,0 +1,31 @@
+{
+  "the-solar-system-notes-english.pdf": {
+    "description": "Solar System notes: planets in order, sizes, moons and key facts, the Sun's layers, the Moon, Pluto, comets, ISRO missions and real exam questions. Free PDF.",
+    "faq": [
+      {
+        "q": "Is the Sun a star or a planet?",
+        "a": "A star. It makes its own light by nuclear fusion, while a planet only reflects the light that falls on it."
+      },
+      {
+        "q": "Which planet has the most moons?",
+        "a": "Saturn, with 293 known moons in late 2026. Jupiter is second with 115. New ones are still being found, so check the figure before your exam."
+      },
+      {
+        "q": "How many planets are there in the Solar System, 8 or 9?",
+        "a": "Eight. Pluto was counted as the ninth until August 2006, when it was moved to the dwarf planets."
+      },
+      {
+        "q": "Why is Mars red?",
+        "a": "Its soil has a lot of iron oxide, the same thing as rust."
+      },
+      {
+        "q": "Can Saturn float on water?",
+        "a": "Only as an idea. Its average density is less than that of water, which is why the question is asked, but no sea is large enough to test it."
+      },
+      {
+        "q": "Which is the largest moon in the Solar System?",
+        "a": "Ganymede of Jupiter. It is larger than the planet Mercury, though much lighter."
+      }
+    ]
+  }
+}

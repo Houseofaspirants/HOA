@@ -11451,11 +11451,6 @@
       "statusCode": 301
     },
     {
-      "source": "/category-gk-geography-environment",
-      "destination": "/study-gk",
-      "statusCode": 301
-    },
-    {
       "source": "/category-gk-history",
       "destination": "/study-history",
       "statusCode": 301

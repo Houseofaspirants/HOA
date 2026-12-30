@@ -224,3 +224,31 @@ q: What does cropping intensity of 190 per cent mean?
 a: For every 100 hectares of farmland, crops are grown on 190 hectares in a year, because most land is sown twice.
 q: Which crops should be learnt first for Punjab GK?
 a: Wheat, rice, cotton, kinnow and sugarcane, each with its season and leading district. Milk production is asked with them.
+
+=== geography-environment
+papers: India: Physical; World
+lead: Planets, the Sun, the Moon, the Earth's shape and the people who mapped it, from one-line facts to matching and statements.
+answer: The Geography sets open with the Solar System: order and size of the planets, the Sun and its layers, the Moon, comets, India's space missions, and the scholars who first measured the Earth. The first set asks plain facts; the later ones mix in matching, arranging and assertion-reason questions.
+## How the questions are framed
+| Type | What it checks | How to handle it |
+| Direct fact | One name or number | Answer at once, do not go back |
+| Match the pairs | Moon and planet, scholar and book | Fix the pair you are sure of, then strike out options |
+| Arrange in order | Planets by mass or density, layers of the Sun | Place the first and the last item before the middle |
+| Assertion and reason | Whether the reason really explains the fact | Judge both lines alone, then join them with “because” |
+## Three planet lists that look alike
+The order from the Sun, the order by size and the order by mass are three different lists. By **size** Uranus comes before Neptune; by **mass** Neptune comes before Uranus. By **density** the list turns over: Earth is first and Saturn last, though Saturn is the second largest. Read which word the question uses before you look at the options.
+## An assertion question, worked out
+Assertion: Pluto is no longer counted as a planet. Reason: Pluto does not go round the Sun. The first line is true. The second is false, because Pluto does orbit the Sun; it lost its place because other bodies share its path. So the answer is that A is true and R is false. Many wrong answers here come from accepting a reason only because the assertion is right.
+## Names that are easily exchanged
+- **Titan** goes with Saturn and **Triton** with Neptune.
+- **Phobos and Deimos** are the moons of Mars.
+- **Panchasiddhantika** is by Varahamihira and **Aryabhatiya** by Aryabhata.
+- **Vasco da Gama** reached Calicut in 1498; **Columbus** had reached America in 1492.
+- **Aditya-L1** studies the Sun and **Mangalyaan** studied Mars.
+Read the [Solar System notes](/material-the-solar-system-notes-english) before the third set, where the mixed questions become harder.
+q: How should I learn the planets in order?
+a: Use the line “My Very Efficient Mother Just Served Us Noodles”. The first letters give Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
+q: Do Punjab exams ask about space missions under geography?
+a: Yes. Chandrayaan-3 and Aditya-L1 have both appeared in recent state papers, so learn the launch year, the target and one special fact for each.
+q: Is Punjab's own geography part of these sets?
+a: No. Rivers, districts and regions of the state have separate sets under Geography of Punjab.

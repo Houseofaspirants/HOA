@@ -4,9 +4,9 @@
   "stats": {
     "subjects": 7,
     "categories": 78,
-    "topics": 243,
-    "quizzes": 243,
-    "questions": 5787,
+    "topics": 248,
+    "quizzes": 248,
+    "questions": 5889,
     "studentsPracticed": 12500
   },
   "site": {
@@ -2284,6 +2284,156 @@
           "landing": "/quiz-gk-06-system-of-government-in-india-part2"
         },
         {
+          "id": "the-solar-system-part-1",
+          "name": "The Solar System - Part 1",
+          "description": "",
+          "file": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-1.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798657916114,
+          "category": "geography-environment",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-1.en.json",
+            "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "The Solar System - Part 1",
+            "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-the-solar-system-part-1"
+        },
+        {
+          "id": "the-solar-system-part-2",
+          "name": "The Solar System - Part 2",
+          "description": "",
+          "file": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-2.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798657916114,
+          "category": "geography-environment",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-2.en.json",
+            "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "The Solar System - Part 2",
+            "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-the-solar-system-part-2"
+        },
+        {
+          "id": "the-solar-system-part-3",
+          "name": "The Solar System - Part 3",
+          "description": "",
+          "file": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-3.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798657916114,
+          "category": "geography-environment",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-3.en.json",
+            "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-3.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "The Solar System - Part 3",
+            "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 3"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-the-solar-system-part-3"
+        },
+        {
+          "id": "the-solar-system-part-4",
+          "name": "The Solar System - Part 4",
+          "description": "",
+          "file": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-4.en.json",
+          "count": 12,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798657916114,
+          "category": "geography-environment",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-4.en.json",
+            "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-4.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "The Solar System - Part 4",
+            "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 4"
+          },
+          "counts": {
+            "en": 12,
+            "pa": 12
+          },
+          "landing": "/quiz-gk-the-solar-system-part-4"
+        },
+        {
+          "id": "the-solar-system-part-5",
+          "name": "The Solar System - Part 5",
+          "description": "",
+          "file": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-5.en.json",
+          "count": 15,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798657916114,
+          "category": "geography-environment",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-5.en.json",
+            "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-5.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "The Solar System - Part 5",
+            "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 5"
+          },
+          "counts": {
+            "en": 15,
+            "pa": 15
+          },
+          "landing": "/quiz-gk-the-solar-system-part-5"
+        },
+        {
           "id": "decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2",
           "name": "The Succession Crisis - Part 2",
           "description": "",
@@ -3769,7 +3919,159 @@
           "name": "Geography & Environment",
           "folder": "geography-environment",
           "icon": "📁",
-          "topics": []
+          "topics": [
+            {
+              "id": "the-solar-system-part-1",
+              "name": "The Solar System - Part 1",
+              "description": "",
+              "file": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-1.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798657916114,
+              "category": "geography-environment",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-1.en.json",
+                "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "The Solar System - Part 1",
+                "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-the-solar-system-part-1"
+            },
+            {
+              "id": "the-solar-system-part-2",
+              "name": "The Solar System - Part 2",
+              "description": "",
+              "file": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-2.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798657916114,
+              "category": "geography-environment",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-2.en.json",
+                "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "The Solar System - Part 2",
+                "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-the-solar-system-part-2"
+            },
+            {
+              "id": "the-solar-system-part-3",
+              "name": "The Solar System - Part 3",
+              "description": "",
+              "file": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-3.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798657916114,
+              "category": "geography-environment",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-3.en.json",
+                "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-3.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "The Solar System - Part 3",
+                "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 3"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-the-solar-system-part-3"
+            },
+            {
+              "id": "the-solar-system-part-4",
+              "name": "The Solar System - Part 4",
+              "description": "",
+              "file": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-4.en.json",
+              "count": 12,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798657916114,
+              "category": "geography-environment",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-4.en.json",
+                "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-4.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "The Solar System - Part 4",
+                "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 4"
+              },
+              "counts": {
+                "en": 12,
+                "pa": 12
+              },
+              "landing": "/quiz-gk-the-solar-system-part-4"
+            },
+            {
+              "id": "the-solar-system-part-5",
+              "name": "The Solar System - Part 5",
+              "description": "",
+              "file": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-5.en.json",
+              "count": 15,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798657916114,
+              "category": "geography-environment",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-5.en.json",
+                "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-5.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "The Solar System - Part 5",
+                "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 5"
+              },
+              "counts": {
+                "en": 15,
+                "pa": 15
+              },
+              "landing": "/quiz-gk-the-solar-system-part-5"
+            }
+          ],
+          "landing": "/category-gk-geography-environment"
         },
         {
           "id": "economy",
@@ -15477,6 +15779,26 @@
     "questions/gk/economy/types-of-banks-in-india-part-4.en.json": [
       "e2215d4faf10016f",
       1797351517972
+    ],
+    "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-1.en.json": [
+      "b69c98f417ccc225",
+      1798657916114
+    ],
+    "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-2.en.json": [
+      "b766c4e191c33062",
+      1798657916114
+    ],
+    "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-3.en.json": [
+      "03604edabcc35c84",
+      1798657916114
+    ],
+    "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-4.en.json": [
+      "7053c84973deac75",
+      1798657916114
+    ],
+    "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-5.en.json": [
+      "f74543a09831eb5d",
+      1798657916114
     ],
     "questions/gk/geography-of-punjab/physical-features-and-rivers-of-punjab-part-1.en.json": [
       "7ab56f89f609eeb6",

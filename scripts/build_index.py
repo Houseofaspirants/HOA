@@ -157,6 +157,22 @@ def lang_from_stem(stem):
     return base, dotted_lang or word_lang
 
 
+def category_files(base, inner="", lang=None):
+    """Every question file of a category as (path inside it, language or None):
+    its own files first, then those in chapter folders, however deep
+    (questions/gk/geography-environment/01 - The Solar System/*.json). The
+    folders only keep the files tidy; the sets all belong to the category. A
+    folder named for a language gives its files that language. Same order in
+    build-index.mjs."""
+    here = os.path.join(base, *inner.split("/")) if inner else base
+    names = sorted(os.listdir(here))
+    out = [(f"{inner}/{n}" if inner else n, lang) for n in names if n.endswith(".json")]
+    for n in names:
+        if os.path.isdir(os.path.join(here, n)):
+            out += category_files(base, f"{inner}/{n}" if inner else n, lang_code(n) or lang)
+    return out
+
+
 def lang_files(subject_id, subject_dir, bucket):
     """Every .json under a language bucket, directly or one folder deeper.
 
@@ -635,7 +651,7 @@ else:
 
         for sub in sub_dirs:
             sub_path = os.path.join(subject_dir, sub)
-            files = sorted(f for f in os.listdir(sub_path) if f.endswith(".json"))
+            files = category_files(sub_path)
             key = slug(sub)
             # Config match by slug(folder) | slug(name) | id — tolerant of naming.
             preset = None
@@ -654,14 +670,17 @@ else:
                 })
                 if files:
                     info(f"{subject_id}/{sub}/ - not in subjects.json, auto-added as category \"{cat['name']}\"")
-            for fname in files:
-                question_files.append({
+            for inner, lang in files:
+                item = {
                     "subjectId": subject_id,
-                    "file": fname,
+                    "file": inner.rsplit("/", 1)[-1],
                     "categoryId": cat["id"],
-                    "full": os.path.join(sub_path, fname),
-                    "rel": f"questions/{subject_id}/{sub}/{fname}",
-                })
+                    "full": os.path.join(sub_path, *inner.split("/")),
+                    "rel": f"questions/{subject_id}/{sub}/{inner}",
+                }
+                if lang:
+                    item["lang"] = lang
+                question_files.append(item)
 
         # JSON sitting directly in a hierarchical subject's root: never hide it
         for fname in sorted(os.listdir(subject_dir)):
@@ -681,6 +700,15 @@ else:
                 "full": os.path.join(subject_dir, fname),
                 "rel": f"questions/{subject_id}/{fname}",
             })
+
+# A question file in a folder nothing above reads would vanish without a word.
+_read = {q["full"] for q in question_files}
+for _dir, _dirs, _names in os.walk(QUESTIONS_DIR):
+    for _n in sorted(_names):
+        _full = os.path.join(_dir, _n)
+        if _n.endswith(".json") and _full not in _read:
+            warn(f"{os.path.relpath(_full, ROOT)} - not published: no builder reads this folder. "
+                 "Move the file up into its category folder.")
 
 # ------------------------------ 3b. PAIR THE TRANSLATIONS OF ONE SET ------
 def resolve_language_pairs(items):

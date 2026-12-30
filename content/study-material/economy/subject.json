@@ -1,5 +1,5 @@
 {
-  "$note": "The fixed text of this subject's page. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers (\"<period>/NN\" where the subject has period folders); a published number is linked, the rest show greyed as coming soon, and an entry with no `n` is a syllabus line not yet split into chapters. Read by scripts/build_content.py (study_subject_config).",
+  "$note": "The fixed text of this subject's page. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers (\"<period>/NN\" where the subject has period folders); a published number is linked, the rest show greyed as coming soon, and an entry with `match` instead of `n` links the published chapter whose web address contains those words, whatever its number. Read by scripts/build_content.py (study_subject_config).",
   "mcq": "category-gk-economy",
   "en": {
     "title": "Economy Study Notes in English - PDFs",
@@ -111,6 +111,9 @@
         },
         {
           "n": "06"
+        },
+        {
+          "n": "07"
         }
       ]
     },
@@ -119,22 +122,22 @@
       "pa": "ਮਹਿੰਗਾਈ ਅਤੇ ਜਨਤਕ ਵਿੱਤ",
       "chapters": [
         {
-          "n": "07",
+          "match": "inflation",
           "en": "Inflation",
           "pa": "ਮਹਿੰਗਾਈ"
         },
         {
-          "n": "08",
+          "match": "budget",
           "en": "The Union Budget",
           "pa": "ਕੇਂਦਰੀ ਬਜਟ"
         },
         {
-          "n": "09",
+          "match": "fiscal|deficit",
           "en": "Fiscal Policy and Deficits",
           "pa": "ਵਿੱਤੀ ਨੀਤੀ ਅਤੇ ਘਾਟੇ"
         },
         {
-          "n": "10",
+          "match": "tax|gst",
           "en": "Taxation and GST",
           "pa": "ਟੈਕਸ ਪ੍ਰਣਾਲੀ ਅਤੇ GST"
         }
@@ -145,22 +148,22 @@
       "pa": "ਅਰਥਵਿਵਸਥਾ ਦੇ ਖੇਤਰ",
       "chapters": [
         {
-          "n": "11",
+          "match": "agricultur",
           "en": "Agriculture in India",
           "pa": "ਭਾਰਤ ਵਿੱਚ ਖੇਤੀਬਾੜੀ"
         },
         {
-          "n": "12",
+          "match": "food-security|public-distribution",
           "en": "Food Security and Public Distribution",
           "pa": "ਖ਼ੁਰਾਕ ਸੁਰੱਖਿਆ ਅਤੇ ਜਨਤਕ ਵੰਡ ਪ੍ਰਣਾਲੀ"
         },
         {
-          "n": "13",
+          "match": "industr",
           "en": "Industry and Industrial Policy",
           "pa": "ਉਦਯੋਗ ਅਤੇ ਉਦਯੋਗਿਕ ਨੀਤੀ"
         },
         {
-          "n": "14",
+          "match": "reform",
           "en": "Economic Reforms of 1991",
           "pa": "1991 ਦੇ ਆਰਥਿਕ ਸੁਧਾਰ"
         }
@@ -171,17 +174,17 @@
       "pa": "ਵਿਕਾਸ ਅਤੇ ਭਲਾਈ",
       "chapters": [
         {
-          "n": "15",
+          "match": "poverty|unemployment",
           "en": "Poverty and Unemployment",
           "pa": "ਗ਼ਰੀਬੀ ਅਤੇ ਬੇਰੁਜ਼ਗਾਰੀ"
         },
         {
-          "n": "16",
+          "match": "scheme|financial-inclusion",
           "en": "Government Schemes and Financial Inclusion",
           "pa": "ਸਰਕਾਰੀ ਸਕੀਮਾਂ ਅਤੇ ਵਿੱਤੀ ਸਮਾਵੇਸ਼"
         },
         {
-          "n": "17",
+          "match": "human-development|sustainable",
           "en": "Human Development and Sustainable Development",
           "pa": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਅਤੇ ਟਿਕਾਊ ਵਿਕਾਸ"
         }
@@ -192,22 +195,22 @@
       "pa": "ਬਾਜ਼ਾਰ ਅਤੇ ਬਾਹਰੀ ਖੇਤਰ",
       "chapters": [
         {
-          "n": "18",
+          "match": "capital-market|sebi|insurance",
           "en": "Capital Market, SEBI and Insurance",
           "pa": "ਪੂੰਜੀ ਬਾਜ਼ਾਰ, SEBI ਅਤੇ ਬੀਮਾ"
         },
         {
-          "n": "19",
+          "match": "foreign-trade|balance-of-payments|exchange-rate",
           "en": "Foreign Trade, Balance of Payments and Exchange Rate",
           "pa": "ਵਿਦੇਸ਼ੀ ਵਪਾਰ, ਭੁਗਤਾਨ ਸੰਤੁਲਨ ਅਤੇ ਵਟਾਂਦਰਾ ਦਰ"
         },
         {
-          "n": "20",
+          "match": "foreign-investment|wto",
           "en": "Foreign Investment and WTO",
           "pa": "ਵਿਦੇਸ਼ੀ ਨਿਵੇਸ਼ ਅਤੇ WTO"
         },
         {
-          "n": "21",
+          "match": "international-(?:economic-)?organi",
           "en": "International Economic Organisations",
           "pa": "ਅੰਤਰਰਾਸ਼ਟਰੀ ਆਰਥਿਕ ਸੰਸਥਾਵਾਂ"
         }

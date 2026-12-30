@@ -732,13 +732,13 @@
       "file": "study-gk.html",
       "url": "https://houseofaspirants.in/study-gk",
       "title": "General Knowledge Study Notes - India GK and Punjab GK",
-      "description": "Free chapter-wise GK notes on Punjab GK, Indian History, Polity and Economy for Punjab Police, PSSSB and other government exams. Read online or download."
+      "description": "Free chapter-wise GK notes on Punjab GK, History, Polity, Economy and Geography for Punjab Police, PSSSB and other government exams. Read online free."
     },
     {
       "file": "pa/study-gk.html",
       "url": "https://houseofaspirants.in/pa/study-gk",
       "title": "ਜਨਰਲ ਨਾਲਿਜ (GK) ਦੇ ਨੋਟਸ - ਭਾਰਤ GK ਅਤੇ ਪੰਜਾਬ GK",
-      "description": "ਪੰਜਾਬ GK, ਭਾਰਤੀ ਇਤਿਹਾਸ, ਰਾਜ-ਵਿਵਸਥਾ ਅਤੇ ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ। ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।"
+      "description": "ਪੰਜਾਬ GK, ਇਤਿਹਾਸ, ਰਾਜ-ਵਿਵਸਥਾ, ਅਰਥਵਿਵਸਥਾ ਅਤੇ ਭੂਗੋਲ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ, ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।"
     },
     {
       "file": "study-quant.html",
@@ -804,15 +804,13 @@
       "file": "study-geography.html",
       "url": "https://houseofaspirants.in/study-geography",
       "title": "Geography Study Notes in English - PDFs",
-      "description": "Geography study notes in English, chapter by chapter. For Punjab Police and PSSSB exams. Read online or download the PDF. No sign-up, no fee.",
-      "noindex": true
+      "description": "Free chapter-wise Geography notes in English, starting with the Solar System, for Punjab Police, PSSSB, Patwari and Naib Tehsildar. Read online or as PDF."
     },
     {
       "file": "pa/study-geography.html",
       "url": "https://houseofaspirants.in/pa/study-geography",
       "title": "ਭੂਗੋਲ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ - PDF",
-      "description": "ਭੂਗੋਲ ਦੇ ਪੜ੍ਹਾਈ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ, ਅਧਿਆਇ-ਵਾਰ। ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ PSSSB ਦੀ ਤਿਆਰੀ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ। ਕੋਈ ਸਾਈਨ-ਅੱਪ ਨਹੀਂ, ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।",
-      "noindex": true
+      "description": "ਭੂਗੋਲ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ, ਸੂਰਜੀ ਮੰਡਲ ਤੋਂ ਸ਼ੁਰੂ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB, ਪਟਵਾਰੀ ਅਤੇ ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।"
     },
     {
       "file": "study-economy.html",
@@ -9545,7 +9543,7 @@
       "file": "material-the-solar-system-notes-english.html",
       "url": "https://houseofaspirants.in/material-the-solar-system-notes-english",
       "title": "Chapter 1: The Solar System (English)",
-      "description": "The Solar System notes: Greek and Roman scholars, Indian contribution, Travellers and discoveries, Higgs Boson. Free for Punjab Police and PSSSB, with PDF.",
+      "description": "Solar System notes: planets in order, sizes, moons and key facts, the Sun's layers, the Moon, Pluto, comets, ISRO missions and real exam questions. Free PDF.",
       "published": "2026-12-31",
       "updated": "2026-12-31",
       "subjects": [],
@@ -9554,7 +9552,7 @@
       "readingMinutes": 13,
       "lang": "en",
       "featured": false,
-      "path": "content/study-material/geography/english /01 - The Solar System/the-solar-system-notes-english.pdf",
+      "path": "content/study-material/geography/english/01 - The Solar System/the-solar-system-notes-english.pdf",
       "category": "Geography",
       "language": "en",
       "subjectName": "Geography",
@@ -9569,10 +9567,10 @@
       "size": 3920180,
       "sizeLabel": "3.7 MB",
       "type": "pdf",
-      "source": "https://houseofaspirants.in/content/study-material/geography/english%20/01%20-%20The%20Solar%20System/the-solar-system-notes-english.pdf",
+      "source": "https://houseofaspirants.in/content/study-material/geography/english/01%20-%20The%20Solar%20System/the-solar-system-notes-english.pdf",
       "badges": [],
-      "search": "chapter 1: the solar system (english) chapter 1: the solar system (english) - study material from house of aspirants. geography material, filed under its subject, language and chapter. the-solar-system-notes-english.pdf geography geography english chapter 1: the solar system part 1 chapter 1: the solar system (english) geography study material the-solar-system-notes-english ਅਧਿਆਇ 21: ਸ਼ਬਦ ਬਦਲ (one word substitution) ਬਹੁਤੇ ਸ਼ਬਦਾਂ ਦੀ ਥਾਂ ਇੱਕ ਸ਼ਬਦ: ਸੁਭਾਅ, ਗੁਣ, ਥਾਂ, ਕਿੱਤੇ ਅਤੇ ਕਾਨੂੰਨ ਦੇ ਚੋਣਵੇਂ ਸ਼ਬਦ, ਉਲਟ ਜੋੜੇ, ਚੁਣਨ ਦੀ ਵਿਧੀ ਅਤੇ ਪੰਜਾਬ ਪੁਲਿਸ 2023 ਪੇਪਰਾਂ ਦੇ ਅਸਲੀ ਸਵਾਲ।",
-      "pdf": "content/study-material/geography/english /01 - The Solar System/the-solar-system-notes-english.pdf",
+      "search": "chapter 1: the solar system (english) solar system notes: planets in order, sizes, moons and key facts, the sun's layers, the moon, pluto, comets, isro missions and real exam questions. free pdf. the-solar-system-notes-english.pdf geography geography english chapter 1: the solar system part 1 chapter 1: the solar system (english) geography study material the-solar-system-notes-english ਅਧਿਆਇ 21: ਸ਼ਬਦ ਬਦਲ (one word substitution) ਬਹੁਤੇ ਸ਼ਬਦਾਂ ਦੀ ਥਾਂ ਇੱਕ ਸ਼ਬਦ: ਸੁਭਾਅ, ਗੁਣ, ਥਾਂ, ਕਿੱਤੇ ਅਤੇ ਕਾਨੂੰਨ ਦੇ ਚੋਣਵੇਂ ਸ਼ਬਦ, ਉਲਟ ਜੋੜੇ, ਚੁਣਨ ਦੀ ਵਿਧੀ ਅਤੇ ਪੰਜਾਬ ਪੁਲਿਸ 2023 ਪੇਪਰਾਂ ਦੇ ਅਸਲੀ ਸਵਾਲ।",
+      "pdf": "content/study-material/geography/english/01 - The Solar System/the-solar-system-notes-english.pdf",
       "pageLang": "en",
       "langTwin": {
         "en": "https://houseofaspirants.in/material-the-solar-system-notes-english",
@@ -9584,7 +9582,7 @@
       "file": "material-the-solar-system-notes-punjabi.html",
       "url": "https://houseofaspirants.in/material-the-solar-system-notes-punjabi",
       "title": "ਅਧਿਆਇ 1: ਸੂਰਜੀ ਮੰਡਲ",
-      "description": "ਸੂਰਜੀ ਮੰਡਲ ਦੇ ਨੋਟਸ: ਭੂਗੋਲ: ਵਿਸ਼ਾ ਅਤੇ ਇਸ ਦੇ ਵਿਦਵਾਨ, ਯੂਨਾਨੀ ਅਤੇ ਰੋਮਨ ਵਿਦਵਾਨ, ਬ੍ਰਹਿਮੰਡ: ਪਹਿਲਾਂ ਵੱਡੀ ਤਸਵੀਰ ਸਮਝੋ, ਹਿੱਗਸ ਬੋਸੋਨ। PSSSB ਤੇ PPSC ਲਈ, PDF ਸਮੇਤ।",
+      "description": "ਸੂਰਜੀ ਮੰਡਲ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ: ਗ੍ਰਹਿਆਂ ਦਾ ਕ੍ਰਮ, ਆਕਾਰ ਅਤੇ ਉਪਗ੍ਰਹਿ, ਸੂਰਜ ਦੀਆਂ ਪਰਤਾਂ, ਚੰਦਰਮਾ, ਪਲੂਟੋ, ISRO ਮਿਸ਼ਨ ਅਤੇ ਅਸਲੀ ਪੇਪਰਾਂ ਦੇ ਸਵਾਲ। ਮੁਫ਼ਤ PDF ਸਮੇਤ।",
       "published": "2026-12-31",
       "updated": "2026-12-31",
       "subjects": [],
@@ -9593,7 +9591,7 @@
       "readingMinutes": 13,
       "lang": "en",
       "featured": false,
-      "path": "content/study-material/geography/punjabi /01 - ਸੂਰਜੀ ਮੰਡਲ/the-solar-system-notes-punjabi.pdf",
+      "path": "content/study-material/geography/punjabi/01 - ਸੂਰਜੀ ਮੰਡਲ/the-solar-system-notes-punjabi.pdf",
       "category": "Geography",
       "language": "pa",
       "subjectName": "Geography",
@@ -9608,10 +9606,10 @@
       "size": 4007844,
       "sizeLabel": "3.8 MB",
       "type": "pdf",
-      "source": "https://houseofaspirants.in/content/study-material/geography/punjabi%20/01%20-%20%E0%A8%B8%E0%A9%82%E0%A8%B0%E0%A8%9C%E0%A9%80%20%E0%A8%AE%E0%A9%B0%E0%A8%A1%E0%A8%B2/the-solar-system-notes-punjabi.pdf",
+      "source": "https://houseofaspirants.in/content/study-material/geography/punjabi/01%20-%20%E0%A8%B8%E0%A9%82%E0%A8%B0%E0%A8%9C%E0%A9%80%20%E0%A8%AE%E0%A9%B0%E0%A8%A1%E0%A8%B2/the-solar-system-notes-punjabi.pdf",
       "badges": [],
-      "search": "chapter 1: ਸੂਰਜੀ ਮੰਡਲ (punjabi) chapter 1: ਸੂਰਜੀ ਮੰਡਲ (punjabi) - study material from house of aspirants. geography material, filed under its subject, language and chapter. the-solar-system-notes-punjabi.pdf geography geography punjabi chapter 1: ਸੂਰਜੀ ਮੰਡਲ part 1 chapter 1: ਸੂਰਜੀ ਮੰਡਲ (punjabi) geography study material the-solar-system-notes-punjabi ਅਧਿਆਇ 21: ਸ਼ਬਦ ਬਦਲ (one word substitution) ਬਹੁਤੇ ਸ਼ਬਦਾਂ ਦੀ ਥਾਂ ਇੱਕ ਸ਼ਬਦ: ਸੁਭਾਅ, ਗੁਣ, ਥਾਂ, ਕਿੱਤੇ ਅਤੇ ਕਾਨੂੰਨ ਦੇ ਚੋਣਵੇਂ ਸ਼ਬਦ, ਉਲਟ ਜੋੜੇ, ਚੁਣਨ ਦੀ ਵਿਧੀ ਅਤੇ ਪੰਜਾਬ ਪੁਲਿਸ 2023 ਪੇਪਰਾਂ ਦੇ ਅਸਲੀ ਸਵਾਲ।",
-      "pdf": "content/study-material/geography/punjabi /01 - ਸੂਰਜੀ ਮੰਡਲ/the-solar-system-notes-punjabi.pdf",
+      "search": "chapter 1: ਸੂਰਜੀ ਮੰਡਲ (punjabi) ਸੂਰਜੀ ਮੰਡਲ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ: ਗ੍ਰਹਿਆਂ ਦਾ ਕ੍ਰਮ, ਆਕਾਰ ਅਤੇ ਉਪਗ੍ਰਹਿ, ਸੂਰਜ ਦੀਆਂ ਪਰਤਾਂ, ਚੰਦਰਮਾ, ਪਲੂਟੋ, isro ਮਿਸ਼ਨ ਅਤੇ ਅਸਲੀ ਪੇਪਰਾਂ ਦੇ ਸਵਾਲ। ਮੁਫ਼ਤ pdf ਸਮੇਤ। the-solar-system-notes-punjabi.pdf geography geography punjabi chapter 1: ਸੂਰਜੀ ਮੰਡਲ part 1 chapter 1: ਸੂਰਜੀ ਮੰਡਲ (punjabi) geography study material the-solar-system-notes-punjabi ਅਧਿਆਇ 21: ਸ਼ਬਦ ਬਦਲ (one word substitution) ਬਹੁਤੇ ਸ਼ਬਦਾਂ ਦੀ ਥਾਂ ਇੱਕ ਸ਼ਬਦ: ਸੁਭਾਅ, ਗੁਣ, ਥਾਂ, ਕਿੱਤੇ ਅਤੇ ਕਾਨੂੰਨ ਦੇ ਚੋਣਵੇਂ ਸ਼ਬਦ, ਉਲਟ ਜੋੜੇ, ਚੁਣਨ ਦੀ ਵਿਧੀ ਅਤੇ ਪੰਜਾਬ ਪੁਲਿਸ 2023 ਪੇਪਰਾਂ ਦੇ ਅਸਲੀ ਸਵਾਲ।",
+      "pdf": "content/study-material/geography/punjabi/01 - ਸੂਰਜੀ ਮੰਡਲ/the-solar-system-notes-punjabi.pdf",
       "pageLang": "pa",
       "langTwin": {
         "en": "https://houseofaspirants.in/material-the-solar-system-notes-english",
@@ -19228,7 +19226,7 @@
       "thumbH": 600
     },
     {
-      "path": "content/study-material/geography/english /01 - The Solar System/the-solar-system-notes-english.pdf",
+      "path": "content/study-material/geography/english/01 - The Solar System/the-solar-system-notes-english.pdf",
       "filename": "the-solar-system-notes-english.pdf",
       "folder": "study-material",
       "category": "01 - The Solar System",
@@ -19247,7 +19245,7 @@
       "thumbH": 600
     },
     {
-      "path": "content/study-material/geography/punjabi /01 - ਸੂਰਜੀ ਮੰਡਲ/the-solar-system-notes-punjabi.pdf",
+      "path": "content/study-material/geography/punjabi/01 - ਸੂਰਜੀ ਮੰਡਲ/the-solar-system-notes-punjabi.pdf",
       "filename": "the-solar-system-notes-punjabi.pdf",
       "folder": "study-material",
       "category": "01 - ਸੂਰਜੀ ਮੰਡਲ",

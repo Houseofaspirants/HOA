@@ -1630,6 +1630,116 @@
       }
     },
     {
+      "id": "the-solar-system-part-1",
+      "subject": "gk",
+      "category": "geography-environment",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "The Solar System - Part 1",
+        "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 1"
+      },
+      "variants": {
+        "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-1.en.json",
+        "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-1.pa.json"
+      }
+    },
+    {
+      "id": "the-solar-system-part-2",
+      "subject": "gk",
+      "category": "geography-environment",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "The Solar System - Part 2",
+        "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 2"
+      },
+      "variants": {
+        "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-2.en.json",
+        "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-2.pa.json"
+      }
+    },
+    {
+      "id": "the-solar-system-part-3",
+      "subject": "gk",
+      "category": "geography-environment",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "The Solar System - Part 3",
+        "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 3"
+      },
+      "variants": {
+        "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-3.en.json",
+        "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-3.pa.json"
+      }
+    },
+    {
+      "id": "the-solar-system-part-4",
+      "subject": "gk",
+      "category": "geography-environment",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 12,
+      "counts": {
+        "en": 12,
+        "pa": 12
+      },
+      "titles": {
+        "en": "The Solar System - Part 4",
+        "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 4"
+      },
+      "variants": {
+        "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-4.en.json",
+        "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-4.pa.json"
+      }
+    },
+    {
+      "id": "the-solar-system-part-5",
+      "subject": "gk",
+      "category": "geography-environment",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 15,
+      "counts": {
+        "en": 15,
+        "pa": 15
+      },
+      "titles": {
+        "en": "The Solar System - Part 5",
+        "pa": "ਸੂਰਜੀ ਮੰਡਲ - Part 5"
+      },
+      "variants": {
+        "en": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-5.en.json",
+        "pa": "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-5.pa.json"
+      }
+    },
+    {
       "id": "decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2",
       "subject": "gk",
       "category": "history-of-punjab",

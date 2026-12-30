@@ -118,6 +118,8 @@ The Punjabi subject pages (`pa/subject-<subject>.html`) take their writing from 
 
 - A subject is flat unless `data/subjects.json` gives it a `categories` list, which adds a category folder level (GK uses this). Category folders that aren't in the config are auto-added.
 - A topic file is an array of questions or an object with `questions`/`mcqs`/`quiz`. Each question has `q`, `options`, and `correct` (an index, a letter, or the exact option text), plus optional `explanation`, `reference`, `difficulty`, `topic`. Invalid files produce warnings and are skipped; they don't fail the build.
+- **Chapter folders inside a category** (`questions/gk/geography-environment/01 - The Solar System/*.json`) are read by both builders (`category_files()` / `categoryFiles()`); the sets belong to the category. A question file no builder reads is reported as "not published".
+- **Syllabus lines in a study `subject.json`** link a chapter by number (`n`) or, better, by `match`: words looked for in the chapter's web address, so a new chapter links itself whatever its number.
 - **Multilingual:** one topic id, many language variants. A variant is detected from a language folder (`English/`, `Punjabi/`), a word suffix (`-punjabi`, `-english`, `-gurmukhi`; table `LANG_WORDS` in both builders), or a dotted ISO code (`topic.pa.json`). Variants must agree on question count, ids, option count and the correct index (saved answers are stored as indices). Front-end resolution goes through `pickVariantFile()`.
 
 ### Content (Markdown) rules

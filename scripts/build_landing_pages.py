@@ -1888,6 +1888,7 @@ CATEGORY_PA = {
     "history-of-punjab": "ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ", "modern-history": "ਆਧੁਨਿਕ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ",
     "polity": "ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਅਤੇ ਸੰਵਿਧਾਨ", "economy": "ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ",
     "economy-of-punjab": "ਪੰਜਾਬ ਦੀ ਅਰਥਵਿਵਸਥਾ", "geography-of-punjab": "ਪੰਜਾਬ ਦਾ ਭੂਗੋਲ",
+    "geography-environment": "ਭੂਗੋਲ ਅਤੇ ਵਾਤਾਵਰਨ",
     "culture-of-punjab": "ਪੰਜਾਬ ਦਾ ਸੱਭਿਆਚਾਰ", "punjab-gk": "ਪੰਜਾਬ ਜੀ.ਕੇ.",
     "punjab-literature": "ਪੰਜਾਬੀ ਸਾਹਿਤ", "ancient-history": "ਪ੍ਰਾਚੀਨ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ",
     "medieval-history": "ਮੱਧਕਾਲੀ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ", "science-technology": "ਵਿਗਿਆਨ ਅਤੇ ਤਕਨੀਕ",

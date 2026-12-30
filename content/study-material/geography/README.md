@@ -1,32 +1,33 @@
-# Geography — Study Material
+# Geography: ਨਵਾਂ ਅਧਿਆਇ ਕਿਵੇਂ ਪਾਉਣਾ ਹੈ
 
-Folders, not lists, are the registration. Four levels, in order:
+ਤਿੰਨ ਕੰਮ, ਬੱਸ। ਬਾਕੀ ਸਭ ਕੁਝ ਵੈੱਬਸਾਈਟ ਆਪ ਬਣਾਉਂਦੀ ਹੈ।
 
-    <this subject>/README.md
-    <this subject>/metadata.json                 optional, keyed by file name
-    <this subject>/<language>/<chapter>/<file>    a folder is a language, a
-                                                  folder is a chapter, a file
-                                                  is a part
+**1. ਅੰਗਰੇਜ਼ੀ PDF** ਇੱਥੇ ਰੱਖੋ:
 
-```bash
-mkdir -p content/study-material/geography/english/my-chapter
-cp "part-1.pdf" content/study-material/geography/english/my-chapter/
-npm run publish
-```
+    content/study-material/geography/english/02 - Latitudes and Longitudes/latitudes-and-longitudes-notes-english.pdf
 
-and a reader reaches it at **Study → Geography → English → my-chapter → Part 1**.
-Nothing is registered by hand: no subject list, no language list, no chapter
-list.
+**2. ਪੰਜਾਬੀ PDF** ਇੱਥੇ ਰੱਖੋ:
 
-The subject page shows **only** its language cards (🇵🇺 Punjabi / 🇬🇧 English)
-until one is chosen — then that language's chapters, then that chapter's parts
-in reading order. Languages are discovered from folder names, so a folder this
-site has never seen (`urdu/`, `hindi/`) becomes a language of its own on the
-next build.
+    content/study-material/geography/punjabi/02 - ਅਕਸ਼ਾਂਸ਼ ਅਤੇ ਦੇਸ਼ਾਂਤਰ/latitudes-and-longitudes-notes-punjabi.pdf
 
-- What can be uploaded and what gets derived: `content/study-material/README.md`
-- Optional overrides: `metadata.json` here (all of this subject), beside a
-  chapter, or beside the file itself — the nearest one wins
-- Supported: `.pdf`, `.md`, `.json` — `README.md` is ignored
+**3. MCQ** ਇੱਥੇ ਰੱਖੋ (ਫੋਲਡਰ ਦਾ ਨਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ):
 
-Rivers, soils, climate, maps and the physical facts of India and Punjab.
+    questions/gk/geography-environment/02 - Latitudes and Longitudes/latitudes-and-longitudes-part-1.en.json
+    questions/gk/geography-environment/02 - Latitudes and Longitudes/latitudes-and-longitudes-part-1.pa.json
+
+## ਧਿਆਨ ਰੱਖੋ
+
+- ਫੋਲਡਰ ਦਾ ਨਾਂ ਅਧਿਆਇ ਦੇ ਨੰਬਰ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ: `02 - `, `03 - `। ਇਸੇ ਨਾਲ ਕ੍ਰਮ ਬਣਦਾ ਹੈ।
+- ਪੰਜਾਬੀ PDF ਦੀ **ਫਾਈਲ ਦਾ ਨਾਂ ਵੀ ਅੰਗਰੇਜ਼ੀ ਅੱਖਰਾਂ ਵਿੱਚ** ਰੱਖੋ ਅਤੇ ਅੰਤ ਵਿੱਚ `-notes-punjabi` ਲਿਖੋ। ਪੇਜ ਦਾ ਪਤਾ (URL) ਇਸੇ ਤੋਂ ਬਣਦਾ ਹੈ।
+- ਫਾਈਲ ਦਾ ਨਾਂ ਪਬਲਿਸ਼ ਹੋਣ ਤੋਂ ਬਾਅਦ ਕਦੇ ਨਾ ਬਦਲੋ।
+- ਦੋਵੇਂ ਭਾਸ਼ਾਵਾਂ ਦੀਆਂ MCQ ਫਾਈਲਾਂ ਦਾ ਨਾਂ ਇੱਕੋ ਰੱਖੋ, ਸਿਰਫ਼ `.en` ਅਤੇ `.pa` ਵੱਖਰੇ।
+
+ਪੰਜਾਬ ਦੇ ਆਪਣੇ ਭੂਗੋਲ (ਜ਼ਿਲ੍ਹੇ, ਦਰਿਆ, ਖੇਤਰ) ਲਈ ਵੱਖਰਾ ਫੋਲਡਰ ਹੈ: `geography-of-punjab/`।
+
+## What builds by itself
+
+The chapter page, its card on the Geography page, the syllabus link (`match` in
+`subject.json`), the quiz pages and the category page. The text of the subject page is
+`subject.json`; per-file overrides and the FAQ go in a `metadata.json` beside the PDF.
+General rules: `content/study-material/README.md`. To finish a new chapter by hand, run
+`python3 scripts/content_todo.py` and follow "Study chapter pages" in `CLAUDE.md`.

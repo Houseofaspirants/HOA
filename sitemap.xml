@@ -494,6 +494,8 @@
   <url><loc>https://houseofaspirants.in/pa/study-history</loc><priority>0.7</priority></url>
   <url><loc>https://houseofaspirants.in/study-polity</loc><priority>0.7</priority></url>
   <url><loc>https://houseofaspirants.in/pa/study-polity</loc><priority>0.7</priority></url>
+  <url><loc>https://houseofaspirants.in/study-geography</loc><priority>0.7</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/study-geography</loc><priority>0.7</priority></url>
   <url><loc>https://houseofaspirants.in/study-economy</loc><priority>0.7</priority></url>
   <url><loc>https://houseofaspirants.in/pa/study-economy</loc><priority>0.7</priority></url>
   <url><loc>https://houseofaspirants.in/study-history-of-punjab</loc><priority>0.7</priority></url>
@@ -507,6 +509,7 @@
   <url><loc>https://houseofaspirants.in/subject-gk</loc><priority>0.9</priority></url>
   <url><loc>https://houseofaspirants.in/category-gk-modern-history</loc><priority>0.85</priority></url>
   <url><loc>https://houseofaspirants.in/category-gk-polity</loc><priority>0.85</priority></url>
+  <url><loc>https://houseofaspirants.in/category-gk-geography-environment</loc><priority>0.85</priority></url>
   <url><loc>https://houseofaspirants.in/category-gk-economy</loc><priority>0.85</priority></url>
   <url><loc>https://houseofaspirants.in/category-gk-history-of-punjab</loc><priority>0.85</priority></url>
   <url><loc>https://houseofaspirants.in/category-gk-culture-of-punjab</loc><priority>0.85</priority></url>
@@ -588,6 +591,7 @@
   <url><loc>https://houseofaspirants.in/pa/category-gk-culture-of-punjab</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/pa/category-gk-economy</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/pa/category-gk-economy-of-punjab</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/category-gk-geography-environment</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/pa/category-gk-geography-of-punjab</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/pa/category-gk-history-of-punjab</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/pa/category-gk-modern-history</loc><priority>0.8</priority></url>
@@ -762,6 +766,11 @@
   <url><loc>https://houseofaspirants.in/topic-gk-reserve-bank-of-india-part-1</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/topic-gk-reserve-bank-of-india-part-2</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/topic-gk-reserve-bank-of-india-part-3</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/topic-gk-the-solar-system-part-1</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/topic-gk-the-solar-system-part-2</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/topic-gk-the-solar-system-part-3</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/topic-gk-the-solar-system-part-4</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/topic-gk-the-solar-system-part-5</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/topic-gk-types-of-banks-in-india-part-1</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/topic-gk-types-of-banks-in-india-part-2</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/topic-gk-types-of-banks-in-india-part-3</loc><priority>0.8</priority></url>
@@ -988,6 +997,11 @@
   <url><loc>https://houseofaspirants.in/pa/topic-gk-reserve-bank-of-india-part-1</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/pa/topic-gk-reserve-bank-of-india-part-2</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/pa/topic-gk-reserve-bank-of-india-part-3</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/topic-gk-the-solar-system-part-1</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/topic-gk-the-solar-system-part-2</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/topic-gk-the-solar-system-part-3</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/topic-gk-the-solar-system-part-4</loc><priority>0.8</priority></url>
+  <url><loc>https://houseofaspirants.in/pa/topic-gk-the-solar-system-part-5</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/pa/topic-gk-types-of-banks-in-india-part-1</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/pa/topic-gk-types-of-banks-in-india-part-2</loc><priority>0.8</priority></url>
   <url><loc>https://houseofaspirants.in/pa/topic-gk-types-of-banks-in-india-part-3</loc><priority>0.8</priority></url>
