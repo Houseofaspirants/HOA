@@ -24,7 +24,7 @@
       "url": "https://houseofaspirants.in/recruitment",
       "title": "Govt Recruitment 2026-27: Punjab & Central Jobs",
       "description": "Open Punjab and central government recruitments, each explained from its official notification: vacancies, fee, age checker, last date and the PDF.",
-      "count": 26
+      "count": 28
     },
     {
       "collection": "blogs",
@@ -13272,6 +13272,32 @@
     },
     {
       "collection": "recruitment",
+      "file": "pa/recruit-ppsc-assistant-professor-2026.html",
+      "url": "https://houseofaspirants.in/pa/recruit-ppsc-assistant-professor-2026",
+      "title": "PPSC ਸਹਾਇਕ ਪ੍ਰੋਫੈਸਰ 2026: ਪੰਜਾਬ ਵਿੱਚ 1091 ਪੋਸਟਾਂ",
+      "description": "PPSC ਸਹਾਇਕ ਪ੍ਰੋਫੈਸਰ 2026: 32 ਵਿਸ਼ਿਆਂ ਵਿੱਚ 1091 ਪੋਸਟਾਂ। 31 ਜਨਵਰੀ 2027 ਤੱਕ ਅਪਲਾਈ ਕਰੋ। ਯੋਗਤਾ, ਉਮਰ, 500 ਰੁਪਏ ਫੀਸ, ਅਕਾਦਮਿਕ ਸਕੋਰ ਕਾਰਡ ਅਤੇ ਇੰਟਰਵਿਊ ਦੀ ਜਾਣਕਾਰੀ ਦੇਖੋ।",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 4,
+      "lang": "pa",
+      "featured": false,
+      "path": "content/recruitment/ppsc-assistant-professor-2026.pa.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Assistant Professor (Group A), Higher Education Department",
+      "official_url": "https://ppsc.gov.in/",
+      "pdf": "assets/pdfs/recruitment/ppsc-assistant-professor-2026-notification.pdf",
+      "alt": {
+        "lang": "en",
+        "file": "recruit-ppsc-assistant-professor-2026.html",
+        "url": "https://houseofaspirants.in/recruit-ppsc-assistant-professor-2026"
+      }
+    },
+    {
+      "collection": "recruitment",
       "file": "pa/recruit-pspcl-clerk-2026.html",
       "url": "https://houseofaspirants.in/pa/recruit-pspcl-clerk-2026",
       "title": "PSPCL ਕਲਰਕ ਭਰਤੀ 2026: 450 ਅਸਾਮੀਆਂ, ਆਨਲਾਈਨ ਅਪਲਾਈ",
@@ -13623,6 +13649,32 @@
         "lang": "pa",
         "file": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
         "url": "https://houseofaspirants.in/pa/recruit-indian-navy-ssc-officer-jan-2028"
+      }
+    },
+    {
+      "collection": "recruitment",
+      "file": "recruit-ppsc-assistant-professor-2026.html",
+      "url": "https://houseofaspirants.in/recruit-ppsc-assistant-professor-2026",
+      "title": "PPSC Assistant Professor 2026: 1091 Posts in Punjab",
+      "description": "PPSC Assistant Professor 2026: 1091 posts in 32 subjects in Punjab. Apply by 31 January 2027. See qualification, age, Rs 500 fee, score card and interview.",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "subjects": [],
+      "tags": [],
+      "exams": [],
+      "readingMinutes": 4,
+      "lang": "en",
+      "featured": false,
+      "path": "content/recruitment/ppsc-assistant-professor-2026.md",
+      "category": "",
+      "author": "House of Aspirants Editorial Team",
+      "post": "Assistant Professor (Group A), Higher Education Department",
+      "official_url": "https://ppsc.gov.in/",
+      "pdf": "assets/pdfs/recruitment/ppsc-assistant-professor-2026-notification.pdf",
+      "alt": {
+        "lang": "pa",
+        "file": "pa/recruit-ppsc-assistant-professor-2026.html",
+        "url": "https://houseofaspirants.in/pa/recruit-ppsc-assistant-professor-2026"
       }
     },
     {
@@ -20924,7 +20976,7 @@
     "magazine": 0,
     "strategy": 118,
     "sessions": 0,
-    "recruitment": 26,
+    "recruitment": 28,
     "blogs": 62,
     "news": 0,
     "announcements": 0,
