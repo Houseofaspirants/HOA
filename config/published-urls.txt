@@ -2319,6 +2319,7 @@
 /pa/recruit-dsssb-advt-07-2026
 /pa/recruit-gndu-clerk-security-guard-faculty-2026-27
 /pa/recruit-indian-navy-ssc-officer-jan-2028
+/pa/recruit-ppsc-assistant-professor-2026
 /pa/recruit-pspcl-clerk-2026
 /pa/recruit-pspcl-lineman-apprentice-2026-27
 /pa/recruit-pstcl-apprentice-2026-27
@@ -3522,6 +3523,7 @@
 /recruit-dsssb-advt-07-2026
 /recruit-gndu-clerk-security-guard-faculty-2026-27
 /recruit-indian-navy-ssc-officer-jan-2028
+/recruit-ppsc-assistant-professor-2026
 /recruit-pspcl-clerk-2026
 /recruit-pspcl-lineman-apprentice-2026-27
 /recruit-pstcl-apprentice-2026-27
