@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1160,
-  "edges": 8753,
+  "nodes": 1165,
+  "edges": 8771,
   "silos": 35,
-  "clusters": 315,
+  "clusters": 320,
   "pillars": 0
  },
  "nodes": [
@@ -6069,6 +6069,54 @@
    "type": "study-material",
    "template": "",
    "title": "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਅਤੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study.html"
+  },
+  {
+   "id": "material-history-and-sources-notes-english",
+   "url": "/material-history-and-sources-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-history-and-sources-notes-english.html",
+   "url": "/material-history-and-sources-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 1: History and Its Sources",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study.html"
+  },
+  {
+   "id": "material-history-and-sources-notes-punjabi",
+   "url": "/material-history-and-sources-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-history-and-sources-notes-punjabi.html",
+   "url": "/material-history-and-sources-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 1: ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -14988,6 +15036,18 @@
   {
    "id": "quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1.html",
    "url": "/quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-history-and-sources-part-1.html",
+   "url": "/quiz-gk-history-and-sources-part-1.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -33577,31 +33637,25 @@
   },
   {
    "from": "material-1857-revolt-notes-english.html",
-   "to": "material-british-paramountcy-administrative-policy-notes-english.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-1857-revolt-notes-english.html",
    "to": "material-east-india-company-expansion-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-1857-revolt-notes-english.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-1857-revolt-notes-english.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-1857-revolt-notes-english.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-1857-revolt-notes-english.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-1857-revolt-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -33691,31 +33745,25 @@
   },
   {
    "from": "material-1857-revolt-notes-punjabi.html",
-   "to": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-1857-revolt-notes-punjabi.html",
    "to": "material-east-india-company-expansion-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-1857-revolt-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-1857-revolt-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-1857-revolt-notes-punjabi.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-1857-revolt-notes-punjabi.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-1857-revolt-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -33907,12 +33955,6 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-english.html",
-   "to": "material-1857-revolt-notes-english.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-arrival-of-europeans-in-india-notes-english.html",
    "to": "material-british-paramountcy-administrative-policy-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
@@ -33925,19 +33967,19 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-english.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-arrival-of-europeans-in-india-notes-english.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-arrival-of-europeans-in-india-notes-english.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-arrival-of-europeans-in-india-notes-english.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-arrival-of-europeans-in-india-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34015,12 +34057,6 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
-   "to": "material-1857-revolt-notes-punjabi.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
    "to": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
@@ -34033,19 +34069,19 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34585,12 +34621,6 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-english.html",
-   "to": "material-1857-revolt-notes-english.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-british-paramountcy-administrative-policy-notes-english.html",
    "to": "material-arrival-of-europeans-in-india-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
@@ -34603,19 +34633,19 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-english.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-british-paramountcy-administrative-policy-notes-english.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-british-paramountcy-administrative-policy-notes-english.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-british-paramountcy-administrative-policy-notes-english.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-british-paramountcy-administrative-policy-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34699,12 +34729,6 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "to": "material-1857-revolt-notes-punjabi.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
    "to": "material-arrival-of-europeans-in-india-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
@@ -34717,19 +34741,19 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -37303,12 +37327,6 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-english.html",
-   "to": "material-1857-revolt-notes-english.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-east-india-company-expansion-notes-english.html",
    "to": "material-arrival-of-europeans-in-india-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
@@ -37321,19 +37339,19 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-english.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-east-india-company-expansion-notes-english.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-east-india-company-expansion-notes-english.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-east-india-company-expansion-notes-english.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-east-india-company-expansion-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -37417,12 +37435,6 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-punjabi.html",
-   "to": "material-1857-revolt-notes-punjabi.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-east-india-company-expansion-notes-punjabi.html",
    "to": "material-arrival-of-europeans-in-india-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
@@ -37435,19 +37447,19 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-east-india-company-expansion-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-east-india-company-expansion-notes-punjabi.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-east-india-company-expansion-notes-punjabi.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-east-india-company-expansion-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -39739,31 +39751,25 @@
   },
   {
    "from": "material-government-administration-after-1857-notes-english.html",
-   "to": "material-british-paramountcy-administrative-policy-notes-english.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-government-administration-after-1857-notes-english.html",
    "to": "material-east-india-company-expansion-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-government-administration-after-1857-notes-english.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-government-administration-after-1857-notes-english.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-government-administration-after-1857-notes-english.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-government-administration-after-1857-notes-english.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-government-administration-after-1857-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -39853,31 +39859,25 @@
   },
   {
    "from": "material-government-administration-after-1857-notes-punjabi.html",
-   "to": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-government-administration-after-1857-notes-punjabi.html",
    "to": "material-east-india-company-expansion-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-government-administration-after-1857-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-government-administration-after-1857-notes-punjabi.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-government-administration-after-1857-notes-punjabi.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-government-administration-after-1857-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -41010,6 +41010,198 @@
    "weight": 1
   },
   {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "material-history-and-sources-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "quiz-gk-history-and-sources-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "study-history.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "study.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "material-arrival-of-europeans-in-india-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "material-british-paramountcy-administrative-policy-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "material-east-india-company-expansion-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "material-indian-national-congress-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "material-indian-national-congress-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "pa/study-history.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "study.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "material-arrival-of-europeans-in-india-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "material-east-india-company-expansion-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "material-indian-national-congress-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "material-indian-national-congress-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
    "from": "material-indian-economy-basic-concepts-notes-english.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -41317,31 +41509,25 @@
   },
   {
    "from": "material-indian-national-congress-notes-english.html",
-   "to": "material-british-paramountcy-administrative-policy-notes-english.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-indian-national-congress-notes-english.html",
    "to": "material-east-india-company-expansion-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-indian-national-congress-notes-english.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-english.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-english.html",
    "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-indian-national-congress-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-indian-national-congress-notes-english.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -41437,31 +41623,25 @@
   },
   {
    "from": "material-indian-national-congress-notes-punjabi.html",
-   "to": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-indian-national-congress-notes-punjabi.html",
    "to": "material-east-india-company-expansion-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-indian-national-congress-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-indian-national-congress-notes-punjabi.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-indian-national-congress-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-indian-national-congress-notes-punjabi.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -43807,31 +43987,25 @@
   },
   {
    "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
-   "to": "material-british-paramountcy-administrative-policy-notes-english.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "to": "material-east-india-company-expansion-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-political-associations-before-indian-national-congress-notes-eng.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -43921,31 +44095,25 @@
   },
   {
    "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
-   "to": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "to": "material-east-india-company-expansion-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
+   "to": "material-history-and-sources-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
    "to": "material-indian-national-congress-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-political-associations-before-indian-national-congress-notes-pun.html",
-   "to": "material-political-associations-before-indian-national-congress-notes-eng.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -44257,13 +44425,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-latitude-longitude-heat-zones-notes-english.html",
+   "to": "material-history-and-sources-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-latitude-longitude-heat-zones-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -44347,13 +44515,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-latitude-longitude-heat-zones-notes-english.html",
+   "to": "material-history-and-sources-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-latitude-longitude-heat-zones-notes-punjabi.html",
+   "to": "material-history-and-sources-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -69275,6 +69443,7 @@
    "pillar": null,
    "hub": "subject-gk.html",
    "clusters": [
+    "category-gk-ancient-history.html",
     "category-gk-culture-of-punjab.html",
     "category-gk-economy-of-punjab.html",
     "category-gk-economy.html",
@@ -69346,6 +69515,10 @@
     "topic-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1.html",
     "topic-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1.html",
     "topic-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-2.html",
+    "topic-gk-history-and-sources-part-1.html",
+    "topic-gk-history-and-sources-part-2.html",
+    "topic-gk-history-and-sources-part-3.html",
+    "topic-gk-history-and-sources-part-4.html",
     "topic-gk-indian-national-congress-part-1.html",
     "topic-gk-indian-national-congress-part-2.html",
     "topic-gk-latitude-longitude-heat-zones-part-1.html",

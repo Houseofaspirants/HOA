@@ -11446,11 +11446,6 @@
       "statusCode": 301
     },
     {
-      "source": "/category-gk-ancient-history",
-      "destination": "/study-history",
-      "statusCode": 301
-    },
-    {
       "source": "/category-gk-history",
       "destination": "/study-history",
       "statusCode": 301

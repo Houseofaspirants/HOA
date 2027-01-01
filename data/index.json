@@ -4,9 +4,9 @@
   "stats": {
     "subjects": 7,
     "categories": 78,
-    "topics": 251,
-    "quizzes": 251,
-    "questions": 5954,
+    "topics": 255,
+    "quizzes": 255,
+    "questions": 6032,
     "studentsPracticed": 12500
   },
   "site": {
@@ -1322,6 +1322,126 @@
             "pa": 12
           },
           "landing": "/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-3"
+        },
+        {
+          "id": "history-and-sources-part-1",
+          "name": "History and Its Sources - Part 1",
+          "description": "",
+          "file": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-1.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798825873822,
+          "category": "ancient-history",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-1.en.json",
+            "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "History and Its Sources - Part 1",
+            "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-history-and-sources-part-1"
+        },
+        {
+          "id": "history-and-sources-part-2",
+          "name": "History and Its Sources - Part 2",
+          "description": "",
+          "file": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-2.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798825873822,
+          "category": "ancient-history",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-2.en.json",
+            "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "History and Its Sources - Part 2",
+            "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-history-and-sources-part-2"
+        },
+        {
+          "id": "history-and-sources-part-3",
+          "name": "History and Its Sources - Part 3",
+          "description": "",
+          "file": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-3.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798825873822,
+          "category": "ancient-history",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-3.en.json",
+            "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-3.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "History and Its Sources - Part 3",
+            "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 3"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-history-and-sources-part-3"
+        },
+        {
+          "id": "history-and-sources-part-4",
+          "name": "History and Its Sources - Part 4",
+          "description": "",
+          "file": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-4.en.json",
+          "count": 3,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798825873822,
+          "category": "ancient-history",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-4.en.json",
+            "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-4.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "History and Its Sources - Part 4",
+            "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 4"
+          },
+          "counts": {
+            "en": 3,
+            "pa": 3
+          },
+          "landing": "/quiz-gk-history-and-sources-part-4"
         },
         {
           "id": "indian-national-congress-part-1",
@@ -2897,7 +3017,129 @@
           "name": "Ancient History",
           "folder": "ancient-history",
           "icon": "📁",
-          "topics": []
+          "topics": [
+            {
+              "id": "history-and-sources-part-1",
+              "name": "History and Its Sources - Part 1",
+              "description": "",
+              "file": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-1.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798825873822,
+              "category": "ancient-history",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-1.en.json",
+                "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "History and Its Sources - Part 1",
+                "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-history-and-sources-part-1"
+            },
+            {
+              "id": "history-and-sources-part-2",
+              "name": "History and Its Sources - Part 2",
+              "description": "",
+              "file": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-2.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798825873822,
+              "category": "ancient-history",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-2.en.json",
+                "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "History and Its Sources - Part 2",
+                "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-history-and-sources-part-2"
+            },
+            {
+              "id": "history-and-sources-part-3",
+              "name": "History and Its Sources - Part 3",
+              "description": "",
+              "file": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-3.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798825873822,
+              "category": "ancient-history",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-3.en.json",
+                "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-3.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "History and Its Sources - Part 3",
+                "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 3"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-history-and-sources-part-3"
+            },
+            {
+              "id": "history-and-sources-part-4",
+              "name": "History and Its Sources - Part 4",
+              "description": "",
+              "file": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-4.en.json",
+              "count": 3,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798825873822,
+              "category": "ancient-history",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-4.en.json",
+                "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-4.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "History and Its Sources - Part 4",
+                "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 4"
+              },
+              "counts": {
+                "en": 3,
+                "pa": 3
+              },
+              "landing": "/quiz-gk-history-and-sources-part-4"
+            }
+          ],
+          "landing": "/category-gk-ancient-history"
         },
         {
           "id": "medieval-history",
@@ -15843,6 +16085,22 @@
     "questions/english/10 - Adverbs/10-adverbs-part-2-en.json": [
       "99ee1f127a82e7c6",
       1798484535044
+    ],
+    "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-1.en.json": [
+      "7c0015baad5c9546",
+      1798825873822
+    ],
+    "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-2.en.json": [
+      "bdf449ba22ca5366",
+      1798825873822
+    ],
+    "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-3.en.json": [
+      "bc7f1ceca05c9469",
+      1798825873822
+    ],
+    "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-4.en.json": [
+      "bb5d39bd92a9fd08",
+      1798825873822
     ],
     "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json": [
       "7aeedccb67a660fa",

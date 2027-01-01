@@ -1,0 +1,527 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Who is called the Father of History?",
+    "options": [
+      "Herodotus",
+      "E. H. Carr",
+      "Ranke",
+      "Cicero"
+    ],
+    "answer": 0,
+    "explanation": "Cicero gave him this title.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Who is known as the Father of Modern History?",
+    "options": [
+      "Christoph Cellarius",
+      "Karl Marx",
+      "Leopold von Ranke",
+      "Hegel"
+    ],
+    "answer": 2,
+    "explanation": "Ranke was a German historian.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "India's National Calendar is based on:",
+    "options": [
+      "Vikrami Samvat",
+      "Hijri era",
+      "Gupta era",
+      "Saka Samvat"
+    ],
+    "answer": 3,
+    "explanation": "Adopted on 22 March 1957.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The Saka era begins in:",
+    "options": [
+      "606 AD",
+      "319 AD",
+      "57 BC",
+      "78 AD"
+    ],
+    "answer": 3,
+    "explanation": "It is linked with Kanishka.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "2070 in the Vikrami era corresponds roughly to which AD year?",
+    "options": [
+      "2127",
+      "2013",
+      "2148",
+      "1992"
+    ],
+    "answer": 1,
+    "explanation": "The Vikrama era is 57-58 years ahead of AD, so 2070 minus 57 gives about AD 2013.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The 6th century BC covers the years:",
+    "options": [
+      "600-501 BC",
+      "500-401 BC",
+      "700-601 BC",
+      "501-600 BC"
+    ],
+    "answer": 0,
+    "explanation": "BC years run backwards.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 7,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Gupta era starts from:",
+    "options": [
+      "606 AD",
+      "319-20 AD",
+      "248 AD",
+      "78 AD"
+    ],
+    "answer": 1,
+    "explanation": "Associated with Chandragupta I.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 8,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "match",
+    "question": "Match the era with its starting year:\nA. Vikrami  B. Saka  C. Harsha  D. Hijri\n1. 606 AD  2. 57 BC  3. 622 AD  4. 78 AD",
+    "options": [
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-4, C-3, D-1",
+      "A-1, B-4, C-2, D-3"
+    ],
+    "answer": 1,
+    "explanation": "Vikrami 57 BC, Saka 78, Harsha 606, Hijri 622.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 9,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The period which has written evidence that cannot yet be fully used is called:",
+    "options": [
+      "Historic",
+      "Proto-historic",
+      "Post-modern",
+      "Pre-historic"
+    ],
+    "answer": 1,
+    "explanation": "The Indus civilization is an example.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 10,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Who first divided history into Ancient, Medieval and Modern?",
+    "options": [
+      "James Mill",
+      "Ranke",
+      "Christoph Cellarius",
+      "Herodotus"
+    ],
+    "answer": 2,
+    "explanation": "He was a German historian.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 11,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which of these is an archaeological source?",
+    "options": [
+      "Jatakas",
+      "Puranas",
+      "Coins",
+      "Arthashastra"
+    ],
+    "answer": 2,
+    "explanation": "Coins are material remains.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 12,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The oldest of the Vedas is:",
+    "options": [
+      "Sama Veda",
+      "Yajur Veda",
+      "Rig Veda",
+      "Atharva Veda"
+    ],
+    "answer": 2,
+    "explanation": "Composed about 1500-1000 BC.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 13,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which is NOT one of the six Vedangas?",
+    "options": [
+      "Nirukta",
+      "Aranyaka",
+      "Chhanda",
+      "Jyotisha"
+    ],
+    "answer": 1,
+    "explanation": "Aranyakas are forest books.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 14,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which part of the Puranas is most useful to historians?",
+    "options": [
+      "Pratisarga",
+      "Manvantara",
+      "Sarga",
+      "Vamshanucharita"
+    ],
+    "answer": 3,
+    "explanation": "It describes dynasties.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 15,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Jataka stories are part of the:",
+    "options": [
+      "Abhidhamma Pitaka",
+      "Jain Angas",
+      "Sutta Pitaka",
+      "Vinaya Pitaka"
+    ],
+    "answer": 2,
+    "explanation": "They are in the Khuddaka Nikaya.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 16,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Parishishtaparvan was written by:",
+    "options": [
+      "Nagasena",
+      "Bhadrabahu",
+      "Kalhana",
+      "Hemachandra"
+    ],
+    "answer": 3,
+    "explanation": "It is an important Jain text.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 17,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Rajatarangini deals with the history of:",
+    "options": [
+      "Bengal",
+      "Gujarat",
+      "Kashmir",
+      "Magadha"
+    ],
+    "answer": 2,
+    "explanation": "Kalhana wrote it in the 12th century.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 18,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "match",
+    "question": "Match the work with the author:\nA. Mudrarakshasa  B. Harshacharita  C. Ashtadhyayi  D. Mahabhashya\n1. Panini  2. Patanjali  3. Vishakhadatta  4. Banabhatta",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-4, C-3, D-2"
+    ],
+    "answer": 0,
+    "explanation": "Vishakhadatta, Bana, Panini, Patanjali.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 19,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the statements:\n1. Arthashastra is linked with Kautilya.\n2. Vikramankadeva Charita was written by Bilhana.\n3. Prithviraj Raso was written by Jayanaka.\nWhich are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 0,
+    "explanation": "Raso is by Chandbardai.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 20,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Megasthenes came to the court of:",
+    "options": [
+      "Harsha",
+      "Bindusara",
+      "Ashoka",
+      "Chandragupta Maurya"
+    ],
+    "answer": 3,
+    "explanation": "He was sent by Seleucus and wrote Indica.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 21,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Deimachus came as an ambassador to:",
+    "options": [
+      "Ashoka",
+      "Pushyamitra",
+      "Bindusara",
+      "Chandragupta Maurya"
+    ],
+    "answer": 2,
+    "explanation": "He was sent by Antiochus I.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 22,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Periplus of the Erythraean Sea mainly describes:",
+    "options": [
+      "Land revenue",
+      "Temple building",
+      "Vedic rituals",
+      "Ports and sea trade"
+    ],
+    "answer": 3,
+    "explanation": "It was written about 80 AD.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 23,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "assertion-reason",
+    "question": "Assertion (A): Indian literary sources give a detailed account of Alexander's invasion.\nReason (R): Greek and Roman writers described Alexander's campaign in India.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 3,
+    "explanation": "A is false: Indian sources are silent on the invasion. R is true: we know it mainly from Greek and Roman accounts.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 24,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Fa-Hien visited India during the reign of:",
+    "options": [
+      "Kanishka",
+      "Harsha",
+      "Ashoka",
+      "Chandragupta II"
+    ],
+    "answer": 3,
+    "explanation": "He was in India from 399 to 414.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 25,
+    "part": 1,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Si-Yu-Ki is the work of:",
+    "options": [
+      "Hiuen Tsang",
+      "Fa-Hien",
+      "I-tsing",
+      "Sung Yun"
+    ],
+    "answer": 0,
+    "explanation": "He came in Harsha's time.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  }
+]

@@ -23,20 +23,20 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 1,
-      "count": 78,
+      "count": 80,
       "newest": "2027-01-01",
-      "totalSize": 160009485,
-      "chapters": 71,
+      "totalSize": 165247937,
+      "chapters": 72,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 78,
-          "chapters": 71,
-          "pages": 525,
-          "totalSize": 160009485,
+          "files": 80,
+          "chapters": 72,
+          "pages": 551,
+          "totalSize": 165247937,
           "newest": "2027-01-01",
           "categories": 10,
           "regions": 2
@@ -47,10 +47,10 @@
             "name": "India GK",
             "description": "The national paper: history, polity, geography, science and the economy of India.",
             "stats": {
-              "files": 48,
-              "chapters": 41,
-              "pages": 383,
-              "totalSize": 107002135,
+              "files": 50,
+              "chapters": 42,
+              "pages": 409,
+              "totalSize": 112240587,
               "newest": "2027-01-01",
               "categories": 5
             },
@@ -63,11 +63,11 @@
                   "history"
                 ],
                 "stats": {
-                  "files": 14,
-                  "chapters": 7,
-                  "pages": 108,
-                  "totalSize": 36447848,
-                  "newest": "2026-12-26"
+                  "files": 16,
+                  "chapters": 8,
+                  "pages": 134,
+                  "totalSize": 41686300,
+                  "newest": "2027-01-01"
                 },
                 "languages": [
                   {
@@ -75,8 +75,19 @@
                     "name": "Punjabi",
                     "native": "ਪੰਜਾਬੀ",
                     "flag": "🇵🇺",
-                    "count": 7,
+                    "count": 8,
                     "chapters": [
+                      {
+                        "id": "ancient-history/Chapter 01 - History and Its Sources",
+                        "name": "ਅਧਿਆਇ 01: ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ",
+                        "parts": [
+                          {
+                            "file": "material-history-and-sources-notes-punjabi.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 13
+                      },
                       {
                         "id": "modern-history/Chapter 01 - Arrival of European in India",
                         "name": "ਅਧਿਆਇ 01: ਭਾਰਤ ਵਿੱਚ ਯੂਰਪੀਅਨਾਂ ਦਾ ਆਗਮਨ",
@@ -161,7 +172,7 @@
                     "name": "English",
                     "native": "English",
                     "flag": "🇬🇧",
-                    "count": 7,
+                    "count": 8,
                     "chapters": [
                       {
                         "id": "modern-history/Chapter 01 - Arrival of European in India",
@@ -173,6 +184,17 @@
                           }
                         ],
                         "pages": 9
+                      },
+                      {
+                        "id": "ancient-history/Chapter 01 - History and Its Sources",
+                        "name": "Chapter 01: History and Its Sources",
+                        "parts": [
+                          {
+                            "file": "material-history-and-sources-notes-english.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 13
                       },
                       {
                         "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
@@ -248,13 +270,15 @@
                     "id": "ancient-history",
                     "name": "Ancient History",
                     "description": "",
-                    "chapters": [],
+                    "chapters": [
+                      "ancient-history/Chapter 01 - History and Its Sources"
+                    ],
                     "stats": {
-                      "files": 0,
-                      "chapters": 0,
-                      "pages": 0,
-                      "totalSize": 0,
-                      "newest": ""
+                      "files": 2,
+                      "chapters": 1,
+                      "pages": 26,
+                      "totalSize": 5238452,
+                      "newest": "2027-01-01"
                     },
                     "languages": [
                       {
@@ -262,16 +286,40 @@
                         "name": "Punjabi",
                         "native": "ਪੰਜਾਬੀ",
                         "flag": "🇵🇺",
-                        "count": 0,
-                        "chapters": []
+                        "count": 1,
+                        "chapters": [
+                          {
+                            "id": "ancient-history/Chapter 01 - History and Its Sources",
+                            "name": "ਅਧਿਆਇ 01: ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ",
+                            "parts": [
+                              {
+                                "file": "material-history-and-sources-notes-punjabi.html",
+                                "n": 1
+                              }
+                            ],
+                            "pages": 13
+                          }
+                        ]
                       },
                       {
                         "id": "en",
                         "name": "English",
                         "native": "English",
                         "flag": "🇬🇧",
-                        "count": 0,
-                        "chapters": []
+                        "count": 1,
+                        "chapters": [
+                          {
+                            "id": "ancient-history/Chapter 01 - History and Its Sources",
+                            "name": "Chapter 01: History and Its Sources",
+                            "parts": [
+                              {
+                                "file": "material-history-and-sources-notes-english.html",
+                                "n": 1
+                              }
+                            ],
+                            "pages": 13
+                          }
+                        ]
                       }
                     ]
                   },
@@ -503,6 +551,7 @@
                   }
                 ],
                 "claimedChapters": [
+                  "ancient-history/Chapter 01 - History and Its Sources",
                   "modern-history/Chapter 01 - Arrival of European in India",
                   "modern-history/Chapter 02 - Expansion of English East India Company in India",
                   "modern-history/Chapter 03 - Extension of British Paramountcy Through Administrative Policy",
@@ -1565,8 +1614,8 @@
         ]
       },
       "counts": {
-        "en": 39,
-        "pa": 39
+        "en": 40,
+        "pa": 40
       },
       "pages": {
         "en": "study-gk.html",
@@ -2563,17 +2612,28 @@
       "color": "#f59e0b",
       "description": "Ancient, medieval and modern India with the freedom movement.",
       "order": 8,
-      "count": 14,
-      "newest": "2026-12-26",
-      "totalSize": 36447848,
+      "count": 16,
+      "newest": "2027-01-01",
+      "totalSize": 41686300,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 7,
+          "count": 8,
           "chapters": [
+            {
+              "id": "ancient-history/Chapter 01 - History and Its Sources",
+              "name": "ਅਧਿਆਇ 01: ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ",
+              "parts": [
+                {
+                  "file": "material-history-and-sources-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
+            },
             {
               "id": "modern-history/Chapter 01 - Arrival of European in India",
               "name": "ਅਧਿਆਇ 01: ਭਾਰਤ ਵਿੱਚ ਯੂਰਪੀਅਨਾਂ ਦਾ ਆਗਮਨ",
@@ -2658,7 +2718,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 7,
+          "count": 8,
           "chapters": [
             {
               "id": "modern-history/Chapter 01 - Arrival of European in India",
@@ -2670,6 +2730,17 @@
                 }
               ],
               "pages": 9
+            },
+            {
+              "id": "ancient-history/Chapter 01 - History and Its Sources",
+              "name": "Chapter 01: History and Its Sources",
+              "parts": [
+                {
+                  "file": "material-history-and-sources-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
             },
             {
               "id": "modern-history/Chapter 02 - Expansion of English East India Company in India",
@@ -2740,11 +2811,11 @@
           ]
         }
       ],
-      "chapters": 14,
+      "chapters": 16,
       "hidden": true,
       "counts": {
-        "en": 7,
-        "pa": 7
+        "en": 8,
+        "pa": 8
       },
       "pages": {
         "en": "study-history.html",
@@ -3831,6 +3902,6 @@
       "page": "study-gk.html"
     }
   ],
-  "total": 149,
+  "total": 151,
   "generatedBy": "scripts/study_material.py"
 }

@@ -1,0 +1,527 @@
+[
+  {
+    "id": 51,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which Sanskrit Buddhist text has stories of the later Mauryas and Pushyamitra Shunga?",
+    "options": [
+      "Lalitavistara",
+      "Divyavadana",
+      "Dipavamsa",
+      "Milindapanho"
+    ],
+    "answer": 1,
+    "explanation": "Divyavadana means divine tales.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 52,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Persian version of the Chachnama was made by:",
+    "options": [
+      "Ali Kufi",
+      "Al-Biladuri",
+      "Ibn Hawqal",
+      "Qazi Ismail"
+    ],
+    "answer": 0,
+    "explanation": "He did this in 1216.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 53,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Nitisara, a work on monarchy, was written by:",
+    "options": [
+      "Somadeva Suri",
+      "Merutunga",
+      "Kamandaka",
+      "Shukra"
+    ],
+    "answer": 2,
+    "explanation": "It throws light on Gupta-age monarchy.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 54,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "George Turnour is remembered for showing that:",
+    "options": [
+      "Harappa is older than Vedas",
+      "Brahmi is read left to right",
+      "Sandrokottos is Chandragupta",
+      "'Piyadassi' is Ashoka"
+    ],
+    "answer": 3,
+    "explanation": "He used Buddhist texts.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 55,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Dipavamsa and Mahavamsa were compiled in:",
+    "options": [
+      "Nepal",
+      "Burma",
+      "Sri Lanka",
+      "Tibet"
+    ],
+    "answer": 2,
+    "explanation": "They help in Mauryan history.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 56,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "assertion-reason",
+    "question": "Assertion (A): The Indus period is called proto-historic.\nReason (R): Its script has not yet been deciphered.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Writing exists but cannot be used.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 57,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Sutta Pitaka text that gives the list of 16 Mahajanapadas is:",
+    "options": [
+      "Vinaya Pitaka",
+      "Anguttara Nikaya",
+      "Digha Nikaya",
+      "Khuddaka Nikaya"
+    ],
+    "answer": 1,
+    "explanation": "Digha Nikaya has the Ambattha Sutta.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 58,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "chronology",
+    "question": "Arrange these eras by starting date in the correct order:\n1. Saka\n2. Hijri\n3. Gupta\n4. Vikrama",
+    "options": [
+      "2-3-4-1",
+      "4-1-3-2",
+      "4-2-3-1",
+      "4-3-1-2"
+    ],
+    "answer": 1,
+    "explanation": "Order: 58 BC, AD 78, AD 319, AD 622.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 59,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Jain canon was finally compiled at:",
+    "options": [
+      "Vallabhi",
+      "Mathura",
+      "Vaishali",
+      "Pataliputra"
+    ],
+    "answer": 0,
+    "explanation": "This was done in the 6th century AD.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 60,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Gaudavaho by Vakpatiraja praises which king?",
+    "options": [
+      "Harshavardhana",
+      "Bhoja of Dhar",
+      "Ramapala",
+      "Yashovarman of Kannauj"
+    ],
+    "answer": 3,
+    "explanation": "It tells of the killing of the Gauda king.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 61,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The year 2030 AD corresponds roughly to which Saka year?",
+    "options": [
+      "2087",
+      "1973",
+      "1952",
+      "2108"
+    ],
+    "answer": 2,
+    "explanation": "Subtract 78 from the AD year.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 62,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Jain text on the rules of conduct for monks is:",
+    "options": [
+      "Parishishtaparvan",
+      "Acharanga Sutra",
+      "Bhagavati Sutra",
+      "Vivagasuyam"
+    ],
+    "answer": 1,
+    "explanation": "Acharanga is the first of the Angas.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 63,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Ramacharita, which tells of Rama and a Pala king together, was written by:",
+    "options": [
+      "Jayanaka",
+      "Sandhyakar Nandi",
+      "Padmagupta",
+      "Ballala"
+    ],
+    "answer": 1,
+    "explanation": "The king was Ramapala.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 64,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "India adopted the Saka calendar as the National Calendar on:",
+    "options": [
+      "15 August 1947",
+      "22 March 1957",
+      "26 January 1950",
+      "2 October 1956"
+    ],
+    "answer": 1,
+    "explanation": "The date was 1 Chaitra 1879 Saka.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 65,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Ananda temple at Pagan is in:",
+    "options": [
+      "Myanmar",
+      "Indonesia",
+      "Vietnam",
+      "Cambodia"
+    ],
+    "answer": 0,
+    "explanation": "King Kyanzittha built it.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 66,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The 3rd century BC covers the years:",
+    "options": [
+      "399 to 300 BC",
+      "200 to 101 BC",
+      "201 to 300 BC",
+      "300 to 201 BC"
+    ],
+    "answer": 3,
+    "explanation": "BC years run backwards.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 67,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Gargi Samhita is basically a work on:",
+    "options": [
+      "statecraft",
+      "astrology",
+      "grammar",
+      "medicine"
+    ],
+    "answer": 1,
+    "explanation": "Its Yuga Purana part mentions Greek invasions.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 68,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Nanakshahi era is counted from:",
+    "options": [
+      "1539",
+      "1604",
+      "1469",
+      "1499"
+    ],
+    "answer": 2,
+    "explanation": "It begins with the birth of Guru Nanak Dev Ji.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 69,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "How many Jataka stories of the Buddha's previous births are counted?",
+    "options": [
+      "549",
+      "1028",
+      "108",
+      "84"
+    ],
+    "answer": 0,
+    "explanation": "They are part of the Khuddaka Nikaya.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 70,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the statements about punch-marked coins:\n1. They are the oldest Indian coins.\n2. They carry symbols.\n3. They name the reigning king.\nWhich are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 0,
+    "explanation": "They have no writing.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 71,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The word 'history' comes from a Greek word meaning:",
+    "options": [
+      "story of kings",
+      "sacred record",
+      "passage of time",
+      "research or enquiry"
+    ],
+    "answer": 3,
+    "explanation": "The Greek 'historia' means enquiry.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 72,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "assertion-reason",
+    "question": "Assertion (A): Herodotus wrote a detailed eyewitness account of India.\nReason (R): He mentions the Indian tribute paid to Persia.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 3,
+    "explanation": "He never came to India.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 73,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the statements about Al-Biruni:\n1. He was born in Khwarizm.\n2. He learnt Sanskrit.\n3. His account is mainly about political events.\nWhich are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 0,
+    "explanation": "He says little about politics.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 74,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "match",
+    "question": "Match the following:\nA. Harshacharita\nB. Navasahasanka Charita\nC. Prithviraj Vijaya\nD. Bhoja Prabandha\n1. Jayanaka\n2. Ballala\n3. Padmagupta\n4. Banabhatta",
+    "options": [
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-2, C-3, D-4",
+      "A-3, B-1, C-2, D-4",
+      "A-4, B-3, C-1, D-2"
+    ],
+    "answer": 3,
+    "explanation": "Correct pairs: Harshacharita - Banabhatta; Navasahasanka Charita - Padmagupta; Prithviraj Vijaya - Jayanaka; Bhoja Prabandha - Ballala.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 75,
+    "part": 3,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "assertion-reason",
+    "question": "Assertion (A): Biographies by court poets must be used with care.\nReason (R): Their main aim was to glorify the patron king.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Praise can hide facts.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  }
+]

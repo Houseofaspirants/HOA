@@ -926,6 +926,94 @@
       }
     },
     {
+      "id": "history-and-sources-part-1",
+      "subject": "gk",
+      "category": "ancient-history",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "History and Its Sources - Part 1",
+        "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 1"
+      },
+      "variants": {
+        "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-1.en.json",
+        "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-1.pa.json"
+      }
+    },
+    {
+      "id": "history-and-sources-part-2",
+      "subject": "gk",
+      "category": "ancient-history",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "History and Its Sources - Part 2",
+        "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 2"
+      },
+      "variants": {
+        "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-2.en.json",
+        "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-2.pa.json"
+      }
+    },
+    {
+      "id": "history-and-sources-part-3",
+      "subject": "gk",
+      "category": "ancient-history",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "History and Its Sources - Part 3",
+        "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 3"
+      },
+      "variants": {
+        "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-3.en.json",
+        "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-3.pa.json"
+      }
+    },
+    {
+      "id": "history-and-sources-part-4",
+      "subject": "gk",
+      "category": "ancient-history",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 3,
+      "counts": {
+        "en": 3,
+        "pa": 3
+      },
+      "titles": {
+        "en": "History and Its Sources - Part 4",
+        "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ - Part 4"
+      },
+      "variants": {
+        "en": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-4.en.json",
+        "pa": "questions/gk/ancient-history/Chapter 01 - History and Its Sources/history-and-sources-part-4.pa.json"
+      }
+    },
+    {
       "id": "indian-national-congress-part-1",
       "subject": "gk",
       "category": "modern-history",

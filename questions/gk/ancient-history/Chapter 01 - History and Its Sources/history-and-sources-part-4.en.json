@@ -1,0 +1,65 @@
+[
+  {
+    "id": 76,
+    "part": 4,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the statements about the Puranas:\n1. They have five traditional subjects.\n2. Vamshanucharita deals with dynasties.\n3. All eighteen contain Vamshanucharita.\nWhich are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 0,
+    "explanation": "Only some Puranas have it.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "chronology",
+    "question": "Arrange these visitors in the correct order:\n1. Sulaiman\n2. I-tsing\n3. Ibn Battuta\n4. Fa-Hien",
+    "options": [
+      "4-1-2-3",
+      "4-2-1-3",
+      "3-2-1-4",
+      "2-1-4-3"
+    ],
+    "answer": 1,
+    "explanation": "Order: 399, 671, 851, 1333.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Behistun and Naqsh-i-Rustam inscriptions belong to the reign of:",
+    "options": [
+      "Darius I",
+      "Alexander",
+      "Cyrus",
+      "Xerxes"
+    ],
+    "answer": 0,
+    "explanation": "They mention Indian territories.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  }
+]

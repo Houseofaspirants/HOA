@@ -1,0 +1,527 @@
+[
+  {
+    "id": 26,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Al-Biruni came to India with:",
+    "options": [
+      "Muhammad Ghori",
+      "Muhammad bin Qasim",
+      "Mahmud of Ghazni",
+      "Babur"
+    ],
+    "answer": 2,
+    "explanation": "He wrote Tahqiq-i-Hind.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 27,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "chronology",
+    "question": "Arrange the visitors in order:\n1. Hiuen Tsang  2. Fa-Hien  3. Al-Biruni",
+    "options": [
+      "1-2-3",
+      "2-1-3",
+      "3-1-2",
+      "3-2-1"
+    ],
+    "answer": 1,
+    "explanation": "Fa-Hien (5th c.), Hiuen Tsang (7th c.), Al-Biruni (11th c.).",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 28,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Asiatic Society of Bengal was founded in 1784 by:",
+    "options": [
+      "Alexander Cunningham",
+      "John Marshall",
+      "William Jones",
+      "James Prinsep"
+    ],
+    "answer": 2,
+    "explanation": "Jones was an orientalist.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 29,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Who deciphered the Brahmi script in 1837?",
+    "options": [
+      "William Jones",
+      "Henry Rawlinson",
+      "James Prinsep",
+      "James Burgess"
+    ],
+    "answer": 2,
+    "explanation": "This opened Ashoka's records.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 30,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The Father of Indian Archaeology is:",
+    "options": [
+      "John Marshall",
+      "James Burgess",
+      "Mortimer Wheeler",
+      "Alexander Cunningham"
+    ],
+    "answer": 3,
+    "explanation": "He was linked with the ASI from 1861.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 31,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The study of inscriptions is called:",
+    "options": [
+      "Palaeontology",
+      "Numismatics",
+      "Epigraphy",
+      "Iconography"
+    ],
+    "answer": 2,
+    "explanation": "Numismatics is the study of coins.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 32,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "The Boghazkoi inscription mentions:",
+    "options": [
+      "Brahma and Saraswati",
+      "Shiva and Parvati",
+      "Indra, Mitra, Varuna and Nasatya",
+      "Buddha and Mahavira"
+    ],
+    "answer": 2,
+    "explanation": "It was found in Turkey.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 33,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "In which script are the Ashokan edicts at Mansehra and Shahbazgarhi written?",
+    "options": [
+      "Greek",
+      "Kharosthi",
+      "Brahmi",
+      "Aramaic"
+    ],
+    "answer": 1,
+    "explanation": "It runs from right to left.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 34,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Which is one of the inscriptions that uses the name \"Ashoka\"?",
+    "options": [
+      "Aihole",
+      "Sopara",
+      "Hathigumpha",
+      "Maski"
+    ],
+    "answer": 3,
+    "explanation": "Also Gujarra, Nittur and Udegolam.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 35,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Hathigumpha inscription belongs to:",
+    "options": [
+      "Samudragupta",
+      "Rudradaman",
+      "Pulakeshin II",
+      "Kharavela"
+    ],
+    "answer": 3,
+    "explanation": "He was king of Kalinga.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 36,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The first long inscription in chaste Sanskrit is that of:",
+    "options": [
+      "Kharavela",
+      "Rudradaman",
+      "Harsha",
+      "Ashoka"
+    ],
+    "answer": 1,
+    "explanation": "Junagadh, 150 AD.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 37,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "match",
+    "question": "Match the inscription with the ruler:\nA. Prayag Prashasti  B. Aihole  C. Bhitari pillar  D. Uttaramerur\n1. Skandagupta  2. Parantaka I  3. Samudragupta  4. Pulakeshin II",
+    "options": [
+      "A-1, B-4, C-3, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-3, B-2, C-1, D-4",
+      "A-4, B-3, C-1, D-2"
+    ],
+    "answer": 1,
+    "explanation": "Samudragupta, Pulakeshin II, Skandagupta, Parantaka I.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 38,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The first inscriptional evidence of Sati comes from:",
+    "options": [
+      "Eran (510 AD)",
+      "Nanaghat",
+      "Banskhera",
+      "Mandsaur"
+    ],
+    "answer": 0,
+    "explanation": "It is of the time of Bhanugupta.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 39,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The oldest coins of India are:",
+    "options": [
+      "Punch-marked coins",
+      "Kushana coins",
+      "Indo-Greek coins",
+      "Gupta coins"
+    ],
+    "answer": 0,
+    "explanation": "They carry symbols only.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 40,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Who were the first to issue gold coins in India?",
+    "options": [
+      "Indo-Greeks",
+      "Mauryas",
+      "Satavahanas",
+      "Guptas"
+    ],
+    "answer": 0,
+    "explanation": "Kushanas later issued them on a large scale.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 41,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Satavahana coins were mainly made of:",
+    "options": [
+      "Gold",
+      "Lead",
+      "Silver",
+      "Iron"
+    ],
+    "answer": 1,
+    "explanation": "They also used copper, bronze and potin.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 42,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Lingaraja temple is a fine example of which style?",
+    "options": [
+      "Nagara",
+      "Vesara",
+      "Gandhara",
+      "Dravida"
+    ],
+    "answer": 0,
+    "explanation": "It is in Bhubaneswar.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 43,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Angkor Wat is in:",
+    "options": [
+      "Myanmar",
+      "Cambodia",
+      "Thailand",
+      "Indonesia"
+    ],
+    "answer": 1,
+    "explanation": "Built by Suryavarman II.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 44,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "difficult",
+    "type": "assertion-reason",
+    "question": "Assertion (A): Archaeological sources are generally considered more reliable than literary ones.\nReason (R): The study of coins is a part of archaeological sources.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 1,
+    "explanation": "Both are true, but the reason for their reliability is that they are hard to alter later, not that coins belong to them.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 45,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the statements:\n1. Punch-marked coins carry long inscriptions.\n2. Guptas issued many gold coins.\n3. Roman coins have been found in south India.\nWhich are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 1,
+    "explanation": "Punch-marked coins have no writing.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 46,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which one is NOT a foreign account?",
+    "options": [
+      "Si-Yu-Ki",
+      "Indica",
+      "Rihla",
+      "Rajatarangini"
+    ],
+    "answer": 3,
+    "explanation": "Kalhana was an Indian writer.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 47,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Who wrote the Arthashastra?",
+    "options": [
+      "Kautilya",
+      "Panini",
+      "Kamandaka",
+      "Megasthenes"
+    ],
+    "answer": 0,
+    "explanation": "He was also called Chanakya.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 48,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The study of coins is called:",
+    "options": [
+      "Palaeography",
+      "Epigraphy",
+      "Numismatics",
+      "Anthropology"
+    ],
+    "answer": 2,
+    "explanation": "Epigraphy studies inscriptions.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 49,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Tripitaka is written in which language?",
+    "options": [
+      "Pali",
+      "Tamil",
+      "Ardhamagadhi",
+      "Sanskrit"
+    ],
+    "answer": 0,
+    "explanation": "It is the earliest Buddhist canon.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  },
+  {
+    "id": 50,
+    "part": 2,
+    "subject": "History",
+    "topic": "History and Its Sources",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Gregorian calendar was introduced in:",
+    "options": [
+      "1556",
+      "1582",
+      "1752",
+      "1452"
+    ],
+    "answer": 1,
+    "explanation": "Pope Gregory XIII introduced it in 1582.",
+    "tags": [
+      "History",
+      "History and Its Sources"
+    ]
+  }
+]
