@@ -23,21 +23,21 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 1,
-      "count": 76,
-      "newest": "2026-12-31",
-      "totalSize": 153593933,
-      "chapters": 69,
+      "count": 78,
+      "newest": "2027-01-01",
+      "totalSize": 160009485,
+      "chapters": 71,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 76,
-          "chapters": 69,
-          "pages": 505,
-          "totalSize": 153593933,
-          "newest": "2026-12-31",
+          "files": 78,
+          "chapters": 71,
+          "pages": 525,
+          "totalSize": 160009485,
+          "newest": "2027-01-01",
           "categories": 10,
           "regions": 2
         },
@@ -47,11 +47,11 @@
             "name": "India GK",
             "description": "The national paper: history, polity, geography, science and the economy of India.",
             "stats": {
-              "files": 46,
-              "chapters": 39,
-              "pages": 363,
-              "totalSize": 100586583,
-              "newest": "2026-12-31",
+              "files": 48,
+              "chapters": 41,
+              "pages": 383,
+              "totalSize": 107002135,
+              "newest": "2027-01-01",
               "categories": 5
             },
             "categories": [
@@ -733,11 +733,11 @@
                   "geography"
                 ],
                 "stats": {
-                  "files": 2,
-                  "chapters": 2,
-                  "pages": 26,
-                  "totalSize": 7928024,
-                  "newest": "2026-12-31"
+                  "files": 4,
+                  "chapters": 4,
+                  "pages": 46,
+                  "totalSize": 14343576,
+                  "newest": "2027-01-01"
                 },
                 "languages": [
                   {
@@ -745,7 +745,7 @@
                     "name": "Punjabi",
                     "native": "ਪੰਜਾਬੀ",
                     "flag": "🇵🇺",
-                    "count": 1,
+                    "count": 2,
                     "chapters": [
                       {
                         "id": "01 - ਸੂਰਜੀ ਮੰਡਲ",
@@ -757,6 +757,17 @@
                           }
                         ],
                         "pages": 13
+                      },
+                      {
+                        "id": "02 - ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ",
+                        "name": "ਅਧਿਆਇ 2: ਅਕਸ਼ਾਂਸ਼ ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ",
+                        "parts": [
+                          {
+                            "file": "material-latitude-longitude-heat-zones-notes-punjabi.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 10
                       }
                     ]
                   },
@@ -765,7 +776,7 @@
                     "name": "English",
                     "native": "English",
                     "flag": "🇬🇧",
-                    "count": 1,
+                    "count": 2,
                     "chapters": [
                       {
                         "id": "01 - The Solar System",
@@ -777,6 +788,17 @@
                           }
                         ],
                         "pages": 13
+                      },
+                      {
+                        "id": "02 - Latitude, Longitude and Heat Zones",
+                        "name": "Chapter 2: Latitude Longitude and Heat Zones",
+                        "parts": [
+                          {
+                            "file": "material-latitude-longitude-heat-zones-notes-english.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 10
                       }
                     ]
                   }
@@ -1543,8 +1565,8 @@
         ]
       },
       "counts": {
-        "en": 38,
-        "pa": 38
+        "en": 39,
+        "pa": 39
       },
       "pages": {
         "en": "study-gk.html",
@@ -2955,16 +2977,16 @@
       "color": "#10b981",
       "description": "Rivers, soils, climate, agriculture and the maps that get asked.",
       "order": 10,
-      "count": 2,
-      "newest": "2026-12-31",
-      "totalSize": 7928024,
+      "count": 4,
+      "newest": "2027-01-01",
+      "totalSize": 14343576,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 1,
+          "count": 2,
           "chapters": [
             {
               "id": "01 - ਸੂਰਜੀ ਮੰਡਲ",
@@ -2976,6 +2998,17 @@
                 }
               ],
               "pages": 13
+            },
+            {
+              "id": "02 - ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ",
+              "name": "ਅਧਿਆਇ 2: ਅਕਸ਼ਾਂਸ਼ ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ",
+              "parts": [
+                {
+                  "file": "material-latitude-longitude-heat-zones-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
             }
           ]
         },
@@ -2984,7 +3017,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 1,
+          "count": 2,
           "chapters": [
             {
               "id": "01 - The Solar System",
@@ -2996,15 +3029,26 @@
                 }
               ],
               "pages": 13
+            },
+            {
+              "id": "02 - Latitude, Longitude and Heat Zones",
+              "name": "Chapter 2: Latitude Longitude and Heat Zones",
+              "parts": [
+                {
+                  "file": "material-latitude-longitude-heat-zones-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 10
             }
           ]
         }
       ],
-      "chapters": 2,
+      "chapters": 4,
       "hidden": true,
       "counts": {
-        "en": 1,
-        "pa": 1
+        "en": 2,
+        "pa": 2
       },
       "pages": {
         "en": "study-geography.html",
@@ -3787,6 +3831,6 @@
       "page": "study-gk.html"
     }
   ],
-  "total": 147,
+  "total": 149,
   "generatedBy": "scripts/study_material.py"
 }

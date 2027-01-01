@@ -4,9 +4,9 @@
   "stats": {
     "subjects": 7,
     "categories": 78,
-    "topics": 248,
-    "quizzes": 248,
-    "questions": 5889,
+    "topics": 251,
+    "quizzes": 251,
+    "questions": 5954,
     "studentsPracticed": 12500
   },
   "site": {
@@ -1382,6 +1382,96 @@
             "pa": 15
           },
           "landing": "/quiz-gk-indian-national-congress-part-2"
+        },
+        {
+          "id": "latitude-longitude-heat-zones-part-1",
+          "name": "Latitude, Longitude and Heat Zones - Part 1",
+          "description": "",
+          "file": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-1.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798786725259,
+          "category": "geography-environment",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-1.en.json",
+            "pa": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Latitude, Longitude and Heat Zones - Part 1",
+            "pa": "ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-latitude-longitude-heat-zones-part-1"
+        },
+        {
+          "id": "latitude-longitude-heat-zones-part-2",
+          "name": "Latitude, Longitude and Heat Zones - Part 2",
+          "description": "",
+          "file": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-2.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798786725259,
+          "category": "geography-environment",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-2.en.json",
+            "pa": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Latitude, Longitude and Heat Zones - Part 2",
+            "pa": "ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ - Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-latitude-longitude-heat-zones-part-2"
+        },
+        {
+          "id": "latitude-longitude-heat-zones-part-3",
+          "name": "Latitude, Longitude and Heat Zones - Part 3",
+          "description": "",
+          "file": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-3.en.json",
+          "count": 15,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798786725259,
+          "category": "geography-environment",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-3.en.json",
+            "pa": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-3.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Latitude, Longitude and Heat Zones - Part 3",
+            "pa": "ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ - Part 3"
+          },
+          "counts": {
+            "en": 15,
+            "pa": 15
+          },
+          "landing": "/quiz-gk-latitude-longitude-heat-zones-part-3"
         },
         {
           "id": "literary-awards-and-gharanas-of-punjab-part-1",
@@ -3920,6 +4010,96 @@
           "folder": "geography-environment",
           "icon": "📁",
           "topics": [
+            {
+              "id": "latitude-longitude-heat-zones-part-1",
+              "name": "Latitude, Longitude and Heat Zones - Part 1",
+              "description": "",
+              "file": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-1.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798786725259,
+              "category": "geography-environment",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-1.en.json",
+                "pa": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Latitude, Longitude and Heat Zones - Part 1",
+                "pa": "ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-latitude-longitude-heat-zones-part-1"
+            },
+            {
+              "id": "latitude-longitude-heat-zones-part-2",
+              "name": "Latitude, Longitude and Heat Zones - Part 2",
+              "description": "",
+              "file": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-2.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798786725259,
+              "category": "geography-environment",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-2.en.json",
+                "pa": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Latitude, Longitude and Heat Zones - Part 2",
+                "pa": "ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ - Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-latitude-longitude-heat-zones-part-2"
+            },
+            {
+              "id": "latitude-longitude-heat-zones-part-3",
+              "name": "Latitude, Longitude and Heat Zones - Part 3",
+              "description": "",
+              "file": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-3.en.json",
+              "count": 15,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798786725259,
+              "category": "geography-environment",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-3.en.json",
+                "pa": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-3.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Latitude, Longitude and Heat Zones - Part 3",
+                "pa": "ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ - Part 3"
+              },
+              "counts": {
+                "en": 15,
+                "pa": 15
+              },
+              "landing": "/quiz-gk-latitude-longitude-heat-zones-part-3"
+            },
             {
               "id": "the-solar-system-part-1",
               "name": "The Solar System - Part 1",
@@ -15799,6 +15979,18 @@
     "questions/gk/geography-environment/01 - The Solar System/the-solar-system-part-5.en.json": [
       "f74543a09831eb5d",
       1798657916114
+    ],
+    "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-1.en.json": [
+      "7a6a041903db1e6c",
+      1798786725259
+    ],
+    "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-2.en.json": [
+      "4b6aed3c64cd9b9d",
+      1798786725259
+    ],
+    "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-3.en.json": [
+      "326896ffafb89a6f",
+      1798786725259
     ],
     "questions/gk/geography-of-punjab/physical-features-and-rivers-of-punjab-part-1.en.json": [
       "7ab56f89f609eeb6",

@@ -970,6 +970,72 @@
       }
     },
     {
+      "id": "latitude-longitude-heat-zones-part-1",
+      "subject": "gk",
+      "category": "geography-environment",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Latitude, Longitude and Heat Zones - Part 1",
+        "pa": "ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ - Part 1"
+      },
+      "variants": {
+        "en": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-1.en.json",
+        "pa": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-1.pa.json"
+      }
+    },
+    {
+      "id": "latitude-longitude-heat-zones-part-2",
+      "subject": "gk",
+      "category": "geography-environment",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Latitude, Longitude and Heat Zones - Part 2",
+        "pa": "ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ - Part 2"
+      },
+      "variants": {
+        "en": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-2.en.json",
+        "pa": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-2.pa.json"
+      }
+    },
+    {
+      "id": "latitude-longitude-heat-zones-part-3",
+      "subject": "gk",
+      "category": "geography-environment",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 15,
+      "counts": {
+        "en": 15,
+        "pa": 15
+      },
+      "titles": {
+        "en": "Latitude, Longitude and Heat Zones - Part 3",
+        "pa": "ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਤਾਪ ਖੰਡ - Part 3"
+      },
+      "variants": {
+        "en": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-3.en.json",
+        "pa": "questions/gk/geography-environment/02 - Latitude, Longitude and Heat Zones/latitude-longitude-heat-zones-part-3.pa.json"
+      }
+    },
+    {
       "id": "literary-awards-and-gharanas-of-punjab-part-1",
       "subject": "gk",
       "category": "culture-of-punjab",
