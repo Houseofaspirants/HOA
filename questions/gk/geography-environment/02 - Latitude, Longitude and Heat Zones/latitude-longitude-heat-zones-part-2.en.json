@@ -1,0 +1,527 @@
+[
+  {
+    "id": 26,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Latitude tells the distance of a place:",
+    "options": [
+      "East or west of Greenwich",
+      "Above sea level",
+      "From the Sun",
+      "North or south of the Equator"
+    ],
+    "answer": 3,
+    "explanation": "Latitude is the angular distance (distance expressed as an angle from the Earth's centre) north or south of the Equator. East or west of Greenwich is longitude.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 27,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Longitude is measured from the:",
+    "options": [
+      "Equator",
+      "Tropic of Cancer",
+      "Prime Meridian",
+      "North Pole"
+    ],
+    "answer": 2,
+    "explanation": "Longitude is the angle east or west of the Prime Meridian. It runs from 0° to 180° on each side.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 28,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The maximum value of longitude is:",
+    "options": [
+      "90°",
+      "360°",
+      "180°",
+      "23½°"
+    ],
+    "answer": 2,
+    "explanation": "A full circle is 360°. It is split into 180° to the east and 180° to the west, so longitude never exceeds 180°. Latitude never exceeds 90°.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 29,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The network of latitudes and longitudes is called:",
+    "options": [
+      "Grid",
+      "Axis",
+      "Orbit",
+      "Zone"
+    ],
+    "answer": 0,
+    "explanation": "Parallels and meridians cross each other to form a net called the Grid. With one latitude and one longitude (called coordinates) any place can be located exactly.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 30,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Eastern and Western Hemispheres are separated by:",
+    "options": [
+      "0° and 180° meridians",
+      "The Equator",
+      "The Tropics",
+      "90° E meridian"
+    ],
+    "answer": 0,
+    "explanation": "The 0° and 180° meridians together make one full circle that cuts the Earth into Eastern and Western Hemispheres. The Equator makes the Northern and Southern ones.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 31,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements:\n1. All parallels of latitude are complete circles or points.\n2. All meridians of longitude are equal in length.\n3. All parallels of latitude are equal in length.\nWhich of the statements is/are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 0,
+    "explanation": "Parallels are complete circles that stay the same distance apart from each other and from the Equator. Their length decreases towards the poles.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 32,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "assertion-reason",
+    "question": "Assertion (A): Polar regions are very cold.\nReason (R): The Sun's rays fall there at a very low slant.",
+    "options": [
+      "Both A and R are true, and R correctly explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Near the poles the Sun's rays come at a low slant. The same beam spreads over a much bigger area and passes through more air, so each spot gets less heat. The distance from the Sun is not the reason.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 33,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "In which zone is the Sun never overhead?",
+    "options": [
+      "Torrid Zone",
+      "Equatorial region",
+      "Temperate Zone",
+      "Tropical region"
+    ],
+    "answer": 2,
+    "explanation": "The overhead Sun moves only between 23½° N and 23½° S. So places in the Temperate and Frigid Zones never see the Sun exactly overhead.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 34,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "A place on 30° N latitude is in the:",
+    "options": [
+      "Torrid Zone",
+      "North Frigid Zone",
+      "South Temperate Zone",
+      "North Temperate Zone"
+    ],
+    "answer": 3,
+    "explanation": "30° N lies between 23½° N and 66½° N, so it is in the North Temperate Zone. Punjab is at about 29½° to 32½° N, also north of the Tropic of Cancer.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 35,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Royal Observatory associated with 0° longitude is now a:",
+    "options": [
+      "Parliament",
+      "Museum",
+      "University",
+      "Airport"
+    ],
+    "answer": 1,
+    "explanation": "The old Royal Observatory at Greenwich is now a museum. A strip on the ground marks the Prime Meridian, and visitors can stand with one foot in each hemisphere.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 36,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "match",
+    "question": "Match the line with its latitude:\nA. Equator   B. Tropic of Cancer   C. Tropic of Capricorn   D. Arctic Circle\n1. 23½° S   2. 66½° N   3. 0°   4. 23½° N",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-3, B-4, C-2, D-1"
+    ],
+    "answer": 2,
+    "explanation": "Equator is 0°, Tropic of Cancer 23½° N, Tropic of Capricorn 23½° S and Arctic Circle 66½° N. So the correct match is A-3, B-4, C-1, D-2.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 37,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Which country is crossed by the Tropic of Cancer?",
+    "options": [
+      "Algeria",
+      "Uganda",
+      "Chile",
+      "Indonesia"
+    ],
+    "answer": 0,
+    "explanation": "The Tropic of Cancer crosses the Sahara, including Algeria. Uganda and Indonesia are crossed by the Equator, and Chile by the Tropic of Capricorn.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 38,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "The Equator does NOT pass through:",
+    "options": [
+      "Ecuador",
+      "Gabon",
+      "Mexico",
+      "Somalia"
+    ],
+    "answer": 2,
+    "explanation": "Ecuador (named after the Equator), Gabon and Somalia lie on the Equator. Mexico is far to the north, on the Tropic of Cancer.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 39,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "The only South American country among these crossed by both the Equator and the Tropic of Capricorn is:",
+    "options": [
+      "Argentina",
+      "Brazil",
+      "Colombia",
+      "Chile"
+    ],
+    "answer": 1,
+    "explanation": "Brazil is large enough to have the Equator passing through its north and the Tropic of Capricorn through its south. It is the only country crossed by both the Equator and a Tropic.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 40,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which hemisphere does India lie in?",
+    "options": [
+      "Northern and Western",
+      "Southern and Eastern",
+      "Southern and Western",
+      "Northern and Eastern"
+    ],
+    "answer": 3,
+    "explanation": "India is north of the Equator (Northern Hemisphere) and east of Greenwich (Eastern Hemisphere).",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 41,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "\"Frigid\" means:",
+    "options": [
+      "Very hot",
+      "Very wet",
+      "Very cold",
+      "Moderate"
+    ],
+    "answer": 2,
+    "explanation": "\"Frigid\" means extremely cold. The Frigid Zones surround the North and South Poles and remain ice-covered for most of the year.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 42,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "All places on the same meridian have the same:",
+    "options": [
+      "Latitude",
+      "Local time",
+      "Climate",
+      "Height"
+    ],
+    "answer": 1,
+    "explanation": "Local time is fixed by the Sun's position: it is noon when the Sun is highest. All places on one meridian see this at the same moment, even if they are thousands of km apart north-south.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 43,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The exact latitude of the Tropics (approx.) is:",
+    "options": [
+      "22°30'",
+      "24°00'",
+      "26°23'",
+      "23°26'"
+    ],
+    "answer": 3,
+    "explanation": "The exact value is about 23°26', usually rounded to 23½°. The apostrophe means minutes of angle: 60 minutes make 1 degree.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 44,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The Equator divides the Earth into:",
+    "options": [
+      "Eastern and Western Hemispheres",
+      "Day and night",
+      "Land and water",
+      "Northern and Southern Hemispheres"
+    ],
+    "answer": 3,
+    "explanation": "The Equator (0° latitude) makes two equal halves: the Northern and Southern Hemispheres. Eastern and Western are made by the 0° and 180° meridians.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 45,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Which country is on the Tropic of Capricorn?",
+    "options": [
+      "Ecuador",
+      "Libya",
+      "Paraguay",
+      "Bangladesh"
+    ],
+    "answer": 2,
+    "explanation": "The Tropic of Capricorn passes through Paraguay. Ecuador is on the Equator; Libya and Bangladesh are on the Tropic of Cancer.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 46,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which is NOT one of the heat zones?",
+    "options": [
+      "Torrid Zone",
+      "Monsoon Zone",
+      "Temperate Zone",
+      "Frigid Zone"
+    ],
+    "answer": 1,
+    "explanation": "Heat zones are based on the angle of the Sun's rays: Torrid, Temperate and Frigid. Monsoon is a system of seasonal winds, not a heat zone.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 47,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Meridians meet at the:",
+    "options": [
+      "Equator",
+      "Greenwich only",
+      "Tropic of Cancer",
+      "North and South Poles"
+    ],
+    "answer": 3,
+    "explanation": "All meridians start at the North Pole and end at the South Pole, so they meet at both these points.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 48,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Latitude circles at 90° are:",
+    "options": [
+      "Points",
+      "The longest circles",
+      "Half circles",
+      "Straight lines"
+    ],
+    "answer": 0,
+    "explanation": "As latitude increases, the circle becomes smaller. At 90° it shrinks to a single point: the North Pole or the South Pole.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 49,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "About how many degrees of latitude does the Torrid Zone cover?",
+    "options": [
+      "47°",
+      "23½°",
+      "66½°",
+      "90°"
+    ],
+    "answer": 0,
+    "explanation": "From 23½° N to the Equator is 23½°, and from the Equator to 23½° S is another 23½°. Total = 47°.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 50,
+    "part": 2,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "What is the longitude of the Prime Meridian?",
+    "options": [
+      "0°",
+      "180°",
+      "90°",
+      "82½°"
+    ],
+    "answer": 0,
+    "explanation": "The Prime Meridian is the starting line of longitude, so its value is 0°. 82½° E is India's standard meridian.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  }
+]

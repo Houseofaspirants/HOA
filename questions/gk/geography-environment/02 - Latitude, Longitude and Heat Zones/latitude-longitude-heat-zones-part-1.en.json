@@ -1,0 +1,527 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The imaginary line at 0° latitude is the:",
+    "options": [
+      "Prime Meridian",
+      "Tropic of Cancer",
+      "Arctic Circle",
+      "Equator"
+    ],
+    "answer": 3,
+    "explanation": "Latitude is measured north and south from the Equator, so the Equator itself is 0°. It cuts the Earth into two equal halves (hemispheres). The Prime Meridian is 0° longitude, not latitude.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which is the longest parallel of latitude?",
+    "options": [
+      "Tropic of Cancer",
+      "Tropic of Capricorn",
+      "Antarctic Circle",
+      "Equator"
+    ],
+    "answer": 3,
+    "explanation": "A parallel of latitude is a circle drawn round the Earth parallel to the Equator. The Earth is widest at the Equator, so that circle is the longest (about 40,075 km). Circles get smaller towards the poles.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The latitude of the North Pole is:",
+    "options": [
+      "90° N",
+      "180° N",
+      "0°",
+      "66½° N"
+    ],
+    "answer": 0,
+    "explanation": "Latitude is the angle north or south of the Equator measured at the Earth's centre. From the Equator to a pole is a quarter circle, so the maximum is 90°. There is no 180° latitude.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The Tropic of Cancer is located at:",
+    "options": [
+      "23½° S",
+      "66½° N",
+      "23½° N",
+      "0°"
+    ],
+    "answer": 2,
+    "explanation": "The Tropic of Cancer is at 23½° North. 23½° is the tilt of the Earth's axis, and this is the farthest north where the noon Sun comes straight overhead (on about 21 June).",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The Tropic of Capricorn lies in the:",
+    "options": [
+      "Northern Hemisphere",
+      "Southern Hemisphere",
+      "Arctic region",
+      "On the Equator"
+    ],
+    "answer": 1,
+    "explanation": "Remember the pair: Cancer is in the north, Capricorn in the south, both at 23½°. The Sun is overhead on Capricorn around 22 December.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Arctic Circle is at:",
+    "options": [
+      "66½° S",
+      "66½° N",
+      "23½° N",
+      "90° N"
+    ],
+    "answer": 1,
+    "explanation": "The Arctic Circle is at 66½° N and the Antarctic Circle at 66½° S. 66½° = 90° − 23½°. Inside these circles there is at least one day a year when the Sun does not set.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 7,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "At 1° intervals, the total number of parallels of latitude is:",
+    "options": [
+      "181",
+      "180",
+      "360",
+      "179"
+    ],
+    "answer": 0,
+    "explanation": "Count 90 parallels in the north, 90 in the south and add the Equator: 90 + 90 + 1 = 181. The two at 90° are just points (the poles), so some books count 179 full circles.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 8,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "At 1° intervals, the number of meridians of longitude is:",
+    "options": [
+      "360",
+      "180",
+      "181",
+      "90"
+    ],
+    "answer": 0,
+    "explanation": "Meridians go from 0° to 180° east and 0° to 180° west. 0° is one line and 180° E and 180° W are the same line, so the total is 360.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 9,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The distance of one degree of latitude is about:",
+    "options": [
+      "11 km",
+      "1,000 km",
+      "111 km",
+      "220 km"
+    ],
+    "answer": 2,
+    "explanation": "The Earth's circumference through the poles is about 40,000 km. Divided by 360°, one degree of latitude is about 111 km. So 2° of latitude is about 222 km.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 10,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The Prime Meridian passes through:",
+    "options": [
+      "Greenwich",
+      "Paris",
+      "New York",
+      "Mirzapur"
+    ],
+    "answer": 0,
+    "explanation": "The Prime Meridian (0° longitude) passes through Greenwich in London. It was accepted internationally in 1884, and time all over the world is counted from it.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 11,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Lines of longitude are:",
+    "options": [
+      "Full circles of unequal length",
+      "Half circles of equal length",
+      "Parallel circles",
+      "Straight lines around the Equator"
+    ],
+    "answer": 1,
+    "explanation": "A meridian is a half circle running from the North Pole to the South Pole. All meridians have the same length, unlike parallels which become shorter towards the poles.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 12,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The distance between two meridians is zero at the:",
+    "options": [
+      "Equator",
+      "Tropics",
+      "Polar circles",
+      "Poles"
+    ],
+    "answer": 3,
+    "explanation": "Meridians are farthest apart at the Equator (about 111 km for 1°) and come together as you move away. At the poles they all meet, so the distance becomes zero.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 13,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "\"a.m.\" stands for:",
+    "options": [
+      "Ante meridiem",
+      "After meridian",
+      "Annual mean",
+      "Above meridian"
+    ],
+    "answer": 0,
+    "explanation": "\"a.m.\" is from the Latin ante meridiem, meaning before the Sun reaches the meridian, that is, before noon. \"p.m.\" is post meridiem, after noon.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 14,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Which continent is crossed by the Equator and both Tropics?",
+    "options": [
+      "Asia",
+      "Africa",
+      "South America",
+      "Australia"
+    ],
+    "answer": 1,
+    "explanation": "Africa stretches from about 37° N to 35° S, so the Tropic of Cancer, the Equator and the Tropic of Capricorn all pass through it. No other continent has all three.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 15,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Tropic of Cancer passes through how many Indian states?",
+    "options": [
+      "6",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Eight states, from west to east: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 16,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "The Tropic of Cancer does NOT pass through:",
+    "options": [
+      "Jharkhand",
+      "Tripura",
+      "Odisha",
+      "Rajasthan"
+    ],
+    "answer": 2,
+    "explanation": "The Tropic of Cancer crosses Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Odisha lies just south of it, although it is often wrongly included.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 17,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Which river crosses the Tropic of Cancer twice?",
+    "options": [
+      "Mahi",
+      "Narmada",
+      "Tapi",
+      "Luni"
+    ],
+    "answer": 0,
+    "explanation": "The Mahi rises in Madhya Pradesh, flows north through Rajasthan and then turns south-west through Gujarat, crossing the Tropic of Cancer twice.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 18,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Through which of these countries does the Equator pass?",
+    "options": [
+      "Egypt",
+      "India",
+      "Mexico",
+      "Kenya"
+    ],
+    "answer": 3,
+    "explanation": "The Equator passes through Kenya in East Africa. Egypt, India and Mexico are all on the Tropic of Cancer, well north of the Equator.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 19,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "The Tropic of Capricorn passes through:",
+    "options": [
+      "Kenya",
+      "Peru",
+      "Oman",
+      "Botswana"
+    ],
+    "answer": 3,
+    "explanation": "The Tropic of Capricorn crosses southern Africa (Namibia, Botswana, South Africa, Mozambique), Australia and South America. Botswana is one of these.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 20,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "The hottest heat zone is the:",
+    "options": [
+      "Temperate Zone",
+      "Torrid Zone",
+      "Frigid Zone",
+      "Polar Zone"
+    ],
+    "answer": 1,
+    "explanation": "\"Torrid\" means very hot. Between the two Tropics the Sun's rays fall almost straight, so the same heat is concentrated on a small area and this zone is the hottest.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 21,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Torrid Zone lies between:",
+    "options": [
+      "Tropic of Cancer and Tropic of Capricorn",
+      "Arctic Circle and North Pole",
+      "Tropic of Cancer and Arctic Circle",
+      "The two polar circles"
+    ],
+    "answer": 0,
+    "explanation": "The Torrid Zone is the belt from 23½° N (Cancer) to 23½° S (Capricorn). Every place here gets the Sun straight overhead at least once a year.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 22,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Temperate Zone lies between:",
+    "options": [
+      "0° and 23½°",
+      "23½° and 66½°",
+      "66½° and 90°",
+      "0° and 66½°"
+    ],
+    "answer": 1,
+    "explanation": "The Temperate (mild) Zones lie between the Tropics and the polar circles, 23½° to 66½°, in both hemispheres. It is neither very hot nor very cold.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 23,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The region between the Antarctic Circle and the South Pole is in the:",
+    "options": [
+      "Torrid Zone",
+      "Temperate Zone",
+      "Frigid Zone",
+      "Tropical Zone"
+    ],
+    "answer": 2,
+    "explanation": "The area from 66½° to the pole is the Frigid (very cold) Zone. The Sun stays low, so its rays are very slanting and weak.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 24,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "Which line helps mainly in finding local time?",
+    "options": [
+      "Parallel",
+      "Equator",
+      "Meridian",
+      "Tropic"
+    ],
+    "answer": 2,
+    "explanation": "Noon comes at the same moment for all places on one meridian, so meridians are used to work out time. Parallels tell how far north or south a place is, which affects climate.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 25,
+    "part": 1,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "180° East and 180° West longitudes are:",
+    "options": [
+      "Two lines 360 km apart",
+      "The Prime Meridian",
+      "The same line",
+      "At the Equator only"
+    ],
+    "answer": 2,
+    "explanation": "Going 180° east or 180° west from Greenwich brings you to the same meridian in the Pacific Ocean. The International Date Line mostly follows it.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  }
+]

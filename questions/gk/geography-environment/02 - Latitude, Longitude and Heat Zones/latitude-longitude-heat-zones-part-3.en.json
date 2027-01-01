@@ -1,0 +1,317 @@
+[
+  {
+    "id": 51,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "statement",
+    "question": "Consider the following statements:\n1. Latitude is measured from 0° to 90°, north and south of the Equator.\n2. Every meridian crosses the Equator.\n3. All parallels of latitude meet at the poles.\nWhich of the statements is/are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 0,
+    "explanation": "Statement 3 is wrong: parallels never meet each other. It is the meridians that meet at the North and South Poles.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 52,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "assertion-reason",
+    "question": "Assertion (A): Africa is crossed by the Equator and both Tropics.\nReason (R): Africa is the largest continent in the world.",
+    "options": [
+      "Both A and R are true, and R correctly explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "answer": 2,
+    "explanation": "A is true. R is false because Asia is the largest continent; Africa is second.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 53,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "assertion-reason",
+    "question": "Assertion (A): The Tropic of Cancer passes through India.\nReason (R): The Equator is the longest parallel of latitude.",
+    "options": [
+      "Both A and R are true, and R correctly explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "answer": 1,
+    "explanation": "Both statements are true, but the length of the Equator has nothing to do with the Tropic of Cancer crossing India.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 54,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "assertion-reason",
+    "question": "Assertion (A): All parallels of latitude are equal in length.\nReason (R): Parallels of latitude are parallel to the Equator.",
+    "options": [
+      "Both A and R are true, and R correctly explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "answer": 3,
+    "explanation": "A is false: parallels become shorter towards the poles. R is true.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 55,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "match",
+    "question": "Match the line with a country it passes through:\nA. Tropic of Cancer   B. Tropic of Capricorn   C. Equator   D. Prime Meridian\n1. Gabon   2. United Kingdom   3. Algeria   4. Paraguay",
+    "options": [
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-4, C-1, D-2"
+    ],
+    "answer": 3,
+    "explanation": "Tropic of Cancer: Algeria; Tropic of Capricorn: Paraguay; Equator: Gabon; Prime Meridian: United Kingdom (Greenwich).",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 56,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "arrangement",
+    "question": "Arrange these lines from north to south:\n1. Equator\n2. Arctic Circle\n3. Tropic of Capricorn\n4. Tropic of Cancer",
+    "options": [
+      "4, 2, 1, 3",
+      "2, 4, 1, 3",
+      "3, 1, 4, 2",
+      "2, 1, 4, 3"
+    ],
+    "answer": 1,
+    "explanation": "North to south: Arctic Circle (66½° N), Tropic of Cancer (23½° N), Equator (0°), Tropic of Capricorn (23½° S).",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 57,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "arrangement",
+    "question": "The Tropic of Cancer crosses these states. Arrange them from west to east:\n1. Jharkhand\n2. Gujarat\n3. Mizoram\n4. Madhya Pradesh",
+    "options": [
+      "4, 2, 1, 3",
+      "2, 1, 4, 3",
+      "2, 4, 1, 3",
+      "2, 4, 3, 1"
+    ],
+    "answer": 2,
+    "explanation": "West to east: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 58,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "not-correct",
+    "question": "Which pair is NOT correctly matched?",
+    "options": [
+      "Equator : 0°",
+      "Arctic Circle : 66½° N",
+      "Tropic of Cancer : 23½° N",
+      "Antarctic Circle : 23½° S"
+    ],
+    "answer": 3,
+    "explanation": "The Antarctic Circle is at 66½° S. The line at 23½° S is the Tropic of Capricorn.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 59,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "Two places are on the same meridian, one at 10° N and the other at 10° S. The north-south distance between them is about:",
+    "options": [
+      "1,110 km",
+      "2,220 km",
+      "222 km",
+      "4,440 km"
+    ],
+    "answer": 1,
+    "explanation": "The places are on opposite sides of the Equator, so add the latitudes: 10 + 10 = 20°. 20 × 111 = 2,220 km.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 60,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "A place at 40° S, 70° E lies in which hemispheres?",
+    "options": [
+      "Northern and Eastern",
+      "Northern and Western",
+      "Southern and Eastern",
+      "Southern and Western"
+    ],
+    "answer": 2,
+    "explanation": "S means south of the Equator and E means east of Greenwich.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 61,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "easy",
+    "type": "direct",
+    "question": "Which of these latitudes lies in the Torrid Zone?",
+    "options": [
+      "15° S",
+      "40° N",
+      "50° S",
+      "70° N"
+    ],
+    "answer": 0,
+    "explanation": "The Torrid Zone runs from 23½° N to 23½° S. Only 15° S lies inside it.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 62,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "The Tropic of Cancer does NOT pass through which of these states?",
+    "options": [
+      "Tripura",
+      "Manipur",
+      "Mizoram",
+      "Chhattisgarh"
+    ],
+    "answer": 1,
+    "explanation": "Manipur lies just north of the line. Tripura, Mizoram and Chhattisgarh are all crossed by it.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 63,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "direct",
+    "question": "How many of these countries are crossed by the Equator?\nKenya, Ecuador, Egypt, Indonesia",
+    "options": [
+      "Only one",
+      "Only two",
+      "Only three",
+      "All four"
+    ],
+    "answer": 2,
+    "explanation": "Kenya, Ecuador and Indonesia are on the Equator. Egypt is on the Tropic of Cancer.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 64,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "difficult",
+    "type": "direct",
+    "question": "The length of 1° of longitude at 60° latitude is about:",
+    "options": [
+      "111 km",
+      "0 km",
+      "96 km",
+      "56 km"
+    ],
+    "answer": 3,
+    "explanation": "At 60° latitude the parallel is half as long as the Equator, so 1° of longitude is about half of 111 km, that is about 56 km.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  },
+  {
+    "id": 65,
+    "part": 3,
+    "subject": "Geography",
+    "topic": "Latitude, Longitude and Heat Zones",
+    "difficulty": "moderate",
+    "type": "assertion-reason",
+    "question": "Assertion (A): The Sun is never overhead at any place in the Temperate Zone.\nReason (R): The overhead Sun moves only between the Tropic of Cancer and the Tropic of Capricorn.",
+    "options": [
+      "Both A and R are true, and R correctly explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "answer": 0,
+    "explanation": "The Temperate Zone lies outside the two Tropics, so the noon Sun there is never exactly overhead. R explains A.",
+    "tags": [
+      "Geography",
+      "Latitude, Longitude and Heat Zones"
+    ]
+  }
+]
