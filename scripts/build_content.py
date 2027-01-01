@@ -6163,6 +6163,8 @@ STUDY_GK_PA = {"gk": "ਜਨਰਲ ਨਾਲਿਜ (GK)", "india-gk": "ਭਾਰ
                "medieval-history": "ਮੱਧਕਾਲੀ ਇਤਿਹਾਸ",
                "modern-history": "ਆਧੁਨਿਕ ਇਤਿਹਾਸ"}
 
+STUDY_PERIODS = ("ancient-history", "medieval-history", "modern-history")
+
 # "<subject> ਦੇ" - each subject's Punjabi name in the oblique form that goes
 # before ਨੋਟਸ / ਭਾਗ / ਅਧਿਆਇ, written per subject because the form depends on
 # the noun: ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ -> ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੇ, but ਪੰਜਾਬ ਦੀ ਅਰਥਵਿਵਸਥਾ
@@ -6727,7 +6729,9 @@ def study_subject_template(p, by_file, cfg, name):
             "minutes": sum(int(r.get("readingMinutes") or 0) for r in recs),
             "parts": len(recs) if multi else 0, "published": published,
             "summary": summ or _auto_card_summary(recs[0])})
-    subs_order = list(dict.fromkeys(c["sub"] for c in chapters))
+    # Periods of history stand in time order, whichever got its notes first.
+    subs_order = sorted(dict.fromkeys(c["sub"] for c in chapters),
+                        key=lambda s: STUDY_PERIODS.index(s) if s in STUDY_PERIODS else -1)
     chapters.sort(key=lambda c: (subs_order.index(c["sub"]), c["num"] is None,
                                  c["num"][1] if c["num"] else (0, ""), c["title"]))
     by_num = {c["key"]: c for c in chapters if c["key"]}

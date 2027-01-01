@@ -9,7 +9,7 @@ A category with no block still gets a page, with the short data-driven text.
     lead: one line under the page title
     answer: the 35-60 word quick answer
     ## Heading
-    A paragraph. **Bold** works.
+    A paragraph. **Bold** and [links](/page) work.
     - a list item
     | Head | Head |
     | cell | cell |

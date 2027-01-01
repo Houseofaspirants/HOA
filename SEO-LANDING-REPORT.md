@@ -29,10 +29,10 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 5 | `/subject-english` | subject | English MCQs Chapter Wise with Answers | Punjab Exams (53) | 145 | English MCQs for Punjab Exams | 317 | BreadcrumbList, FAQPage, WebPage |
 | 6 | `/subject-computer` | subject | Computer MCQs Chapter Wise with Answers | Punjab Exams (54) | 146 | Computer MCQs for Punjab Exams | 322 | BreadcrumbList, FAQPage, WebPage |
 | 7 | `/subject-current-affairs` | subject | Current Affairs MCQs Chapter Wise for Punjab Exams (50) | 153 | Current Affairs MCQs for Punjab Exams | 289 | BreadcrumbList, FAQPage, WebPage |
-| 8 | `/category-gk-ancient-history` | category | Ancient History MCQs Chapter Wise for Punjab Exams (50) | 152 | Ancient History MCQs for Punjab Exams | 324 | BreadcrumbList, FAQPage, WebPage |
+| 8 | `/category-gk-ancient-history` | category | Ancient History MCQs Chapter Wise for Punjab Exams (50) | 152 | Ancient History MCQs for Punjab Exams | 505 | BreadcrumbList, FAQPage, WebPage |
 | 9 | `/category-gk-modern-history` | category | Modern History MCQs Chapter Wise for Punjab Exams (49) | 153 | Modern History MCQs for Punjab Exams | 538 | BreadcrumbList, FAQPage, WebPage |
 | 10 | `/category-gk-polity` | category | Indian Polity MCQs Chapter Wise for Punjab Exams (48) | 152 | Indian Polity MCQs for Punjab Exams | 430 | BreadcrumbList, FAQPage, WebPage |
-| 11 | `/category-gk-geography-environment` | category | Geography & Environment MCQs Chapter Wise for Punjab Exams (58) | 147 | Geography & Environment MCQs for Punjab Exams | 410 | BreadcrumbList, FAQPage, WebPage |
+| 11 | `/category-gk-geography-environment` | category | Geography & Environment MCQs Chapter Wise for Punjab Exams (58) | 147 | Geography & Environment MCQs for Punjab Exams | 413 | BreadcrumbList, FAQPage, WebPage |
 | 12 | `/category-gk-economy` | category | Indian Economy MCQs Chapter Wise for Punjab Exams (49) | 153 | Indian Economy MCQs for Punjab Exams | 418 | BreadcrumbList, FAQPage, WebPage |
 | 13 | `/category-gk-history-of-punjab` | category | History of Punjab MCQs Chapter Wise for Punjab Exams (52) | 142 | History of Punjab MCQs for Punjab Exams | 505 | BreadcrumbList, FAQPage, WebPage |
 | 14 | `/category-gk-culture-of-punjab` | category | Culture of Punjab MCQs Chapter Wise for Punjab Exams (52) | 141 | Culture of Punjab MCQs for Punjab Exams | 518 | BreadcrumbList, FAQPage, WebPage |
@@ -1074,10 +1074,10 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 1050 | `/pa/quiz-current-affairs-current-affairs-july-2026-part3-defence-science-environment` | quiz-pa | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 3 MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ (47) | 150 | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 3 MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ | 6 | BreadcrumbList, FAQPage, WebPage |
 | 1051 | `/pa/topic-current-affairs-current-affairs-july-2026-part4-awards-sports-rankings-static-gk` | topic-pa | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 4 | MCQ ਪੰਜਾਬੀ ਵਿੱਚ (49) | 145 | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 4 - MCQ ਸਵਾਲ ਅਤੇ ਉੱਤਰ | 13 | BreadcrumbList, FAQPage, WebPage |
 | 1052 | `/pa/quiz-current-affairs-current-affairs-july-2026-part4-awards-sports-rankings-static-gk` | quiz-pa | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 4 MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ (47) | 150 | ਕਰੰਟ ਅਫੇਅਰਜ਼ ਜੁਲਾਈ 2026 - ਭਾਗ 4 MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ | 6 | BreadcrumbList, FAQPage, WebPage |
-| 1053 | `/pa/category-gk-ancient-history` | category-pa | Ancient History MCQ in Punjabi | ਪ੍ਰਾਚੀਨ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ (55) | 142 | ਪ੍ਰਾਚੀਨ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 24 | BreadcrumbList, FAQPage, WebPage |
+| 1053 | `/pa/category-gk-ancient-history` | category-pa | Ancient History MCQ in Punjabi | ਪ੍ਰਾਚੀਨ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ (55) | 142 | ਪ੍ਰਾਚੀਨ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 158 | BreadcrumbList, FAQPage, WebPage |
 | 1054 | `/pa/category-gk-modern-history` | category-pa | Modern History MCQ in Punjabi | ਆਧੁਨਿਕ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ (53) | 142 | ਆਧੁਨਿਕ ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 198 | BreadcrumbList, FAQPage, WebPage |
 | 1055 | `/pa/category-gk-polity` | category-pa | Indian Polity MCQ in Punjabi | ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਅਤੇ ਸੰਵਿਧਾਨ (56) | 145 | ਭਾਰਤੀ ਰਾਜਨੀਤੀ ਅਤੇ ਸੰਵਿਧਾਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 173 | BreadcrumbList, FAQPage, WebPage |
-| 1056 | `/pa/category-gk-geography-environment` | category-pa | Geography & Environment MCQ in Punjabi | ਭੂਗੋਲ ਅਤੇ ਵਾਤਾਵਰਨ (58) | 146 | ਭੂਗੋਲ ਅਤੇ ਵਾਤਾਵਰਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 134 | BreadcrumbList, FAQPage, WebPage |
+| 1056 | `/pa/category-gk-geography-environment` | category-pa | Geography & Environment MCQ in Punjabi | ਭੂਗੋਲ ਅਤੇ ਵਾਤਾਵਰਨ (58) | 146 | ਭੂਗੋਲ ਅਤੇ ਵਾਤਾਵਰਨ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 137 | BreadcrumbList, FAQPage, WebPage |
 | 1057 | `/pa/category-gk-economy` | category-pa | Indian Economy MCQ in Punjabi | ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ (47) | 150 | ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 172 | BreadcrumbList, FAQPage, WebPage |
 | 1058 | `/pa/category-gk-history-of-punjab` | category-pa | Punjab History MCQ in Punjabi | ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ (47) | 150 | ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 197 | BreadcrumbList, FAQPage, WebPage |
 | 1059 | `/pa/category-gk-culture-of-punjab` | category-pa | Punjab Culture MCQ in Punjabi | ਪੰਜਾਬ ਦਾ ਸੱਭਿਆਚਾਰ (49) | 151 | ਪੰਜਾਬ ਦਾ ਸੱਭਿਆਚਾਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 154 | BreadcrumbList, FAQPage, WebPage |
@@ -1236,7 +1236,7 @@ All landing metadata is **static HTML** - it is present before JavaScript runs, 
 ## 3. Internal links created (23989)
 
 - Links between generated entities: **23989**
-- Every internal anchor on the 1186 generated pages: **44255** (includes links to site guides, `/faq`, `/mock` and the app views)
+- Every internal anchor on the 1186 generated pages: **44271** (includes links to site guides, `/faq`, `/mock` and the app views)
 - Counts are re-read from the shipped HTML, not from the generator's log, so this table cannot drift from the pages themselves.
 - Every link is a plain `<a href>` in static HTML (no JS-dependent navigation).
 

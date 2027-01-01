@@ -31,6 +31,37 @@ a: It added the words Socialist, Secular and Integrity in 1976. It is the only a
 q: Is the right to property a Fundamental Right?
 a: No. The 44th Amendment of 1978 removed it from Part III. It is now a legal right under Article 300A.
 
+=== ancient-history
+papers: Ancient History
+lead: The sources of ancient India as questions: eras and dates, books and authors, travellers, inscriptions and coins.
+answer: The Ancient History sets begin with the chapter on sources. They test how years are counted in BC, AD, Vikrami and Saka, who wrote which book, which traveller came to which king, and what inscriptions and coins prove. Most are one-line facts; the rest ask you to match, arrange or judge statements.
+## What the sets keep coming back to
+| Theme | The pair being tested | One example |
+| Eras | Era and starting year | Harsha era, 606 |
+| Literature | Work and author | Nitisara, Kamandaka |
+| Visitors | Traveller and host king | Deimachus, Bindusara |
+| Epigraphy | Inscription and ruler | Uttaramerur, Parantaka I |
+| Coins | Dynasty and metal | Satavahanas, lead |
+| Scholars | Person and discovery | George Turnour, "Piyadassi" is Ashoka |
+## Putting visitors in order without dates
+Arranging questions look hard, but you need only one anchor for each name. Fa-Hien belongs to the Guptas, Hiuen Tsang to Harsha, I-tsing to the years after Harsha, Sulaiman to the Pratiharas and Palas, Al-Biruni to Mahmud of Ghazni and Ibn Battuta to the Tughlaqs. Put the **dynasties** in order and the travellers fall into place. Fix the first and the last, and usually only one option is left.
+## A statement question, worked out
+Three statements on the Puranas: they have five traditional subjects; Vamshanucharita deals with dynasties; all eighteen contain Vamshanucharita. The first two are right. The third fails on one word, **all**, because only some Puranas carry the dynastic lists. So the answer is 1 and 2 only. In statement questions read *all*, *only*, *first* and *never* twice before you mark.
+## When the reason is true but explains nothing
+One assertion says archaeological sources are more reliable than literary ones. The reason given is that the study of coins is a part of archaeology. Both lines are true, yet the second does not explain the first; the real cause is that stone and metal are hard to alter. Ask "because?" between the two lines. If the sentence sounds odd, choose the option "R does not explain A".
+## Slips that cost a mark
+- A century BC starts with the **bigger** number: the 3rd century BC is 300 to 201, not 201 to 300.
+- For Saka you **subtract** 78; for Vikrami you **add** 57. Doing it the other way gives an answer that is usually waiting among the options.
+- The Chachnama was Arabic first; **Ali Kufi** made the Persian version in 1216.
+- Angkor Wat is in Cambodia, Borobudur in Indonesia, the Ananda temple in Myanmar.
+Read the [notes on history and its sources](/material-history-and-sources-notes-english) before the third set, where the less common books appear.
+q: Is the Indus Valley Civilization part of these sets?
+a: Only as an example of proto-history, because its script has not been read. The sets now here are on the sources of history.
+q: How many authors and books should I learn for Punjab exams?
+a: Start with ten: Kautilya, Panini, Patanjali, Vishakhadatta, Kalidasa, Banabhatta, Kalhana, Bilhana, Chandbardai and Jayanaka. They cover most match questions.
+q: What should I read after the sources of history?
+a: The Modern History and History of Punjab sets, which carry many questions in state papers.
+
 === modern-history
 papers: Modern India
 lead: From the first Portuguese ships to the first Congress session of 1885: companies, wars, treaties and revolt.

@@ -1,5 +1,29 @@
 {
   "history-and-sources-notes-english.pdf": {
-    "title": "Chapter 1: History and Its Sources"
+    "title": "Chapter 1: History and Its Sources",
+    "seoTitle": "Sources of Ancient Indian History Notes: Chapter 1",
+    "description": "Sources of ancient Indian history: BC and AD, Vikrami and Saka eras, books and authors, foreign travellers, inscriptions, coins and real exam questions.",
+    "faq": [
+      {
+        "q": "What are the main sources of ancient Indian history?",
+        "a": "Two groups. Literary sources are religious texts, other books and foreign accounts. Archaeological sources are inscriptions, coins and monuments. Historians compare the two before they accept a fact."
+      },
+      {
+        "q": "Which source is the most reliable for ancient India?",
+        "a": "Inscriptions. They belong to the time they describe and are very hard to alter later. Even so, a royal inscription may praise its king, so it is checked against coins and other records."
+      },
+      {
+        "q": "How do I change a Vikrami year into AD?",
+        "a": "Subtract 57. Vikrami 2083 is about AD 2026. The answer is approximate, because the Vikrami year begins in March-April and not on 1 January."
+      },
+      {
+        "q": "Why is Kalhana's Rajatarangini special?",
+        "a": "Kalhana compared older chronicles, inscriptions and coins before he wrote, much as a historian does today. That is why it is called the best early example of history writing in India."
+      },
+      {
+        "q": "Who came first, Fa-Hien or Hiuen Tsang?",
+        "a": "Fa-Hien, at the start of the 5th century. Hiuen Tsang travelled from 629 to 645, more than two hundred years later."
+      }
+    ]
   }
 }

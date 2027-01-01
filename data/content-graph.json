@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1165,
-  "edges": 8771,
+  "nodes": 1168,
+  "edges": 8775,
   "silos": 35,
   "clusters": 320,
   "pillars": 0
@@ -1465,6 +1465,18 @@
   {
    "id": "category-english-07-parts-of-speech-nouns-and-pronouns",
    "url": "/category-english-07-parts-of-speech-nouns-and-pronouns",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-gk-ancient-history",
+   "url": "/category-gk-ancient-history",
    "type": "landing",
    "template": "",
    "title": "",
@@ -9047,6 +9059,18 @@
    "hub": ""
   },
   {
+   "id": "pa/category-gk-ancient-history",
+   "url": "/pa/category-gk-ancient-history",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "pa/category-gk-culture-of-punjab",
    "url": "/pa/category-gk-culture-of-punjab",
    "type": "page",
@@ -12078,6 +12102,18 @@
   {
    "id": "pa/study-geography.html",
    "url": "/pa/study-geography.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/study-history",
+   "url": "/pa/study-history",
    "type": "page",
    "template": "",
    "title": "",
@@ -41017,6 +41053,12 @@
   },
   {
    "from": "material-history-and-sources-notes-english.html",
+   "to": "category-gk-ancient-history",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -41036,6 +41078,12 @@
   {
    "from": "material-history-and-sources-notes-english.html",
    "to": "quiz-gk-history-and-sources-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-english.html",
+   "to": "study-history",
    "rel": "contextual",
    "weight": 1
   },
@@ -41120,6 +41168,18 @@
   {
    "from": "material-history-and-sources-notes-punjabi.html",
    "to": "material-history-and-sources-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "pa/category-gk-ancient-history",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-history-and-sources-notes-punjabi.html",
+   "to": "pa/study-history",
    "rel": "contextual",
    "weight": 1
   },

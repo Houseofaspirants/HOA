@@ -1,18 +1,19 @@
 {
-  "$note": "The fixed text of this subject's page. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers (\"<period>/NN\" where the subject has period folders); a published number is linked, the rest show greyed as coming soon, and an entry with no `n` is a syllabus line not yet split into chapters. Read by scripts/build_content.py (study_subject_config).",
+  "$note": "The fixed text of this subject's page. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers (\"<period>/NN\" where the subject has period folders); a published number is linked, the rest show greyed as coming soon, and an entry with no `n` is a syllabus line not yet split into chapters. An entry may instead have `match`: words looked for in a published chapter's web address, so a new PDF links its own line whatever its number. Read by scripts/build_content.py (study_subject_config).",
   "mcq": "category-gk-modern-history",
   "en": {
     "title": "History Study Notes in English - PDFs",
-    "description": "Free chapter-wise Modern Indian History notes, from the arrival of the Europeans to Crown rule after 1857, for Punjab Police, PSSSB and SSC exams.",
+    "description": "Free chapter-wise Indian History notes for Punjab Police, PSSSB and SSC: ancient India from its sources, and modern India from the Europeans to 1885.",
     "h1": "History Study Notes",
-    "intro": "Free chapter-wise Indian History notes, starting with Modern India from the arrival of the Europeans, for Punjab Police, PSSSB, SSC and other exams. Read online or download the PDF.",
-    "mcqLabel": "Practise History MCQs",
-    "about": "Indian History is the oldest and broadest block of general knowledge: ancient India from the Indus Valley to the Guptas, medieval India from the Delhi Sultanate to the Mughals, and modern India from the arrival of the Europeans to independence. Every government paper, state or central, asks it. The notes on this page start where most papers ask the most: modern India, the period in which a trading company became the ruler of the country.",
+    "intro": "Free chapter-wise Indian History notes for Punjab Police, PSSSB, SSC and other exams: Ancient India, starting with the sources of history, and Modern India from the arrival of the Europeans. Read online or download the PDF.",
+    "mcqLabel": "Practise Modern History MCQs",
+    "about": "Indian History is the oldest and broadest block of general knowledge: ancient India from the Indus Valley to the Guptas, medieval India from the Delhi Sultanate to the Mughals, and modern India from the arrival of the Europeans to independence. Every government paper, state or central, asks it. Two periods have notes here. Modern India, in which a trading company became the ruler of the country, is where most papers ask the most. Ancient India begins with the chapter on sources, because the books, travellers and inscriptions in it come back in every later chapter.",
     "tips": [
+      "For ancient India, learn in pairs: book and author, traveller and king, inscription and ruler. Most questions give one half and ask the other.",
       "Learn the period as a chain of cause and effect: trade, rivalry, battle, revenue, annexation, revolt, Crown rule. A chain is easier to hold than a list.",
       "Keep one table of Governors-General and Viceroys with the one policy or event each is known for.",
       "For the acts (1773, 1784, 1833, 1858, 1861), write one line each on what changed; papers ask exactly that.",
-      "After each chapter take the [History MCQs](category-gk-modern-history), and read the Punjab side of the same years in the [History of Punjab notes](study-history-of-punjab)."
+      "After each chapter take its sets, [Ancient History MCQs](category-gk-ancient-history) or [Modern History MCQs](category-gk-modern-history), and read the Punjab side of the same years in the [History of Punjab notes](study-history-of-punjab)."
     ],
     "weightage": [
       [
@@ -39,16 +40,17 @@
   },
   "pa": {
     "title": "ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ - PDF",
-    "description": "ਯੂਰਪੀਆਂ ਦੇ ਆਉਣ ਤੋਂ 1857 ਤੋਂ ਬਾਅਦ ਦੇ ਤਾਜ ਦੇ ਰਾਜ ਤੱਕ, ਆਧੁਨਿਕ ਭਾਰਤੀ ਇਤਿਹਾਸ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ SSC ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ।",
+    "description": "ਭਾਰਤੀ ਇਤਿਹਾਸ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ SSC ਲਈ: ਇਤਿਹਾਸ ਦੇ ਸਰੋਤਾਂ ਤੋਂ ਪ੍ਰਾਚੀਨ ਭਾਰਤ, ਅਤੇ ਯੂਰਪੀਆਂ ਦੇ ਆਉਣ ਤੋਂ 1885 ਤੱਕ ਆਧੁਨਿਕ ਭਾਰਤ।",
     "h1": "ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ",
-    "intro": "ਯੂਰਪੀਆਂ ਦੇ ਆਉਣ ਤੋਂ ਸ਼ੁਰੂ ਹੋ ਕੇ ਆਧੁਨਿਕ ਭਾਰਤ ਦੇ ਇਤਿਹਾਸ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB, SSC ਅਤੇ ਹੋਰ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।",
-    "mcqLabel": "ਇਤਿਹਾਸ ਦੇ MCQ ਹੱਲ ਕਰੋ",
-    "about": "ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ ਜਨਰਲ ਨਾਲਿਜ ਦਾ ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਅਤੇ ਸਭ ਤੋਂ ਚੌੜਾ ਹਿੱਸਾ ਹੈ: ਸਿੰਧ ਘਾਟੀ ਤੋਂ ਗੁਪਤ ਕਾਲ ਤੱਕ ਪ੍ਰਾਚੀਨ ਭਾਰਤ, ਦਿੱਲੀ ਸਲਤਨਤ ਤੋਂ ਮੁਗ਼ਲਾਂ ਤੱਕ ਮੱਧਕਾਲੀ ਭਾਰਤ, ਅਤੇ ਯੂਰਪੀਆਂ ਦੇ ਆਉਣ ਤੋਂ ਆਜ਼ਾਦੀ ਤੱਕ ਆਧੁਨਿਕ ਭਾਰਤ। ਸੂਬੇ ਦਾ ਪੇਪਰ ਹੋਵੇ ਜਾਂ ਕੇਂਦਰ ਦਾ, ਹਰ ਪੇਪਰ ਵਿੱਚ ਇਹ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਪੰਨੇ ਦੇ ਨੋਟਸ ਉੱਥੋਂ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ ਜਿੱਥੋਂ ਪੇਪਰਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਸਵਾਲ ਆਉਂਦੇ ਹਨ: ਆਧੁਨਿਕ ਭਾਰਤ, ਯਾਨੀ ਉਹ ਦੌਰ ਜਦੋਂ ਇੱਕ ਵਪਾਰੀ ਕੰਪਨੀ ਦੇਸ਼ ਦੀ ਹਾਕਮ ਬਣ ਗਈ।",
+    "intro": "ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB, SSC ਅਤੇ ਹੋਰ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਭਾਰਤੀ ਇਤਿਹਾਸ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ: ਇਤਿਹਾਸ ਦੇ ਸਰੋਤਾਂ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਪ੍ਰਾਚੀਨ ਭਾਰਤ, ਅਤੇ ਯੂਰਪੀਆਂ ਦੇ ਆਉਣ ਤੋਂ ਆਧੁਨਿਕ ਭਾਰਤ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।",
+    "mcqLabel": "ਆਧੁਨਿਕ ਇਤਿਹਾਸ ਦੇ MCQ ਹੱਲ ਕਰੋ",
+    "about": "ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ ਜਨਰਲ ਨਾਲਿਜ ਦਾ ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਅਤੇ ਸਭ ਤੋਂ ਚੌੜਾ ਹਿੱਸਾ ਹੈ: ਸਿੰਧ ਘਾਟੀ ਤੋਂ ਗੁਪਤ ਕਾਲ ਤੱਕ ਪ੍ਰਾਚੀਨ ਭਾਰਤ, ਦਿੱਲੀ ਸਲਤਨਤ ਤੋਂ ਮੁਗ਼ਲਾਂ ਤੱਕ ਮੱਧਕਾਲੀ ਭਾਰਤ, ਅਤੇ ਯੂਰਪੀਆਂ ਦੇ ਆਉਣ ਤੋਂ ਆਜ਼ਾਦੀ ਤੱਕ ਆਧੁਨਿਕ ਭਾਰਤ। ਸੂਬੇ ਦਾ ਪੇਪਰ ਹੋਵੇ ਜਾਂ ਕੇਂਦਰ ਦਾ, ਹਰ ਪੇਪਰ ਵਿੱਚ ਇਹ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਦੋ ਕਾਲਾਂ ਦੇ ਨੋਟਸ ਹਨ। ਆਧੁਨਿਕ ਭਾਰਤ, ਯਾਨੀ ਉਹ ਦੌਰ ਜਦੋਂ ਇੱਕ ਵਪਾਰੀ ਕੰਪਨੀ ਦੇਸ਼ ਦੀ ਹਾਕਮ ਬਣ ਗਈ, ਪੇਪਰਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ। ਪ੍ਰਾਚੀਨ ਭਾਰਤ ਸਰੋਤਾਂ ਵਾਲੇ ਅਧਿਆਇ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ, ਕਿਉਂਕਿ ਉਸ ਦੀਆਂ ਕਿਤਾਬਾਂ, ਯਾਤਰੀ ਅਤੇ ਸ਼ਿਲਾਲੇਖ ਅਗਲੇ ਹਰ ਅਧਿਆਇ ਵਿੱਚ ਮੁੜ ਆਉਂਦੇ ਹਨ।",
     "tips": [
+      "ਪ੍ਰਾਚੀਨ ਭਾਰਤ ਨੂੰ ਜੋੜੀਆਂ ਵਿੱਚ ਯਾਦ ਕਰੋ: ਕਿਤਾਬ ਤੇ ਲੇਖਕ, ਯਾਤਰੀ ਤੇ ਰਾਜਾ, ਸ਼ਿਲਾਲੇਖ ਤੇ ਸ਼ਾਸਕ। ਬਹੁਤੇ ਸਵਾਲ ਇੱਕ ਅੱਧ ਦੇ ਕੇ ਦੂਜਾ ਪੁੱਛਦੇ ਹਨ।",
       "ਇਸ ਦੌਰ ਨੂੰ ਕਾਰਨ ਅਤੇ ਨਤੀਜੇ ਦੀ ਲੜੀ ਵਾਂਗ ਪੜ੍ਹੋ: ਵਪਾਰ, ਮੁਕਾਬਲਾ, ਲੜਾਈ, ਮਾਲੀਆ, ਰਲੇਵਾਂ, ਬਗ਼ਾਵਤ, ਤਾਜ ਦਾ ਰਾਜ। ਲੜੀ ਸੂਚੀ ਨਾਲੋਂ ਸੌਖੀ ਯਾਦ ਰਹਿੰਦੀ ਹੈ।",
       "ਗਵਰਨਰ-ਜਨਰਲਾਂ ਅਤੇ ਵਾਇਸਰਾਵਾਂ ਦਾ ਇੱਕ ਟੇਬਲ ਬਣਾਓ, ਹਰ ਇੱਕ ਦੇ ਨਾਲ ਉਸ ਦੀ ਇੱਕ ਮਸ਼ਹੂਰ ਨੀਤੀ ਜਾਂ ਘਟਨਾ।",
       "ਐਕਟਾਂ (1773, 1784, 1833, 1858, 1861) ਲਈ ਹਰ ਇੱਕ ਦੀ ਇੱਕ ਲਾਈਨ ਲਿਖੋ ਕਿ ਉਸ ਨੇ ਕੀ ਬਦਲਿਆ; ਪੇਪਰ ਬਿਲਕੁਲ ਇਹੀ ਪੁੱਛਦੇ ਹਨ।",
-      "ਹਰ ਅਧਿਆਇ ਤੋਂ ਬਾਅਦ [ਇਤਿਹਾਸ ਦੇ MCQ](category-gk-modern-history) ਲਗਾਓ, ਅਤੇ ਇਹਨਾਂ ਹੀ ਸਾਲਾਂ ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਕੀ ਹੋਇਆ, ਉਹ [ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ](pa/study-history-of-punjab) ਵਿੱਚ ਪੜ੍ਹੋ।"
+      "ਹਰ ਅਧਿਆਇ ਤੋਂ ਬਾਅਦ ਉਸ ਦੇ ਸੈੱਟ ਲਗਾਓ, [ਪ੍ਰਾਚੀਨ ਇਤਿਹਾਸ ਦੇ MCQ](pa/category-gk-ancient-history) ਜਾਂ [ਆਧੁਨਿਕ ਇਤਿਹਾਸ ਦੇ MCQ](pa/category-gk-modern-history), ਅਤੇ ਇਹਨਾਂ ਹੀ ਸਾਲਾਂ ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਕੀ ਹੋਇਆ, ਉਹ [ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ](pa/study-history-of-punjab) ਵਿੱਚ ਪੜ੍ਹੋ।"
     ],
     "weightage": [
       [
@@ -74,6 +76,83 @@
     ]
   },
   "topics": [
+    {
+      "en": "Ancient Indian History",
+      "pa": "ਪ੍ਰਾਚੀਨ ਭਾਰਤੀ ਇਤਿਹਾਸ",
+      "chapters": [
+        {
+          "match": "history-and-sources",
+          "en": "History and Its Sources",
+          "pa": "ਇਤਿਹਾਸ ਅਤੇ ਇਸ ਦੇ ਸਰੋਤ"
+        },
+        {
+          "match": "stone-age|prehistor",
+          "en": "Stone Age and Copper Age",
+          "pa": "ਪੱਥਰ ਯੁੱਗ ਅਤੇ ਤਾਂਬਾ ਯੁੱਗ"
+        },
+        {
+          "match": "indus|harappa",
+          "en": "Indus Valley Civilization",
+          "pa": "ਸਿੰਧੂ ਘਾਟੀ ਸੱਭਿਅਤਾ"
+        },
+        {
+          "match": "vedic",
+          "en": "Vedic Age",
+          "pa": "ਵੈਦਿਕ ਕਾਲ"
+        },
+        {
+          "match": "mahajanapada|magadha",
+          "en": "Mahajanapadas and the Rise of Magadha",
+          "pa": "ਮਹਾਜਨਪਦ ਅਤੇ ਮਗਧ ਦਾ ਉਭਾਰ"
+        },
+        {
+          "match": "buddhism|jainism",
+          "en": "Buddhism and Jainism",
+          "pa": "ਬੁੱਧ ਧਰਮ ਅਤੇ ਜੈਨ ਧਰਮ"
+        },
+        {
+          "match": "maurya",
+          "en": "Mauryan Empire",
+          "pa": "ਮੌਰੀਆ ਸਾਮਰਾਜ"
+        },
+        {
+          "match": "kushan|satavahana|sangam",
+          "en": "Shungas, Satavahanas, Kushanas and the Sangam Age",
+          "pa": "ਸ਼ੁੰਗ, ਸਾਤਵਾਹਨ, ਕੁਸ਼ਾਣ ਅਤੇ ਸੰਗਮ ਕਾਲ"
+        },
+        {
+          "match": "gupta",
+          "en": "Gupta Empire",
+          "pa": "ਗੁਪਤ ਸਾਮਰਾਜ"
+        },
+        {
+          "match": "harsha|vardhana",
+          "en": "Harsha and the Post-Gupta Period",
+          "pa": "ਹਰਸ਼ ਅਤੇ ਗੁਪਤਾਂ ਤੋਂ ਬਾਅਦ ਦਾ ਸਮਾਂ"
+        }
+      ]
+    },
+    {
+      "en": "Medieval Indian History",
+      "pa": "ਮੱਧਕਾਲੀ ਭਾਰਤੀ ਇਤਿਹਾਸ",
+      "chapters": [
+        {
+          "match": "sultanate",
+          "en": "Delhi Sultanate",
+          "pa": "ਦਿੱਲੀ ਸਲਤਨਤ"
+        },
+        {
+          "match": "mughal",
+          "en": "Mughal Empire",
+          "pa": "ਮੁਗ਼ਲ ਸਾਮਰਾਜ"
+        },
+        {
+          "match": "bhakti|sufi",
+          "en": "Bhakti and Sufi Movements",
+          "pa": "ਭਗਤੀ ਅਤੇ ਸੂਫ਼ੀ ਲਹਿਰਾਂ"
+        }
+      ]
+    },
     {
       "en": "Modern Indian History",
       "pa": "ਆਧੁਨਿਕ ਭਾਰਤੀ ਇਤਿਹਾਸ",
@@ -147,20 +226,6 @@
           "n": "modern-history/16",
           "en": "Acts Under British Rule",
           "pa": "ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਦੇ ਐਕਟ"
-        }
-      ]
-    },
-    {
-      "en": "Ancient and Medieval India",
-      "pa": "ਪ੍ਰਾਚੀਨ ਅਤੇ ਮੱਧਕਾਲੀ ਭਾਰਤ",
-      "chapters": [
-        {
-          "en": "Ancient History",
-          "pa": "ਪ੍ਰਾਚੀਨ ਇਤਿਹਾਸ"
-        },
-        {
-          "en": "Medieval History",
-          "pa": "ਮੱਧਕਾਲੀ ਇਤਿਹਾਸ"
         }
       ]
     }

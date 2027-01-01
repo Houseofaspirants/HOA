@@ -1152,6 +1152,7 @@ SUBJECT_COPY = load_copy("subject-copy")
 
 def copy_inline(text):
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", esc(text))
+    text = re.sub(r"\[([^\]]+)\]\((/[^)\s]*)\)", r'<a href="\2">\1</a>', text)
     return re.sub(r"(?<!\*)\*([^*\s][^*]*?)\*(?!\*)", r"<em>\1</em>", text)
 
 
